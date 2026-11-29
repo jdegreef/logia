@@ -3190,5 +3190,11 @@
       "caption": "Caption",
       "caption_sample": "A portrait from a public-domain engraving, with its source named."
     }
+  },
+  "original": {
+    "summary": "{name}'s own {language}",
+    "note": "Copied from {edition}, word for word as the scan reads, with its misreadings. The notes were matched to these verses by a script, which a person has yet to check.",
+    "scan": "The scan",
+    "languages": {"la": "Latin", "grc": "Greek", "de": "German"}
   }
 }
