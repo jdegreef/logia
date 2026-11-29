@@ -1,0 +1,7010 @@
+{
+ "work": "catena-luke",
+ "about": "The leaf of the archive.org scan each excerpt begins on (counted from 0) and the page number printed on it, found by scripts/find_pages.py. Excerpts not found are left out.",
+ "scans": [
+  {
+   "id": "catenaaureacomme03thomuoft",
+   "files": [
+    {
+     "url": "https://archive.org/download/catenaaureacomme03thomuoft/catenaaureacomme03thomuoft_hocr_pageindex.json.gz",
+     "sha256": "d29d0869a32cd997404806e4911b3259f576ee934e51d1cbe21950322e518275"
+    },
+    {
+     "url": "https://archive.org/download/catenaaureacomme03thomuoft/catenaaureacomme03thomuoft_hocr_searchtext.txt.gz",
+     "sha256": "6e10f4358e9995e87893f86bedce99000ff6c3da22e152708817796030869fb2"
+    },
+    {
+     "url": "https://archive.org/download/catenaaureacomme03thomuoft/catenaaureacomme03thomuoft_page_numbers.json",
+     "sha256": "4a4098f33d0122c8a0c34fafa6dece991a000bd4d5f83542e651f00114a0286d"
+    }
+   ]
+  },
+  {
+   "id": "catenaaurept203thomuoft",
+   "files": [
+    {
+     "url": "https://archive.org/download/catenaaurept203thomuoft/catenaaurept203thomuoft_hocr_pageindex.json.gz",
+     "sha256": "7d1a4e4f0ea9d419d94ede90994091181ed73247096c00e78f75d8837d29e8f3"
+    },
+    {
+     "url": "https://archive.org/download/catenaaurept203thomuoft/catenaaurept203thomuoft_hocr_searchtext.txt.gz",
+     "sha256": "dc41f605dd123d993b6da3f73f6619c35a8226bbfe2c8ef6cd648b4754652697"
+    },
+    {
+     "url": "https://archive.org/download/catenaaurept203thomuoft/catenaaurept203thomuoft_page_numbers.json",
+     "sha256": "89c3bdd0c1360997cdf2e31c0f21d0d55393b9a1f8c97fac06ab04eb2d9776d7"
+    }
+   ]
+  },
+  {
+   "id": "p1catenaaureaco03thom",
+   "files": [
+    {
+     "url": "https://archive.org/download/p1catenaaureaco03thom/p1catenaaureaco03thom_hocr_pageindex.json.gz",
+     "sha256": "9be4f6eed9c2d7fe4067a9d0341a0f08e6d95e6856ffb5cb852e590b36a854a3"
+    },
+    {
+     "url": "https://archive.org/download/p1catenaaureaco03thom/p1catenaaureaco03thom_hocr_searchtext.txt.gz",
+     "sha256": "65b99c15cc03a8e194c948fbc43b6911a53bfebfec9384d0c547ab29a741bd7e"
+    },
+    {
+     "url": "https://archive.org/download/p1catenaaureaco03thom/p1catenaaureaco03thom_page_numbers.json",
+     "sha256": "dc5228fc6511723b46200e9eced66717b69e95c296490f39a00934db853d185c"
+    }
+   ]
+  },
+  {
+   "id": "a6788682p103thomuoft",
+   "files": [
+    {
+     "url": "https://archive.org/download/a6788682p103thomuoft/a6788682p103thomuoft_hocr_pageindex.json.gz",
+     "sha256": "eee305e73db9853f9ac814a1517866987e36dd9f7f11cf2aad746d8eac5694c5"
+    },
+    {
+     "url": "https://archive.org/download/a6788682p103thomuoft/a6788682p103thomuoft_hocr_searchtext.txt.gz",
+     "sha256": "f609c4c83ca4c00f3c675418ebd3c1ddb4bc8e4c042723662bcba11060d54593"
+    },
+    {
+     "url": "https://archive.org/download/a6788682p103thomuoft/a6788682p103thomuoft_page_numbers.json",
+     "sha256": "2243902961d63115f6baba1645ac09efc7e8fc0f7154cc2d338b38157d7d3a6c"
+    }
+   ]
+  },
+  {
+   "id": "p2catenaaureaco03thom",
+   "files": [
+    {
+     "url": "https://archive.org/download/p2catenaaureaco03thom/p2catenaaureaco03thom_hocr_pageindex.json.gz",
+     "sha256": "cd177a7e3ae51ace626987479121c862437c15cd1be37598e9a5a6d54c329118"
+    },
+    {
+     "url": "https://archive.org/download/p2catenaaureaco03thom/p2catenaaureaco03thom_hocr_searchtext.txt.gz",
+     "sha256": "821115a920f1851528828142cadce686a82854b605cc043eca96aed90c919d3d"
+    },
+    {
+     "url": "https://archive.org/download/p2catenaaureaco03thom/p2catenaaureaco03thom_page_numbers.json",
+     "sha256": "93507df994c9200b1ebef5ca892e7270c5de4ab5cfd73ff2073a16f1a5ed9d7f"
+    }
+   ]
+  },
+  {
+   "id": "p2catenaaureacom03thomuoft",
+   "files": [
+    {
+     "url": "https://archive.org/download/p2catenaaureacom03thomuoft/p2catenaaureacom03thomuoft_hocr_pageindex.json.gz",
+     "sha256": "0c847836f22ab479501ebd370a1e0d79fbbde0e849c726799148ce38f904eb03"
+    },
+    {
+     "url": "https://archive.org/download/p2catenaaureacom03thomuoft/p2catenaaureacom03thomuoft_hocr_searchtext.txt.gz",
+     "sha256": "977da3c70031e8096b55e0159f856e88d77c86fefc426971e315318871b66ff9"
+    },
+    {
+     "url": "https://archive.org/download/p2catenaaureacom03thomuoft/p2catenaaureacom03thomuoft_page_numbers.json",
+     "sha256": "b557ff153507370bec47cc868a78fe722202eb8b42649339d0522cd7dae2a38b"
+    }
+   ]
+  },
+  {
+   "id": "catenaaureacomme03thom",
+   "files": [
+    {
+     "url": "https://archive.org/download/catenaaureacomme03thom/catenaaureacomme03thom_hocr_pageindex.json.gz",
+     "sha256": "81ee80d77335a304d1514663621a370f7e57bc7105b539a9b458282f5594694d"
+    },
+    {
+     "url": "https://archive.org/download/catenaaureacomme03thom/catenaaureacomme03thom_hocr_searchtext.txt.gz",
+     "sha256": "d71b79796a0fd161c097ebfac71e8acc68bda71fcc653d0031dcd67f2007a6f6"
+    },
+    {
+     "url": "https://archive.org/download/catenaaureacomme03thom/catenaaureacomme03thom_page_numbers.json",
+     "sha256": "26f1afabc40e372260d20fec70da7da08407b9a3248a2d182ff1a6153948cfd6"
+    }
+   ]
+  }
+ ],
+ "retrieved": "2026-11-29",
+ "found": 1376,
+ "missed": 1,
+ "pages": {
+  "catena-luke.LUK.1.1.1": [
+   "catenaaureacomme03thomuoft",
+   24,
+   "5"
+  ],
+  "catena-luke.LUK.1.1.2": [
+   "catenaaureacomme03thomuoft",
+   25,
+   "6"
+  ],
+  "catena-luke.LUK.1.2.1": [
+   "catenaaureacomme03thomuoft",
+   26,
+   "7"
+  ],
+  "catena-luke.LUK.1.2.2": [
+   "catenaaureacomme03thomuoft",
+   26,
+   "7"
+  ],
+  "catena-luke.LUK.1.3.1": [
+   "catenaaureacomme03thomuoft",
+   26,
+   "7"
+  ],
+  "catena-luke.LUK.1.4.1": [
+   "catenaaureacomme03thomuoft",
+   27,
+   "8"
+  ],
+  "catena-luke.LUK.1.4.2": [
+   "catenaaureacomme03thomuoft",
+   27,
+   "8"
+  ],
+  "catena-luke.LUK.1.5.1": [
+   "catenaaureacomme03thomuoft",
+   28,
+   "9"
+  ],
+  "catena-luke.LUK.1.5.2": [
+   "catenaaureacomme03thomuoft",
+   29,
+   "10"
+  ],
+  "catena-luke.LUK.1.6.1": [
+   "catenaaureacomme03thomuoft",
+   30,
+   "11"
+  ],
+  "catena-luke.LUK.1.6.2": [
+   "catenaaureacomme03thomuoft",
+   30,
+   "11"
+  ],
+  "catena-luke.LUK.1.8.1": [
+   "catenaaureacomme03thomuoft",
+   31,
+   "12"
+  ],
+  "catena-luke.LUK.1.8.2": [
+   "catenaaureacomme03thomuoft",
+   32,
+   "13"
+  ],
+  "catena-luke.LUK.1.11.1": [
+   "catenaaureacomme03thomuoft",
+   32,
+   "13"
+  ],
+  "catena-luke.LUK.1.12.1": [
+   "catenaaureacomme03thomuoft",
+   33,
+   "14"
+  ],
+  "catena-luke.LUK.1.13.1": [
+   "catenaaureacomme03thomuoft",
+   33,
+   "14"
+  ],
+  "catena-luke.LUK.1.13.2": [
+   "catenaaureacomme03thomuoft",
+   34,
+   "15"
+  ],
+  "catena-luke.LUK.1.14.1": [
+   "catenaaureacomme03thomuoft",
+   35,
+   "16"
+  ],
+  "catena-luke.LUK.1.15.1": [
+   "catenaaureacomme03thomuoft",
+   35,
+   "16"
+  ],
+  "catena-luke.LUK.1.15.2": [
+   "catenaaureacomme03thomuoft",
+   36,
+   "17"
+  ],
+  "catena-luke.LUK.1.16.1": [
+   "catenaaureacomme03thomuoft",
+   36,
+   "17"
+  ],
+  "catena-luke.LUK.1.17.1": [
+   "catenaaureacomme03thomuoft",
+   36,
+   "17"
+  ],
+  "catena-luke.LUK.1.17.2": [
+   "catenaaureacomme03thomuoft",
+   37,
+   "18"
+  ],
+  "catena-luke.LUK.1.18.1": [
+   "catenaaureacomme03thomuoft",
+   38,
+   "19"
+  ],
+  "catena-luke.LUK.1.19.1": [
+   "catenaaureacomme03thomuoft",
+   38,
+   "19"
+  ],
+  "catena-luke.LUK.1.20.1": [
+   "catenaaureacomme03thomuoft",
+   39,
+   "20"
+  ],
+  "catena-luke.LUK.1.21.1": [
+   "catenaaureacomme03thomuoft",
+   39,
+   "20"
+  ],
+  "catena-luke.LUK.1.23.1": [
+   "catenaaureacomme03thomuoft",
+   40,
+   "21"
+  ],
+  "catena-luke.LUK.1.23.2": [
+   "catenaaureacomme03thomuoft",
+   41,
+   "22"
+  ],
+  "catena-luke.LUK.1.25.1": [
+   "catenaaureacomme03thomuoft",
+   41,
+   "22"
+  ],
+  "catena-luke.LUK.1.25.2": [
+   "catenaaureacomme03thomuoft",
+   41,
+   "22"
+  ],
+  "catena-luke.LUK.1.26.1": [
+   "catenaaureacomme03thomuoft",
+   42,
+   "23"
+  ],
+  "catena-luke.LUK.1.26.2": [
+   "catenaaureacomme03thomuoft",
+   43,
+   "24"
+  ],
+  "catena-luke.LUK.1.27.1": [
+   "catenaaureacomme03thomuoft",
+   44,
+   "25"
+  ],
+  "catena-luke.LUK.1.27.2": [
+   "catenaaureacomme03thomuoft",
+   45,
+   "26"
+  ],
+  "catena-luke.LUK.1.28.1": [
+   "catenaaureacomme03thomuoft",
+   45,
+   "26"
+  ],
+  "catena-luke.LUK.1.28.2": [
+   "catenaaureacomme03thomuoft",
+   46,
+   "27"
+  ],
+  "catena-luke.LUK.1.29.1": [
+   "catenaaureacomme03thomuoft",
+   46,
+   "27"
+  ],
+  "catena-luke.LUK.1.30.1": [
+   "catenaaureacomme03thomuoft",
+   47,
+   "28"
+  ],
+  "catena-luke.LUK.1.31.1": [
+   "catenaaureacomme03thomuoft",
+   48,
+   "29"
+  ],
+  "catena-luke.LUK.1.32.1": [
+   "catenaaureacomme03thomuoft",
+   48,
+   "29"
+  ],
+  "catena-luke.LUK.1.32.2": [
+   "catenaaureacomme03thomuoft",
+   49,
+   "30"
+  ],
+  "catena-luke.LUK.1.33.1": [
+   "catenaaureacomme03thomuoft",
+   50,
+   "31"
+  ],
+  "catena-luke.LUK.1.33.2": [
+   "catenaaureacomme03thomuoft",
+   50,
+   "31"
+  ],
+  "catena-luke.LUK.1.34.1": [
+   "catenaaureacomme03thomuoft",
+   51,
+   "32"
+  ],
+  "catena-luke.LUK.1.34.2": [
+   "catenaaureacomme03thomuoft",
+   51,
+   "32"
+  ],
+  "catena-luke.LUK.1.35.1": [
+   "catenaaureacomme03thomuoft",
+   52,
+   "33"
+  ],
+  "catena-luke.LUK.1.35.2": [
+   "catenaaureacomme03thomuoft",
+   52,
+   "33"
+  ],
+  "catena-luke.LUK.1.35.3": [
+   "catenaaureacomme03thomuoft",
+   53,
+   "34"
+  ],
+  "catena-luke.LUK.1.36.1": [
+   "catenaaureacomme03thomuoft",
+   54,
+   "35"
+  ],
+  "catena-luke.LUK.1.36.2": [
+   "catenaaureacomme03thomuoft",
+   54,
+   "35"
+  ],
+  "catena-luke.LUK.1.36.3": [
+   "catenaaureacomme03thomuoft",
+   55,
+   "36"
+  ],
+  "catena-luke.LUK.1.38.1": [
+   "catenaaureacomme03thomuoft",
+   55,
+   "36"
+  ],
+  "catena-luke.LUK.1.39.1": [
+   "catenaaureacomme03thomuoft",
+   56,
+   "37"
+  ],
+  "catena-luke.LUK.1.40.1": [
+   "catenaaureacomme03thomuoft",
+   57,
+   "38"
+  ],
+  "catena-luke.LUK.1.41.1": [
+   "catenaaureacomme03thomuoft",
+   57,
+   "38"
+  ],
+  "catena-luke.LUK.1.42.1": [
+   "catenaaureacomme03thomuoft",
+   58,
+   "39"
+  ],
+  "catena-luke.LUK.1.43.1": [
+   "catenaaureacomme03thomuoft",
+   58,
+   "39"
+  ],
+  "catena-luke.LUK.1.44.1": [
+   "catenaaureacomme03thomuoft",
+   59,
+   "40"
+  ],
+  "catena-luke.LUK.1.45.1": [
+   "catenaaureacomme03thomuoft",
+   60,
+   "41"
+  ],
+  "catena-luke.LUK.1.46.1": [
+   "catenaaureacomme03thomuoft",
+   61,
+   "42"
+  ],
+  "catena-luke.LUK.1.47.1": [
+   "catenaaureacomme03thomuoft",
+   61,
+   "42"
+  ],
+  "catena-luke.LUK.1.47.2": [
+   "catenaaureacomme03thomuoft",
+   62,
+   "43"
+  ],
+  "catena-luke.LUK.1.48.1": [
+   "catenaaureacomme03thomuoft",
+   62,
+   "43"
+  ],
+  "catena-luke.LUK.1.49.1": [
+   "catenaaureacomme03thomuoft",
+   63,
+   "44"
+  ],
+  "catena-luke.LUK.1.50.1": [
+   "catenaaureacomme03thomuoft",
+   64,
+   "45"
+  ],
+  "catena-luke.LUK.1.51.1": [
+   "catenaaureacomme03thomuoft",
+   65,
+   "46"
+  ],
+  "catena-luke.LUK.1.52.1": [
+   "catenaaureacomme03thomuoft",
+   66,
+   "47"
+  ],
+  "catena-luke.LUK.1.53.1": [
+   "catenaaureacomme03thomuoft",
+   66,
+   "47"
+  ],
+  "catena-luke.LUK.1.54.1": [
+   "catenaaureacomme03thomuoft",
+   67,
+   "48"
+  ],
+  "catena-luke.LUK.1.55.1": [
+   "catenaaureacomme03thomuoft",
+   67,
+   "48"
+  ],
+  "catena-luke.LUK.1.56.1": [
+   "catenaaureacomme03thomuoft",
+   68,
+   "49"
+  ],
+  "catena-luke.LUK.1.57.1": [
+   "catenaaureacomme03thomuoft",
+   69,
+   "50"
+  ],
+  "catena-luke.LUK.1.58.1": [
+   "catenaaureacomme03thomuoft",
+   69,
+   "50"
+  ],
+  "catena-luke.LUK.1.59.1": [
+   "catenaaureacomme03thomuoft",
+   70,
+   "51"
+  ],
+  "catena-luke.LUK.1.63.1": [
+   "catenaaureacomme03thomuoft",
+   70,
+   "51"
+  ],
+  "catena-luke.LUK.1.63.2": [
+   "catenaaureacomme03thomuoft",
+   71,
+   "52"
+  ],
+  "catena-luke.LUK.1.64.1": [
+   "catenaaureacomme03thomuoft",
+   71,
+   "52"
+  ],
+  "catena-luke.LUK.1.64.2": [
+   "catenaaureacomme03thomuoft",
+   71,
+   "52"
+  ],
+  "catena-luke.LUK.1.66.1": [
+   "catenaaureacomme03thomuoft",
+   72,
+   "53"
+  ],
+  "catena-luke.LUK.1.67.1": [
+   "catenaaureacomme03thomuoft",
+   73,
+   "54"
+  ],
+  "catena-luke.LUK.1.68.1": [
+   "catenaaureacomme03thomuoft",
+   73,
+   "54"
+  ],
+  "catena-luke.LUK.1.69.1": [
+   "catenaaureacomme03thomuoft",
+   73,
+   "54"
+  ],
+  "catena-luke.LUK.1.70.1": [
+   "catenaaureacomme03thomuoft",
+   74,
+   "55"
+  ],
+  "catena-luke.LUK.1.71.1": [
+   "catenaaureacomme03thomuoft",
+   74,
+   "55"
+  ],
+  "catena-luke.LUK.1.74.1": [
+   "catenaaureacomme03thomuoft",
+   75,
+   "56"
+  ],
+  "catena-luke.LUK.1.74.2": [
+   "catenaaureacomme03thomuoft",
+   76,
+   "57"
+  ],
+  "catena-luke.LUK.1.75.1": [
+   "catenaaureacomme03thomuoft",
+   77,
+   "58"
+  ],
+  "catena-luke.LUK.1.76.1": [
+   "catenaaureacomme03thomuoft",
+   77,
+   "58"
+  ],
+  "catena-luke.LUK.1.76.2": [
+   "catenaaureacomme03thomuoft",
+   78,
+   "59"
+  ],
+  "catena-luke.LUK.1.77.1": [
+   "catenaaureacomme03thomuoft",
+   78,
+   "59"
+  ],
+  "catena-luke.LUK.1.78.1": [
+   "catenaaureacomme03thomuoft",
+   79,
+   "60"
+  ],
+  "catena-luke.LUK.1.79.1": [
+   "catenaaureacomme03thomuoft",
+   79,
+   "60"
+  ],
+  "catena-luke.LUK.1.79.2": [
+   "catenaaureacomme03thomuoft",
+   80,
+   "61"
+  ],
+  "catena-luke.LUK.1.80.1": [
+   "catenaaureacomme03thomuoft",
+   80,
+   "61"
+  ],
+  "catena-luke.LUK.1.80.2": [
+   "catenaaureacomme03thomuoft",
+   80,
+   "61"
+  ],
+  "catena-luke.LUK.2.1.1": [
+   "catenaaureacomme03thomuoft",
+   82,
+   "63"
+  ],
+  "catena-luke.LUK.2.3.1": [
+   "catenaaureacomme03thomuoft",
+   83,
+   "64"
+  ],
+  "catena-luke.LUK.2.4.1": [
+   "catenaaureacomme03thomuoft",
+   83,
+   "64"
+  ],
+  "catena-luke.LUK.2.4.2": [
+   "catenaaureacomme03thomuoft",
+   84,
+   "65"
+  ],
+  "catena-luke.LUK.2.4.3": [
+   "catenaaureacomme03thomuoft",
+   84,
+   "65"
+  ],
+  "catena-luke.LUK.2.6.1": [
+   "catenaaureacomme03thomuoft",
+   85,
+   "66"
+  ],
+  "catena-luke.LUK.2.7.1": [
+   "catenaaureacomme03thomuoft",
+   86,
+   "67"
+  ],
+  "catena-luke.LUK.2.7.2": [
+   "catenaaureacomme03thomuoft",
+   87,
+   "68"
+  ],
+  "catena-luke.LUK.2.7.3": [
+   "catenaaureacomme03thomuoft",
+   87,
+   "68"
+  ],
+  "catena-luke.LUK.2.8.1": [
+   "catenaaureacomme03thomuoft",
+   88,
+   "69"
+  ],
+  "catena-luke.LUK.2.9.1": [
+   "catenaaureacomme03thomuoft",
+   88,
+   "69"
+  ],
+  "catena-luke.LUK.2.10.1": [
+   "catenaaureacomme03thomuoft",
+   88,
+   "69"
+  ],
+  "catena-luke.LUK.2.10.2": [
+   "catenaaureacomme03thomuoft",
+   89,
+   "70"
+  ],
+  "catena-luke.LUK.2.10.3": [
+   "catenaaureacomme03thomuoft",
+   90,
+   "71"
+  ],
+  "catena-luke.LUK.2.13.1": [
+   "catenaaureacomme03thomuoft",
+   90,
+   "71"
+  ],
+  "catena-luke.LUK.2.13.2": [
+   "catenaaureacomme03thomuoft",
+   91,
+   "72"
+  ],
+  "catena-luke.LUK.2.13.3": [
+   "catenaaureacomme03thomuoft",
+   92,
+   "73"
+  ],
+  "catena-luke.LUK.2.15.1": [
+   "catenaaureacomme03thomuoft",
+   93,
+   "74"
+  ],
+  "catena-luke.LUK.2.16.1": [
+   "catenaaureacomme03thomuoft",
+   93,
+   "74"
+  ],
+  "catena-luke.LUK.2.17.1": [
+   "catenaaureacomme03thomuoft",
+   93,
+   "74"
+  ],
+  "catena-luke.LUK.2.18.1": [
+   "catenaaureacomme03thomuoft",
+   93,
+   "74"
+  ],
+  "catena-luke.LUK.2.20.1": [
+   "catenaaureacomme03thomuoft",
+   94,
+   "75"
+  ],
+  "catena-luke.LUK.2.20.2": [
+   "catenaaureacomme03thomuoft",
+   95,
+   "76"
+  ],
+  "catena-luke.LUK.2.21.1": [
+   "catenaaureacomme03thomuoft",
+   95,
+   "76"
+  ],
+  "catena-luke.LUK.2.21.2": [
+   "catenaaureacomme03thomuoft",
+   96,
+   "77"
+  ],
+  "catena-luke.LUK.2.21.3": [
+   "catenaaureacomme03thomuoft",
+   97,
+   "78"
+  ],
+  "catena-luke.LUK.2.21.4": [
+   "catenaaureacomme03thomuoft",
+   97,
+   "78"
+  ],
+  "catena-luke.LUK.2.22.1": [
+   "catenaaureacomme03thomuoft",
+   98,
+   "79"
+  ],
+  "catena-luke.LUK.2.22.2": [
+   "catenaaureacomme03thomuoft",
+   99,
+   "80"
+  ],
+  "catena-luke.LUK.2.23.1": [
+   "catenaaureacomme03thomuoft",
+   99,
+   "80"
+  ],
+  "catena-luke.LUK.2.23.2": [
+   "catenaaureacomme03thomuoft",
+   100,
+   "81"
+  ],
+  "catena-luke.LUK.2.23.3": [
+   "catenaaureacomme03thomuoft",
+   100,
+   "81"
+  ],
+  "catena-luke.LUK.2.23.4": [
+   "catenaaureacomme03thomuoft",
+   101,
+   "82"
+  ],
+  "catena-luke.LUK.2.25.1": [
+   "catenaaureacomme03thomuoft",
+   101,
+   "82"
+  ],
+  "catena-luke.LUK.2.26.1": [
+   "catenaaureacomme03thomuoft",
+   102,
+   "83"
+  ],
+  "catena-luke.LUK.2.27.1": [
+   "catenaaureacomme03thomuoft",
+   103,
+   "84"
+  ],
+  "catena-luke.LUK.2.29.1": [
+   "catenaaureacomme03thomuoft",
+   103,
+   "84"
+  ],
+  "catena-luke.LUK.2.29.2": [
+   "catenaaureacomme03thomuoft",
+   104,
+   "85"
+  ],
+  "catena-luke.LUK.2.30.1": [
+   "catenaaureacomme03thomuoft",
+   104,
+   "85"
+  ],
+  "catena-luke.LUK.2.31.1": [
+   "catenaaureacomme03thomuoft",
+   105,
+   "86"
+  ],
+  "catena-luke.LUK.2.32.1": [
+   "catenaaureacomme03thomuoft",
+   105,
+   "86"
+  ],
+  "catena-luke.LUK.2.35.1": [
+   "catenaaureacomme03thomuoft",
+   107,
+   "88"
+  ],
+  "catena-luke.LUK.2.35.2": [
+   "catenaaureacomme03thomuoft",
+   107,
+   "88"
+  ],
+  "catena-luke.LUK.2.35.3": [
+   "catenaaureacomme03thomuoft",
+   108,
+   "89"
+  ],
+  "catena-luke.LUK.2.35.4": [
+   "catenaaureacomme03thomuoft",
+   108,
+   "89"
+  ],
+  "catena-luke.LUK.2.35.5": [
+   "catenaaureacomme03thomuoft",
+   109,
+   "90"
+  ],
+  "catena-luke.LUK.2.35.6": [
+   "catenaaureacomme03thomuoft",
+   110,
+   "91"
+  ],
+  "catena-luke.LUK.2.36.1": [
+   "catenaaureacomme03thomuoft",
+   111,
+   "92"
+  ],
+  "catena-luke.LUK.2.36.2": [
+   "catenaaureacomme03thomuoft",
+   111,
+   "92"
+  ],
+  "catena-luke.LUK.2.38.1": [
+   "catenaaureacomme03thomuoft",
+   112,
+   "93"
+  ],
+  "catena-luke.LUK.2.38.2": [
+   "catenaaureacomme03thomuoft",
+   112,
+   "93"
+  ],
+  "catena-luke.LUK.2.39.1": [
+   "catenaaureacomme03thomuoft",
+   113,
+   "94"
+  ],
+  "catena-luke.LUK.2.39.2": [
+   "catenaaureacomme03thomuoft",
+   113,
+   "94"
+  ],
+  "catena-luke.LUK.2.40.1": [
+   "catenaaureacomme03thomuoft",
+   114,
+   "95"
+  ],
+  "catena-luke.LUK.2.41.1": [
+   "catenaaureacomme03thomuoft",
+   114,
+   "95"
+  ],
+  "catena-luke.LUK.2.41.2": [
+   "catenaaureacomme03thomuoft",
+   114,
+   "95"
+  ],
+  "catena-luke.LUK.2.42.1": [
+   "catenaaureacomme03thomuoft",
+   116,
+   "97"
+  ],
+  "catena-luke.LUK.2.43.1": [
+   "catenaaureacomme03thomuoft",
+   116,
+   "97"
+  ],
+  "catena-luke.LUK.2.44.1": [
+   "catenaaureacomme03thomuoft",
+   117,
+   "98"
+  ],
+  "catena-luke.LUK.2.46.1": [
+   "catenaaureacomme03thomuoft",
+   117,
+   "98"
+  ],
+  "catena-luke.LUK.2.46.2": [
+   "catenaaureacomme03thomuoft",
+   118,
+   "99"
+  ],
+  "catena-luke.LUK.2.48.1": [
+   "catenaaureacomme03thomuoft",
+   118,
+   "99"
+  ],
+  "catena-luke.LUK.2.48.2": [
+   "catenaaureacomme03thomuoft",
+   119,
+   "100"
+  ],
+  "catena-luke.LUK.2.48.3": [
+   "catenaaureacomme03thomuoft",
+   120,
+   "101"
+  ],
+  "catena-luke.LUK.2.51.1": [
+   "catenaaureacomme03thomuoft",
+   121,
+   "102"
+  ],
+  "catena-luke.LUK.2.51.2": [
+   "catenaaureacomme03thomuoft",
+   121,
+   "102"
+  ],
+  "catena-luke.LUK.2.51.3": [
+   "catenaaureacomme03thomuoft",
+   122,
+   "103"
+  ],
+  "catena-luke.LUK.2.52.1": [
+   "catenaaureacomme03thomuoft",
+   122,
+   "103"
+  ],
+  "catena-luke.LUK.2.52.2": [
+   "catenaaureacomme03thomuoft",
+   123,
+   "104"
+  ],
+  "catena-luke.LUK.2.52.3": [
+   "catenaaureacomme03thomuoft",
+   124,
+   "105"
+  ],
+  "catena-luke.LUK.3.1.1": [
+   "catenaaureacomme03thomuoft",
+   126,
+   "107"
+  ],
+  "catena-luke.LUK.3.1.2": [
+   "catenaaureacomme03thomuoft",
+   126,
+   "107"
+  ],
+  "catena-luke.LUK.3.2.1": [
+   "catenaaureacomme03thomuoft",
+   127,
+   "108"
+  ],
+  "catena-luke.LUK.3.3.1": [
+   "catenaaureacomme03thomuoft",
+   128,
+   "109"
+  ],
+  "catena-luke.LUK.3.3.2": [
+   "catenaaureacomme03thomuoft",
+   129,
+   "110"
+  ],
+  "catena-luke.LUK.3.4.1": [
+   "catenaaureacomme03thomuoft",
+   129,
+   "110"
+  ],
+  "catena-luke.LUK.3.4.2": [
+   "catenaaureacomme03thomuoft",
+   129,
+   "110"
+  ],
+  "catena-luke.LUK.3.5.1": [
+   "catenaaureacomme03thomuoft",
+   130,
+   "111"
+  ],
+  "catena-luke.LUK.3.5.2": [
+   "catenaaureacomme03thomuoft",
+   130,
+   "111"
+  ],
+  "catena-luke.LUK.3.6.1": [
+   "catenaaureacomme03thomuoft",
+   131,
+   "112"
+  ],
+  "catena-luke.LUK.3.7.1": [
+   "catenaaureacomme03thomuoft",
+   132,
+   "113"
+  ],
+  "catena-luke.LUK.3.7.2": [
+   "catenaaureacomme03thomuoft",
+   132,
+   "113"
+  ],
+  "catena-luke.LUK.3.8.1": [
+   "catenaaureacomme03thomuoft",
+   133,
+   "114"
+  ],
+  "catena-luke.LUK.3.8.2": [
+   "catenaaureacomme03thomuoft",
+   134,
+   "115"
+  ],
+  "catena-luke.LUK.3.9.1": [
+   "catenaaureacomme03thomuoft",
+   135,
+   "116"
+  ],
+  "catena-luke.LUK.3.9.2": [
+   "catenaaureacomme03thomuoft",
+   135,
+   "116"
+  ],
+  "catena-luke.LUK.3.10.1": [
+   "catenaaureacomme03thomuoft",
+   136,
+   "117"
+  ],
+  "catena-luke.LUK.3.10.2": [
+   "catenaaureacomme03thomuoft",
+   137,
+   "118"
+  ],
+  "catena-luke.LUK.3.10.3": [
+   "catenaaureacomme03thomuoft",
+   137,
+   "118"
+  ],
+  "catena-luke.LUK.3.13.1": [
+   "catenaaureacomme03thomuoft",
+   138,
+   "119"
+  ],
+  "catena-luke.LUK.3.13.2": [
+   "catenaaureacomme03thomuoft",
+   138,
+   "119"
+  ],
+  "catena-luke.LUK.3.15.1": [
+   "catenaaureacomme03thomuoft",
+   139,
+   "120"
+  ],
+  "catena-luke.LUK.3.16.1": [
+   "catenaaureacomme03thomuoft",
+   140,
+   "121"
+  ],
+  "catena-luke.LUK.3.16.2": [
+   "catenaaureacomme03thomuoft",
+   140,
+   "121"
+  ],
+  "catena-luke.LUK.3.16.3": [
+   "catenaaureacomme03thomuoft",
+   141,
+   "122"
+  ],
+  "catena-luke.LUK.3.16.4": [
+   "catenaaureacomme03thomuoft",
+   141,
+   "122"
+  ],
+  "catena-luke.LUK.3.16.5": [
+   "catenaaureacomme03thomuoft",
+   142,
+   "123"
+  ],
+  "catena-luke.LUK.3.17.1": [
+   "catenaaureacomme03thomuoft",
+   142,
+   "123"
+  ],
+  "catena-luke.LUK.3.17.2": [
+   "catenaaureacomme03thomuoft",
+   143,
+   "124"
+  ],
+  "catena-luke.LUK.3.17.3": [
+   "catenaaureacomme03thomuoft",
+   143,
+   "124"
+  ],
+  "catena-luke.LUK.3.18.1": [
+   "catenaaureacomme03thomuoft",
+   144,
+   "125"
+  ],
+  "catena-luke.LUK.3.19.1": [
+   "catenaaureacomme03thomuoft",
+   144,
+   "125"
+  ],
+  "catena-luke.LUK.3.20.1": [
+   "catenaaureacomme03thomuoft",
+   145,
+   "126"
+  ],
+  "catena-luke.LUK.3.21.1": [
+   "catenaaureacomme03thomuoft",
+   145,
+   "126"
+  ],
+  "catena-luke.LUK.3.21.2": [
+   "catenaaureacomme03thomuoft",
+   146,
+   "127"
+  ],
+  "catena-luke.LUK.3.21.3": [
+   "catenaaureacomme03thomuoft",
+   146,
+   "127"
+  ],
+  "catena-luke.LUK.3.21.4": [
+   "catenaaureacomme03thomuoft",
+   147,
+   "128"
+  ],
+  "catena-luke.LUK.3.22.1": [
+   "catenaaureacomme03thomuoft",
+   148,
+   "129"
+  ],
+  "catena-luke.LUK.3.22.2": [
+   "catenaaureacomme03thomuoft",
+   148,
+   "129"
+  ],
+  "catena-luke.LUK.3.22.3": [
+   "catenaaureacomme03thomuoft",
+   149,
+   "130"
+  ],
+  "catena-luke.LUK.3.23.1": [
+   "catenaaureacomme03thomuoft",
+   151,
+   "132"
+  ],
+  "catena-luke.LUK.3.23.2": [
+   "catenaaureacomme03thomuoft",
+   151,
+   "132"
+  ],
+  "catena-luke.LUK.3.23.3": [
+   "catenaaureacomme03thomuoft",
+   152,
+   "133"
+  ],
+  "catena-luke.LUK.3.34.1": [
+   "catenaaureacomme03thomuoft",
+   153,
+   "134"
+  ],
+  "catena-luke.LUK.3.34.2": [
+   "catenaaureacomme03thomuoft",
+   154,
+   "135"
+  ],
+  "catena-luke.LUK.3.38.1": [
+   "catenaaureacomme03thomuoft",
+   154,
+   "135"
+  ],
+  "catena-luke.LUK.3.38.2": [
+   "catenaaureacomme03thomuoft",
+   155,
+   "136"
+  ],
+  "catena-luke.LUK.3.38.3": [
+   "catenaaureacomme03thomuoft",
+   155,
+   "136"
+  ],
+  "catena-luke.LUK.3.38.4": [
+   "catenaaureacomme03thomuoft",
+   156,
+   "137"
+  ],
+  "catena-luke.LUK.3.38.5": [
+   "catenaaureacomme03thomuoft",
+   156,
+   "137"
+  ],
+  "catena-luke.LUK.3.38.6": [
+   "catenaaureacomme03thomuoft",
+   157,
+   "138"
+  ],
+  "catena-luke.LUK.3.38.7": [
+   "catenaaureacomme03thomuoft",
+   158,
+   "139"
+  ],
+  "catena-luke.LUK.3.38.8": [
+   "catenaaureacomme03thomuoft",
+   158,
+   "139"
+  ],
+  "catena-luke.LUK.3.38.9": [
+   "catenaaureacomme03thomuoft",
+   159,
+   "140"
+  ],
+  "catena-luke.LUK.3.38.10": [
+   "catenaaureacomme03thomuoft",
+   159,
+   "140"
+  ],
+  "catena-luke.LUK.4.1.1": [
+   "catenaaureacomme03thomuoft",
+   161,
+   "142"
+  ],
+  "catena-luke.LUK.4.2.1": [
+   "catenaaureacomme03thomuoft",
+   162,
+   "143"
+  ],
+  "catena-luke.LUK.4.2.2": [
+   "catenaaureacomme03thomuoft",
+   163,
+   "144"
+  ],
+  "catena-luke.LUK.4.2.3": [
+   "catenaaureacomme03thomuoft",
+   163,
+   "144"
+  ],
+  "catena-luke.LUK.4.3.1": [
+   "catenaaureacomme03thomuoft",
+   164,
+   "145"
+  ],
+  "catena-luke.LUK.4.3.2": [
+   "catenaaureacomme03thomuoft",
+   164,
+   "145"
+  ],
+  "catena-luke.LUK.4.4.1": [
+   "catenaaureacomme03thomuoft",
+   164,
+   "145"
+  ],
+  "catena-luke.LUK.4.4.2": [
+   "catenaaureacomme03thomuoft",
+   165,
+   "146"
+  ],
+  "catena-luke.LUK.4.5.1": [
+   "catenaaureacomme03thomuoft",
+   166,
+   "147"
+  ],
+  "catena-luke.LUK.4.5.2": [
+   "catenaaureacomme03thomuoft",
+   166,
+   "147"
+  ],
+  "catena-luke.LUK.4.8.1": [
+   "catenaaureacomme03thomuoft",
+   167,
+   "148"
+  ],
+  "catena-luke.LUK.4.8.2": [
+   "catenaaureacomme03thomuoft",
+   168,
+   "149"
+  ],
+  "catena-luke.LUK.4.9.1": [
+   "catenaaureacomme03thomuoft",
+   168,
+   "149"
+  ],
+  "catena-luke.LUK.4.10.1": [
+   "catenaaureacomme03thomuoft",
+   169,
+   "150"
+  ],
+  "catena-luke.LUK.4.10.2": [
+   "catenaaureacomme03thomuoft",
+   169,
+   "150"
+  ],
+  "catena-luke.LUK.4.12.1": [
+   "catenaaureacomme03thomuoft",
+   170,
+   "151"
+  ],
+  "catena-luke.LUK.4.12.2": [
+   "catenaaureacomme03thomuoft",
+   170,
+   "151"
+  ],
+  "catena-luke.LUK.4.12.3": [
+   "catenaaureacomme03thomuoft",
+   171,
+   "152"
+  ],
+  "catena-luke.LUK.4.14.1": [
+   "catenaaureacomme03thomuoft",
+   172,
+   "153"
+  ],
+  "catena-luke.LUK.4.15.1": [
+   "catenaaureacomme03thomuoft",
+   173,
+   "154"
+  ],
+  "catena-luke.LUK.4.16.1": [
+   "catenaaureacomme03thomuoft",
+   173,
+   "154"
+  ],
+  "catena-luke.LUK.4.17.1": [
+   "catenaaureacomme03thomuoft",
+   173,
+   "154"
+  ],
+  "catena-luke.LUK.4.18.1": [
+   "catenaaureacomme03thomuoft",
+   174,
+   "155"
+  ],
+  "catena-luke.LUK.4.18.2": [
+   "catenaaureacomme03thomuoft",
+   175,
+   "156"
+  ],
+  "catena-luke.LUK.4.19.1": [
+   "catenaaureacomme03thomuoft",
+   175,
+   "156"
+  ],
+  "catena-luke.LUK.4.20.1": [
+   "catenaaureacomme03thomuoft",
+   176,
+   "157"
+  ],
+  "catena-luke.LUK.4.21.1": [
+   "catenaaureacomme03thomuoft",
+   176,
+   "157"
+  ],
+  "catena-luke.LUK.4.22.1": [
+   "catenaaureacomme03thomuoft",
+   177,
+   "158"
+  ],
+  "catena-luke.LUK.4.23.1": [
+   "catenaaureacomme03thomuoft",
+   178,
+   "159"
+  ],
+  "catena-luke.LUK.4.24.1": [
+   "catenaaureacomme03thomuoft",
+   178,
+   "159"
+  ],
+  "catena-luke.LUK.4.24.2": [
+   "catenaaureacomme03thomuoft",
+   179,
+   "160"
+  ],
+  "catena-luke.LUK.4.25.1": [
+   "catenaaureacomme03thomuoft",
+   179,
+   "160"
+  ],
+  "catena-luke.LUK.4.26.1": [
+   "catenaaureacomme03thomuoft",
+   180,
+   "161"
+  ],
+  "catena-luke.LUK.4.26.2": [
+   "catenaaureacomme03thomuoft",
+   180,
+   "161"
+  ],
+  "catena-luke.LUK.4.27.1": [
+   "catenaaureacomme03thomuoft",
+   180,
+   "161"
+  ],
+  "catena-luke.LUK.4.28.1": [
+   "catenaaureacomme03thomuoft",
+   181,
+   "162"
+  ],
+  "catena-luke.LUK.4.29.1": [
+   "catenaaureacomme03thomuoft",
+   181,
+   "162"
+  ],
+  "catena-luke.LUK.4.30.1": [
+   "catenaaureacomme03thomuoft",
+   182,
+   "163"
+  ],
+  "catena-luke.LUK.4.31.1": [
+   "catenaaureacomme03thomuoft",
+   183,
+   "164"
+  ],
+  "catena-luke.LUK.4.32.1": [
+   "catenaaureacomme03thomuoft",
+   183,
+   "164"
+  ],
+  "catena-luke.LUK.4.33.1": [
+   "catenaaureacomme03thomuoft",
+   184,
+   "165"
+  ],
+  "catena-luke.LUK.4.34.1": [
+   "catenaaureacomme03thomuoft",
+   184,
+   "165"
+  ],
+  "catena-luke.LUK.4.35.1": [
+   "catenaaureacomme03thomuoft",
+   185,
+   "166"
+  ],
+  "catena-luke.LUK.4.35.2": [
+   "catenaaureacomme03thomuoft",
+   186,
+   "167"
+  ],
+  "catena-luke.LUK.4.38.1": [
+   "catenaaureacomme03thomuoft",
+   186,
+   "167"
+  ],
+  "catena-luke.LUK.4.39.1": [
+   "catenaaureacomme03thomuoft",
+   186,
+   "167"
+  ],
+  "catena-luke.LUK.4.39.2": [
+   "catenaaureacomme03thomuoft",
+   187,
+   "168"
+  ],
+  "catena-luke.LUK.4.40.1": [
+   "catenaaureacomme03thomuoft",
+   188,
+   "169"
+  ],
+  "catena-luke.LUK.4.41.1": [
+   "catenaaureacomme03thomuoft",
+   188,
+   "169"
+  ],
+  "catena-luke.LUK.4.41.2": [
+   "catenaaureacomme03thomuoft",
+   188,
+   "169"
+  ],
+  "catena-luke.LUK.4.42.1": [
+   "catenaaureacomme03thomuoft",
+   189,
+   "170"
+  ],
+  "catena-luke.LUK.4.43.1": [
+   "catenaaureacomme03thomuoft",
+   189,
+   "170"
+  ],
+  "catena-luke.LUK.4.44.1": [
+   "catenaaureacomme03thomuoft",
+   190,
+   "171"
+  ],
+  "catena-luke.LUK.5.1.1": [
+   "catenaaureacomme03thomuoft",
+   191,
+   "172"
+  ],
+  "catena-luke.LUK.5.2.1": [
+   "catenaaureacomme03thomuoft",
+   192,
+   "173"
+  ],
+  "catena-luke.LUK.5.3.1": [
+   "catenaaureacomme03thomuoft",
+   192,
+   "173"
+  ],
+  "catena-luke.LUK.5.3.2": [
+   "catenaaureacomme03thomuoft",
+   192,
+   "173"
+  ],
+  "catena-luke.LUK.5.4.1": [
+   "catenaaureacomme03thomuoft",
+   193,
+   "174"
+  ],
+  "catena-luke.LUK.5.5.1": [
+   "catenaaureacomme03thomuoft",
+   193,
+   "174"
+  ],
+  "catena-luke.LUK.5.5.2": [
+   "catenaaureacomme03thomuoft",
+   194,
+   "175"
+  ],
+  "catena-luke.LUK.5.7.1": [
+   "catenaaureacomme03thomuoft",
+   195,
+   "176"
+  ],
+  "catena-luke.LUK.5.7.2": [
+   "catenaaureacomme03thomuoft",
+   195,
+   "176"
+  ],
+  "catena-luke.LUK.5.8.1": [
+   "catenaaureacomme03thomuoft",
+   196,
+   "177"
+  ],
+  "catena-luke.LUK.5.9.1": [
+   "catenaaureacomme03thomuoft",
+   196,
+   "177"
+  ],
+  "catena-luke.LUK.5.11.1": [
+   "catenaaureacomme03thomuoft",
+   197,
+   "178"
+  ],
+  "catena-luke.LUK.5.11.2": [
+   "catenaaureacomme03thomuoft",
+   197,
+   "178"
+  ],
+  "catena-luke.LUK.5.11.3": [
+   "catenaaureacomme03thomuoft",
+   198,
+   "179"
+  ],
+  "catena-luke.LUK.5.11.4": [
+   "catenaaureacomme03thomuoft",
+   198,
+   "179"
+  ],
+  "catena-luke.LUK.5.12.1": [
+   "catenaaureacomme03thomuoft",
+   199,
+   "180"
+  ],
+  "catena-luke.LUK.5.12.2": [
+   "catenaaureacomme03thomuoft",
+   199,
+   "180"
+  ],
+  "catena-luke.LUK.5.13.1": [
+   "catenaaureacomme03thomuoft",
+   200,
+   "181"
+  ],
+  "catena-luke.LUK.5.13.2": [
+   "catenaaureacomme03thomuoft",
+   201,
+   "182"
+  ],
+  "catena-luke.LUK.5.14.1": [
+   "catenaaureacomme03thomuoft",
+   201,
+   "182"
+  ],
+  "catena-luke.LUK.5.15.1": [
+   "catenaaureacomme03thomuoft",
+   202,
+   "183"
+  ],
+  "catena-luke.LUK.5.16.1": [
+   "catenaaureacomme03thomuoft",
+   202,
+   "183"
+  ],
+  "catena-luke.LUK.5.17.1": [
+   "catenaaureacomme03thomuoft",
+   204,
+   "185"
+  ],
+  "catena-luke.LUK.5.19.1": [
+   "catenaaureacomme03thomuoft",
+   204,
+   "185"
+  ],
+  "catena-luke.LUK.5.20.1": [
+   "catenaaureacomme03thomuoft",
+   205,
+   "186"
+  ],
+  "catena-luke.LUK.5.21.1": [
+   "catenaaureacomme03thomuoft",
+   205,
+   "186"
+  ],
+  "catena-luke.LUK.5.24.1": [
+   "catenaaureacomme03thomuoft",
+   206,
+   "187"
+  ],
+  "catena-luke.LUK.5.24.2": [
+   "catenaaureacomme03thomuoft",
+   206,
+   "187"
+  ],
+  "catena-luke.LUK.5.26.1": [
+   "catenaaureacomme03thomuoft",
+   207,
+   "188"
+  ],
+  "catena-luke.LUK.5.26.2": [
+   "catenaaureacomme03thomuoft",
+   207,
+   "188"
+  ],
+  "catena-luke.LUK.5.27.1": [
+   "catenaaureacomme03thomuoft",
+   209,
+   "190"
+  ],
+  "catena-luke.LUK.5.29.1": [
+   "catenaaureacomme03thomuoft",
+   209,
+   "190"
+  ],
+  "catena-luke.LUK.5.30.1": [
+   "catenaaureacomme03thomuoft",
+   210,
+   "191"
+  ],
+  "catena-luke.LUK.5.32.1": [
+   "catenaaureacomme03thomuoft",
+   210,
+   "191"
+  ],
+  "catena-luke.LUK.5.32.2": [
+   "catenaaureacomme03thomuoft",
+   211,
+   "192"
+  ],
+  "catena-luke.LUK.5.33.1": [
+   "catenaaureacomme03thomuoft",
+   212,
+   "193"
+  ],
+  "catena-luke.LUK.5.34.1": [
+   "catenaaureacomme03thomuoft",
+   213,
+   "194"
+  ],
+  "catena-luke.LUK.5.35.1": [
+   "catenaaureacomme03thomuoft",
+   214,
+   "195"
+  ],
+  "catena-luke.LUK.5.36.1": [
+   "catenaaureacomme03thomuoft",
+   214,
+   "195"
+  ],
+  "catena-luke.LUK.5.38.1": [
+   "catenaaureacomme03thomuoft",
+   215,
+   "196"
+  ],
+  "catena-luke.LUK.5.39.1": [
+   "catenaaureacomme03thomuoft",
+   215,
+   "196"
+  ],
+  "catena-luke.LUK.6.1.1": [
+   "catenaaureacomme03thomuoft",
+   216,
+   "197"
+  ],
+  "catena-luke.LUK.6.2.1": [
+   "catenaaureacomme03thomuoft",
+   217,
+   "198"
+  ],
+  "catena-luke.LUK.6.3.1": [
+   "catenaaureacomme03thomuoft",
+   217,
+   "198"
+  ],
+  "catena-luke.LUK.6.5.1": [
+   "catenaaureacomme03thomuoft",
+   218,
+   "199"
+  ],
+  "catena-luke.LUK.6.5.2": [
+   "catenaaureacomme03thomuoft",
+   218,
+   "199"
+  ],
+  "catena-luke.LUK.6.6.1": [
+   "catenaaureacomme03thomuoft",
+   219,
+   "200"
+  ],
+  "catena-luke.LUK.6.7.1": [
+   "catenaaureacomme03thomuoft",
+   220,
+   "201"
+  ],
+  "catena-luke.LUK.6.8.1": [
+   "catenaaureacomme03thomuoft",
+   220,
+   "201"
+  ],
+  "catena-luke.LUK.6.9.1": [
+   "catenaaureacomme03thomuoft",
+   220,
+   "201"
+  ],
+  "catena-luke.LUK.6.9.2": [
+   "catenaaureacomme03thomuoft",
+   221,
+   "202"
+  ],
+  "catena-luke.LUK.6.10.1": [
+   "catenaaureacomme03thomuoft",
+   221,
+   "202"
+  ],
+  "catena-luke.LUK.6.11.1": [
+   "catenaaureacomme03thomuoft",
+   221,
+   "202"
+  ],
+  "catena-luke.LUK.6.11.2": [
+   "catenaaureacomme03thomuoft",
+   221,
+   "202"
+  ],
+  "catena-luke.LUK.6.13.1": [
+   "catenaaureacomme03thomuoft",
+   222,
+   "203"
+  ],
+  "catena-luke.LUK.6.13.2": [
+   "catenaaureacomme03thomuoft",
+   223,
+   "204"
+  ],
+  "catena-luke.LUK.6.13.3": [
+   "catenaaureacomme03thomuoft",
+   223,
+   "204"
+  ],
+  "catena-luke.LUK.6.13.4": [
+   "catenaaureacomme03thomuoft",
+   223,
+   "204"
+  ],
+  "catena-luke.LUK.6.14.1": [
+   "catenaaureacomme03thomuoft",
+   224,
+   "205"
+  ],
+  "catena-luke.LUK.6.15.1": [
+   "catenaaureacomme03thomuoft",
+   224,
+   "205"
+  ],
+  "catena-luke.LUK.6.16.1": [
+   "catenaaureacomme03thomuoft",
+   224,
+   "205"
+  ],
+  "catena-luke.LUK.6.17.1": [
+   "catenaaureacomme03thomuoft",
+   225,
+   "206"
+  ],
+  "catena-luke.LUK.6.19.1": [
+   "catenaaureacomme03thomuoft",
+   226,
+   "207"
+  ],
+  "catena-luke.LUK.6.20.1": [
+   "catenaaureacomme03thomuoft",
+   227,
+   "208"
+  ],
+  "catena-luke.LUK.6.20.2": [
+   "catenaaureacomme03thomuoft",
+   227,
+   "208"
+  ],
+  "catena-luke.LUK.6.20.3": [
+   "catenaaureacomme03thomuoft",
+   227,
+   "208"
+  ],
+  "catena-luke.LUK.6.21.1": [
+   "catenaaureacomme03thomuoft",
+   228,
+   "209"
+  ],
+  "catena-luke.LUK.6.21.2": [
+   "catenaaureacomme03thomuoft",
+   229,
+   "210"
+  ],
+  "catena-luke.LUK.6.22.1": [
+   "catenaaureacomme03thomuoft",
+   229,
+   "210"
+  ],
+  "catena-luke.LUK.6.22.2": [
+   "catenaaureacomme03thomuoft",
+   230,
+   "211"
+  ],
+  "catena-luke.LUK.6.23.1": [
+   "catenaaureacomme03thomuoft",
+   230,
+   "211"
+  ],
+  "catena-luke.LUK.6.23.2": [
+   "catenaaureacomme03thomuoft",
+   230,
+   "211"
+  ],
+  "catena-luke.LUK.6.24.1": [
+   "catenaaureacomme03thomuoft",
+   231,
+   "212"
+  ],
+  "catena-luke.LUK.6.24.2": [
+   "catenaaureacomme03thomuoft",
+   231,
+   "212"
+  ],
+  "catena-luke.LUK.6.25.1": [
+   "catenaaureacomme03thomuoft",
+   232,
+   "213"
+  ],
+  "catena-luke.LUK.6.25.2": [
+   "catenaaureacomme03thomuoft",
+   232,
+   "213"
+  ],
+  "catena-luke.LUK.6.26.1": [
+   "catenaaureacomme03thomuoft",
+   233,
+   "214"
+  ],
+  "catena-luke.LUK.6.26.2": [
+   "catenaaureacomme03thomuoft",
+   233,
+   "214"
+  ],
+  "catena-luke.LUK.6.27.1": [
+   "catenaaureacomme03thomuoft",
+   234,
+   "215"
+  ],
+  "catena-luke.LUK.6.28.1": [
+   "catenaaureacomme03thomuoft",
+   234,
+   "215"
+  ],
+  "catena-luke.LUK.6.29.1": [
+   "catenaaureacomme03thomuoft",
+   235,
+   "216"
+  ],
+  "catena-luke.LUK.6.29.2": [
+   "catenaaureacomme03thomuoft",
+   236,
+   "217"
+  ],
+  "catena-luke.LUK.6.30.1": [
+   "catenaaureacomme03thomuoft",
+   236,
+   "217"
+  ],
+  "catena-luke.LUK.6.30.2": [
+   "catenaaureacomme03thomuoft",
+   237,
+   "218"
+  ],
+  "catena-luke.LUK.6.31.1": [
+   "catenaaureacomme03thomuoft",
+   237,
+   "218"
+  ],
+  "catena-luke.LUK.6.32.1": [
+   "catenaaureacomme03thomuoft",
+   238,
+   "219"
+  ],
+  "catena-luke.LUK.6.34.1": [
+   "catenaaureacomme03thomuoft",
+   239,
+   "220"
+  ],
+  "catena-luke.LUK.6.35.1": [
+   "catenaaureacomme03thomuoft",
+   239,
+   "220"
+  ],
+  "catena-luke.LUK.6.35.2": [
+   "catenaaureacomme03thomuoft",
+   240,
+   "221"
+  ],
+  "catena-luke.LUK.6.35.3": [
+   "catenaaureacomme03thomuoft",
+   240,
+   "221"
+  ],
+  "catena-luke.LUK.6.36.1": [
+   "catenaaureacomme03thomuoft",
+   241,
+   "222"
+  ],
+  "catena-luke.LUK.6.37.1": [
+   "catenaaureacomme03thomuoft",
+   241,
+   "222"
+  ],
+  "catena-luke.LUK.6.38.1": [
+   "catenaaureacomme03thomuoft",
+   242,
+   "223"
+  ],
+  "catena-luke.LUK.6.38.2": [
+   "catenaaureacomme03thomuoft",
+   242,
+   "223"
+  ],
+  "catena-luke.LUK.6.39.1": [
+   "catenaaureacomme03thomuoft",
+   243,
+   "224"
+  ],
+  "catena-luke.LUK.6.40.1": [
+   "catenaaureacomme03thomuoft",
+   243,
+   "224"
+  ],
+  "catena-luke.LUK.6.41.1": [
+   "catenaaureacomme03thomuoft",
+   244,
+   "225"
+  ],
+  "catena-luke.LUK.6.42.1": [
+   "catenaaureacomme03thomuoft",
+   244,
+   "225"
+  ],
+  "catena-luke.LUK.6.43.1": [
+   "catenaaureacomme03thomuoft",
+   245,
+   "226"
+  ],
+  "catena-luke.LUK.6.44.1": [
+   "catenaaureacomme03thomuoft",
+   246,
+   "227"
+  ],
+  "catena-luke.LUK.6.44.2": [
+   "catenaaureacomme03thomuoft",
+   246,
+   "227"
+  ],
+  "catena-luke.LUK.6.45.1": [
+   "catenaaureacomme03thomuoft",
+   246,
+   "227"
+  ],
+  "catena-luke.LUK.6.46.1": [
+   "catenaaureacomme03thomuoft",
+   248,
+   "229"
+  ],
+  "catena-luke.LUK.6.47.1": [
+   "catenaaureacomme03thomuoft",
+   248,
+   "229"
+  ],
+  "catena-luke.LUK.6.49.1": [
+   "catenaaureacomme03thomuoft",
+   248,
+   "229"
+  ],
+  "catena-luke.LUK.6.49.2": [
+   "catenaaureacomme03thomuoft",
+   249,
+   "230"
+  ],
+  "catena-luke.LUK.7.1.1": [
+   "catenaaureacomme03thomuoft",
+   252,
+   "233"
+  ],
+  "catena-luke.LUK.7.3.1": [
+   "catenaaureacomme03thomuoft",
+   252,
+   "233"
+  ],
+  "catena-luke.LUK.7.4.1": [
+   "catenaaureacomme03thomuoft",
+   252,
+   "233"
+  ],
+  "catena-luke.LUK.7.6.1": [
+   "catenaaureacomme03thomuoft",
+   253,
+   "234"
+  ],
+  "catena-luke.LUK.7.7.1": [
+   "catenaaureacomme03thomuoft",
+   254,
+   "235"
+  ],
+  "catena-luke.LUK.7.8.1": [
+   "catenaaureacomme03thomuoft",
+   254,
+   "235"
+  ],
+  "catena-luke.LUK.7.9.1": [
+   "catenaaureacomme03thomuoft",
+   254,
+   "235"
+  ],
+  "catena-luke.LUK.7.10.1": [
+   "catenaaureacomme03thomuoft",
+   255,
+   "236"
+  ],
+  "catena-luke.LUK.7.10.2": [
+   "catenaaureacomme03thomuoft",
+   255,
+   "236"
+  ],
+  "catena-luke.LUK.7.10.3": [
+   "catenaaureacomme03thomuoft",
+   256,
+   "237"
+  ],
+  "catena-luke.LUK.7.11.1": [
+   "catenaaureacomme03thomuoft",
+   257,
+   "238"
+  ],
+  "catena-luke.LUK.7.12.1": [
+   "catenaaureacomme03thomuoft",
+   257,
+   "238"
+  ],
+  "catena-luke.LUK.7.13.1": [
+   "catenaaureacomme03thomuoft",
+   257,
+   "238"
+  ],
+  "catena-luke.LUK.7.14.1": [
+   "catenaaureacomme03thomuoft",
+   258,
+   "239"
+  ],
+  "catena-luke.LUK.7.15.1": [
+   "catenaaureacomme03thomuoft",
+   258,
+   "239"
+  ],
+  "catena-luke.LUK.7.17.1": [
+   "catenaaureacomme03thomuoft",
+   258,
+   "239"
+  ],
+  "catena-luke.LUK.7.17.2": [
+   "catenaaureacomme03thomuoft",
+   259,
+   "240"
+  ],
+  "catena-luke.LUK.7.17.3": [
+   "catenaaureacomme03thomuoft",
+   260,
+   "241"
+  ],
+  "catena-luke.LUK.7.18.1": [
+   "catenaaureacomme03thomuoft",
+   261,
+   "242"
+  ],
+  "catena-luke.LUK.7.19.1": [
+   "catenaaureacomme03thomuoft",
+   261,
+   "242"
+  ],
+  "catena-luke.LUK.7.19.2": [
+   "catenaaureacomme03thomuoft",
+   261,
+   "242"
+  ],
+  "catena-luke.LUK.7.19.3": [
+   "catenaaureacomme03thomuoft",
+   262,
+   "243"
+  ],
+  "catena-luke.LUK.7.20.1": [
+   "catenaaureacomme03thomuoft",
+   262,
+   "243"
+  ],
+  "catena-luke.LUK.7.20.2": [
+   "catenaaureacomme03thomuoft",
+   263,
+   "244"
+  ],
+  "catena-luke.LUK.7.23.1": [
+   "catenaaureacomme03thomuoft",
+   263,
+   "244"
+  ],
+  "catena-luke.LUK.7.24.1": [
+   "catenaaureacomme03thomuoft",
+   264,
+   "245"
+  ],
+  "catena-luke.LUK.7.24.2": [
+   "catenaaureacomme03thomuoft",
+   265,
+   "246"
+  ],
+  "catena-luke.LUK.7.25.1": [
+   "catenaaureacomme03thomuoft",
+   265,
+   "246"
+  ],
+  "catena-luke.LUK.7.25.2": [
+   "catenaaureacomme03thomuoft",
+   266,
+   "247"
+  ],
+  "catena-luke.LUK.7.26.1": [
+   "catenaaureacomme03thomuoft",
+   266,
+   "247"
+  ],
+  "catena-luke.LUK.7.27.1": [
+   "catenaaureacomme03thomuoft",
+   266,
+   "247"
+  ],
+  "catena-luke.LUK.7.28.1": [
+   "catenaaureacomme03thomuoft",
+   267,
+   "248"
+  ],
+  "catena-luke.LUK.7.28.2": [
+   "catenaaureacomme03thomuoft",
+   267,
+   "248"
+  ],
+  "catena-luke.LUK.7.29.1": [
+   "catenaaureacomme03thomuoft",
+   269,
+   "250"
+  ],
+  "catena-luke.LUK.7.30.1": [
+   "catenaaureacomme03thomuoft",
+   269,
+   "250"
+  ],
+  "catena-luke.LUK.7.31.1": [
+   "catenaaureacomme03thomuoft",
+   269,
+   "250"
+  ],
+  "catena-luke.LUK.7.32.1": [
+   "catenaaureacomme03thomuoft",
+   270,
+   "251"
+  ],
+  "catena-luke.LUK.7.33.1": [
+   "catenaaureacomme03thomuoft",
+   270,
+   "251"
+  ],
+  "catena-luke.LUK.7.35.1": [
+   "catenaaureacomme03thomuoft",
+   270,
+   "251"
+  ],
+  "catena-luke.LUK.7.36.1": [
+   "catenaaureacomme03thomuoft",
+   273,
+   "254"
+  ],
+  "catena-luke.LUK.7.37.1": [
+   "catenaaureacomme03thomuoft",
+   273,
+   "254"
+  ],
+  "catena-luke.LUK.7.38.1": [
+   "catenaaureacomme03thomuoft",
+   273,
+   "254"
+  ],
+  "catena-luke.LUK.7.44.1": [
+   "catenaaureacomme03thomuoft",
+   274,
+   "255"
+  ],
+  "catena-luke.LUK.7.44.2": [
+   "catenaaureacomme03thomuoft",
+   274,
+   "255"
+  ],
+  "catena-luke.LUK.7.44.3": [
+   "catenaaureacomme03thomuoft",
+   275,
+   "256"
+  ],
+  "catena-luke.LUK.7.44.4": [
+   "catenaaureacomme03thomuoft",
+   276,
+   "257"
+  ],
+  "catena-luke.LUK.7.47.1": [
+   "catenaaureacomme03thomuoft",
+   276,
+   "257"
+  ],
+  "catena-luke.LUK.7.48.1": [
+   "catenaaureacomme03thomuoft",
+   276,
+   "257"
+  ],
+  "catena-luke.LUK.7.49.1": [
+   "catenaaureacomme03thomuoft",
+   276,
+   "257"
+  ],
+  "catena-luke.LUK.7.49.2": [
+   "catenaaureacomme03thomuoft",
+   277,
+   "258"
+  ],
+  "catena-luke.LUK.7.49.3": [
+   "catenaaureacomme03thomuoft",
+   277,
+   "258"
+  ],
+  "catena-luke.LUK.7.49.4": [
+   "catenaaureacomme03thomuoft",
+   278,
+   "259"
+  ],
+  "catena-luke.LUK.7.49.5": [
+   "catenaaureacomme03thomuoft",
+   278,
+   "259"
+  ],
+  "catena-luke.LUK.7.49.6": [
+   "catenaaureacomme03thomuoft",
+   279,
+   "260"
+  ],
+  "catena-luke.LUK.7.49.7": [
+   "catenaaureacomme03thomuoft",
+   280,
+   "261"
+  ],
+  "catena-luke.LUK.7.49.8": [
+   "catenaaureacomme03thomuoft",
+   280,
+   "261"
+  ],
+  "catena-luke.LUK.8.1.1": [
+   "catenaaureacomme03thomuoft",
+   281,
+   "262"
+  ],
+  "catena-luke.LUK.8.2.1": [
+   "catenaaureacomme03thomuoft",
+   282,
+   "263"
+  ],
+  "catena-luke.LUK.8.3.1": [
+   "catenaaureacomme03thomuoft",
+   282,
+   "263"
+  ],
+  "catena-luke.LUK.8.3.2": [
+   "catenaaureacomme03thomuoft",
+   282,
+   "263"
+  ],
+  "catena-luke.LUK.8.4.1": [
+   "catenaaureacomme03thomuoft",
+   284,
+   "265"
+  ],
+  "catena-luke.LUK.8.5.1": [
+   "catenaaureacomme03thomuoft",
+   284,
+   "265"
+  ],
+  "catena-luke.LUK.8.10.1": [
+   "catenaaureacomme03thomuoft",
+   285,
+   "266"
+  ],
+  "catena-luke.LUK.8.10.2": [
+   "catenaaureacomme03thomuoft",
+   285,
+   "266"
+  ],
+  "catena-luke.LUK.8.10.3": [
+   "catenaaureacomme03thomuoft",
+   286,
+   "267"
+  ],
+  "catena-luke.LUK.8.10.4": [
+   "catenaaureacomme03thomuoft",
+   286,
+   "267"
+  ],
+  "catena-luke.LUK.8.10.5": [
+   "catenaaureacomme03thomuoft",
+   287,
+   "268"
+  ],
+  "catena-luke.LUK.8.10.6": [
+   "catenaaureacomme03thomuoft",
+   287,
+   "268"
+  ],
+  "catena-luke.LUK.8.12.1": [
+   "catenaaureacomme03thomuoft",
+   288,
+   "269"
+  ],
+  "catena-luke.LUK.8.13.1": [
+   "catenaaureacomme03thomuoft",
+   288,
+   "269"
+  ],
+  "catena-luke.LUK.8.14.1": [
+   "catenaaureacomme03thomuoft",
+   289,
+   "270"
+  ],
+  "catena-luke.LUK.8.15.1": [
+   "catenaaureacomme03thomuoft",
+   289,
+   "270"
+  ],
+  "catena-luke.LUK.8.16.1": [
+   "catenaaureacomme03thomuoft",
+   290,
+   "271"
+  ],
+  "catena-luke.LUK.8.17.1": [
+   "catenaaureacomme03thomuoft",
+   290,
+   "271"
+  ],
+  "catena-luke.LUK.8.17.2": [
+   "catenaaureacomme03thomuoft",
+   291,
+   "272"
+  ],
+  "catena-luke.LUK.8.18.1": [
+   "catenaaureacomme03thomuoft",
+   291,
+   "272"
+  ],
+  "catena-luke.LUK.8.19.1": [
+   "catenaaureacomme03thomuoft",
+   292,
+   "273"
+  ],
+  "catena-luke.LUK.8.20.1": [
+   "catenaaureacomme03thomuoft",
+   292,
+   "273"
+  ],
+  "catena-luke.LUK.8.21.1": [
+   "catenaaureacomme03thomuoft",
+   292,
+   "273"
+  ],
+  "catena-luke.LUK.8.21.2": [
+   "catenaaureacomme03thomuoft",
+   293,
+   "274"
+  ],
+  "catena-luke.LUK.8.21.3": [
+   "catenaaureacomme03thomuoft",
+   294,
+   "275"
+  ],
+  "catena-luke.LUK.8.22.1": [
+   "catenaaureacomme03thomuoft",
+   294,
+   "275"
+  ],
+  "catena-luke.LUK.8.23.1": [
+   "catenaaureacomme03thomuoft",
+   295,
+   "276"
+  ],
+  "catena-luke.LUK.8.23.2": [
+   "catenaaureacomme03thomuoft",
+   295,
+   "276"
+  ],
+  "catena-luke.LUK.8.24.1": [
+   "catenaaureacomme03thomuoft",
+   296,
+   "277"
+  ],
+  "catena-luke.LUK.8.25.1": [
+   "catenaaureacomme03thomuoft",
+   296,
+   "277"
+  ],
+  "catena-luke.LUK.8.25.2": [
+   "catenaaureacomme03thomuoft",
+   296,
+   "277"
+  ],
+  "catena-luke.LUK.8.25.3": [
+   "catenaaureacomme03thomuoft",
+   297,
+   "278"
+  ],
+  "catena-luke.LUK.8.26.1": [
+   "catenaaureacomme03thomuoft",
+   299,
+   "280"
+  ],
+  "catena-luke.LUK.8.27.1": [
+   "catenaaureacomme03thomuoft",
+   299,
+   "280"
+  ],
+  "catena-luke.LUK.8.28.1": [
+   "catenaaureacomme03thomuoft",
+   300,
+   "281"
+  ],
+  "catena-luke.LUK.8.30.1": [
+   "catenaaureacomme03thomuoft",
+   300,
+   "281"
+  ],
+  "catena-luke.LUK.8.31.1": [
+   "catenaaureacomme03thomuoft",
+   301,
+   "282"
+  ],
+  "catena-luke.LUK.8.32.1": [
+   "catenaaureacomme03thomuoft",
+   301,
+   "282"
+  ],
+  "catena-luke.LUK.8.33.1": [
+   "catenaaureacomme03thomuoft",
+   302,
+   "283"
+  ],
+  "catena-luke.LUK.8.35.1": [
+   "catenaaureacomme03thomuoft",
+   302,
+   "283"
+  ],
+  "catena-luke.LUK.8.37.1": [
+   "catenaaureacomme03thomuoft",
+   303,
+   "284"
+  ],
+  "catena-luke.LUK.8.38.1": [
+   "catenaaureacomme03thomuoft",
+   303,
+   "284"
+  ],
+  "catena-luke.LUK.8.39.1": [
+   "catenaaureacomme03thomuoft",
+   303,
+   "284"
+  ],
+  "catena-luke.LUK.8.39.2": [
+   "catenaaureacomme03thomuoft",
+   304,
+   "285"
+  ],
+  "catena-luke.LUK.8.39.3": [
+   "catenaaureacomme03thomuoft",
+   304,
+   "285"
+  ],
+  "catena-luke.LUK.8.39.4": [
+   "catenaaureacomme03thomuoft",
+   305,
+   "286"
+  ],
+  "catena-luke.LUK.8.39.5": [
+   "catenaaureacomme03thomuoft",
+   305,
+   "286"
+  ],
+  "catena-luke.LUK.8.41.1": [
+   "catenaaureacomme03thomuoft",
+   307,
+   "288"
+  ],
+  "catena-luke.LUK.8.42.1": [
+   "catenaaureacomme03thomuoft",
+   307,
+   "288"
+  ],
+  "catena-luke.LUK.8.43.1": [
+   "catenaaureacomme03thomuoft",
+   308,
+   "289"
+  ],
+  "catena-luke.LUK.8.44.1": [
+   "catenaaureacomme03thomuoft",
+   308,
+   "289"
+  ],
+  "catena-luke.LUK.8.45.1": [
+   "catenaaureacomme03thomuoft",
+   308,
+   "289"
+  ],
+  "catena-luke.LUK.8.45.2": [
+   "catenaaureacomme03thomuoft",
+   309,
+   "290"
+  ],
+  "catena-luke.LUK.8.45.3": [
+   "catenaaureacomme03thomuoft",
+   309,
+   "290"
+  ],
+  "catena-luke.LUK.8.47.1": [
+   "catenaaureacomme03thomuoft",
+   309,
+   "290"
+  ],
+  "catena-luke.LUK.8.48.1": [
+   "catenaaureacomme03thomuoft",
+   310,
+   "291"
+  ],
+  "catena-luke.LUK.8.48.2": [
+   "catenaaureacomme03thomuoft",
+   310,
+   "291"
+  ],
+  "catena-luke.LUK.8.48.3": [
+   "catenaaureacomme03thomuoft",
+   311,
+   "292"
+  ],
+  "catena-luke.LUK.8.48.4": [
+   "catenaaureacomme03thomuoft",
+   312,
+   "293"
+  ],
+  "catena-luke.LUK.8.48.5": [
+   "catenaaureacomme03thomuoft",
+   312,
+   "293"
+  ],
+  "catena-luke.LUK.8.49.1": [
+   "catenaaureacomme03thomuoft",
+   313,
+   "294"
+  ],
+  "catena-luke.LUK.8.50.1": [
+   "catenaaureacomme03thomuoft",
+   314,
+   "295"
+  ],
+  "catena-luke.LUK.8.51.1": [
+   "catenaaureacomme03thomuoft",
+   314,
+   "295"
+  ],
+  "catena-luke.LUK.8.52.1": [
+   "catenaaureacomme03thomuoft",
+   315,
+   "296"
+  ],
+  "catena-luke.LUK.8.52.2": [
+   "catenaaureacomme03thomuoft",
+   315,
+   "296"
+  ],
+  "catena-luke.LUK.8.56.1": [
+   "catenaaureacomme03thomuoft",
+   315,
+   "296"
+  ],
+  "catena-luke.LUK.8.56.2": [
+   "catenaaureacomme03thomuoft",
+   316,
+   "297"
+  ],
+  "catena-luke.LUK.8.56.3": [
+   "catenaaureacomme03thomuoft",
+   316,
+   "297"
+  ],
+  "catena-luke.LUK.8.56.4": [
+   "catenaaureacomme03thomuoft",
+   317,
+   "298"
+  ],
+  "catena-luke.LUK.9.1.1": [
+   "catenaaureacomme03thomuoft",
+   318,
+   "299"
+  ],
+  "catena-luke.LUK.9.2.1": [
+   "catenaaureacomme03thomuoft",
+   319,
+   "300"
+  ],
+  "catena-luke.LUK.9.2.2": [
+   "catenaaureacomme03thomuoft",
+   319,
+   "300"
+  ],
+  "catena-luke.LUK.9.2.3": [
+   "catenaaureacomme03thomuoft",
+   320,
+   "301"
+  ],
+  "catena-luke.LUK.9.4.1": [
+   "catenaaureacomme03thomuoft",
+   320,
+   "301"
+  ],
+  "catena-luke.LUK.9.5.1": [
+   "catenaaureacomme03thomuoft",
+   321,
+   "302"
+  ],
+  "catena-luke.LUK.9.6.1": [
+   "catenaaureacomme03thomuoft",
+   321,
+   "302"
+  ],
+  "catena-luke.LUK.9.7.1": [
+   "catenaaureacomme03thomuoft",
+   322,
+   "303"
+  ],
+  "catena-luke.LUK.9.9.1": [
+   "catenaaureacomme03thomuoft",
+   322,
+   "303"
+  ],
+  "catena-luke.LUK.9.10.1": [
+   "catenaaureacomme03thomuoft",
+   323,
+   "304"
+  ],
+  "catena-luke.LUK.9.10.2": [
+   "catenaaureacomme03thomuoft",
+   324,
+   "305"
+  ],
+  "catena-luke.LUK.9.13.1": [
+   "catenaaureacomme03thomuoft",
+   324,
+   "305"
+  ],
+  "catena-luke.LUK.9.13.2": [
+   "catenaaureacomme03thomuoft",
+   325,
+   "306"
+  ],
+  "catena-luke.LUK.9.14.1": [
+   "catenaaureacomme03thomuoft",
+   325,
+   "306"
+  ],
+  "catena-luke.LUK.9.16.1": [
+   "catenaaureacomme03thomuoft",
+   326,
+   "307"
+  ],
+  "catena-luke.LUK.9.16.2": [
+   "catenaaureacomme03thomuoft",
+   326,
+   "307"
+  ],
+  "catena-luke.LUK.9.17.1": [
+   "catenaaureacomme03thomuoft",
+   327,
+   "308"
+  ],
+  "catena-luke.LUK.9.17.2": [
+   "catenaaureacomme03thomuoft",
+   327,
+   "308"
+  ],
+  "catena-luke.LUK.9.17.3": [
+   "catenaaureacomme03thomuoft",
+   328,
+   "309"
+  ],
+  "catena-luke.LUK.9.17.4": [
+   "catenaaureacomme03thomuoft",
+   328,
+   "309"
+  ],
+  "catena-luke.LUK.9.18.1": [
+   "catenaaureacomme03thomuoft",
+   329,
+   "310"
+  ],
+  "catena-luke.LUK.9.18.2": [
+   "catenaaureacomme03thomuoft",
+   330,
+   "311"
+  ],
+  "catena-luke.LUK.9.19.1": [
+   "catenaaureacomme03thomuoft",
+   330,
+   "311"
+  ],
+  "catena-luke.LUK.9.20.1": [
+   "catenaaureacomme03thomuoft",
+   331,
+   "312"
+  ],
+  "catena-luke.LUK.9.22.1": [
+   "catenaaureacomme03thomuoft",
+   331,
+   "312"
+  ],
+  "catena-luke.LUK.9.22.2": [
+   "catenaaureacomme03thomuoft",
+   332,
+   "313"
+  ],
+  "catena-luke.LUK.9.23.1": [
+   "catenaaureacomme03thomuoft",
+   333,
+   "314"
+  ],
+  "catena-luke.LUK.9.23.2": [
+   "catenaaureacomme03thomuoft",
+   333,
+   "314"
+  ],
+  "catena-luke.LUK.9.23.3": [
+   "catenaaureacomme03thomuoft",
+   334,
+   "315"
+  ],
+  "catena-luke.LUK.9.24.1": [
+   "catenaaureacomme03thomuoft",
+   334,
+   "315"
+  ],
+  "catena-luke.LUK.9.25.1": [
+   "catenaaureacomme03thomuoft",
+   335,
+   "316"
+  ],
+  "catena-luke.LUK.9.26.1": [
+   "catenaaureacomme03thomuoft",
+   335,
+   "316"
+  ],
+  "catena-luke.LUK.9.26.2": [
+   "catenaaureacomme03thomuoft",
+   336,
+   "317"
+  ],
+  "catena-luke.LUK.9.27.1": [
+   "catenaaureacomme03thomuoft",
+   336,
+   "317"
+  ],
+  "catena-luke.LUK.9.27.2": [
+   "catenaaureacomme03thomuoft",
+   336,
+   "317"
+  ],
+  "catena-luke.LUK.9.28.1": [
+   "catenaaureacomme03thomuoft",
+   337,
+   "318"
+  ],
+  "catena-luke.LUK.9.28.2": [
+   "catenaaureacomme03thomuoft",
+   338,
+   "319"
+  ],
+  "catena-luke.LUK.9.29.1": [
+   "catenaaureacomme03thomuoft",
+   338,
+   "319"
+  ],
+  "catena-luke.LUK.9.30.1": [
+   "catenaaureacomme03thomuoft",
+   338,
+   "319"
+  ],
+  "catena-luke.LUK.9.31.1": [
+   "catenaaureacomme03thomuoft",
+   339,
+   "320"
+  ],
+  "catena-luke.LUK.9.31.2": [
+   "catenaaureacomme03thomuoft",
+   340,
+   "321"
+  ],
+  "catena-luke.LUK.9.31.3": [
+   "catenaaureacomme03thomuoft",
+   340,
+   "321"
+  ],
+  "catena-luke.LUK.9.32.1": [
+   "catenaaureacomme03thomuoft",
+   341,
+   "322"
+  ],
+  "catena-luke.LUK.9.32.2": [
+   "catenaaureacomme03thomuoft",
+   342,
+   "323"
+  ],
+  "catena-luke.LUK.9.33.1": [
+   "catenaaureacomme03thomuoft",
+   342,
+   "323"
+  ],
+  "catena-luke.LUK.9.33.2": [
+   "catenaaureacomme03thomuoft",
+   343,
+   "324"
+  ],
+  "catena-luke.LUK.9.34.1": [
+   "catenaaureacomme03thomuoft",
+   343,
+   "324"
+  ],
+  "catena-luke.LUK.9.35.1": [
+   "catenaaureacomme03thomuoft",
+   344,
+   "325"
+  ],
+  "catena-luke.LUK.9.36.1": [
+   "catenaaureacomme03thomuoft",
+   344,
+   "325"
+  ],
+  "catena-luke.LUK.9.36.2": [
+   "catenaaureacomme03thomuoft",
+   345,
+   "326"
+  ],
+  "catena-luke.LUK.9.38.1": [
+   "catenaaureacomme03thomuoft",
+   346,
+   "327"
+  ],
+  "catena-luke.LUK.9.40.1": [
+   "catenaaureacomme03thomuoft",
+   346,
+   "327"
+  ],
+  "catena-luke.LUK.9.41.1": [
+   "catenaaureacomme03thomuoft",
+   346,
+   "327"
+  ],
+  "catena-luke.LUK.9.41.2": [
+   "catenaaureacomme03thomuoft",
+   347,
+   "328"
+  ],
+  "catena-luke.LUK.9.42.1": [
+   "catenaaureacomme03thomuoft",
+   347,
+   "328"
+  ],
+  "catena-luke.LUK.9.43.1": [
+   "catenaaureacomme03thomuoft",
+   348,
+   "329"
+  ],
+  "catena-luke.LUK.9.43.2": [
+   "catenaaureacomme03thomuoft",
+   348,
+   "329"
+  ],
+  "catena-luke.LUK.9.44.1": [
+   "catenaaureacomme03thomuoft",
+   349,
+   "330"
+  ],
+  "catena-luke.LUK.9.45.1": [
+   "catenaaureacomme03thomuoft",
+   349,
+   "330"
+  ],
+  "catena-luke.LUK.9.46.1": [
+   "catenaaureacomme03thomuoft",
+   350,
+   "331"
+  ],
+  "catena-luke.LUK.9.46.2": [
+   "catenaaureacomme03thomuoft",
+   351,
+   "332"
+  ],
+  "catena-luke.LUK.9.47.1": [
+   "catenaaureacomme03thomuoft",
+   351,
+   "332"
+  ],
+  "catena-luke.LUK.9.48.1": [
+   "catenaaureacomme03thomuoft",
+   352,
+   "333"
+  ],
+  "catena-luke.LUK.9.49.1": [
+   "catenaaureacomme03thomuoft",
+   352,
+   "333"
+  ],
+  "catena-luke.LUK.9.50.1": [
+   "catenaaureacomme03thomuoft",
+   353,
+   "334"
+  ],
+  "catena-luke.LUK.9.50.2": [
+   "catenaaureacomme03thomuoft",
+   354,
+   "335"
+  ],
+  "catena-luke.LUK.9.51.1": [
+   "catenaaureacomme03thomuoft",
+   355,
+   "336"
+  ],
+  "catena-luke.LUK.9.52.1": [
+   "catenaaureacomme03thomuoft",
+   355,
+   "336"
+  ],
+  "catena-luke.LUK.9.53.1": [
+   "catenaaureacomme03thomuoft",
+   355,
+   "336"
+  ],
+  "catena-luke.LUK.9.54.1": [
+   "catenaaureacomme03thomuoft",
+   355,
+   "336"
+  ],
+  "catena-luke.LUK.9.54.2": [
+   "catenaaureacomme03thomuoft",
+   356,
+   "337"
+  ],
+  "catena-luke.LUK.9.55.1": [
+   "catenaaureacomme03thomuoft",
+   357,
+   "338"
+  ],
+  "catena-luke.LUK.9.56.1": [
+   "catenaaureacomme03thomuoft",
+   357,
+   "338"
+  ],
+  "catena-luke.LUK.9.57.1": [
+   "catenaaureacomme03thomuoft",
+   358,
+   "339"
+  ],
+  "catena-luke.LUK.9.57.2": [
+   "catenaaureacomme03thomuoft",
+   358,
+   "339"
+  ],
+  "catena-luke.LUK.9.58.1": [
+   "catenaaureacomme03thomuoft",
+   359,
+   "340"
+  ],
+  "catena-luke.LUK.9.59.1": [
+   "catenaaureacomme03thomuoft",
+   359,
+   "340"
+  ],
+  "catena-luke.LUK.9.60.1": [
+   "catenaaureacomme03thomuoft",
+   360,
+   "341"
+  ],
+  "catena-luke.LUK.9.60.2": [
+   "catenaaureacomme03thomuoft",
+   361,
+   "342"
+  ],
+  "catena-luke.LUK.9.60.3": [
+   "catenaaureacomme03thomuoft",
+   361,
+   "342"
+  ],
+  "catena-luke.LUK.9.61.1": [
+   "catenaaureacomme03thomuoft",
+   361,
+   "342"
+  ],
+  "catena-luke.LUK.9.62.1": [
+   "catenaaureacomme03thomuoft",
+   361,
+   "342"
+  ],
+  "catena-luke.LUK.10.1.1": [
+   "catenaaureacomme03thomuoft",
+   363,
+   "344"
+  ],
+  "catena-luke.LUK.10.1.2": [
+   "catenaaureacomme03thomuoft",
+   364,
+   "345"
+  ],
+  "catena-luke.LUK.10.2.1": [
+   "catenaaureacomme03thomuoft",
+   364,
+   "345"
+  ],
+  "catena-luke.LUK.10.2.2": [
+   "catenaaureacomme03thomuoft",
+   365,
+   "346"
+  ],
+  "catena-luke.LUK.10.3.1": [
+   "catenaaureacomme03thomuoft",
+   366,
+   "347"
+  ],
+  "catena-luke.LUK.10.3.2": [
+   "catenaaureacomme03thomuoft",
+   367,
+   "348"
+  ],
+  "catena-luke.LUK.10.4.1": [
+   "catenaaureacomme03thomuoft",
+   367,
+   "348"
+  ],
+  "catena-luke.LUK.10.4.2": [
+   "catenaaureacomme03thomuoft",
+   368,
+   "349"
+  ],
+  "catena-luke.LUK.10.4.3": [
+   "catenaaureacomme03thomuoft",
+   368,
+   "349"
+  ],
+  "catena-luke.LUK.10.5.1": [
+   "catenaaureacomme03thomuoft",
+   370,
+   "351"
+  ],
+  "catena-luke.LUK.10.6.1": [
+   "catenaaureacomme03thomuoft",
+   370,
+   "351"
+  ],
+  "catena-luke.LUK.10.7.1": [
+   "catenaaureacomme03thomuoft",
+   371,
+   "352"
+  ],
+  "catena-luke.LUK.10.7.2": [
+   "catenaaureacomme03thomuoft",
+   371,
+   "352"
+  ],
+  "catena-luke.LUK.10.8.1": [
+   "catenaaureacomme03thomuoft",
+   372,
+   "353"
+  ],
+  "catena-luke.LUK.10.9.1": [
+   "catenaaureacomme03thomuoft",
+   372,
+   "353"
+  ],
+  "catena-luke.LUK.10.10.1": [
+   "catenaaureacomme03thomuoft",
+   372,
+   "353"
+  ],
+  "catena-luke.LUK.10.11.1": [
+   "catenaaureacomme03thomuoft",
+   373,
+   "354"
+  ],
+  "catena-luke.LUK.10.13.1": [
+   "catenaaureacomme03thomuoft",
+   374,
+   "355"
+  ],
+  "catena-luke.LUK.10.14.1": [
+   "catenaaureacomme03thomuoft",
+   374,
+   "355"
+  ],
+  "catena-luke.LUK.10.16.1": [
+   "catenaaureacomme03thomuoft",
+   375,
+   "356"
+  ],
+  "catena-luke.LUK.10.16.2": [
+   "catenaaureacomme03thomuoft",
+   376,
+   "357"
+  ],
+  "catena-luke.LUK.10.17.1": [
+   "catenaaureacomme03thomuoft",
+   376,
+   "357"
+  ],
+  "catena-luke.LUK.10.18.1": [
+   "catenaaureacomme03thomuoft",
+   376,
+   "357"
+  ],
+  "catena-luke.LUK.10.18.2": [
+   "catenaaureacomme03thomuoft",
+   377,
+   "358"
+  ],
+  "catena-luke.LUK.10.19.1": [
+   "catenaaureacomme03thomuoft",
+   377,
+   "358"
+  ],
+  "catena-luke.LUK.10.19.2": [
+   "catenaaureacomme03thomuoft",
+   378,
+   "359"
+  ],
+  "catena-luke.LUK.10.20.1": [
+   "catenaaureacomme03thomuoft",
+   378,
+   "359"
+  ],
+  "catena-luke.LUK.10.20.2": [
+   "catenaaureacomme03thomuoft",
+   379,
+   "360"
+  ],
+  "catena-luke.LUK.10.21.1": [
+   "catenaaureacomme03thomuoft",
+   379,
+   "360"
+  ],
+  "catena-luke.LUK.10.21.2": [
+   "catenaaureacomme03thomuoft",
+   380,
+   "361"
+  ],
+  "catena-luke.LUK.10.21.3": [
+   "catenaaureacomme03thomuoft",
+   381,
+   "362"
+  ],
+  "catena-luke.LUK.10.21.4": [
+   "catenaaureacomme03thomuoft",
+   381,
+   "362"
+  ],
+  "catena-luke.LUK.10.22.1": [
+   "catenaaureacomme03thomuoft",
+   382,
+   "363"
+  ],
+  "catena-luke.LUK.10.22.2": [
+   "catenaaureacomme03thomuoft",
+   382,
+   "363"
+  ],
+  "catena-luke.LUK.10.22.3": [
+   "catenaaureacomme03thomuoft",
+   383,
+   "364"
+  ],
+  "catena-luke.LUK.10.23.1": [
+   "catenaaureacomme03thomuoft",
+   384,
+   "365"
+  ],
+  "catena-luke.LUK.10.24.1": [
+   "catenaaureacomme03thomuoft",
+   385,
+   "366"
+  ],
+  "catena-luke.LUK.10.25.1": [
+   "catenaaureacomme03thomuoft",
+   386,
+   "367"
+  ],
+  "catena-luke.LUK.10.26.1": [
+   "catenaaureacomme03thomuoft",
+   386,
+   "367"
+  ],
+  "catena-luke.LUK.10.27.1": [
+   "catenaaureacomme03thomuoft",
+   386,
+   "367"
+  ],
+  "catena-luke.LUK.10.27.2": [
+   "catenaaureacomme03thomuoft",
+   387,
+   "368"
+  ],
+  "catena-luke.LUK.10.27.3": [
+   "catenaaureacomme03thomuoft",
+   387,
+   "368"
+  ],
+  "catena-luke.LUK.10.28.1": [
+   "catenaaureacomme03thomuoft",
+   388,
+   "369"
+  ],
+  "catena-luke.LUK.10.29.1": [
+   "catenaaureacomme03thomuoft",
+   389,
+   "370"
+  ],
+  "catena-luke.LUK.10.30.1": [
+   "catenaaureacomme03thomuoft",
+   389,
+   "370"
+  ],
+  "catena-luke.LUK.10.30.2": [
+   "catenaaureacomme03thomuoft",
+   390,
+   "371"
+  ],
+  "catena-luke.LUK.10.30.3": [
+   "catenaaureacomme03thomuoft",
+   391,
+   ""
+  ],
+  "catena-luke.LUK.10.31.1": [
+   "catenaaureacomme03thomuoft",
+   391,
+   ""
+  ],
+  "catena-luke.LUK.10.33.1": [
+   "catenaaureacomme03thomuoft",
+   392,
+   ""
+  ],
+  "catena-luke.LUK.10.34.1": [
+   "catenaaureacomme03thomuoft",
+   393,
+   ""
+  ],
+  "catena-luke.LUK.10.34.2": [
+   "catenaaureacomme03thomuoft",
+   394,
+   ""
+  ],
+  "catena-luke.LUK.10.34.3": [
+   "catenaaureacomme03thomuoft",
+   394,
+   ""
+  ],
+  "catena-luke.LUK.10.35.1": [
+   "catenaaureacomme03thomuoft",
+   395,
+   ""
+  ],
+  "catena-luke.LUK.10.35.2": [
+   "catenaaureacomme03thomuoft",
+   395,
+   ""
+  ],
+  "catena-luke.LUK.10.37.1": [
+   "catenaaureacomme03thomuoft",
+   396,
+   ""
+  ],
+  "catena-luke.LUK.10.38.1": [
+   "catenaaureacomme03thomuoft",
+   397,
+   ""
+  ],
+  "catena-luke.LUK.10.39.1": [
+   "catenaaureacomme03thomuoft",
+   397,
+   ""
+  ],
+  "catena-luke.LUK.10.40.1": [
+   "catenaaureacomme03thomuoft",
+   398,
+   ""
+  ],
+  "catena-luke.LUK.10.40.2": [
+   "catenaaureacomme03thomuoft",
+   398,
+   ""
+  ],
+  "catena-luke.LUK.10.40.3": [
+   "catenaaureacomme03thomuoft",
+   399,
+   ""
+  ],
+  "catena-luke.LUK.10.40.4": [
+   "catenaaureacomme03thomuoft",
+   400,
+   ""
+  ],
+  "catena-luke.LUK.10.42.1": [
+   "catenaaureacomme03thomuoft",
+   400,
+   ""
+  ],
+  "catena-luke.LUK.10.42.2": [
+   "catenaaureacomme03thomuoft",
+   400,
+   ""
+  ],
+  "catena-luke.LUK.11.1.1": [
+   "catenaaurept203thomuoft",
+   10,
+   ""
+  ],
+  "catena-luke.LUK.11.1.2": [
+   "catenaaurept203thomuoft",
+   11,
+   ""
+  ],
+  "catena-luke.LUK.11.2.1": [
+   "catenaaurept203thomuoft",
+   11,
+   ""
+  ],
+  "catena-luke.LUK.11.2.2": [
+   "catenaaurept203thomuoft",
+   12,
+   "1"
+  ],
+  "catena-luke.LUK.11.2.3": [
+   "catenaaurept203thomuoft",
+   12,
+   "1"
+  ],
+  "catena-luke.LUK.11.2.4": [
+   "catenaaurept203thomuoft",
+   13,
+   "2"
+  ],
+  "catena-luke.LUK.11.3.1": [
+   "catenaaurept203thomuoft",
+   13,
+   "2"
+  ],
+  "catena-luke.LUK.11.3.2": [
+   "catenaaurept203thomuoft",
+   14,
+   "3"
+  ],
+  "catena-luke.LUK.11.3.3": [
+   "catenaaurept203thomuoft",
+   14,
+   "3"
+  ],
+  "catena-luke.LUK.11.4.1": [
+   "catenaaurept203thomuoft",
+   15,
+   "4"
+  ],
+  "catena-luke.LUK.11.4.2": [
+   "catenaaurept203thomuoft",
+   15,
+   "4"
+  ],
+  "catena-luke.LUK.11.4.3": [
+   "catenaaurept203thomuoft",
+   16,
+   "5"
+  ],
+  "catena-luke.LUK.11.5.1": [
+   "catenaaurept203thomuoft",
+   17,
+   "6"
+  ],
+  "catena-luke.LUK.11.7.1": [
+   "catenaaurept203thomuoft",
+   17,
+   "6"
+  ],
+  "catena-luke.LUK.11.7.2": [
+   "catenaaurept203thomuoft",
+   18,
+   "7"
+  ],
+  "catena-luke.LUK.11.7.3": [
+   "catenaaurept203thomuoft",
+   18,
+   "7"
+  ],
+  "catena-luke.LUK.11.7.4": [
+   "catenaaurept203thomuoft",
+   19,
+   "8"
+  ],
+  "catena-luke.LUK.11.7.5": [
+   "catenaaurept203thomuoft",
+   19,
+   "8"
+  ],
+  "catena-luke.LUK.11.7.6": [
+   "catenaaurept203thomuoft",
+   20,
+   "9"
+  ],
+  "catena-luke.LUK.11.9.1": [
+   "catenaaurept203thomuoft",
+   20,
+   "9"
+  ],
+  "catena-luke.LUK.11.9.2": [
+   "catenaaurept203thomuoft",
+   21,
+   ""
+  ],
+  "catena-luke.LUK.11.10.1": [
+   "catenaaurept203thomuoft",
+   21,
+   ""
+  ],
+  "catena-luke.LUK.11.10.2": [
+   "catenaaurept203thomuoft",
+   22,
+   ""
+  ],
+  "catena-luke.LUK.11.11.1": [
+   "catenaaurept203thomuoft",
+   23,
+   ""
+  ],
+  "catena-luke.LUK.11.11.2": [
+   "catenaaurept203thomuoft",
+   23,
+   ""
+  ],
+  "catena-luke.LUK.11.11.3": [
+   "catenaaurept203thomuoft",
+   23,
+   ""
+  ],
+  "catena-luke.LUK.11.13.1": [
+   "catenaaurept203thomuoft",
+   24,
+   ""
+  ],
+  "catena-luke.LUK.11.14.1": [
+   "catenaaurept203thomuoft",
+   25,
+   ""
+  ],
+  "catena-luke.LUK.11.14.2": [
+   "catenaaurept203thomuoft",
+   25,
+   ""
+  ],
+  "catena-luke.LUK.11.15.1": [
+   "catenaaurept203thomuoft",
+   26,
+   "17"
+  ],
+  "catena-luke.LUK.11.16.1": [
+   "catenaaurept203thomuoft",
+   26,
+   "17"
+  ],
+  "catena-luke.LUK.11.17.1": [
+   "catenaaurept203thomuoft",
+   27,
+   "18"
+  ],
+  "catena-luke.LUK.11.18.1": [
+   "catenaaurept203thomuoft",
+   27,
+   "18"
+  ],
+  "catena-luke.LUK.11.19.1": [
+   "catenaaurept203thomuoft",
+   28,
+   "19"
+  ],
+  "catena-luke.LUK.11.20.1": [
+   "catenaaurept203thomuoft",
+   28,
+   "19"
+  ],
+  "catena-luke.LUK.11.20.2": [
+   "catenaaurept203thomuoft",
+   29,
+   "20"
+  ],
+  "catena-luke.LUK.11.21.1": [
+   "catenaaurept203thomuoft",
+   29,
+   "20"
+  ],
+  "catena-luke.LUK.11.22.1": [
+   "catenaaurept203thomuoft",
+   30,
+   "21"
+  ],
+  "catena-luke.LUK.11.23.1": [
+   "catenaaurept203thomuoft",
+   30,
+   "21"
+  ],
+  "catena-luke.LUK.11.24.1": [
+   "catenaaurept203thomuoft",
+   31,
+   ""
+  ],
+  "catena-luke.LUK.11.25.1": [
+   "catenaaurept203thomuoft",
+   32,
+   ""
+  ],
+  "catena-luke.LUK.11.26.1": [
+   "catenaaurept203thomuoft",
+   32,
+   ""
+  ],
+  "catena-luke.LUK.11.26.2": [
+   "catenaaurept203thomuoft",
+   32,
+   ""
+  ],
+  "catena-luke.LUK.11.27.1": [
+   "catenaaurept203thomuoft",
+   33,
+   ""
+  ],
+  "catena-luke.LUK.11.27.2": [
+   "catenaaurept203thomuoft",
+   34,
+   "29"
+  ],
+  "catena-luke.LUK.11.28.1": [
+   "catenaaurept203thomuoft",
+   34,
+   "29"
+  ],
+  "catena-luke.LUK.11.29.1": [
+   "catenaaurept203thomuoft",
+   35,
+   "30"
+  ],
+  "catena-luke.LUK.11.30.1": [
+   "catenaaurept203thomuoft",
+   35,
+   "30"
+  ],
+  "catena-luke.LUK.11.31.1": [
+   "catenaaurept203thomuoft",
+   36,
+   "31"
+  ],
+  "catena-luke.LUK.11.31.2": [
+   "catenaaurept203thomuoft",
+   36,
+   "31"
+  ],
+  "catena-luke.LUK.11.32.1": [
+   "catenaaurept203thomuoft",
+   37,
+   "32"
+  ],
+  "catena-luke.LUK.11.32.2": [
+   "catenaaurept203thomuoft",
+   37,
+   "32"
+  ],
+  "catena-luke.LUK.11.33.1": [
+   "catenaaurept203thomuoft",
+   38,
+   "33"
+  ],
+  "catena-luke.LUK.11.34.1": [
+   "catenaaurept203thomuoft",
+   38,
+   "33"
+  ],
+  "catena-luke.LUK.11.34.2": [
+   "catenaaurept203thomuoft",
+   39,
+   ""
+  ],
+  "catena-luke.LUK.11.35.1": [
+   "catenaaurept203thomuoft",
+   39,
+   ""
+  ],
+  "catena-luke.LUK.11.35.2": [
+   "catenaaurept203thomuoft",
+   40,
+   ""
+  ],
+  "catena-luke.LUK.11.36.1": [
+   "catenaaurept203thomuoft",
+   40,
+   ""
+  ],
+  "catena-luke.LUK.11.37.1": [
+   "catenaaurept203thomuoft",
+   41,
+   ""
+  ],
+  "catena-luke.LUK.11.37.2": [
+   "catenaaurept203thomuoft",
+   42,
+   "417"
+  ],
+  "catena-luke.LUK.11.39.1": [
+   "catenaaurept203thomuoft",
+   42,
+   "417"
+  ],
+  "catena-luke.LUK.11.40.1": [
+   "catenaaurept203thomuoft",
+   43,
+   "418"
+  ],
+  "catena-luke.LUK.11.41.1": [
+   "catenaaurept203thomuoft",
+   43,
+   "418"
+  ],
+  "catena-luke.LUK.11.41.2": [
+   "catenaaurept203thomuoft",
+   44,
+   "419"
+  ],
+  "catena-luke.LUK.11.42.1": [
+   "catenaaurept203thomuoft",
+   44,
+   "419"
+  ],
+  "catena-luke.LUK.11.42.2": [
+   "catenaaurept203thomuoft",
+   45,
+   "420"
+  ],
+  "catena-luke.LUK.11.43.1": [
+   "catenaaurept203thomuoft",
+   45,
+   "420"
+  ],
+  "catena-luke.LUK.11.44.1": [
+   "catenaaurept203thomuoft",
+   46,
+   "421"
+  ],
+  "catena-luke.LUK.11.45.1": [
+   "catenaaurept203thomuoft",
+   47,
+   "422"
+  ],
+  "catena-luke.LUK.11.46.1": [
+   "catenaaurept203thomuoft",
+   48,
+   "423"
+  ],
+  "catena-luke.LUK.11.47.1": [
+   "catenaaurept203thomuoft",
+   48,
+   "423"
+  ],
+  "catena-luke.LUK.11.48.1": [
+   "catenaaurept203thomuoft",
+   48,
+   "423"
+  ],
+  "catena-luke.LUK.11.49.1": [
+   "catenaaurept203thomuoft",
+   48,
+   "423"
+  ],
+  "catena-luke.LUK.11.50.1": [
+   "catenaaurept203thomuoft",
+   49,
+   "424"
+  ],
+  "catena-luke.LUK.11.51.1": [
+   "catenaaurept203thomuoft",
+   50,
+   "425"
+  ],
+  "catena-luke.LUK.11.52.1": [
+   "catenaaurept203thomuoft",
+   50,
+   "425"
+  ],
+  "catena-luke.LUK.11.52.2": [
+   "catenaaurept203thomuoft",
+   51,
+   "426"
+  ],
+  "catena-luke.LUK.11.53.1": [
+   "catenaaurept203thomuoft",
+   51,
+   "426"
+  ],
+  "catena-luke.LUK.11.54.1": [
+   "catenaaurept203thomuoft",
+   51,
+   "426"
+  ],
+  "catena-luke.LUK.12.1.1": [
+   "catenaaurept203thomuoft",
+   53,
+   "428"
+  ],
+  "catena-luke.LUK.12.2.1": [
+   "catenaaurept203thomuoft",
+   54,
+   "429"
+  ],
+  "catena-luke.LUK.12.3.1": [
+   "catenaaurept203thomuoft",
+   54,
+   "429"
+  ],
+  "catena-luke.LUK.12.3.2": [
+   "catenaaurept203thomuoft",
+   54,
+   "429"
+  ],
+  "catena-luke.LUK.12.4.1": [
+   "catenaaurept203thomuoft",
+   55,
+   "430"
+  ],
+  "catena-luke.LUK.12.5.1": [
+   "catenaaurept203thomuoft",
+   55,
+   "430"
+  ],
+  "catena-luke.LUK.12.6.1": [
+   "catenaaurept203thomuoft",
+   56,
+   "431"
+  ],
+  "catena-luke.LUK.12.7.1": [
+   "catenaaurept203thomuoft",
+   56,
+   "431"
+  ],
+  "catena-luke.LUK.12.7.2": [
+   "catenaaurept203thomuoft",
+   57,
+   "432"
+  ],
+  "catena-luke.LUK.12.7.3": [
+   "catenaaurept203thomuoft",
+   58,
+   "433"
+  ],
+  "catena-luke.LUK.12.8.1": [
+   "catenaaurept203thomuoft",
+   59,
+   "434"
+  ],
+  "catena-luke.LUK.12.9.1": [
+   "catenaaurept203thomuoft",
+   59,
+   "434"
+  ],
+  "catena-luke.LUK.12.9.2": [
+   "catenaaurept203thomuoft",
+   60,
+   "435"
+  ],
+  "catena-luke.LUK.12.10.1": [
+   "catenaaurept203thomuoft",
+   60,
+   "435"
+  ],
+  "catena-luke.LUK.12.10.2": [
+   "catenaaurept203thomuoft",
+   61,
+   "436"
+  ],
+  "catena-luke.LUK.12.10.3": [
+   "catenaaurept203thomuoft",
+   61,
+   "436"
+  ],
+  "catena-luke.LUK.12.10.4": [
+   "catenaaurept203thomuoft",
+   62,
+   "437"
+  ],
+  "catena-luke.LUK.12.10.5": [
+   "catenaaurept203thomuoft",
+   62,
+   "437"
+  ],
+  "catena-luke.LUK.12.10.6": [
+   "catenaaurept203thomuoft",
+   63,
+   "438"
+  ],
+  "catena-luke.LUK.12.10.7": [
+   "catenaaurept203thomuoft",
+   64,
+   "439"
+  ],
+  "catena-luke.LUK.12.10.8": [
+   "catenaaurept203thomuoft",
+   64,
+   "439"
+  ],
+  "catena-luke.LUK.12.13.1": [
+   "catenaaurept203thomuoft",
+   65,
+   "440"
+  ],
+  "catena-luke.LUK.12.14.1": [
+   "catenaaurept203thomuoft",
+   65,
+   "440"
+  ],
+  "catena-luke.LUK.12.15.1": [
+   "catenaaurept203thomuoft",
+   66,
+   "441"
+  ],
+  "catena-luke.LUK.12.16.1": [
+   "catenaaurept203thomuoft",
+   67,
+   "442"
+  ],
+  "catena-luke.LUK.12.17.1": [
+   "catenaaurept203thomuoft",
+   68,
+   "443"
+  ],
+  "catena-luke.LUK.12.18.1": [
+   "catenaaurept203thomuoft",
+   68,
+   "443"
+  ],
+  "catena-luke.LUK.12.18.2": [
+   "catenaaurept203thomuoft",
+   68,
+   "443"
+  ],
+  "catena-luke.LUK.12.19.1": [
+   "catenaaurept203thomuoft",
+   69,
+   "444"
+  ],
+  "catena-luke.LUK.12.19.2": [
+   "catenaaurept203thomuoft",
+   69,
+   "444"
+  ],
+  "catena-luke.LUK.12.20.1": [
+   "catenaaurept203thomuoft",
+   70,
+   "445"
+  ],
+  "catena-luke.LUK.12.21.1": [
+   "catenaaurept203thomuoft",
+   70,
+   "445"
+  ],
+  "catena-luke.LUK.12.22.1": [
+   "catenaaurept203thomuoft",
+   71,
+   "446"
+  ],
+  "catena-luke.LUK.12.23.1": [
+   "catenaaurept203thomuoft",
+   71,
+   "446"
+  ],
+  "catena-luke.LUK.12.24.1": [
+   "catenaaurept203thomuoft",
+   72,
+   "447"
+  ],
+  "catena-luke.LUK.12.24.2": [
+   "catenaaurept203thomuoft",
+   73,
+   "448"
+  ],
+  "catena-luke.LUK.12.25.1": [
+   "catenaaurept203thomuoft",
+   73,
+   "448"
+  ],
+  "catena-luke.LUK.12.26.1": [
+   "catenaaurept203thomuoft",
+   73,
+   "448"
+  ],
+  "catena-luke.LUK.12.27.1": [
+   "catenaaurept203thomuoft",
+   74,
+   "449"
+  ],
+  "catena-luke.LUK.12.28.1": [
+   "catenaaurept203thomuoft",
+   75,
+   "450"
+  ],
+  "catena-luke.LUK.12.28.2": [
+   "catenaaurept203thomuoft",
+   75,
+   "450"
+  ],
+  "catena-luke.LUK.12.29.1": [
+   "catenaaurept203thomuoft",
+   76,
+   "451"
+  ],
+  "catena-luke.LUK.12.29.2": [
+   "catenaaurept203thomuoft",
+   76,
+   "451"
+  ],
+  "catena-luke.LUK.12.30.1": [
+   "catenaaurept203thomuoft",
+   77,
+   "452"
+  ],
+  "catena-luke.LUK.12.31.1": [
+   "catenaaurept203thomuoft",
+   77,
+   "452"
+  ],
+  "catena-luke.LUK.12.32.1": [
+   "catenaaurept203thomuoft",
+   78,
+   "453"
+  ],
+  "catena-luke.LUK.12.32.2": [
+   "catenaaurept203thomuoft",
+   79,
+   "454"
+  ],
+  "catena-luke.LUK.12.33.1": [
+   "catenaaurept203thomuoft",
+   79,
+   "454"
+  ],
+  "catena-luke.LUK.12.34.1": [
+   "catenaaurept203thomuoft",
+   80,
+   "455"
+  ],
+  "catena-luke.LUK.12.35.1": [
+   "catenaaurept203thomuoft",
+   81,
+   "456"
+  ],
+  "catena-luke.LUK.12.35.2": [
+   "catenaaurept203thomuoft",
+   81,
+   "456"
+  ],
+  "catena-luke.LUK.12.36.1": [
+   "catenaaurept203thomuoft",
+   82,
+   "457"
+  ],
+  "catena-luke.LUK.12.37.1": [
+   "catenaaurept203thomuoft",
+   82,
+   "457"
+  ],
+  "catena-luke.LUK.12.37.2": [
+   "catenaaurept203thomuoft",
+   83,
+   "458"
+  ],
+  "catena-luke.LUK.12.38.1": [
+   "catenaaurept203thomuoft",
+   84,
+   "459"
+  ],
+  "catena-luke.LUK.12.38.2": [
+   "catenaaurept203thomuoft",
+   84,
+   "459"
+  ],
+  "catena-luke.LUK.12.39.1": [
+   "catenaaurept203thomuoft",
+   84,
+   "459"
+  ],
+  "catena-luke.LUK.12.40.1": [
+   "catenaaurept203thomuoft",
+   85,
+   "460"
+  ],
+  "catena-luke.LUK.12.41.1": [
+   "catenaaurept203thomuoft",
+   86,
+   "461"
+  ],
+  "catena-luke.LUK.12.42.1": [
+   "catenaaurept203thomuoft",
+   86,
+   "461"
+  ],
+  "catena-luke.LUK.12.43.1": [
+   "catenaaurept203thomuoft",
+   87,
+   "462"
+  ],
+  "catena-luke.LUK.12.44.1": [
+   "catenaaurept203thomuoft",
+   87,
+   "462"
+  ],
+  "catena-luke.LUK.12.44.2": [
+   "catenaaurept203thomuoft",
+   88,
+   "463"
+  ],
+  "catena-luke.LUK.12.45.1": [
+   "catenaaurept203thomuoft",
+   88,
+   "463"
+  ],
+  "catena-luke.LUK.12.46.1": [
+   "catenaaurept203thomuoft",
+   89,
+   "464"
+  ],
+  "catena-luke.LUK.12.46.2": [
+   "catenaaurept203thomuoft",
+   89,
+   "464"
+  ],
+  "catena-luke.LUK.12.47.1": [
+   "catenaaurept203thomuoft",
+   90,
+   "465"
+  ],
+  "catena-luke.LUK.12.48.1": [
+   "catenaaurept203thomuoft",
+   90,
+   "465"
+  ],
+  "catena-luke.LUK.12.48.2": [
+   "catenaaurept203thomuoft",
+   91,
+   "466"
+  ],
+  "catena-luke.LUK.12.49.1": [
+   "catenaaurept203thomuoft",
+   91,
+   "466"
+  ],
+  "catena-luke.LUK.12.50.1": [
+   "catenaaurept203thomuoft",
+   92,
+   "467"
+  ],
+  "catena-luke.LUK.12.50.2": [
+   "catenaaurept203thomuoft",
+   93,
+   "468"
+  ],
+  "catena-luke.LUK.12.52.1": [
+   "catenaaurept203thomuoft",
+   93,
+   "468"
+  ],
+  "catena-luke.LUK.12.52.2": [
+   "catenaaurept203thomuoft",
+   94,
+   "469"
+  ],
+  "catena-luke.LUK.12.52.3": [
+   "catenaaurept203thomuoft",
+   94,
+   "469"
+  ],
+  "catena-luke.LUK.12.52.4": [
+   "catenaaurept203thomuoft",
+   94,
+   "469"
+  ],
+  "catena-luke.LUK.12.53.1": [
+   "catenaaurept203thomuoft",
+   95,
+   "470"
+  ],
+  "catena-luke.LUK.12.54.1": [
+   "catenaaurept203thomuoft",
+   96,
+   "471"
+  ],
+  "catena-luke.LUK.12.56.1": [
+   "catenaaurept203thomuoft",
+   96,
+   "471"
+  ],
+  "catena-luke.LUK.12.57.1": [
+   "catenaaurept203thomuoft",
+   97,
+   "472"
+  ],
+  "catena-luke.LUK.12.58.1": [
+   "catenaaurept203thomuoft",
+   97,
+   "472"
+  ],
+  "catena-luke.LUK.12.59.1": [
+   "catenaaurept203thomuoft",
+   97,
+   "472"
+  ],
+  "catena-luke.LUK.12.59.2": [
+   "catenaaurept203thomuoft",
+   98,
+   "473"
+  ],
+  "catena-luke.LUK.12.59.3": [
+   "catenaaurept203thomuoft",
+   98,
+   "473"
+  ],
+  "catena-luke.LUK.12.59.4": [
+   "catenaaurept203thomuoft",
+   99,
+   "474"
+  ],
+  "catena-luke.LUK.12.59.5": [
+   "catenaaurept203thomuoft",
+   99,
+   "474"
+  ],
+  "catena-luke.LUK.13.1.1": [
+   "catenaaurept203thomuoft",
+   101,
+   "476"
+  ],
+  "catena-luke.LUK.13.2.1": [
+   "catenaaurept203thomuoft",
+   101,
+   "476"
+  ],
+  "catena-luke.LUK.13.3.1": [
+   "catenaaurept203thomuoft",
+   102,
+   "477"
+  ],
+  "catena-luke.LUK.13.4.1": [
+   "catenaaurept203thomuoft",
+   103,
+   "478"
+  ],
+  "catena-luke.LUK.13.4.2": [
+   "catenaaurept203thomuoft",
+   103,
+   "478"
+  ],
+  "catena-luke.LUK.13.6.1": [
+   "catenaaurept203thomuoft",
+   104,
+   "479"
+  ],
+  "catena-luke.LUK.13.7.1": [
+   "catenaaurept203thomuoft",
+   105,
+   "480"
+  ],
+  "catena-luke.LUK.13.7.2": [
+   "catenaaurept203thomuoft",
+   105,
+   "480"
+  ],
+  "catena-luke.LUK.13.7.3": [
+   "catenaaurept203thomuoft",
+   106,
+   "481"
+  ],
+  "catena-luke.LUK.13.8.1": [
+   "catenaaurept203thomuoft",
+   107,
+   "482"
+  ],
+  "catena-luke.LUK.13.9.1": [
+   "catenaaurept203thomuoft",
+   107,
+   "482"
+  ],
+  "catena-luke.LUK.13.10.1": [
+   "catenaaurept203thomuoft",
+   108,
+   "483"
+  ],
+  "catena-luke.LUK.13.11.1": [
+   "catenaaurept203thomuoft",
+   109,
+   "484"
+  ],
+  "catena-luke.LUK.13.14.1": [
+   "catenaaurept203thomuoft",
+   109,
+   "484"
+  ],
+  "catena-luke.LUK.13.15.1": [
+   "catenaaurept203thomuoft",
+   110,
+   "485"
+  ],
+  "catena-luke.LUK.13.16.1": [
+   "catenaaurept203thomuoft",
+   110,
+   "485"
+  ],
+  "catena-luke.LUK.13.16.2": [
+   "catenaaurept203thomuoft",
+   111,
+   "486"
+  ],
+  "catena-luke.LUK.13.16.3": [
+   "catenaaurept203thomuoft",
+   112,
+   "487"
+  ],
+  "catena-luke.LUK.13.19.1": [
+   "catenaaurept203thomuoft",
+   112,
+   "487"
+  ],
+  "catena-luke.LUK.13.19.2": [
+   "catenaaurept203thomuoft",
+   113,
+   "488"
+  ],
+  "catena-luke.LUK.13.19.3": [
+   "catenaaurept203thomuoft",
+   114,
+   "489"
+  ],
+  "catena-luke.LUK.13.21.1": [
+   "catenaaurept203thomuoft",
+   114,
+   "489"
+  ],
+  "catena-luke.LUK.13.21.2": [
+   "catenaaurept203thomuoft",
+   114,
+   "489"
+  ],
+  "catena-luke.LUK.13.21.3": [
+   "catenaaurept203thomuoft",
+   115,
+   "490"
+  ],
+  "catena-luke.LUK.13.22.1": [
+   "catenaaurept203thomuoft",
+   116,
+   "491"
+  ],
+  "catena-luke.LUK.13.23.1": [
+   "catenaaurept203thomuoft",
+   116,
+   "491"
+  ],
+  "catena-luke.LUK.13.24.1": [
+   "catenaaurept203thomuoft",
+   116,
+   "491"
+  ],
+  "catena-luke.LUK.13.24.2": [
+   "catenaaurept203thomuoft",
+   117,
+   "492"
+  ],
+  "catena-luke.LUK.13.24.3": [
+   "catenaaurept203thomuoft",
+   118,
+   "493"
+  ],
+  "catena-luke.LUK.13.25.1": [
+   "catenaaurept203thomuoft",
+   118,
+   "493"
+  ],
+  "catena-luke.LUK.13.26.1": [
+   "catenaaurept203thomuoft",
+   119,
+   "494"
+  ],
+  "catena-luke.LUK.13.27.1": [
+   "catenaaurept203thomuoft",
+   119,
+   "494"
+  ],
+  "catena-luke.LUK.13.30.1": [
+   "catenaaurept203thomuoft",
+   120,
+   "495"
+  ],
+  "catena-luke.LUK.13.31.1": [
+   "catenaaurept203thomuoft",
+   121,
+   "496"
+  ],
+  "catena-luke.LUK.13.32.1": [
+   "catenaaurept203thomuoft",
+   121,
+   "496"
+  ],
+  "catena-luke.LUK.13.33.1": [
+   "catenaaurept203thomuoft",
+   122,
+   "497"
+  ],
+  "catena-luke.LUK.13.33.2": [
+   "catenaaurept203thomuoft",
+   122,
+   "497"
+  ],
+  "catena-luke.LUK.13.34.1": [
+   "catenaaurept203thomuoft",
+   123,
+   "498"
+  ],
+  "catena-luke.LUK.13.35.1": [
+   "catenaaurept203thomuoft",
+   123,
+   "498"
+  ],
+  "catena-luke.LUK.13.35.2": [
+   "catenaaurept203thomuoft",
+   124,
+   "499"
+  ],
+  "catena-luke.LUK.14.1.1": [
+   "catenaaurept203thomuoft",
+   126,
+   "501"
+  ],
+  "catena-luke.LUK.14.3.1": [
+   "catenaaurept203thomuoft",
+   127,
+   "502"
+  ],
+  "catena-luke.LUK.14.4.1": [
+   "catenaaurept203thomuoft",
+   127,
+   "502"
+  ],
+  "catena-luke.LUK.14.5.1": [
+   "catenaaurept203thomuoft",
+   127,
+   "502"
+  ],
+  "catena-luke.LUK.14.6.1": [
+   "catenaaurept203thomuoft",
+   128,
+   "503"
+  ],
+  "catena-luke.LUK.14.8.1": [
+   "catenaaurept203thomuoft",
+   129,
+   "504"
+  ],
+  "catena-luke.LUK.14.10.1": [
+   "catenaaurept203thomuoft",
+   129,
+   "504"
+  ],
+  "catena-luke.LUK.14.10.2": [
+   "catenaaurept203thomuoft",
+   129,
+   "504"
+  ],
+  "catena-luke.LUK.14.10.3": [
+   "catenaaurept203thomuoft",
+   130,
+   "505"
+  ],
+  "catena-luke.LUK.14.10.4": [
+   "catenaaurept203thomuoft",
+   130,
+   "505"
+  ],
+  "catena-luke.LUK.14.12.1": [
+   "catenaaurept203thomuoft",
+   131,
+   "506"
+  ],
+  "catena-luke.LUK.14.12.2": [
+   "catenaaurept203thomuoft",
+   132,
+   "507"
+  ],
+  "catena-luke.LUK.14.13.1": [
+   "catenaaurept203thomuoft",
+   132,
+   "507"
+  ],
+  "catena-luke.LUK.14.14.1": [
+   "catenaaurept203thomuoft",
+   132,
+   "507"
+  ],
+  "catena-luke.LUK.14.14.2": [
+   "catenaaurept203thomuoft",
+   133,
+   "508"
+  ],
+  "catena-luke.LUK.14.15.1": [
+   "catenaaurept203thomuoft",
+   134,
+   "509"
+  ],
+  "catena-luke.LUK.14.16.1": [
+   "catenaaurept203thomuoft",
+   135,
+   "510"
+  ],
+  "catena-luke.LUK.14.16.2": [
+   "catenaaurept203thomuoft",
+   135,
+   "510"
+  ],
+  "catena-luke.LUK.14.16.3": [
+   "catenaaurept203thomuoft",
+   136,
+   "511"
+  ],
+  "catena-luke.LUK.14.21.1": [
+   "catenaaurept203thomuoft",
+   136,
+   "511"
+  ],
+  "catena-luke.LUK.14.21.2": [
+   "catenaaurept203thomuoft",
+   137,
+   "512"
+  ],
+  "catena-luke.LUK.14.21.3": [
+   "catenaaurept203thomuoft",
+   137,
+   "512"
+  ],
+  "catena-luke.LUK.14.21.4": [
+   "catenaaurept203thomuoft",
+   138,
+   "513"
+  ],
+  "catena-luke.LUK.14.21.5": [
+   "catenaaurept203thomuoft",
+   138,
+   "513"
+  ],
+  "catena-luke.LUK.14.21.6": [
+   "catenaaurept203thomuoft",
+   139,
+   "514"
+  ],
+  "catena-luke.LUK.14.23.1": [
+   "catenaaurept203thomuoft",
+   139,
+   "514"
+  ],
+  "catena-luke.LUK.14.23.2": [
+   "catenaaurept203thomuoft",
+   140,
+   "515"
+  ],
+  "catena-luke.LUK.14.24.1": [
+   "catenaaurept203thomuoft",
+   141,
+   "516"
+  ],
+  "catena-luke.LUK.14.25.1": [
+   "catenaaurept203thomuoft",
+   141,
+   "516"
+  ],
+  "catena-luke.LUK.14.26.1": [
+   "catenaaurept203thomuoft",
+   142,
+   "517"
+  ],
+  "catena-luke.LUK.14.27.1": [
+   "catenaaurept203thomuoft",
+   142,
+   "517"
+  ],
+  "catena-luke.LUK.14.28.1": [
+   "catenaaurept203thomuoft",
+   143,
+   "518"
+  ],
+  "catena-luke.LUK.14.29.1": [
+   "catenaaurept203thomuoft",
+   143,
+   "518"
+  ],
+  "catena-luke.LUK.14.31.1": [
+   "catenaaurept203thomuoft",
+   144,
+   "519"
+  ],
+  "catena-luke.LUK.14.32.1": [
+   "catenaaurept203thomuoft",
+   144,
+   "519"
+  ],
+  "catena-luke.LUK.14.33.1": [
+   "catenaaurept203thomuoft",
+   145,
+   "520"
+  ],
+  "catena-luke.LUK.14.34.1": [
+   "catenaaurept203thomuoft",
+   146,
+   "521"
+  ],
+  "catena-luke.LUK.14.35.1": [
+   "catenaaurept203thomuoft",
+   146,
+   "521"
+  ],
+  "catena-luke.LUK.15.1.1": [
+   "catenaaurept203thomuoft",
+   148,
+   "523"
+  ],
+  "catena-luke.LUK.15.4.1": [
+   "catenaaurept203thomuoft",
+   149,
+   "524"
+  ],
+  "catena-luke.LUK.15.4.2": [
+   "catenaaurept203thomuoft",
+   149,
+   "524"
+  ],
+  "catena-luke.LUK.15.4.3": [
+   "catenaaurept203thomuoft",
+   150,
+   "525"
+  ],
+  "catena-luke.LUK.15.5.1": [
+   "catenaaurept203thomuoft",
+   150,
+   "525"
+  ],
+  "catena-luke.LUK.15.6.1": [
+   "catenaaurept203thomuoft",
+   150,
+   "525"
+  ],
+  "catena-luke.LUK.15.7.1": [
+   "catenaaurept203thomuoft",
+   151,
+   "526"
+  ],
+  "catena-luke.LUK.15.7.2": [
+   "catenaaurept203thomuoft",
+   151,
+   "526"
+  ],
+  "catena-luke.LUK.15.8.1": [
+   "catenaaurept203thomuoft",
+   152,
+   "527"
+  ],
+  "catena-luke.LUK.15.8.2": [
+   "catenaaurept203thomuoft",
+   152,
+   "527"
+  ],
+  "catena-luke.LUK.15.10.1": [
+   "catenaaurept203thomuoft",
+   153,
+   "528"
+  ],
+  "catena-luke.LUK.15.10.2": [
+   "catenaaurept203thomuoft",
+   154,
+   "529"
+  ],
+  "catena-luke.LUK.15.11.1": [
+   "catenaaurept203thomuoft",
+   154,
+   "529"
+  ],
+  "catena-luke.LUK.15.11.2": [
+   "catenaaurept203thomuoft",
+   155,
+   "530"
+  ],
+  "catena-luke.LUK.15.12.1": [
+   "catenaaurept203thomuoft",
+   155,
+   "530"
+  ],
+  "catena-luke.LUK.15.13.1": [
+   "catenaaurept203thomuoft",
+   156,
+   "531"
+  ],
+  "catena-luke.LUK.15.14.1": [
+   "catenaaurept203thomuoft",
+   156,
+   "531"
+  ],
+  "catena-luke.LUK.15.15.1": [
+   "catenaaurept203thomuoft",
+   157,
+   "532"
+  ],
+  "catena-luke.LUK.15.16.1": [
+   "catenaaurept203thomuoft",
+   157,
+   "532"
+  ],
+  "catena-luke.LUK.15.16.2": [
+   "catenaaurept203thomuoft",
+   158,
+   "533"
+  ],
+  "catena-luke.LUK.15.16.3": [
+   "catenaaurept203thomuoft",
+   158,
+   "533"
+  ],
+  "catena-luke.LUK.15.16.4": [
+   "catenaaurept203thomuoft",
+   159,
+   "534"
+  ],
+  "catena-luke.LUK.15.17.1": [
+   "catenaaurept203thomuoft",
+   160,
+   "535"
+  ],
+  "catena-luke.LUK.15.17.2": [
+   "catenaaurept203thomuoft",
+   160,
+   "535"
+  ],
+  "catena-luke.LUK.15.20.1": [
+   "catenaaurept203thomuoft",
+   161,
+   "536"
+  ],
+  "catena-luke.LUK.15.20.2": [
+   "catenaaurept203thomuoft",
+   162,
+   "537"
+  ],
+  "catena-luke.LUK.15.20.3": [
+   "catenaaurept203thomuoft",
+   162,
+   "537"
+  ],
+  "catena-luke.LUK.15.20.4": [
+   "catenaaurept203thomuoft",
+   163,
+   "538"
+  ],
+  "catena-luke.LUK.15.20.5": [
+   "catenaaurept203thomuoft",
+   163,
+   "538"
+  ],
+  "catena-luke.LUK.15.22.1": [
+   "catenaaurept203thomuoft",
+   164,
+   "539"
+  ],
+  "catena-luke.LUK.15.22.2": [
+   "catenaaurept203thomuoft",
+   165,
+   "540"
+  ],
+  "catena-luke.LUK.15.23.1": [
+   "catenaaurept203thomuoft",
+   165,
+   "540"
+  ],
+  "catena-luke.LUK.15.24.1": [
+   "catenaaurept203thomuoft",
+   165,
+   "540"
+  ],
+  "catena-luke.LUK.15.25.1": [
+   "catenaaurept203thomuoft",
+   167,
+   "542"
+  ],
+  "catena-luke.LUK.15.25.2": [
+   "catenaaurept203thomuoft",
+   167,
+   "542"
+  ],
+  "catena-luke.LUK.15.29.1": [
+   "catenaaurept203thomuoft",
+   167,
+   "542"
+  ],
+  "catena-luke.LUK.15.31.1": [
+   "catenaaurept203thomuoft",
+   168,
+   "543"
+  ],
+  "catena-luke.LUK.15.31.2": [
+   "catenaaurept203thomuoft",
+   169,
+   "544"
+  ],
+  "catena-luke.LUK.15.31.3": [
+   "catenaaurept203thomuoft",
+   169,
+   "544"
+  ],
+  "catena-luke.LUK.15.31.4": [
+   "catenaaurept203thomuoft",
+   170,
+   "545"
+  ],
+  "catena-luke.LUK.15.31.5": [
+   "catenaaurept203thomuoft",
+   171,
+   "546"
+  ],
+  "catena-luke.LUK.15.31.6": [
+   "catenaaurept203thomuoft",
+   171,
+   "546"
+  ],
+  "catena-luke.LUK.16.1.1": [
+   "catenaaurept203thomuoft",
+   173,
+   "548"
+  ],
+  "catena-luke.LUK.16.3.1": [
+   "catenaaurept203thomuoft",
+   174,
+   "549"
+  ],
+  "catena-luke.LUK.16.3.2": [
+   "catenaaurept203thomuoft",
+   175,
+   "550"
+  ],
+  "catena-luke.LUK.16.7.1": [
+   "catenaaurept203thomuoft",
+   175,
+   "550"
+  ],
+  "catena-luke.LUK.16.8.1": [
+   "catenaaurept203thomuoft",
+   176,
+   "551"
+  ],
+  "catena-luke.LUK.16.8.2": [
+   "catenaaurept203thomuoft",
+   177,
+   "552"
+  ],
+  "catena-luke.LUK.16.9.1": [
+   "catenaaurept203thomuoft",
+   177,
+   "552"
+  ],
+  "catena-luke.LUK.16.9.2": [
+   "catenaaurept203thomuoft",
+   178,
+   "553"
+  ],
+  "catena-luke.LUK.16.9.3": [
+   "catenaaurept203thomuoft",
+   179,
+   "554"
+  ],
+  "catena-luke.LUK.16.10.1": [
+   "catenaaurept203thomuoft",
+   180,
+   "555"
+  ],
+  "catena-luke.LUK.16.13.1": [
+   "catenaaurept203thomuoft",
+   181,
+   "556"
+  ],
+  "catena-luke.LUK.16.13.2": [
+   "catenaaurept203thomuoft",
+   181,
+   "556"
+  ],
+  "catena-luke.LUK.16.14.1": [
+   "catenaaurept203thomuoft",
+   182,
+   "557"
+  ],
+  "catena-luke.LUK.16.15.1": [
+   "catenaaurept203thomuoft",
+   182,
+   "557"
+  ],
+  "catena-luke.LUK.16.16.1": [
+   "catenaaurept203thomuoft",
+   182,
+   "557"
+  ],
+  "catena-luke.LUK.16.16.2": [
+   "catenaaurept203thomuoft",
+   183,
+   "558"
+  ],
+  "catena-luke.LUK.16.18.1": [
+   "catenaaurept203thomuoft",
+   184,
+   "559"
+  ],
+  "catena-luke.LUK.16.18.2": [
+   "catenaaurept203thomuoft",
+   184,
+   "559"
+  ],
+  "catena-luke.LUK.16.19.1": [
+   "catenaaurept203thomuoft",
+   185,
+   "560"
+  ],
+  "catena-luke.LUK.16.20.1": [
+   "catenaaurept203thomuoft",
+   186,
+   "561"
+  ],
+  "catena-luke.LUK.16.21.1": [
+   "catenaaurept203thomuoft",
+   186,
+   "561"
+  ],
+  "catena-luke.LUK.16.21.2": [
+   "catenaaurept203thomuoft",
+   187,
+   "562"
+  ],
+  "catena-luke.LUK.16.26.1": [
+   "catenaaurept203thomuoft",
+   189,
+   "564"
+  ],
+  "catena-luke.LUK.16.26.2": [
+   "catenaaurept203thomuoft",
+   189,
+   "564"
+  ],
+  "catena-luke.LUK.16.26.3": [
+   "catenaaurept203thomuoft",
+   190,
+   "565"
+  ],
+  "catena-luke.LUK.16.26.4": [
+   "catenaaurept203thomuoft",
+   190,
+   "565"
+  ],
+  "catena-luke.LUK.16.26.5": [
+   "catenaaurept203thomuoft",
+   191,
+   "566"
+  ],
+  "catena-luke.LUK.16.26.6": [
+   "catenaaurept203thomuoft",
+   191,
+   "566"
+  ],
+  "catena-luke.LUK.16.26.7": [
+   "catenaaurept203thomuoft",
+   192,
+   "567"
+  ],
+  "catena-luke.LUK.16.26.8": [
+   "catenaaurept203thomuoft",
+   193,
+   "568"
+  ],
+  "catena-luke.LUK.16.26.9": [
+   "catenaaurept203thomuoft",
+   194,
+   "569"
+  ],
+  "catena-luke.LUK.16.26.10": [
+   "catenaaurept203thomuoft",
+   194,
+   "569"
+  ],
+  "catena-luke.LUK.16.26.11": [
+   "catenaaurept203thomuoft",
+   195,
+   "570"
+  ],
+  "catena-luke.LUK.16.27.1": [
+   "catenaaurept203thomuoft",
+   196,
+   "571"
+  ],
+  "catena-luke.LUK.16.28.1": [
+   "catenaaurept203thomuoft",
+   196,
+   "571"
+  ],
+  "catena-luke.LUK.16.29.1": [
+   "catenaaurept203thomuoft",
+   196,
+   "571"
+  ],
+  "catena-luke.LUK.16.30.1": [
+   "catenaaurept203thomuoft",
+   197,
+   "572"
+  ],
+  "catena-luke.LUK.16.31.1": [
+   "catenaaurept203thomuoft",
+   197,
+   "572"
+  ],
+  "catena-luke.LUK.16.31.2": [
+   "catenaaurept203thomuoft",
+   198,
+   "573"
+  ],
+  "catena-luke.LUK.16.31.3": [
+   "catenaaurept203thomuoft",
+   198,
+   "573"
+  ],
+  "catena-luke.LUK.16.31.4": [
+   "catenaaurept203thomuoft",
+   199,
+   "574"
+  ],
+  "catena-luke.LUK.16.31.5": [
+   "catenaaurept203thomuoft",
+   199,
+   "574"
+  ],
+  "catena-luke.LUK.16.31.6": [
+   "catenaaurept203thomuoft",
+   200,
+   "575"
+  ],
+  "catena-luke.LUK.16.31.7": [
+   "catenaaurept203thomuoft",
+   201,
+   "576"
+  ],
+  "catena-luke.LUK.17.1.1": [
+   "catenaaurept203thomuoft",
+   202,
+   "577"
+  ],
+  "catena-luke.LUK.17.2.1": [
+   "catenaaurept203thomuoft",
+   202,
+   "577"
+  ],
+  "catena-luke.LUK.17.3.1": [
+   "catenaaurept203thomuoft",
+   203,
+   "578"
+  ],
+  "catena-luke.LUK.17.4.1": [
+   "catenaaurept203thomuoft",
+   204,
+   "579"
+  ],
+  "catena-luke.LUK.17.4.2": [
+   "catenaaurept203thomuoft",
+   204,
+   "579"
+  ],
+  "catena-luke.LUK.17.5.1": [
+   "catenaaurept203thomuoft",
+   205,
+   "580"
+  ],
+  "catena-luke.LUK.17.6.1": [
+   "catenaaurept203thomuoft",
+   205,
+   "580"
+  ],
+  "catena-luke.LUK.17.6.2": [
+   "catenaaurept203thomuoft",
+   205,
+   "580"
+  ],
+  "catena-luke.LUK.17.6.3": [
+   "catenaaurept203thomuoft",
+   206,
+   "581"
+  ],
+  "catena-luke.LUK.17.7.1": [
+   "catenaaurept203thomuoft",
+   207,
+   "582"
+  ],
+  "catena-luke.LUK.17.8.1": [
+   "catenaaurept203thomuoft",
+   208,
+   "583"
+  ],
+  "catena-luke.LUK.17.9.1": [
+   "catenaaurept203thomuoft",
+   208,
+   "583"
+  ],
+  "catena-luke.LUK.17.10.1": [
+   "catenaaurept203thomuoft",
+   209,
+   "584"
+  ],
+  "catena-luke.LUK.17.11.1": [
+   "catenaaurept203thomuoft",
+   210,
+   "585"
+  ],
+  "catena-luke.LUK.17.12.1": [
+   "catenaaurept203thomuoft",
+   210,
+   "585"
+  ],
+  "catena-luke.LUK.17.13.1": [
+   "catenaaurept203thomuoft",
+   210,
+   "585"
+  ],
+  "catena-luke.LUK.17.14.1": [
+   "catenaaurept203thomuoft",
+   210,
+   "585"
+  ],
+  "catena-luke.LUK.17.15.1": [
+   "catenaaurept203thomuoft",
+   211,
+   "586"
+  ],
+  "catena-luke.LUK.17.16.1": [
+   "catenaaurept203thomuoft",
+   211,
+   "586"
+  ],
+  "catena-luke.LUK.17.17.1": [
+   "catenaaurept203thomuoft",
+   211,
+   "586"
+  ],
+  "catena-luke.LUK.17.19.1": [
+   "catenaaurept203thomuoft",
+   211,
+   "586"
+  ],
+  "catena-luke.LUK.17.19.2": [
+   "catenaaurept203thomuoft",
+   211,
+   "586"
+  ],
+  "catena-luke.LUK.17.19.3": [
+   "catenaaurept203thomuoft",
+   212,
+   "587"
+  ],
+  "catena-luke.LUK.17.20.1": [
+   "catenaaurept203thomuoft",
+   213,
+   "588"
+  ],
+  "catena-luke.LUK.17.21.1": [
+   "catenaaurept203thomuoft",
+   213,
+   "588"
+  ],
+  "catena-luke.LUK.17.22.1": [
+   "catenaaurept203thomuoft",
+   214,
+   "589"
+  ],
+  "catena-luke.LUK.17.23.1": [
+   "catenaaurept203thomuoft",
+   215,
+   "590"
+  ],
+  "catena-luke.LUK.17.24.1": [
+   "catenaaurept203thomuoft",
+   215,
+   "590"
+  ],
+  "catena-luke.LUK.17.24.2": [
+   "catenaaurept203thomuoft",
+   215,
+   "590"
+  ],
+  "catena-luke.LUK.17.25.1": [
+   "catenaaurept203thomuoft",
+   215,
+   "590"
+  ],
+  "catena-luke.LUK.17.26.1": [
+   "catenaaurept203thomuoft",
+   216,
+   "591"
+  ],
+  "catena-luke.LUK.17.26.2": [
+   "catenaaurept203thomuoft",
+   217,
+   "592"
+  ],
+  "catena-luke.LUK.17.29.1": [
+   "catenaaurept203thomuoft",
+   217,
+   "592"
+  ],
+  "catena-luke.LUK.17.29.2": [
+   "catenaaurept203thomuoft",
+   218,
+   "593"
+  ],
+  "catena-luke.LUK.17.32.1": [
+   "catenaaurept203thomuoft",
+   218,
+   "593"
+  ],
+  "catena-luke.LUK.17.32.2": [
+   "catenaaurept203thomuoft",
+   219,
+   "594"
+  ],
+  "catena-luke.LUK.17.34.1": [
+   "catenaaurept203thomuoft",
+   220,
+   "595"
+  ],
+  "catena-luke.LUK.17.36.1": [
+   "catenaaurept203thomuoft",
+   221,
+   "596"
+  ],
+  "catena-luke.LUK.17.36.2": [
+   "catenaaurept203thomuoft",
+   221,
+   "596"
+  ],
+  "catena-luke.LUK.17.36.3": [
+   "catenaaurept203thomuoft",
+   222,
+   "597"
+  ],
+  "catena-luke.LUK.18.1.1": [
+   "catenaaurept203thomuoft",
+   224,
+   "599"
+  ],
+  "catena-luke.LUK.18.1.2": [
+   "catenaaurept203thomuoft",
+   225,
+   "600"
+  ],
+  "catena-luke.LUK.18.3.1": [
+   "catenaaurept203thomuoft",
+   225,
+   "600"
+  ],
+  "catena-luke.LUK.18.8.1": [
+   "catenaaurept203thomuoft",
+   226,
+   "601"
+  ],
+  "catena-luke.LUK.18.8.2": [
+   "catenaaurept203thomuoft",
+   226,
+   "601"
+  ],
+  "catena-luke.LUK.18.9.1": [
+   "catenaaurept203thomuoft",
+   227,
+   "602"
+  ],
+  "catena-luke.LUK.18.11.1": [
+   "catenaaurept203thomuoft",
+   228,
+   "603"
+  ],
+  "catena-luke.LUK.18.11.2": [
+   "catenaaurept203thomuoft",
+   228,
+   "603"
+  ],
+  "catena-luke.LUK.18.11.3": [
+   "catenaaurept203thomuoft",
+   229,
+   "604"
+  ],
+  "catena-luke.LUK.18.13.1": [
+   "catenaaurept203thomuoft",
+   229,
+   "604"
+  ],
+  "catena-luke.LUK.18.14.1": [
+   "catenaaurept203thomuoft",
+   230,
+   "605"
+  ],
+  "catena-luke.LUK.18.14.2": [
+   "catenaaurept203thomuoft",
+   230,
+   "605"
+  ],
+  "catena-luke.LUK.18.14.3": [
+   "catenaaurept203thomuoft",
+   231,
+   "606"
+  ],
+  "catena-luke.LUK.18.15.1": [
+   "catenaaurept203thomuoft",
+   232,
+   "607"
+  ],
+  "catena-luke.LUK.18.16.1": [
+   "catenaaurept203thomuoft",
+   232,
+   "607"
+  ],
+  "catena-luke.LUK.18.17.1": [
+   "catenaaureacomme03thomuoft",
+   177,
+   "158"
+  ],
+  "catena-luke.LUK.18.18.1": [
+   "catenaaurept203thomuoft",
+   234,
+   "609"
+  ],
+  "catena-luke.LUK.18.19.1": [
+   "catenaaurept203thomuoft",
+   234,
+   "609"
+  ],
+  "catena-luke.LUK.18.19.2": [
+   "catenaaureacomme03thomuoft",
+   385,
+   "366"
+  ],
+  "catena-luke.LUK.18.20.1": [
+   "catenaaurept203thomuoft",
+   235,
+   "610"
+  ],
+  "catena-luke.LUK.18.21.1": [
+   "catenaaurept203thomuoft",
+   236,
+   "611"
+  ],
+  "catena-luke.LUK.18.22.1": [
+   "catenaaurept203thomuoft",
+   236,
+   "611"
+  ],
+  "catena-luke.LUK.18.22.2": [
+   "catenaaurept203thomuoft",
+   237,
+   "612"
+  ],
+  "catena-luke.LUK.18.25.1": [
+   "catenaaurept203thomuoft",
+   238,
+   "613"
+  ],
+  "catena-luke.LUK.18.25.2": [
+   "catenaaurept203thomuoft",
+   239,
+   "614"
+  ],
+  "catena-luke.LUK.18.25.3": [
+   "catenaaurept203thomuoft",
+   239,
+   "614"
+  ],
+  "catena-luke.LUK.18.26.1": [
+   "catenaaurept203thomuoft",
+   240,
+   "615"
+  ],
+  "catena-luke.LUK.18.27.1": [
+   "catenaaurept203thomuoft",
+   240,
+   "615"
+  ],
+  "catena-luke.LUK.18.28.1": [
+   "catenaaurept203thomuoft",
+   240,
+   "615"
+  ],
+  "catena-luke.LUK.18.29.1": [
+   "catenaaurept203thomuoft",
+   241,
+   "616"
+  ],
+  "catena-luke.LUK.18.29.2": [
+   "catenaaurept203thomuoft",
+   241,
+   "616"
+  ],
+  "catena-luke.LUK.18.29.3": [
+   "catenaaurept203thomuoft",
+   241,
+   "616"
+  ],
+  "catena-luke.LUK.18.31.1": [
+   "catenaaurept203thomuoft",
+   242,
+   "617"
+  ],
+  "catena-luke.LUK.18.32.1": [
+   "catenaaurept203thomuoft",
+   242,
+   "617"
+  ],
+  "catena-luke.LUK.18.33.1": [
+   "catenaaurept203thomuoft",
+   243,
+   "618"
+  ],
+  "catena-luke.LUK.18.34.1": [
+   "catenaaurept203thomuoft",
+   243,
+   "618"
+  ],
+  "catena-luke.LUK.18.35.1": [
+   "catenaaurept203thomuoft",
+   244,
+   "619"
+  ],
+  "catena-luke.LUK.18.37.1": [
+   "catenaaurept203thomuoft",
+   244,
+   "619"
+  ],
+  "catena-luke.LUK.18.41.1": [
+   "catenaaurept203thomuoft",
+   245,
+   "620"
+  ],
+  "catena-luke.LUK.18.41.2": [
+   "catenaaurept203thomuoft",
+   246,
+   "621"
+  ],
+  "catena-luke.LUK.18.43.1": [
+   "catenaaurept203thomuoft",
+   246,
+   "621"
+  ],
+  "catena-luke.LUK.18.43.2": [
+   "catenaaurept203thomuoft",
+   247,
+   "622"
+  ],
+  "catena-luke.LUK.18.43.3": [
+   "catenaaurept203thomuoft",
+   248,
+   "623"
+  ],
+  "catena-luke.LUK.19.2.1": [
+   "catenaaurept203thomuoft",
+   250,
+   "625"
+  ],
+  "catena-luke.LUK.19.3.1": [
+   "catenaaurept203thomuoft",
+   250,
+   "625"
+  ],
+  "catena-luke.LUK.19.5.1": [
+   "catenaaurept203thomuoft",
+   250,
+   "625"
+  ],
+  "catena-luke.LUK.19.6.1": [
+   "catenaaurept203thomuoft",
+   250,
+   "625"
+  ],
+  "catena-luke.LUK.19.8.1": [
+   "catenaaurept203thomuoft",
+   250,
+   "625"
+  ],
+  "catena-luke.LUK.19.9.1": [
+   "catenaaurept203thomuoft",
+   251,
+   "626"
+  ],
+  "catena-luke.LUK.19.10.1": [
+   "catenaaurept203thomuoft",
+   252,
+   "627"
+  ],
+  "catena-luke.LUK.19.10.2": [
+   "catenaaurept203thomuoft",
+   253,
+   "628"
+  ],
+  "catena-luke.LUK.19.10.3": [
+   "catenaaurept203thomuoft",
+   253,
+   "628"
+  ],
+  "catena-luke.LUK.19.10.4": [
+   "catenaaurept203thomuoft",
+   254,
+   "629"
+  ],
+  "catena-luke.LUK.19.10.5": [
+   "catenaaurept203thomuoft",
+   254,
+   "629"
+  ],
+  "catena-luke.LUK.19.11.1": [
+   "catenaaurept203thomuoft",
+   256,
+   "631"
+  ],
+  "catena-luke.LUK.19.12.1": [
+   "catenaaurept203thomuoft",
+   257,
+   "632"
+  ],
+  "catena-luke.LUK.19.13.1": [
+   "catenaaurept203thomuoft",
+   257,
+   "632"
+  ],
+  "catena-luke.LUK.19.13.2": [
+   "catenaaurept203thomuoft",
+   258,
+   "633"
+  ],
+  "catena-luke.LUK.19.14.1": [
+   "catenaaurept203thomuoft",
+   258,
+   "633"
+  ],
+  "catena-luke.LUK.19.15.1": [
+   "catenaaureacomme03thomuoft",
+   307,
+   "288"
+  ],
+  "catena-luke.LUK.19.17.1": [
+   "catenaaurept203thomuoft",
+   259,
+   "634"
+  ],
+  "catena-luke.LUK.19.19.1": [
+   "catenaaurept203thomuoft",
+   259,
+   "634"
+  ],
+  "catena-luke.LUK.19.20.1": [
+   "catenaaurept203thomuoft",
+   260,
+   "635"
+  ],
+  "catena-luke.LUK.19.22.1": [
+   "catenaaurept203thomuoft",
+   261,
+   "636"
+  ],
+  "catena-luke.LUK.19.23.1": [
+   "catenaaurept203thomuoft",
+   261,
+   "636"
+  ],
+  "catena-luke.LUK.19.24.1": [
+   "catenaaurept203thomuoft",
+   262,
+   "637"
+  ],
+  "catena-luke.LUK.19.25.1": [
+   "catenaaurept203thomuoft",
+   262,
+   "637"
+  ],
+  "catena-luke.LUK.19.27.1": [
+   "catenaaurept203thomuoft",
+   262,
+   "637"
+  ],
+  "catena-luke.LUK.19.27.2": [
+   "catenaaurept203thomuoft",
+   263,
+   "638"
+  ],
+  "catena-luke.LUK.19.28.1": [
+   "catenaaurept203thomuoft",
+   264,
+   "639"
+  ],
+  "catena-luke.LUK.19.29.1": [
+   "catenaaurept203thomuoft",
+   264,
+   "639"
+  ],
+  "catena-luke.LUK.19.29.2": [
+   "catenaaurept203thomuoft",
+   265,
+   "640"
+  ],
+  "catena-luke.LUK.19.30.1": [
+   "catenaaurept203thomuoft",
+   265,
+   "640"
+  ],
+  "catena-luke.LUK.19.30.2": [
+   "catenaaurept203thomuoft",
+   266,
+   "641"
+  ],
+  "catena-luke.LUK.19.33.1": [
+   "catenaaurept203thomuoft",
+   266,
+   "641"
+  ],
+  "catena-luke.LUK.19.35.1": [
+   "catenaaurept203thomuoft",
+   266,
+   "641"
+  ],
+  "catena-luke.LUK.19.37.1": [
+   "catenaaurept203thomuoft",
+   267,
+   "642"
+  ],
+  "catena-luke.LUK.19.38.1": [
+   "catenaaurept203thomuoft",
+   268,
+   "643"
+  ],
+  "catena-luke.LUK.19.39.1": [
+   "catenaaurept203thomuoft",
+   268,
+   "643"
+  ],
+  "catena-luke.LUK.19.40.1": [
+   "catenaaurept203thomuoft",
+   268,
+   "643"
+  ],
+  "catena-luke.LUK.19.42.1": [
+   "catenaaurept203thomuoft",
+   270,
+   "645"
+  ],
+  "catena-luke.LUK.19.42.2": [
+   "catenaaurept203thomuoft",
+   270,
+   "645"
+  ],
+  "catena-luke.LUK.19.43.1": [
+   "catenaaurept203thomuoft",
+   270,
+   "645"
+  ],
+  "catena-luke.LUK.19.44.1": [
+   "catenaaurept203thomuoft",
+   271,
+   "646"
+  ],
+  "catena-luke.LUK.19.44.2": [
+   "catenaaurept203thomuoft",
+   272,
+   "647"
+  ],
+  "catena-luke.LUK.19.44.3": [
+   "catenaaurept203thomuoft",
+   272,
+   "647"
+  ],
+  "catena-luke.LUK.19.45.1": [
+   "catenaaurept203thomuoft",
+   273,
+   "648"
+  ],
+  "catena-luke.LUK.19.45.2": [
+   "catenaaurept203thomuoft",
+   274,
+   "649"
+  ],
+  "catena-luke.LUK.19.47.1": [
+   "catenaaurept203thomuoft",
+   274,
+   "649"
+  ],
+  "catena-luke.LUK.19.48.1": [
+   "catenaaurept203thomuoft",
+   274,
+   "649"
+  ],
+  "catena-luke.LUK.19.48.2": [
+   "catenaaurept203thomuoft",
+   275,
+   "650"
+  ],
+  "catena-luke.LUK.20.1.1": [
+   "catenaaurept203thomuoft",
+   276,
+   "651"
+  ],
+  "catena-luke.LUK.20.2.1": [
+   "catenaaurept203thomuoft",
+   277,
+   "652"
+  ],
+  "catena-luke.LUK.20.2.2": [
+   "catenaaurept203thomuoft",
+   277,
+   "652"
+  ],
+  "catena-luke.LUK.20.5.1": [
+   "catenaaurept203thomuoft",
+   277,
+   "652"
+  ],
+  "catena-luke.LUK.20.9.1": [
+   "catenaaurept203thomuoft",
+   279,
+   "654"
+  ],
+  "catena-luke.LUK.20.9.2": [
+   "catenaaurept203thomuoft",
+   280,
+   "655"
+  ],
+  "catena-luke.LUK.20.10.1": [
+   "catenaaurept203thomuoft",
+   280,
+   "655"
+  ],
+  "catena-luke.LUK.20.11.1": [
+   "catenaaurept203thomuoft",
+   280,
+   "655"
+  ],
+  "catena-luke.LUK.20.13.1": [
+   "catenaaurept203thomuoft",
+   281,
+   "656"
+  ],
+  "catena-luke.LUK.20.15.1": [
+   "catenaaurept203thomuoft",
+   282,
+   "657"
+  ],
+  "catena-luke.LUK.20.16.1": [
+   "catenaaurept203thomuoft",
+   282,
+   "657"
+  ],
+  "catena-luke.LUK.20.17.1": [
+   "catenaaurept203thomuoft",
+   283,
+   "658"
+  ],
+  "catena-luke.LUK.20.18.1": [
+   "catenaaurept203thomuoft",
+   284,
+   "659"
+  ],
+  "catena-luke.LUK.20.18.2": [
+   "catenaaurept203thomuoft",
+   284,
+   "659"
+  ],
+  "catena-luke.LUK.20.19.1": [
+   "catenaaurept203thomuoft",
+   286,
+   "661"
+  ],
+  "catena-luke.LUK.20.20.1": [
+   "catenaaurept203thomuoft",
+   286,
+   "661"
+  ],
+  "catena-luke.LUK.20.21.1": [
+   "catenaaurept203thomuoft",
+   286,
+   "661"
+  ],
+  "catena-luke.LUK.20.24.1": [
+   "catenaaurept203thomuoft",
+   287,
+   "662"
+  ],
+  "catena-luke.LUK.20.25.1": [
+   "catenaaurept203thomuoft",
+   287,
+   "662"
+  ],
+  "catena-luke.LUK.20.25.2": [
+   "catenaaurept203thomuoft",
+   288,
+   "663"
+  ],
+  "catena-luke.LUK.20.26.1": [
+   "catenaaurept203thomuoft",
+   288,
+   "663"
+  ],
+  "catena-luke.LUK.20.27.1": [
+   "catenaaurept203thomuoft",
+   290,
+   "665"
+  ],
+  "catena-luke.LUK.20.27.2": [
+   "catenaaurept203thomuoft",
+   290,
+   "665"
+  ],
+  "catena-luke.LUK.20.34.1": [
+   "catenaaurept203thomuoft",
+   291,
+   "666"
+  ],
+  "catena-luke.LUK.20.36.1": [
+   "catenaaurept203thomuoft",
+   291,
+   "666"
+  ],
+  "catena-luke.LUK.20.36.2": [
+   "catenaaurept203thomuoft",
+   292,
+   "667"
+  ],
+  "catena-luke.LUK.20.38.1": [
+   "catenaaurept203thomuoft",
+   292,
+   "667"
+  ],
+  "catena-luke.LUK.20.38.2": [
+   "catenaaurept203thomuoft",
+   293,
+   "668"
+  ],
+  "catena-luke.LUK.20.39.1": [
+   "catenaaurept203thomuoft",
+   293,
+   "668"
+  ],
+  "catena-luke.LUK.20.41.1": [
+   "catenaaurept203thomuoft",
+   293,
+   "668"
+  ],
+  "catena-luke.LUK.20.42.1": [
+   "catenaaurept203thomuoft",
+   294,
+   "669"
+  ],
+  "catena-luke.LUK.20.43.1": [
+   "catenaaurept203thomuoft",
+   294,
+   "669"
+  ],
+  "catena-luke.LUK.20.44.1": [
+   "catenaaurept203thomuoft",
+   295,
+   "670"
+  ],
+  "catena-luke.LUK.20.45.1": [
+   "catenaaurept203thomuoft",
+   295,
+   "670"
+  ],
+  "catena-luke.LUK.20.46.1": [
+   "catenaaurept203thomuoft",
+   295,
+   "670"
+  ],
+  "catena-luke.LUK.20.47.1": [
+   "catenaaurept203thomuoft",
+   296,
+   "671"
+  ],
+  "catena-luke.LUK.21.1.1": [
+   "catenaaurept203thomuoft",
+   297,
+   "672"
+  ],
+  "catena-luke.LUK.21.2.1": [
+   "catenaaurept203thomuoft",
+   297,
+   "672"
+  ],
+  "catena-luke.LUK.21.3.1": [
+   "catenaaurept203thomuoft",
+   298,
+   "673"
+  ],
+  "catena-luke.LUK.21.6.1": [
+   "catenaaurept203thomuoft",
+   299,
+   "674"
+  ],
+  "catena-luke.LUK.21.7.1": [
+   "catenaaurept203thomuoft",
+   299,
+   "674"
+  ],
+  "catena-luke.LUK.21.8.1": [
+   "catenaaurept203thomuoft",
+   299,
+   "674"
+  ],
+  "catena-luke.LUK.21.8.2": [
+   "catenaaurept203thomuoft",
+   300,
+   "675"
+  ],
+  "catena-luke.LUK.21.8.3": [
+   "catenaaurept203thomuoft",
+   300,
+   "675"
+  ],
+  "catena-luke.LUK.21.9.1": [
+   "catenaaurept203thomuoft",
+   301,
+   "676"
+  ],
+  "catena-luke.LUK.21.11.1": [
+   "catenaaurept203thomuoft",
+   301,
+   "676"
+  ],
+  "catena-luke.LUK.21.11.2": [
+   "catenaaurept203thomuoft",
+   302,
+   "677"
+  ],
+  "catena-luke.LUK.21.12.1": [
+   "catenaaurept203thomuoft",
+   303,
+   "678"
+  ],
+  "catena-luke.LUK.21.13.1": [
+   "catenaaurept203thomuoft",
+   303,
+   "678"
+  ],
+  "catena-luke.LUK.21.15.1": [
+   "catenaaurept203thomuoft",
+   303,
+   "678"
+  ],
+  "catena-luke.LUK.21.16.1": [
+   "catenaaurept203thomuoft",
+   304,
+   "679"
+  ],
+  "catena-luke.LUK.21.18.1": [
+   "catenaaurept203thomuoft",
+   305,
+   "680"
+  ],
+  "catena-luke.LUK.21.20.1": [
+   "catenaaurept203thomuoft",
+   306,
+   "681"
+  ],
+  "catena-luke.LUK.21.21.1": [
+   "catenaaurept203thomuoft",
+   306,
+   "681"
+  ],
+  "catena-luke.LUK.21.22.1": [
+   "catenaaurept203thomuoft",
+   307,
+   "682"
+  ],
+  "catena-luke.LUK.21.23.1": [
+   "catenaaurept203thomuoft",
+   307,
+   "682"
+  ],
+  "catena-luke.LUK.21.24.1": [
+   "catenaaurept203thomuoft",
+   307,
+   "682"
+  ],
+  "catena-luke.LUK.21.24.2": [
+   "catenaaurept203thomuoft",
+   308,
+   "683"
+  ],
+  "catena-luke.LUK.21.24.3": [
+   "catenaaurept203thomuoft",
+   308,
+   "683"
+  ],
+  "catena-luke.LUK.21.25.1": [
+   "catenaaurept203thomuoft",
+   309,
+   "684"
+  ],
+  "catena-luke.LUK.21.26.1": [
+   "catenaaurept203thomuoft",
+   309,
+   "684"
+  ],
+  "catena-luke.LUK.21.26.2": [
+   "catenaaurept203thomuoft",
+   310,
+   "685"
+  ],
+  "catena-luke.LUK.21.26.3": [
+   "catenaaurept203thomuoft",
+   310,
+   "685"
+  ],
+  "catena-luke.LUK.21.26.4": [
+   "catenaaurept203thomuoft",
+   311,
+   "686"
+  ],
+  "catena-luke.LUK.21.26.5": [
+   "catenaaurept203thomuoft",
+   311,
+   "686"
+  ],
+  "catena-luke.LUK.21.26.6": [
+   "catenaaurept203thomuoft",
+   312,
+   "687"
+  ],
+  "catena-luke.LUK.21.27.1": [
+   "catenaaurept203thomuoft",
+   312,
+   "687"
+  ],
+  "catena-luke.LUK.21.28.1": [
+   "catenaaurept203thomuoft",
+   313,
+   "688"
+  ],
+  "catena-luke.LUK.21.29.1": [
+   "catenaaurept203thomuoft",
+   314,
+   "689"
+  ],
+  "catena-luke.LUK.21.31.1": [
+   "catenaaurept203thomuoft",
+   315,
+   "690"
+  ],
+  "catena-luke.LUK.21.31.2": [
+   "catenaaurept203thomuoft",
+   315,
+   "690"
+  ],
+  "catena-luke.LUK.21.32.1": [
+   "catenaaurept203thomuoft",
+   316,
+   "691"
+  ],
+  "catena-luke.LUK.21.33.1": [
+   "catenaaurept203thomuoft",
+   316,
+   "691"
+  ],
+  "catena-luke.LUK.21.34.1": [
+   "catenaaurept203thomuoft",
+   318,
+   "693"
+  ],
+  "catena-luke.LUK.21.35.1": [
+   "catenaaurept203thomuoft",
+   318,
+   "693"
+  ],
+  "catena-luke.LUK.21.36.1": [
+   "catenaaurept203thomuoft",
+   318,
+   "693"
+  ],
+  "catena-luke.LUK.21.37.1": [
+   "catenaaurept203thomuoft",
+   319,
+   "694"
+  ],
+  "catena-luke.LUK.21.38.1": [
+   "catenaaurept203thomuoft",
+   320,
+   "695"
+  ],
+  "catena-luke.LUK.22.1.1": [
+   "catenaaurept203thomuoft",
+   321,
+   "696"
+  ],
+  "catena-luke.LUK.22.2.1": [
+   "catenaaurept203thomuoft",
+   322,
+   "697"
+  ],
+  "catena-luke.LUK.22.3.1": [
+   "catenaaurept203thomuoft",
+   322,
+   "697"
+  ],
+  "catena-luke.LUK.22.4.1": [
+   "catenaaurept203thomuoft",
+   323,
+   "698"
+  ],
+  "catena-luke.LUK.22.5.1": [
+   "catenaaurept203thomuoft",
+   323,
+   "698"
+  ],
+  "catena-luke.LUK.22.6.1": [
+   "catenaaurept203thomuoft",
+   323,
+   "698"
+  ],
+  "catena-luke.LUK.22.7.1": [
+   "catenaaurept203thomuoft",
+   324,
+   "699"
+  ],
+  "catena-luke.LUK.22.9.1": [
+   "catenaaurept203thomuoft",
+   324,
+   "699"
+  ],
+  "catena-luke.LUK.22.10.1": [
+   "catenaaurept203thomuoft",
+   325,
+   "700"
+  ],
+  "catena-luke.LUK.22.13.1": [
+   "catenaaurept203thomuoft",
+   325,
+   "700"
+  ],
+  "catena-luke.LUK.22.13.2": [
+   "catenaaurept203thomuoft",
+   326,
+   "701"
+  ],
+  "catena-luke.LUK.22.13.3": [
+   "catenaaurept203thomuoft",
+   326,
+   "701"
+  ],
+  "catena-luke.LUK.22.14.1": [
+   "catenaaurept203thomuoft",
+   327,
+   "702"
+  ],
+  "catena-luke.LUK.22.15.1": [
+   "catenaaurept203thomuoft",
+   327,
+   "702"
+  ],
+  "catena-luke.LUK.22.15.2": [
+   "catenaaurept203thomuoft",
+   328,
+   "703"
+  ],
+  "catena-luke.LUK.22.16.1": [
+   "catenaaurept203thomuoft",
+   328,
+   "703"
+  ],
+  "catena-luke.LUK.22.18.1": [
+   "catenaaurept203thomuoft",
+   329,
+   "704"
+  ],
+  "catena-luke.LUK.22.18.2": [
+   "catenaaurept203thomuoft",
+   329,
+   "704"
+  ],
+  "catena-luke.LUK.22.19.1": [
+   "catenaaurept203thomuoft",
+   330,
+   "705"
+  ],
+  "catena-luke.LUK.22.19.2": [
+   "catenaaurept203thomuoft",
+   330,
+   "705"
+  ],
+  "catena-luke.LUK.22.19.3": [
+   "catenaaurept203thomuoft",
+   331,
+   "706"
+  ],
+  "catena-luke.LUK.22.20.1": [
+   "catenaaurept203thomuoft",
+   331,
+   "706"
+  ],
+  "catena-luke.LUK.22.20.2": [
+   "catenaaurept203thomuoft",
+   331,
+   "706"
+  ],
+  "catena-luke.LUK.22.20.3": [
+   "catenaaurept203thomuoft",
+   332,
+   "707"
+  ],
+  "catena-luke.LUK.22.21.1": [
+   "catenaaurept203thomuoft",
+   333,
+   "708"
+  ],
+  "catena-luke.LUK.22.22.1": [
+   "catenaaurept203thomuoft",
+   333,
+   "708"
+  ],
+  "catena-luke.LUK.22.24.1": [
+   "catenaaurept203thomuoft",
+   334,
+   "709"
+  ],
+  "catena-luke.LUK.22.25.1": [
+   "catenaaurept203thomuoft",
+   335,
+   "710"
+  ],
+  "catena-luke.LUK.22.26.1": [
+   "catenaaurept203thomuoft",
+   335,
+   "710"
+  ],
+  "catena-luke.LUK.22.26.2": [
+   "catenaaurept203thomuoft",
+   336,
+   "711"
+  ],
+  "catena-luke.LUK.22.28.1": [
+   "catenaaurept203thomuoft",
+   336,
+   "711"
+  ],
+  "catena-luke.LUK.22.30.1": [
+   "catenaaurept203thomuoft",
+   337,
+   "712"
+  ],
+  "catena-luke.LUK.22.30.2": [
+   "catenaaurept203thomuoft",
+   337,
+   "712"
+  ],
+  "catena-luke.LUK.22.31.1": [
+   "catenaaurept203thomuoft",
+   338,
+   "713"
+  ],
+  "catena-luke.LUK.22.32.1": [
+   "catenaaurept203thomuoft",
+   339,
+   "714"
+  ],
+  "catena-luke.LUK.22.32.2": [
+   "catenaaurept203thomuoft",
+   339,
+   "714"
+  ],
+  "catena-luke.LUK.22.33.1": [
+   "catenaaurept203thomuoft",
+   340,
+   "715"
+  ],
+  "catena-luke.LUK.22.34.1": [
+   "catenaaurept203thomuoft",
+   340,
+   "715"
+  ],
+  "catena-luke.LUK.22.34.2": [
+   "catenaaurept203thomuoft",
+   340,
+   "715"
+  ],
+  "catena-luke.LUK.22.35.1": [
+   "catenaaurept203thomuoft",
+   341,
+   "716"
+  ],
+  "catena-luke.LUK.22.36.1": [
+   "catenaaurept203thomuoft",
+   342,
+   "717"
+  ],
+  "catena-luke.LUK.22.36.2": [
+   "catenaaurept203thomuoft",
+   342,
+   "717"
+  ],
+  "catena-luke.LUK.22.37.1": [
+   "catenaaurept203thomuoft",
+   343,
+   "718"
+  ],
+  "catena-luke.LUK.22.37.2": [
+   "catenaaurept203thomuoft",
+   343,
+   "718"
+  ],
+  "catena-luke.LUK.22.38.1": [
+   "catenaaurept203thomuoft",
+   344,
+   "719"
+  ],
+  "catena-luke.LUK.22.38.2": [
+   "catenaaurept203thomuoft",
+   344,
+   "719"
+  ],
+  "catena-luke.LUK.22.38.3": [
+   "catenaaurept203thomuoft",
+   344,
+   "719"
+  ],
+  "catena-luke.LUK.22.39.1": [
+   "catenaaurept203thomuoft",
+   345,
+   "720"
+  ],
+  "catena-luke.LUK.22.40.1": [
+   "catenaaurept203thomuoft",
+   345,
+   "720"
+  ],
+  "catena-luke.LUK.22.41.1": [
+   "catenaaurept203thomuoft",
+   346,
+   "721"
+  ],
+  "catena-luke.LUK.22.42.1": [
+   "catenaaurept203thomuoft",
+   346,
+   "721"
+  ],
+  "catena-luke.LUK.22.42.2": [
+   "catenaaurept203thomuoft",
+   347,
+   "722"
+  ],
+  "catena-luke.LUK.22.42.3": [
+   "catenaaurept203thomuoft",
+   348,
+   "723"
+  ],
+  "catena-luke.LUK.22.43.1": [
+   "catenaaurept203thomuoft",
+   348,
+   "723"
+  ],
+  "catena-luke.LUK.22.44.1": [
+   "catenaaurept203thomuoft",
+   349,
+   "724"
+  ],
+  "catena-luke.LUK.22.44.2": [
+   "catenaaurept203thomuoft",
+   349,
+   "724"
+  ],
+  "catena-luke.LUK.22.45.1": [
+   "catenaaurept203thomuoft",
+   350,
+   "725"
+  ],
+  "catena-luke.LUK.22.46.1": [
+   "catenaaurept203thomuoft",
+   350,
+   "725"
+  ],
+  "catena-luke.LUK.22.47.1": [
+   "catenaaurept203thomuoft",
+   351,
+   "726"
+  ],
+  "catena-luke.LUK.22.48.1": [
+   "catenaaurept203thomuoft",
+   352,
+   "727"
+  ],
+  "catena-luke.LUK.22.48.2": [
+   "catenaaurept203thomuoft",
+   352,
+   "727"
+  ],
+  "catena-luke.LUK.22.50.1": [
+   "catenaaurept203thomuoft",
+   353,
+   "728"
+  ],
+  "catena-luke.LUK.22.51.1": [
+   "catenaaurept203thomuoft",
+   353,
+   "728"
+  ],
+  "catena-luke.LUK.22.51.2": [
+   "catenaaurept203thomuoft",
+   354,
+   "729"
+  ],
+  "catena-luke.LUK.22.52.1": [
+   "catenaaurept203thomuoft",
+   354,
+   "729"
+  ],
+  "catena-luke.LUK.22.53.1": [
+   "catenaaurept203thomuoft",
+   354,
+   "729"
+  ],
+  "catena-luke.LUK.22.54.1": [
+   "catenaaurept203thomuoft",
+   355,
+   "730"
+  ],
+  "catena-luke.LUK.22.55.1": [
+   "catenaaurept203thomuoft",
+   356,
+   "731"
+  ],
+  "catena-luke.LUK.22.56.1": [
+   "catenaaurept203thomuoft",
+   356,
+   "731"
+  ],
+  "catena-luke.LUK.22.58.1": [
+   "catenaaurept203thomuoft",
+   357,
+   "732"
+  ],
+  "catena-luke.LUK.22.59.1": [
+   "catenaaurept203thomuoft",
+   358,
+   "733"
+  ],
+  "catena-luke.LUK.22.60.1": [
+   "catenaaurept203thomuoft",
+   358,
+   "733"
+  ],
+  "catena-luke.LUK.22.61.1": [
+   "catenaaurept203thomuoft",
+   359,
+   "734"
+  ],
+  "catena-luke.LUK.22.61.2": [
+   "catenaaurept203thomuoft",
+   359,
+   "734"
+  ],
+  "catena-luke.LUK.22.62.1": [
+   "catenaaurept203thomuoft",
+   360,
+   "735"
+  ],
+  "catena-luke.LUK.22.63.1": [
+   "catenaaurept203thomuoft",
+   360,
+   "735"
+  ],
+  "catena-luke.LUK.22.66.1": [
+   "catenaaurept203thomuoft",
+   361,
+   "736"
+  ],
+  "catena-luke.LUK.22.69.1": [
+   "catenaaurept203thomuoft",
+   361,
+   "736"
+  ],
+  "catena-luke.LUK.22.70.1": [
+   "catenaaurept203thomuoft",
+   362,
+   "737"
+  ],
+  "catena-luke.LUK.22.71.1": [
+   "catenaaurept203thomuoft",
+   362,
+   "737"
+  ],
+  "catena-luke.LUK.23.1.1": [
+   "catenaaurept203thomuoft",
+   363,
+   "738"
+  ],
+  "catena-luke.LUK.23.2.1": [
+   "catenaaurept203thomuoft",
+   363,
+   "738"
+  ],
+  "catena-luke.LUK.23.3.1": [
+   "catenaaurept203thomuoft",
+   364,
+   "739"
+  ],
+  "catena-luke.LUK.23.4.1": [
+   "catenaaurept203thomuoft",
+   364,
+   "739"
+  ],
+  "catena-luke.LUK.23.5.1": [
+   "catenaaurept203thomuoft",
+   364,
+   "739"
+  ],
+  "catena-luke.LUK.23.6.1": [
+   "catenaaurept203thomuoft",
+   365,
+   "740"
+  ],
+  "catena-luke.LUK.23.8.1": [
+   "catenaaurept203thomuoft",
+   366,
+   "741"
+  ],
+  "catena-luke.LUK.23.11.1": [
+   "catenaaurept203thomuoft",
+   366,
+   "741"
+  ],
+  "catena-luke.LUK.23.11.2": [
+   "catenaaurept203thomuoft",
+   367,
+   "742"
+  ],
+  "catena-luke.LUK.23.13.1": [
+   "catenaaurept203thomuoft",
+   368,
+   "743"
+  ],
+  "catena-luke.LUK.23.15.1": [
+   "catenaaurept203thomuoft",
+   368,
+   "743"
+  ],
+  "catena-luke.LUK.23.16.1": [
+   "catenaaurept203thomuoft",
+   369,
+   "744"
+  ],
+  "catena-luke.LUK.23.18.1": [
+   "catenaaurept203thomuoft",
+   369,
+   "744"
+  ],
+  "catena-luke.LUK.23.23.1": [
+   "catenaaurept203thomuoft",
+   370,
+   "745"
+  ],
+  "catena-luke.LUK.23.25.1": [
+   "catenaaurept203thomuoft",
+   370,
+   "745"
+  ],
+  "catena-luke.LUK.23.26.1": [
+   "catenaaurept203thomuoft",
+   371,
+   "746"
+  ],
+  "catena-luke.LUK.23.26.2": [
+   "catenaaurept203thomuoft",
+   371,
+   "746"
+  ],
+  "catena-luke.LUK.23.27.1": [
+   "catenaaurept203thomuoft",
+   372,
+   "747"
+  ],
+  "catena-luke.LUK.23.29.1": [
+   "catenaaurept203thomuoft",
+   372,
+   "747"
+  ],
+  "catena-luke.LUK.23.30.1": [
+   "catenaaurept203thomuoft",
+   372,
+   "747"
+  ],
+  "catena-luke.LUK.23.30.2": [
+   "catenaaurept203thomuoft",
+   373,
+   "748"
+  ],
+  "catena-luke.LUK.23.32.1": [
+   "catenaaurept203thomuoft",
+   373,
+   "748"
+  ],
+  "catena-luke.LUK.23.33.1": [
+   "catenaaurept203thomuoft",
+   374,
+   "749"
+  ],
+  "catena-luke.LUK.23.33.2": [
+   "catenaaurept203thomuoft",
+   374,
+   "749"
+  ],
+  "catena-luke.LUK.23.33.3": [
+   "catenaaurept203thomuoft",
+   375,
+   "750"
+  ],
+  "catena-luke.LUK.23.33.4": [
+   "catenaaurept203thomuoft",
+   375,
+   "750"
+  ],
+  "catena-luke.LUK.23.33.5": [
+   "catenaaurept203thomuoft",
+   376,
+   "751"
+  ],
+  "catena-luke.LUK.23.34.1": [
+   "catenaaurept203thomuoft",
+   377,
+   "752"
+  ],
+  "catena-luke.LUK.23.34.2": [
+   "catenaaurept203thomuoft",
+   377,
+   "752"
+  ],
+  "catena-luke.LUK.23.35.1": [
+   "catenaaurept203thomuoft",
+   378,
+   "753"
+  ],
+  "catena-luke.LUK.23.37.1": [
+   "catenaaurept203thomuoft",
+   379,
+   "754"
+  ],
+  "catena-luke.LUK.23.38.1": [
+   "catenaaurept203thomuoft",
+   379,
+   "754"
+  ],
+  "catena-luke.LUK.23.41.1": [
+   "catenaaurept203thomuoft",
+   380,
+   "755"
+  ],
+  "catena-luke.LUK.23.42.1": [
+   "catenaaurept203thomuoft",
+   380,
+   "755"
+  ],
+  "catena-luke.LUK.23.42.2": [
+   "catenaaurept203thomuoft",
+   380,
+   "755"
+  ],
+  "catena-luke.LUK.23.43.1": [
+   "catenaaurept203thomuoft",
+   381,
+   "756"
+  ],
+  "catena-luke.LUK.23.43.2": [
+   "catenaaurept203thomuoft",
+   381,
+   "756"
+  ],
+  "catena-luke.LUK.23.43.3": [
+   "catenaaurept203thomuoft",
+   382,
+   "757"
+  ],
+  "catena-luke.LUK.23.44.1": [
+   "catenaaurept203thomuoft",
+   383,
+   "758"
+  ],
+  "catena-luke.LUK.23.45.1": [
+   "catenaaurept203thomuoft",
+   383,
+   "758"
+  ],
+  "catena-luke.LUK.23.45.2": [
+   "catenaaurept203thomuoft",
+   384,
+   "759"
+  ],
+  "catena-luke.LUK.23.46.1": [
+   "catenaaurept203thomuoft",
+   384,
+   "759"
+  ],
+  "catena-luke.LUK.23.46.2": [
+   "catenaaurept203thomuoft",
+   385,
+   "760"
+  ],
+  "catena-luke.LUK.23.47.1": [
+   "catenaaurept203thomuoft",
+   385,
+   "760"
+  ],
+  "catena-luke.LUK.23.48.1": [
+   "catenaaurept203thomuoft",
+   386,
+   "761"
+  ],
+  "catena-luke.LUK.23.49.1": [
+   "catenaaurept203thomuoft",
+   387,
+   "762"
+  ],
+  "catena-luke.LUK.23.55.1": [
+   "catenaaurept203thomuoft",
+   388,
+   "763"
+  ],
+  "catena-luke.LUK.23.55.2": [
+   "catenaaurept203thomuoft",
+   389,
+   "764"
+  ],
+  "catena-luke.LUK.23.55.3": [
+   "catenaaurept203thomuoft",
+   389,
+   "764"
+  ],
+  "catena-luke.LUK.23.55.4": [
+   "catenaaurept203thomuoft",
+   390,
+   "765"
+  ],
+  "catena-luke.LUK.24.1.1": [
+   "catenaaurept203thomuoft",
+   392,
+   "767"
+  ],
+  "catena-luke.LUK.24.1.2": [
+   "catenaaurept203thomuoft",
+   392,
+   "767"
+  ],
+  "catena-luke.LUK.24.2.1": [
+   "catenaaurept203thomuoft",
+   393,
+   "768"
+  ],
+  "catena-luke.LUK.24.3.1": [
+   "catenaaurept203thomuoft",
+   393,
+   "768"
+  ],
+  "catena-luke.LUK.24.4.1": [
+   "catenaaurept203thomuoft",
+   393,
+   "768"
+  ],
+  "catena-luke.LUK.24.5.1": [
+   "catenaaurept203thomuoft",
+   394,
+   "769"
+  ],
+  "catena-luke.LUK.24.7.1": [
+   "catenaaurept203thomuoft",
+   394,
+   "769"
+  ],
+  "catena-luke.LUK.24.7.2": [
+   "catenaaurept203thomuoft",
+   394,
+   "769"
+  ],
+  "catena-luke.LUK.24.9.1": [
+   "catenaaurept203thomuoft",
+   395,
+   "770"
+  ],
+  "catena-luke.LUK.24.10.1": [
+   "catenaaurept203thomuoft",
+   395,
+   "770"
+  ],
+  "catena-luke.LUK.24.11.1": [
+   "catenaaurept203thomuoft",
+   395,
+   "770"
+  ],
+  "catena-luke.LUK.24.12.1": [
+   "catenaaurept203thomuoft",
+   395,
+   "770"
+  ],
+  "catena-luke.LUK.24.12.2": [
+   "catenaaurept203thomuoft",
+   396,
+   "771"
+  ],
+  "catena-luke.LUK.24.12.3": [
+   "catenaaurept203thomuoft",
+   396,
+   "771"
+  ],
+  "catena-luke.LUK.24.13.1": [
+   "catenaaurept203thomuoft",
+   398,
+   "773"
+  ],
+  "catena-luke.LUK.24.14.1": [
+   "catenaaurept203thomuoft",
+   399,
+   "774"
+  ],
+  "catena-luke.LUK.24.15.1": [
+   "catenaaurept203thomuoft",
+   399,
+   "774"
+  ],
+  "catena-luke.LUK.24.16.1": [
+   "catenaaurept203thomuoft",
+   399,
+   "774"
+  ],
+  "catena-luke.LUK.24.18.1": [
+   "catenaaurept203thomuoft",
+   399,
+   "774"
+  ],
+  "catena-luke.LUK.24.19.1": [
+   "catenaaurept203thomuoft",
+   400,
+   "775"
+  ],
+  "catena-luke.LUK.24.20.1": [
+   "catenaaurept203thomuoft",
+   400,
+   "775"
+  ],
+  "catena-luke.LUK.24.22.1": [
+   "catenaaurept203thomuoft",
+   401,
+   "776"
+  ],
+  "catena-luke.LUK.24.25.1": [
+   "catenaaurept203thomuoft",
+   402,
+   "777"
+  ],
+  "catena-luke.LUK.24.27.1": [
+   "catenaaurept203thomuoft",
+   403,
+   "778"
+  ],
+  "catena-luke.LUK.24.28.1": [
+   "catenaaurept203thomuoft",
+   403,
+   "778"
+  ],
+  "catena-luke.LUK.24.29.1": [
+   "catenaaurept203thomuoft",
+   404,
+   "779"
+  ],
+  "catena-luke.LUK.24.30.1": [
+   "catenaaurept203thomuoft",
+   404,
+   "779"
+  ],
+  "catena-luke.LUK.24.30.2": [
+   "catenaaurept203thomuoft",
+   405,
+   "780"
+  ],
+  "catena-luke.LUK.24.31.1": [
+   "catenaaurept203thomuoft",
+   405,
+   "780"
+  ],
+  "catena-luke.LUK.24.32.1": [
+   "catenaaurept203thomuoft",
+   405,
+   "780"
+  ],
+  "catena-luke.LUK.24.33.1": [
+   "catenaaurept203thomuoft",
+   405,
+   "780"
+  ],
+  "catena-luke.LUK.24.35.1": [
+   "catenaaurept203thomuoft",
+   406,
+   "781"
+  ],
+  "catena-luke.LUK.24.36.1": [
+   "catenaaurept203thomuoft",
+   407,
+   "782"
+  ],
+  "catena-luke.LUK.24.36.2": [
+   "catenaaurept203thomuoft",
+   407,
+   "782"
+  ],
+  "catena-luke.LUK.24.36.3": [
+   "catenaaurept203thomuoft",
+   408,
+   "783"
+  ],
+  "catena-luke.LUK.24.36.4": [
+   "catenaaurept203thomuoft",
+   408,
+   "783"
+  ],
+  "catena-luke.LUK.24.36.5": [
+   "catenaaurept203thomuoft",
+   409,
+   "784"
+  ],
+  "catena-luke.LUK.24.37.1": [
+   "catenaaurept203thomuoft",
+   409,
+   "784"
+  ],
+  "catena-luke.LUK.24.38.1": [
+   "catenaaurept203thomuoft",
+   409,
+   "784"
+  ],
+  "catena-luke.LUK.24.39.1": [
+   "catenaaurept203thomuoft",
+   410,
+   "785"
+  ],
+  "catena-luke.LUK.24.40.1": [
+   "catenaaurept203thomuoft",
+   411,
+   ""
+  ],
+  "catena-luke.LUK.24.41.1": [
+   "catenaaurept203thomuoft",
+   412,
+   "41"
+  ],
+  "catena-luke.LUK.24.42.1": [
+   "catenaaurept203thomuoft",
+   412,
+   "41"
+  ],
+  "catena-luke.LUK.24.42.2": [
+   "catenaaurept203thomuoft",
+   412,
+   "41"
+  ],
+  "catena-luke.LUK.24.44.1": [
+   "catenaaurept203thomuoft",
+   413,
+   "42"
+  ],
+  "catena-luke.LUK.24.45.1": [
+   "catenaaurept203thomuoft",
+   414,
+   "43"
+  ],
+  "catena-luke.LUK.24.46.1": [
+   "catenaaurept203thomuoft",
+   414,
+   "43"
+  ],
+  "catena-luke.LUK.24.47.1": [
+   "catenaaurept203thomuoft",
+   414,
+   "43"
+  ],
+  "catena-luke.LUK.24.47.2": [
+   "catenaaurept203thomuoft",
+   414,
+   "43"
+  ],
+  "catena-luke.LUK.24.47.3": [
+   "catenaaurept203thomuoft",
+   415,
+   "44"
+  ],
+  "catena-luke.LUK.24.48.1": [
+   "catenaaurept203thomuoft",
+   415,
+   "44"
+  ],
+  "catena-luke.LUK.24.49.1": [
+   "catenaaurept203thomuoft",
+   416,
+   "45"
+  ],
+  "catena-luke.LUK.24.49.2": [
+   "catenaaurept203thomuoft",
+   416,
+   "45"
+  ],
+  "catena-luke.LUK.24.49.3": [
+   "catenaaurept203thomuoft",
+   417,
+   ""
+  ],
+  "catena-luke.LUK.24.50.1": [
+   "catenaaurept203thomuoft",
+   418,
+   ""
+  ],
+  "catena-luke.LUK.24.51.1": [
+   "catenaaurept203thomuoft",
+   418,
+   ""
+  ],
+  "catena-luke.LUK.24.52.1": [
+   "catenaaurept203thomuoft",
+   419,
+   ""
+  ],
+  "catena-luke.LUK.24.53.1": [
+   "catenaaurept203thomuoft",
+   419,
+   ""
+  ]
+ }
+}
