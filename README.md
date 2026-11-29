@@ -52,7 +52,8 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
   CCEL's pages break off), the Catena Aurea, Calvin, Matthew Henry, Ryle,
   John Wesley, Haydock and Jamieson (Jamieson-Fausset-Brown).
 - **Mark**: the Catena Aurea, Matthew Henry, John Wesley, Haydock and
-  Jamieson (Jamieson-Fausset-Brown), on the whole Gospel.
+  Jamieson (Jamieson-Fausset-Brown), on the whole Gospel; Calvin's Harmony
+  where he expounds a passage under Mark.
 - **Luke**: the Catena Aurea, Calvin, Matthew Henry and Jamieson
   (Jamieson-Fausset-Brown), on the whole Gospel.
 - **John**: Chrysostom, Augustine, the Catena Aurea, Calvin, Matthew Henry,

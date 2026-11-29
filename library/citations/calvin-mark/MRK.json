@@ -1,0 +1,924 @@
+{
+ "work": "calvin-mark",
+ "book": "MRK",
+ "citations": [
+  {
+   "in": "calvin-mark.MRK.1.1.1",
+   "at": 0,
+   "text": "Mark 1:1",
+   "start": "MRK.1.1",
+   "end": "MRK.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.1",
+   "at": 288,
+   "text": "John 1:17",
+   "start": "JHN.1.17",
+   "end": "JHN.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.1",
+   "at": 393,
+   "text": "Luke 16:16",
+   "start": "LUK.16.16",
+   "end": "LUK.16.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.1",
+   "at": 494,
+   "text": "3:1",
+   "start": "MAL.3.1",
+   "end": "MAL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.1",
+   "at": 913,
+   "text": "John 1:17",
+   "start": "JHN.1.17",
+   "end": "JHN.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.2",
+   "at": 227,
+   "text": "Malachi 3:1",
+   "start": "MAL.3.1",
+   "end": "MAL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.2",
+   "at": 455,
+   "text": "9:13",
+   "start": "MRK.9.13",
+   "end": "MRK.9.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.2",
+   "at": 602,
+   "text": "Malachi 4:5",
+   "start": "MAL.3.23",
+   "end": "MAL.3.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.2",
+   "at": 759,
+   "text": "Malachi 3:1",
+   "start": "MAL.3.1",
+   "end": "MAL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 84,
+   "text": "John 1:14",
+   "start": "JHN.1.14",
+   "end": "JHN.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 890,
+   "text": "Luke 2:42",
+   "start": "LUK.2.42",
+   "end": "LUK.2.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 1015,
+   "text": "John 1:14",
+   "start": "JHN.1.14",
+   "end": "JHN.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 1084,
+   "text": "Matthew 1:1",
+   "start": "MAT.1.1",
+   "end": "MAT.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 1244,
+   "text": "Luke 2:8",
+   "start": "LUK.2.8",
+   "end": "LUK.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 1268,
+   "text": "Matthew 2:1",
+   "start": "MAT.2.1",
+   "end": "MAT.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 1297,
+   "text": "Luke 2:25",
+   "start": "LUK.2.25",
+   "end": "LUK.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.3",
+   "at": 1402,
+   "text": "Luke 1:5",
+   "start": "LUK.1.5",
+   "end": "LUK.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.1.4",
+   "at": 580,
+   "text": "Matthew 8:20",
+   "start": "MAT.8.20",
+   "end": "MAT.8.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.14.1",
+   "at": 0,
+   "text": "Mark 1:14",
+   "start": "MRK.1.14",
+   "end": "MRK.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.14.2",
+   "at": 331,
+   "text": "Romans 6:4",
+   "start": "ROM.6.4",
+   "end": "ROM.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.14.3",
+   "at": 293,
+   "text": "Romans 5:1",
+   "start": "ROM.5.1",
+   "end": "ROM.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.21-28.1",
+   "at": 91,
+   "text": "Matthew 4:24",
+   "start": "MAT.4.24",
+   "end": "MAT.4.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.22.1",
+   "at": 0,
+   "text": "Mark 1:22",
+   "start": "MRK.1.22",
+   "end": "MRK.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.22.1",
+   "at": 11,
+   "text": "Luke 4:32",
+   "start": "LUK.4.32",
+   "end": "LUK.4.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.22.1",
+   "at": 1085,
+   "text": "1 Corinthians 4:20",
+   "start": "1CO.4.20",
+   "end": "1CO.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.26.1",
+   "at": 0,
+   "text": "Mark 1:26",
+   "start": "MRK.1.26",
+   "end": "MRK.1.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.27.1",
+   "at": 0,
+   "text": "Mark 1:27",
+   "start": "MRK.1.27",
+   "end": "MRK.1.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.29.1",
+   "at": 0,
+   "text": "Mark 1:29",
+   "start": "MRK.1.29",
+   "end": "MRK.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.29.1",
+   "at": 1275,
+   "text": "Matthew 8:15",
+   "start": "MAT.8.15",
+   "end": "MAT.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.34.1",
+   "at": 0,
+   "text": "Mark 1:34",
+   "start": "MRK.1.34",
+   "end": "MRK.1.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.1.45.1",
+   "at": 0,
+   "text": "Mark 1:45",
+   "start": "MRK.1.45",
+   "end": "MRK.1.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.2.24.1",
+   "at": 0,
+   "text": "Mark 2:24",
+   "start": "MRK.2.24",
+   "end": "MRK.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.2.27.1",
+   "at": 0,
+   "text": "Mark 2:27",
+   "start": "MRK.2.27",
+   "end": "MRK.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.5.1",
+   "at": 0,
+   "text": "Mark 3:5",
+   "start": "MRK.3.5",
+   "end": "MRK.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.6.1",
+   "at": 0,
+   "text": "Mark 3:6",
+   "start": "MRK.3.6",
+   "end": "MRK.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.13.1",
+   "at": 0,
+   "text": "Mark 3:13",
+   "start": "MRK.3.13",
+   "end": "MRK.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.13.2",
+   "at": 1454,
+   "text": "John 3:34",
+   "start": "JHN.3.34",
+   "end": "JHN.3.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.13.3",
+   "at": 687,
+   "text": "John 15:16",
+   "start": "JHN.15.16",
+   "end": "JHN.15.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.13.3",
+   "at": 810,
+   "text": "Ephesians 3:7",
+   "start": "EPH.3.7",
+   "end": "EPH.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.13.3",
+   "at": 825,
+   "text": "Colossians 1:25",
+   "start": "COL.1.25",
+   "end": "COL.1.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.16.1",
+   "at": 0,
+   "text": "Mark 3:16",
+   "start": "MRK.3.16",
+   "end": "MRK.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.16.1",
+   "at": 554,
+   "text": "Matthew 16:18",
+   "start": "MAT.16.18",
+   "end": "MAT.16.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.20.1",
+   "at": 0,
+   "text": "Mark 3:20",
+   "start": "MRK.3.20",
+   "end": "MRK.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.3.20.1",
+   "at": 892,
+   "text": "John 7:3,4",
+   "start": "JHN.7.3",
+   "end": "JHN.7.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.4.12.1",
+   "at": 0,
+   "text": "Mark 4:12",
+   "start": "MRK.4.12",
+   "end": "MRK.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.4.26.1",
+   "at": 0,
+   "text": "Mark 4:26",
+   "start": "MRK.4.26",
+   "end": "MRK.4.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.3.1",
+   "at": 0,
+   "text": "Mark 5:3",
+   "start": "MRK.5.3",
+   "end": "MRK.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.6.1",
+   "at": 0,
+   "text": "Mark 5:6",
+   "start": "MRK.5.6",
+   "end": "MRK.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.9.1",
+   "at": 0,
+   "text": "Mark 5:9",
+   "start": "MRK.5.9",
+   "end": "MRK.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.10.1",
+   "at": 0,
+   "text": "Mark 5:10",
+   "start": "MRK.5.10",
+   "end": "MRK.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.15.1",
+   "at": 0,
+   "text": "Mark 5:15",
+   "start": "MRK.5.15",
+   "end": "MRK.5.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.34.1",
+   "at": 0,
+   "text": "Mark 5:34",
+   "start": "MRK.5.34",
+   "end": "MRK.5.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.36.1",
+   "at": 0,
+   "text": "Mark 5:36",
+   "start": "MRK.5.36",
+   "end": "MRK.5.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.39.1",
+   "at": 0,
+   "text": "Mark 5:39",
+   "start": "MRK.5.39",
+   "end": "MRK.5.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.5.39.1",
+   "at": 760,
+   "text": "Luke 8:54",
+   "start": "LUK.8.54",
+   "end": "LUK.8.54",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.6.12.1",
+   "at": 0,
+   "text": "Mark 6:12",
+   "start": "MRK.6.12",
+   "end": "MRK.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.6.24.1",
+   "at": 0,
+   "text": "Mark 6:24",
+   "start": "MRK.6.24",
+   "end": "MRK.6.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.6.28.1",
+   "at": 325,
+   "text": "Psalm 116:15",
+   "start": "PSA.116.15",
+   "end": "PSA.116.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.7.24.1",
+   "at": 0,
+   "text": "Mark 7:24",
+   "start": "MRK.7.24",
+   "end": "MRK.7.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.7.32.1",
+   "at": 0,
+   "text": "Mark 7:32",
+   "start": "MRK.7.32",
+   "end": "MRK.7.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.8.12.1",
+   "at": 0,
+   "text": "Mark 8:12",
+   "start": "MRK.8.12",
+   "end": "MRK.8.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.14.1",
+   "at": 0,
+   "text": "Mark 9:14",
+   "start": "MRK.9.14",
+   "end": "MRK.9.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.20.1",
+   "at": 0,
+   "text": "Mark 9:20",
+   "start": "MRK.9.20",
+   "end": "MRK.9.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.38.1",
+   "at": 0,
+   "text": "Mark 9:38",
+   "start": "MRK.9.38",
+   "end": "MRK.9.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.39.1",
+   "at": 285,
+   "text": "Philippians 1:18",
+   "start": "PHP.1.18",
+   "end": "PHP.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.49.1",
+   "at": 0,
+   "text": "Mark 9:49",
+   "start": "MRK.9.49",
+   "end": "MRK.9.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.49.1",
+   "at": 458,
+   "text": "Mark 9:48",
+   "start": "MRK.9.48",
+   "end": "MRK.9.48",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.49.1",
+   "at": 1315,
+   "text": "Leviticus 2:13",
+   "start": "LEV.2.13",
+   "end": "LEV.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.50.1",
+   "at": 0,
+   "text": "Mark 9:50",
+   "start": "MRK.9.50",
+   "end": "MRK.9.50",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.9.50.1",
+   "at": 301,
+   "text": "Colossians 4:6",
+   "start": "COL.4.6",
+   "end": "COL.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.10.21.1",
+   "at": 0,
+   "text": "Mark 10:21",
+   "start": "MRK.10.21",
+   "end": "MRK.10.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.10.21.1",
+   "at": 1198,
+   "text": "Colossians 3:14",
+   "start": "COL.3.14",
+   "end": "COL.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.10.52.1",
+   "at": 0,
+   "text": "Mark 10:52",
+   "start": "MRK.10.52",
+   "end": "MRK.10.52",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.12.32.1",
+   "at": 0,
+   "text": "Mark 12:32",
+   "start": "MRK.12.32",
+   "end": "MRK.12.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.12.43.1",
+   "at": 0,
+   "text": "Mark 12:43",
+   "start": "MRK.12.43",
+   "end": "MRK.12.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.13.11.1",
+   "at": 0,
+   "text": "Mark 13:11",
+   "start": "MRK.13.11",
+   "end": "MRK.13.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.13.11.1",
+   "at": 118,
+   "text": "Matthew 10:19",
+   "start": "MAT.10.19",
+   "end": "MAT.10.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.13.11.2",
+   "at": 924,
+   "text": "Matthew 10:10",
+   "start": "MAT.10.10",
+   "end": "MAT.10.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.13.11.2",
+   "at": 939,
+   "text": "Mark 13:11",
+   "start": "MRK.13.11",
+   "end": "MRK.13.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.14.24.1",
+   "at": 0,
+   "text": "Mark 14:24",
+   "start": "MRK.14.24",
+   "end": "MRK.14.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.14.24.1",
+   "at": 505,
+   "text": "1 Corinthians 11:25",
+   "start": "1CO.11.25",
+   "end": "1CO.11.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.14.26.1",
+   "at": 0,
+   "text": "Mark 14:26",
+   "start": "MRK.14.26",
+   "end": "MRK.14.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.14.51.1",
+   "at": 0,
+   "text": "Mark 14:51",
+   "start": "MRK.14.51",
+   "end": "MRK.14.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.15.25.1",
+   "at": 0,
+   "text": "Mark 15:25",
+   "start": "MRK.15.25",
+   "end": "MRK.15.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.15.25.1",
+   "at": 176,
+   "text": "14:14",
+   "start": "MRK.14.14",
+   "end": "MRK.14.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.15.25.1",
+   "at": 888,
+   "text": "14:15",
+   "start": "MRK.14.15",
+   "end": "MRK.14.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.15.36.1",
+   "at": 0,
+   "text": "Mark 15:36",
+   "start": "MRK.15.36",
+   "end": "MRK.15.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.15.43.1",
+   "at": 0,
+   "text": "Mark 15:43",
+   "start": "MRK.15.43",
+   "end": "MRK.15.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.15.43.1",
+   "at": 16,
+   "text": "Luke 23:51",
+   "start": "LUK.23.51",
+   "end": "LUK.23.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.15.43.2",
+   "at": 1546,
+   "text": "Colossians 3:1",
+   "start": "COL.3.1",
+   "end": "COL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.1.1",
+   "at": 0,
+   "text": "Mark 16:1",
+   "start": "MRK.16.1",
+   "end": "MRK.16.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.11.1",
+   "at": 0,
+   "text": "Mark 16:11",
+   "start": "MRK.16.11",
+   "end": "MRK.16.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.14.1",
+   "at": 0,
+   "text": "Mark 16:14",
+   "start": "MRK.16.14",
+   "end": "MRK.16.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.14.2",
+   "at": 181,
+   "text": "20:20",
+   "start": "JHN.20.20",
+   "end": "JHN.20.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.16.1",
+   "at": 0,
+   "text": "Mark 16:16",
+   "start": "MRK.16.16",
+   "end": "MRK.16.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.16.2",
+   "at": 1311,
+   "text": "John 14:12",
+   "start": "JHN.14.12",
+   "end": "JHN.14.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.16.3",
+   "at": 1497,
+   "text": "Matthew 24:24",
+   "start": "MAT.24.24",
+   "end": "MAT.24.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.19.1",
+   "at": 0,
+   "text": "Mark 16:19",
+   "start": "MRK.16.19",
+   "end": "MRK.16.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.19.1",
+   "at": 387,
+   "text": "Matthew 24:3",
+   "start": "MAT.24.3",
+   "end": "MAT.24.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.19.2",
+   "at": 0,
+   "text": "Mark 16:19",
+   "start": "MRK.16.19",
+   "end": "MRK.16.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.19.2",
+   "at": 325,
+   "text": "Philippians 2:10",
+   "start": "PHP.2.10",
+   "end": "PHP.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-mark.MRK.16.20.2",
+   "at": 483,
+   "text": "1 Corinthians 3:9",
+   "start": "1CO.3.9",
+   "end": "1CO.3.9",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}
