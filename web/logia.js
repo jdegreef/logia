@@ -324,14 +324,16 @@
     draw();
   }
 
-  // Home: "This Sunday", the first of the coming days on or after today.
+  // Home: "This Sunday", the first of the coming days on or after today,
+  // and the two after it.
   (function () {
-    var now = new Date(), shown = false;
+    var now = new Date(), shown = 0;
     var today = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
     document.querySelectorAll(".lg-thisday[data-date]").forEach(function (a) {
-      var on = !shown && a.getAttribute("data-date") >= today;
+      var on = shown < 3 && a.getAttribute("data-date") >= today;
       a.hidden = !on;
-      if (on) shown = true;
+      a.classList.toggle("lg-thisday-next", on && shown > 0);
+      if (on) shown++;
     });
   })();
 
@@ -349,6 +351,24 @@
       });
     });
     if (best) best.hidden = false;
+    // Before Christmas, the Advent candles: one for each Sunday that has come.
+    var wreath = best && best.querySelector("[data-advent]");
+    if (wreath) {
+      var xmas = bestDay.split("-"), d = new Date(+xmas[0], +xmas[1] - 1, +xmas[2]);
+      d.setDate(d.getDate() - (d.getDay() || 7) - 21);
+      var lit = 0, html = "";
+      for (var k = 0; k < 4; k++) {
+        var s = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 7 * k);
+        var on = s <= now;
+        if (on) lit = k + 1;
+        html += '<i class="' + (k === 2 ? "lg-rose " : "") + (on ? "lg-lit" : "") + '"></i>';
+      }
+      if (lit) {
+        wreath.innerHTML = '<span class="lg-candles" aria-hidden="true">' + html + '</span>' +
+          '<span class="lg-advent-week">' + wreath.getAttribute("data-advent").replace("{n}", lit) + '</span>';
+        wreath.hidden = false;
+      }
+    }
   })();
 
   // The verse of the day as a picture to share (1200 x 630): the verse, the
@@ -611,12 +631,21 @@
       dateLabel.hidden = false;
     } catch (e) { /* no date formatting */ }
     if (want !== +votd.getAttribute("data-votd")) {
+      // Hold the card's place and fade the reader's day in, so the page
+      // below does not jump and the built day's verse does not flash.
+      votd.style.minHeight = votd.offsetHeight + "px";
+      votd.classList.add("lg-votd-wait");
+      var done = function () { votd.classList.remove("lg-votd-wait"); };
+      var late = setTimeout(done, 1500);
       fetch("/votd/" + want + ".html").then(function (r) { return r.ok ? r.text() : null; }).then(function (html) {
-        if (!html) return;
-        var panel = votd.querySelector(".lg-votd-panel");
-        if (panel) panel.outerHTML = html;
-        votd.setAttribute("data-votd", want);
-      }).catch(function () { /* keep the built day's verse */ });
+        clearTimeout(late);
+        if (html) {
+          var panel = votd.querySelector(".lg-votd-panel");
+          if (panel) panel.outerHTML = html;
+          votd.setAttribute("data-votd", want);
+        }
+        requestAnimationFrame(done);
+      }).catch(done);
     }
   }
 
