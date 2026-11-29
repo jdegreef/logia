@@ -374,13 +374,21 @@
     x.fillText(panel.querySelector(".votd-ref").textContent.trim(), 80, y);
     [].slice.call(panel.querySelectorAll(".lg-vv > li")).slice(0, 3).forEach(function (li, i) {
       var left = 80 + i * 360, top = y + 64;
+      var who = li.querySelector(".lg-vv-who b").textContent.trim();
+      // Each voice under a small seal of their initials, as on the site.
+      var ini = who.split(/\s+/).filter(function (w) { return /^[A-Z]/.test(w); }).slice(0, 2).map(function (w) { return w[0]; }).join("");
+      x.beginPath(); x.arc(left + 18, top - 8, 20, 0, 2 * Math.PI); x.fillStyle = "#9c6f1e"; x.fill();
+      x.beginPath(); x.arc(left + 18, top - 8, 16, 0, 2 * Math.PI); x.strokeStyle = "#f9f4ea"; x.lineWidth = 1.5; x.stroke();
+      x.fillStyle = "#f9f4ea"; x.font = "600 15px " + serif; x.textAlign = "center"; x.fillText(ini, left + 18, top - 3); x.textAlign = "left";
       x.fillStyle = "#2b2318"; x.font = "600 24px " + serif;
-      x.fillText(li.querySelector(".lg-vv-who b").textContent.trim(), left, top);
+      x.fillText(who, left + 48, top);
       x.font = "21px " + serif; x.fillStyle = "#4a4034";
       lines(li.querySelector(".lg-vv-text").textContent.trim(), 320, 7).forEach(function (l, j) { x.fillText(l, left, top + 38 + j * 30); });
     });
     x.font = "24px system-ui, sans-serif"; x.fillStyle = "#6f6350";
     x.fillText("logia.faith", 1120 - x.measureText("logia.faith").width, 600);
+    x.font = "28px " + serif; x.fillStyle = "#9c6f1e";
+    x.fillText("\u2767", 1120 - x.measureText("logia.faith").width - 40, 601);
     var ref = panel.querySelector(".votd-ref");
     c.toBlob(function (blob) {
       if (!blob) return;
@@ -2815,4 +2823,133 @@
       }
     }
   })();
+})();
+
+/* Design review, round seven: the book arts. The church year's colour on
+   <html data-season>, the day's own name beside the verse of the day, the
+   Advent wreath lit to today, numbers that count up once, the verse of the
+   day inked in once a day, page turns that slide the right way, and the
+   phone's verse picker. Each part does nothing where its page has no place
+   for it, and nothing moves when the reader asked for less motion. */
+(function () {
+  var root = document.documentElement;
+  var still = root.getAttribute("data-motion") === "reduce" ||
+    (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
+  function iso(d) {
+    return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  }
+  function add(d, n) { var x = new Date(d.getFullYear(), d.getMonth(), d.getDate()); x.setDate(x.getDate() + n); return x; }
+  function easter(y) {
+    // The Western computus (Meeus/Jones/Butcher).
+    var a = y % 19, b = Math.floor(y / 100), c = y % 100, d = Math.floor(b / 4), e = b % 4,
+      f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3), h = (19 * a + b - d - g + 15) % 30,
+      i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
+      mo = Math.floor((h + l - 7 * m + 114) / 31), da = ((h + l - 7 * m + 114) % 31) + 1;
+    return new Date(y, mo - 1, da);
+  }
+  function adventStart(y) {
+    var xmas = new Date(y, 11, 25), back = xmas.getDay() || 7;
+    return add(xmas, -back - 21);
+  }
+  var today = new Date(), t = iso(today);
+
+  // The season, by the Western calendar most of Logia's lectionary follows.
+  try {
+    var y = today.getFullYear(), ea = easter(y), adv = adventStart(y), season = "ordinary";
+    var lent = add(ea, -46), pent = add(ea, 49);
+    if (t >= iso(adv) && t < y + "-12-24") season = "advent";
+    else if (t >= y + "-12-24" || t <= y + "-01-05") season = "christmas";
+    else if (t >= iso(lent) && t < iso(ea)) season = "lent";
+    else if (t >= iso(ea) && t < iso(pent)) season = "easter";
+    else if (t === iso(pent)) season = "pentecost";
+    else if (t >= y + "-01-06" && t < iso(lent)) season = "epiphany";
+    if (t === iso(add(adv, 14)) || t === iso(add(ea, -21))) season = "rose";
+    root.setAttribute("data-season", season);
+  } catch (e) { /* no season */ }
+
+  // The day's name beside the verse of the day, when the page knows it.
+  var named = document.querySelector('.lg-thisday[data-date="' + t + '"] b');
+  var label = document.querySelector(".lg-votd-date");
+  if (named && label) { label.textContent = "· " + named.textContent; label.hidden = false; }
+
+  // The Advent wreath: a candle for each Sunday that has come.
+  [].forEach.call(document.querySelectorAll(".lg-candle[data-date]"), function (c) {
+    if (c.getAttribute("data-date") <= t) c.classList.add("lg-lit");
+  });
+
+  // Numbers that count up once, the first time they are seen.
+  var counts = document.querySelectorAll("[data-count]");
+  if (counts.length && !still && "IntersectionObserver" in window) {
+    var fmt = function (n) { try { return n.toLocaleString(root.lang || undefined); } catch (e) { return String(n); } };
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        io.unobserve(en.target);
+        var el = en.target, end = +el.getAttribute("data-count"), t0 = null;
+        if (!(end > 20)) return;
+        var step = function (ts) {
+          if (t0 === null) t0 = ts;
+          var p = Math.min(1, (ts - t0) / 900), q = 1 - Math.pow(1 - p, 3);
+          el.textContent = fmt(Math.round(end * q));
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    });
+    [].forEach.call(counts, function (el) { io.observe(el); });
+  }
+
+  // The verse of the day inked in, the first visit of each day.
+  var votd = document.querySelector(".lg-votd");
+  if (votd && !still) {
+    try {
+      if (localStorage.getItem("logia-votd-inked") !== t) {
+        votd.classList.add("lg-ink");
+        localStorage.setItem("logia-votd-inked", t);
+      }
+    } catch (e) { /* no storage: no ink */ }
+  }
+
+  // Page turns: the next chapter slides in from the right, the one before
+  // from the left (web/logia.css, @view-transition).
+  function mark(dir) { try { sessionStorage.setItem("logia-turn", dir); } catch (e) { /* none */ } }
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest('a[rel="next"], a[rel="prev"]');
+    if (a) mark(a.getAttribute("rel"));
+  });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.target && /^(INPUT|TEXTAREA|SELECT)$/.test(ev.target.tagName)) return;
+    if (ev.key === "]" || ev.key === "j") mark("next");
+    else if (ev.key === "[" || ev.key === "k") mark("prev");
+  });
+  window.addEventListener("pagereveal", function (ev) {
+    var dir = null;
+    try { dir = sessionStorage.getItem("logia-turn"); sessionStorage.removeItem("logia-turn"); } catch (e) { /* none */ }
+    if (ev.viewTransition && ev.viewTransition.types && dir) ev.viewTransition.types.add(dir === "next" ? "lg-next" : "lg-prev");
+  });
+
+  // The phone's verse picker: the row of verse numbers folds behind one button.
+  var pick = document.querySelector(".lg-vs-pick");
+  if (pick) {
+    var strip = pick.parentNode;
+    strip.classList.add("lg-vs-js");
+    pick.hidden = false;
+    pick.addEventListener("click", function () {
+      var open = strip.classList.toggle("lg-vs-open");
+      pick.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  // The phone's browser bar takes the colour of the theme the reader chose,
+  // not only the system's light or dark.
+  function barColour() {
+    var metas = document.querySelectorAll('meta[name="theme-color"]');
+    if (!metas.length || !root.getAttribute("data-theme")) return;
+    var head = document.querySelector("header.site") || document.body;
+    var c = getComputedStyle(head).backgroundColor;
+    if (!c || c === "rgba(0, 0, 0, 0)") c = getComputedStyle(document.body).backgroundColor;
+    [].forEach.call(metas, function (m) { m.removeAttribute("media"); m.setAttribute("content", c); });
+  }
+  barColour();
+  if ("MutationObserver" in window) new MutationObserver(barColour).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
 })();

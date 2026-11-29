@@ -278,9 +278,12 @@
       var x = pos(w.died), px = x / 100 * width;
       var row = 0;
       while (row < ROWS - 1 && rows[row] !== undefined && px - rows[row] < DOT) row++;
+      // Still touching on the last row: step aside, with a hairline back to the year.
+      var dx = rows[row] !== undefined && px - rows[row] < DOT ? rows[row] + DOT - px : 0;
+      if (dx) { px += dx; x = px / width * 100; }
       rows[row] = px;
-      h += '<button type="button" class="cx-dot lg-era-' + ERAS.indexOf(w.era) + (on ? "" : " cx-off") +
-        (on && state.open[w.work_id] ? " cx-cur" : "") + (isPinned(w) ? " cx-pinned" : "") + '" style="left:' + x + "%;--row:" + row + '" data-work="' + w.work_id +
+      h += '<button type="button" class="cx-dot lg-era-' + ERAS.indexOf(w.era) + (on ? "" : " cx-off") + (dx ? " cx-nudged" : "") +
+        (on && state.open[w.work_id] ? " cx-cur" : "") + (isPinned(w) ? " cx-pinned" : "") + '" style="left:' + x + "%;--row:" + row + (dx ? ";--dx:" + Math.round(dx) + "px" : "") + '" data-work="' + w.work_id +
         '" data-name="' + esc(w.short_name || w.author) + '" title="' + esc(w.author + ", " + w.author_dates) +
         '" aria-label="' + esc(w.author + ", " + w.author_dates) + '" tabindex="-1"' + (on ? "" : " disabled") + "></button>";
     });
@@ -327,6 +330,10 @@
           n: voices.length, eras: eras.size,
           first: voices[0].short_name, last: voices[voices.length - 1].short_name })
       : EMPTY ? fmt(U.none_book, { book: DATA.bookName }) : U.none_yet;
+    // On a phone's resting sheet: the voices as a row of seals, not a sentence cut off.
+    if ($("#faces")) $("#faces").innerHTML = voices.slice(0, 5).map(function (w) {
+      return '<span class="cx-disc lg-era-' + ERAS.indexOf(w.era) + '">' + esc((w.short_name || w.author).slice(0, 2)) + "</span>";
+    }).join("") + (voices.length > 5 ? '<span class="cx-faces-more">+' + (voices.length - 5) + "</span>" : "");
     $("#rail").hidden = EMPTY;
     // A verse with commentary has a page of its own (verse_page in scripts/build_site.py).
     $("#vpage").hidden = !voices.length;
@@ -431,7 +438,16 @@
   function refresh() { state.keepScroll = true; renderPanel(); }
 
   // Paragraphs of an excerpt already made into HTML (by linked()).
-  function paras(h) { return langSpans(h.split(/\n\s*\n/).map(function (p) { return "<p>" + p.trim() + "</p>"; }).join("")); }
+  // The edition's own section number ("2. ") set apart, and an opening
+  // quotation mark hung outside the line, as dress_para does in the build.
+  function paras(h) {
+    return langSpans(h.split(/\n\s*\n/).map(function (p) {
+      p = p.trim();
+      var m = /^(\d{1,3})\.\s+/.exec(p);
+      if (m) return '<p class="lg-numbered"><span class="lg-pn">' + m[1] + ".</span> " + p.slice(m[0].length) + "</p>";
+      return (/^(“|‘|&quot;)/.test(p) ? '<p class="lg-hang">' : "<p>") + p + "</p>";
+    }).join(""));
+  }
   // Greek and Hebrew in an excerpt, as the source prints them, marked with
   // their language (lang_spans in scripts/build_site.py does the same).
   var GREEK_RUN = /[\u0370-\u03ff\u1f00-\u1fff](?:[\u0370-\u03ff\u1f00-\u1fff\u0300-\u036f\u00b7\u0387',.;: ]*[\u0370-\u03ff\u1f00-\u1fff])?/g;
@@ -635,12 +651,12 @@
     ERAS.forEach(function (era) {
       if (!state.eras.has(era)) return;
       var ws = works.filter(function (w) { return w.era === era && shownBy(w) && entriesFor(w, v).length && !isPinned(w); });
-      if (ws.length) groups.push({ label: U.eras[era], ws: ws });
+      if (ws.length) groups.push({ label: U.eras[era], ws: ws, era: ERAS.indexOf(era) });
     });
     groups.forEach(function (g) {
       var ws = g.ws;
       any = true;
-      h += '<div class="cx-era">' + esc(g.label) + "</div>";
+      h += '<div class="cx-era' + (g.era >= 0 ? " lg-era-" + g.era : "") + '">' + esc(g.label) + "</div>";
       ws.forEach(function (w) {
         var es = entriesFor(w, v);
         var body = excerptsHtml(w, es);
@@ -1038,6 +1054,18 @@
     if (!tip || !x) return;
     try { if (localStorage.getItem("logia-tip-reader") === "1") { tip.hidden = true; return; } } catch (err) { /* storage blocked */ }
     x.hidden = false;
+    // After the first chapter read on this device, the tip folds to one line
+    // ("How to read this") that opens it.
+    var seen = 0;
+    try { seen = +(localStorage.getItem("logia-tip-reader-seen") || 0); localStorage.setItem("logia-tip-reader-seen", seen + 1); } catch (err) { /* storage blocked */ }
+    if (seen > 0 && tip.getAttribute("data-tip-open")) {
+      var open = document.createElement("button");
+      open.type = "button"; open.className = "lg-linkish cx-tip-open";
+      open.textContent = tip.getAttribute("data-tip-open");
+      tip.hidden = true;
+      tip.parentNode.insertBefore(open, tip);
+      open.addEventListener("click", function () { tip.hidden = false; open.remove(); });
+    }
     x.addEventListener("click", function () {
       tip.hidden = true;
       try { localStorage.setItem("logia-tip-reader", "1"); } catch (err) { /* storage blocked */ }

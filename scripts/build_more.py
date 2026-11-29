@@ -89,6 +89,17 @@ def date_label(d):
     return t("plan.date", weekday=t("plan.weekdays")[d.weekday()], day=d.day, month=t("plan.months")[d.month - 1], year=d.year)
 
 
+def advent_wreath(year=ADVENT_YEAR):
+    """Four candles for the Sundays of Advent, the third rose (Gaudete);
+    web/logia.js lights each once its Sunday has come on the reader's day."""
+    first = B.advent_start(year)
+    days = [first + datetime.timedelta(days=7 * i) for i in range(4)]
+    candles = "".join(f'<li class="lg-candle{" lg-candle-rose" if i == 2 else ""}" data-date="{d.isoformat()}">'
+                      f'<span class="lg-flame" aria-hidden="true"></span><span class="lg-wax" aria-hidden="true"></span>'
+                      f'<span class="lg-candle-day">{e(t("beauty.wreath_sunday", n=i + 1))}</span></li>' for i, d in enumerate(days))
+    return f'<figure class="lg-wreath" aria-label="{e(t("beauty.wreath_label"))}"><ol>{candles}</ol></figure>'
+
+
 def advent_page(lib):
     days = advent_days(lib)
     rows = []
@@ -102,6 +113,7 @@ def advent_page(lib):
 <header class="page-head"><p class="eyebrow"><a href="/plans/">{e(t("plans.eyebrow"))}</a> · <a href="/readings/">{e(t("occasions.eyebrow"))}</a></p>
 <h1>{e(t("plans.advent_heading"))}</h1><p class="dek">{e(t("plans.advent_dek", year=ADVENT_YEAR))}</p>
 {calendar_link("/advent.ics")}</header>
+{advent_wreath()}
 <ol class="lg-plan-days">{"".join(rows)}</ol>
 <p class="lg-quiet">{e(t("plans.advent_note"))} <a href="{e(t("occasions.christmas.path"))}">{e(t("plans.christmas_link"))}</a></p>
 </article>"""
