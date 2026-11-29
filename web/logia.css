@@ -3731,3 +3731,9 @@ main > .lg-hero ~ .lg-block { margin-top: 64px; }
 .lg-orig-note, .cx-orig-note { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
 .lg-orig-note .lg-ai, .cx-orig-note .lg-ai { margin-left: 4px; }
 @media print { .lg-orig:not([open]) { display: none; } }
+
+/* An edition's preface (/works/catena-matthew/preface/): the date under the
+   Advertisement and the initials that sign the Preface, set as the page prints them. */
+.lg-preface .lg-dateline { text-align: right; font-style: italic; }
+.lg-preface .lg-signed { text-align: right; font-variant: small-caps; letter-spacing: .06em; margin-top: 1em; }
+.lg-preface .lg-section h2 { margin-top: 2rem; }
