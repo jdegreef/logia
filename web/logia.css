@@ -3487,7 +3487,7 @@ header.site::after { content: ""; position: absolute; left: 0; right: 0; bottom:
 /* Commentators' initials as engraved seals: a ring in the era's colour,
    a hairline inside it, italic capitals. */
 .lg-face, .cx-disc, .lg-mono, .lg-people-grid .lg-mono, .lg-person-head .lg-mono {
-  background: color-mix(in srgb, var(--era, var(--gold)) 11%, var(--surface)); color: var(--era, var(--gold));
+  background: color-mix(in srgb, var(--era, var(--gold)) 11%, var(--surface)); color: color-mix(in srgb, var(--era, var(--gold)) 72%, var(--text));
   border: 1.5px solid var(--era, var(--gold));
   box-shadow: inset 0 0 0 1.5px var(--surface), inset 0 0 0 2.5px color-mix(in srgb, var(--era, var(--gold)) 45%, transparent);
   font-family: var(--display); font-style: italic; font-weight: 600; letter-spacing: 0; }
