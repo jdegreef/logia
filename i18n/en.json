@@ -3020,5 +3020,43 @@
     "resume": "Go on",
     "next": "Next",
     "stop": "Stop"
+  },
+  "beauty": {
+    "finis": "End of {name}",
+    "finis_next": "Next: {name}, on {ref}",
+    "last_line": "logia.faith · free, and copied word for word",
+    "tip_open": "How to read this",
+    "plate": "Ex libris",
+    "verse_of": "Verse {v} of {n}",
+    "wreath_label": "The four Sundays of Advent. A candle is lit for each Sunday that has come.",
+    "wreath_sunday": "Sunday {n}",
+    "rose_title": "Logia's Bible as a rose window: one pane for each chapter, brighter where more commentaries are written on it",
+    "rose_alt": "A rose window with one pane for each chapter of the Bible. {n} of {total} chapters have commentary in Logia; their panes are lit.",
+    "rose_caption": "Each pane is a chapter, the Old Testament in blue and the New in red. The lit panes have commentary.",
+    "colophon_link": "How these pages are made",
+    "colophon_title": "Colophon",
+    "colophon_description": "How Logia's pages are made: the typefaces, the texts and the ornaments.",
+    "colophon": [
+      "The texts are set in Gentium Book Plus, drawn by Victor Gaultney for SIL International, a face made for readers of many languages, Greek and Hebrew among them.",
+      "Headings are set in Fraunces, drawn by Undercase Type (Phaedra Charles and Flavia Zimbardi). The interface is set in Hanken Grotesk, with Atkinson Hyperlegible, from the Braille Institute, for those who choose the Readable typeface, and Noto for scripts the others do not cover.",
+      "The Bible text is the Open Word Bible, brought in unchanged.",
+      "Every commentary is copied word for word from a public-domain edition, and the edition is named on its page. Where a scan misread a word, the fix is kept as a pair beside the text, never written over it.",
+      "The ornaments are the printer's own: the fleuron ❧, the asterism ⁂, the manicule ☞ and the rubric in red."
+    ],
+    "colophon_end": "Set with {n} excerpts, {date}.",
+    "ds": {
+      "title": "Design sheet",
+      "dek": "Logia's book touches in one place, so they stay alike as they spread. Switch the theme in Settings to see each one.",
+      "seals": "Seals, one for each era",
+      "fleurons": "Fleurons",
+      "dropcap": "Drop cap",
+      "dropcap_sample": "Every whole text on Logia opens with a letter set like this one, three lines deep.",
+      "rubric": "Rubric",
+      "rubric_sample": "Read on the First Sunday of Advent",
+      "manicule": "Manicule",
+      "manicule_sample": "Start here",
+      "caption": "Caption",
+      "caption_sample": "A portrait from a public-domain engraving, with its source named."
+    }
   }
 }
