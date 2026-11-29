@@ -30228,6 +30228,42 @@
    "kind": "digital",
    "download_sha256": "3ca7782330b3fe0a3d6d0265d11633b7eb049d41203c184b5c96447172d0ff40",
    "extract": "The page's book-content block (CCEL site chrome left out). The King James Version of Matthew 5-7, used only to place Augustine's sections by the verses they quote (scripts/extract/matthew/build_augustine_mount.py); no excerpt is taken from it."
+  },
+  {
+   "path": "sources/creeds/creeds3.iv.viii.html",
+   "work": "creeds",
+   "url": "https://www.ccel.org/ccel/schaff/creeds3.iv.viii.html",
+   "retrieved": "2026-11-29",
+   "kind": "digital",
+   "download_sha256": "6b63db76a1cfe5b3b21ec63ce47e3a03242699b32f9213d04fd1180ff41ba38a",
+   "extract": "The page's book-content block (CCEL site chrome left out); footnote text is inline in mnote spans."
+  },
+  {
+   "path": "sources/creeds/creeds3.iv.xv.html",
+   "work": "creeds",
+   "url": "https://www.ccel.org/ccel/schaff/creeds3.iv.xv.html",
+   "retrieved": "2026-11-29",
+   "kind": "digital",
+   "download_sha256": "07d66f6f267f6f55d9b85fc6e2f637a80d808fcb971f9a0cd396b2d627d656b1",
+   "extract": "The page's book-content block (CCEL site chrome left out); footnote text is inline in mnote spans."
+  },
+  {
+   "path": "sources/creeds/creeds3.iv.xvi.html",
+   "work": "creeds",
+   "url": "https://www.ccel.org/ccel/schaff/creeds3.iv.xvi.html",
+   "retrieved": "2026-11-29",
+   "kind": "digital",
+   "download_sha256": "4daf7a9f1098c124af4806ffd5683efbf5ec0b0ccfd2404ba3b5d543186269c5",
+   "extract": "The page's book-content block (CCEL site chrome left out); footnote text is inline in mnote spans."
+  },
+  {
+   "path": "sources/creeds/creeds3.iv.xviii.html",
+   "work": "creeds",
+   "url": "https://www.ccel.org/ccel/schaff/creeds3.iv.xviii.html",
+   "retrieved": "2026-11-29",
+   "kind": "digital",
+   "download_sha256": "0d67ccfecd6d25a550cbb905bb2bc04113b8b69a6612195a6b2e2758f383e215",
+   "extract": "The page's book-content block (CCEL site chrome left out); footnote text is inline in mnote spans."
   }
  ]
 }

@@ -221,8 +221,9 @@ the file, gives the matcher a true precision.
 confessions of the churches, each readable whole: the creeds the churches
 share (the Apostles', Nicaea, Constantinople, the Definition of Chalcedon,
 the Athanasian Creed) and documents of each tradition (Trent, the Orthodox
-Longer Catechism, Augsburg, Luther's Small Catechism, Heidelberg,
-Westminster, the Thirty-Nine Articles, the Methodist Articles, the New
+Longer Catechism, Augsburg, Luther's Small Catechism, Heidelberg, the
+Belgic Confession, the Remonstrance and the Canons of Dort that answered it,
+Westminster and its Shorter Catechism, the Thirty-Nine Articles, the Methodist Articles, the New
 Hampshire Confession). `scripts/extract_creeds.py` reads them from their
 CCEL pages (`sources/creeds/`, the work `creeds` in
 `sources/manifest.json`); which pages, and which paragraphs of them, make
