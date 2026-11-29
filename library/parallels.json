@@ -1,0 +1,3785 @@
+{
+ "about": "Gospel parallels read from the section headings of Calvin's Harmony of the Evangelists (scripts/find_parallels.py): each set lists [book, chapter, verse, end chapter, end verse].",
+ "sets": [
+  {
+   "heading": "MATTHEW 5:42; LUKE 6:34-35",
+   "source": "sources/calvin-matthew/calcom31.ix.l.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     42,
+     5,
+     42
+    ],
+    [
+     "LUK",
+     6,
+     34,
+     6,
+     35
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 5:43-48; LUKE 6:27-36",
+   "source": "sources/calvin-matthew/calcom31.ix.li.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     43,
+     5,
+     48
+    ],
+    [
+     "LUK",
+     6,
+     27,
+     6,
+     36
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 6:9-13; LUKE 11:1-4",
+   "source": "sources/calvin-matthew/calcom31.ix.liv.html",
+   "passages": [
+    [
+     "MAT",
+     6,
+     9,
+     6,
+     13
+    ],
+    [
+     "LUK",
+     11,
+     1,
+     11,
+     4
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 6:25-30; LUKE 12:22-28",
+   "source": "sources/calvin-matthew/calcom31.ix.lix.html",
+   "passages": [
+    [
+     "MAT",
+     6,
+     25,
+     6,
+     30
+    ],
+    [
+     "LUK",
+     12,
+     22,
+     12,
+     28
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 6:14-15; Mark 11:25-26",
+   "source": "sources/calvin-matthew/calcom31.ix.lv.html",
+   "passages": [
+    [
+     "MAT",
+     6,
+     14,
+     6,
+     15
+    ],
+    [
+     "MRK",
+     11,
+     25,
+     11,
+     26
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 6:19-21; LUKE 12:33-34",
+   "source": "sources/calvin-matthew/calcom31.ix.lvii.html",
+   "passages": [
+    [
+     "MAT",
+     6,
+     19,
+     6,
+     21
+    ],
+    [
+     "LUK",
+     12,
+     33,
+     12,
+     34
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 6:22-24; LUKE 11:34-36; 16:13",
+   "source": "sources/calvin-matthew/calcom31.ix.lviii.html",
+   "passages": [
+    [
+     "MAT",
+     6,
+     22,
+     6,
+     24
+    ],
+    [
+     "LUK",
+     11,
+     34,
+     11,
+     36
+    ],
+    [
+     "LUK",
+     16,
+     13,
+     16,
+     13
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 6:31-34; LUKE 12:29-32",
+   "source": "sources/calvin-matthew/calcom31.ix.lx.html",
+   "passages": [
+    [
+     "MAT",
+     6,
+     31,
+     6,
+     34
+    ],
+    [
+     "LUK",
+     12,
+     29,
+     12,
+     32
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 7:1-5; MARK 4:24; LUKE 6:37-42",
+   "source": "sources/calvin-matthew/calcom31.ix.lxi.html",
+   "passages": [
+    [
+     "MAT",
+     7,
+     1,
+     7,
+     5
+    ],
+    [
+     "MRK",
+     4,
+     24,
+     4,
+     24
+    ],
+    [
+     "LUK",
+     6,
+     37,
+     6,
+     42
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 7:7-11; LUKE 11:5-13",
+   "source": "sources/calvin-matthew/calcom31.ix.lxiii.html",
+   "passages": [
+    [
+     "MAT",
+     7,
+     7,
+     7,
+     11
+    ],
+    [
+     "LUK",
+     11,
+     5,
+     11,
+     13
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 7:12-14; LUKE 6:31",
+   "source": "sources/calvin-matthew/calcom31.ix.lxiv.html",
+   "passages": [
+    [
+     "MAT",
+     7,
+     12,
+     7,
+     14
+    ],
+    [
+     "LUK",
+     6,
+     31,
+     6,
+     31
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 7:24-29; LUKE 6:47-49",
+   "source": "sources/calvin-matthew/calcom31.ix.lxix.html",
+   "passages": [
+    [
+     "MAT",
+     7,
+     24,
+     7,
+     29
+    ],
+    [
+     "LUK",
+     6,
+     47,
+     6,
+     49
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 7:15-20; LUKE 6:43-45",
+   "source": "sources/calvin-matthew/calcom31.ix.lxvii.html",
+   "passages": [
+    [
+     "MAT",
+     7,
+     15,
+     7,
+     20
+    ],
+    [
+     "LUK",
+     6,
+     43,
+     6,
+     45
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 7:21-23; LUKE 6:46",
+   "source": "sources/calvin-matthew/calcom31.ix.lxviii.html",
+   "passages": [
+    [
+     "MAT",
+     7,
+     21,
+     7,
+     23
+    ],
+    [
+     "LUK",
+     6,
+     46,
+     6,
+     46
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 8:1-4; MARK 1:40-45; LUKE 5:12-16",
+   "source": "sources/calvin-matthew/calcom31.ix.lxx.html",
+   "passages": [
+    [
+     "MAT",
+     8,
+     1,
+     8,
+     4
+    ],
+    [
+     "MRK",
+     1,
+     40,
+     1,
+     45
+    ],
+    [
+     "LUK",
+     5,
+     12,
+     5,
+     16
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 8:5-13; LUKE 7:1-10",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxi.html",
+   "passages": [
+    [
+     "MAT",
+     8,
+     5,
+     8,
+     13
+    ],
+    [
+     "LUK",
+     7,
+     1,
+     7,
+     10
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 8:19-22; LUKE 9:57-62",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxiii.html",
+   "passages": [
+    [
+     "MAT",
+     8,
+     19,
+     8,
+     22
+    ],
+    [
+     "LUK",
+     9,
+     57,
+     9,
+     62
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 9:1-8; MARK 2:1-12; LUKE 5:17-26",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxiv.html",
+   "passages": [
+    [
+     "MAT",
+     9,
+     1,
+     9,
+     8
+    ],
+    [
+     "MRK",
+     2,
+     1,
+     2,
+     12
+    ],
+    [
+     "LUK",
+     5,
+     17,
+     5,
+     26
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 9:9-13; MARK 2:13-17; LUKE 5:27-32",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxv.html",
+   "passages": [
+    [
+     "MAT",
+     9,
+     9,
+     9,
+     13
+    ],
+    [
+     "MRK",
+     2,
+     13,
+     2,
+     17
+    ],
+    [
+     "LUK",
+     5,
+     27,
+     5,
+     32
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 9:14-17; MARK 2:18-22; LUKE 5:33-39",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxvi.html",
+   "passages": [
+    [
+     "MAT",
+     9,
+     14,
+     9,
+     17
+    ],
+    [
+     "MRK",
+     2,
+     18,
+     2,
+     22
+    ],
+    [
+     "LUK",
+     5,
+     33,
+     5,
+     39
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 9:18-22; MARK 5:22-34; LUKE 8:40-48",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxvii.html",
+   "passages": [
+    [
+     "MAT",
+     9,
+     18,
+     9,
+     22
+    ],
+    [
+     "MRK",
+     5,
+     22,
+     5,
+     34
+    ],
+    [
+     "LUK",
+     8,
+     40,
+     8,
+     48
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 9:23-26; MARK 5:35-43; LUKE 8:49-56",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxviii.html",
+   "passages": [
+    [
+     "MAT",
+     9,
+     23,
+     9,
+     26
+    ],
+    [
+     "MRK",
+     5,
+     35,
+     5,
+     43
+    ],
+    [
+     "LUK",
+     8,
+     49,
+     8,
+     56
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 8:23-27; MARK 4:35-41; LUKE 8:22-25",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxi.html",
+   "passages": [
+    [
+     "MAT",
+     8,
+     23,
+     8,
+     27
+    ],
+    [
+     "MRK",
+     4,
+     35,
+     4,
+     41
+    ],
+    [
+     "LUK",
+     8,
+     22,
+     8,
+     25
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 8:28-34; MARK 5:1-20; LUKE 8:26-39",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxii.html",
+   "passages": [
+    [
+     "MAT",
+     8,
+     28,
+     8,
+     34
+    ],
+    [
+     "MRK",
+     5,
+     1,
+     5,
+     20
+    ],
+    [
+     "LUK",
+     8,
+     26,
+     8,
+     39
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 10:1-8; MARK 6:7; LUKE 9:1-2",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxiii.html",
+   "passages": [
+    [
+     "MAT",
+     10,
+     1,
+     10,
+     8
+    ],
+    [
+     "MRK",
+     6,
+     7,
+     6,
+     7
+    ],
+    [
+     "LUK",
+     9,
+     1,
+     9,
+     2
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 10:9-15; MARK 6:8-11; LUKE 9:3-5",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxiv.html",
+   "passages": [
+    [
+     "MAT",
+     10,
+     9,
+     10,
+     15
+    ],
+    [
+     "MRK",
+     6,
+     8,
+     6,
+     11
+    ],
+    [
+     "LUK",
+     9,
+     3,
+     9,
+     5
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 10:37-42; MARK 9:41; LUKE 14:25-33",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxix.html",
+   "passages": [
+    [
+     "MAT",
+     10,
+     37,
+     10,
+     42
+    ],
+    [
+     "MRK",
+     9,
+     41,
+     9,
+     41
+    ],
+    [
+     "LUK",
+     14,
+     25,
+     14,
+     33
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 10:16-20; LUKE 12:11-12",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxv.html",
+   "passages": [
+    [
+     "MAT",
+     10,
+     16,
+     10,
+     20
+    ],
+    [
+     "LUK",
+     12,
+     11,
+     12,
+     12
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 10:21-25; LUKE 6:40",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxvi.html",
+   "passages": [
+    [
+     "MAT",
+     10,
+     21,
+     10,
+     25
+    ],
+    [
+     "LUK",
+     6,
+     40,
+     6,
+     40
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 10:26-31; MARK 4:22-23; LUKE 8:17; 12:2-7",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxvii.html",
+   "passages": [
+    [
+     "MAT",
+     10,
+     26,
+     10,
+     31
+    ],
+    [
+     "MRK",
+     4,
+     22,
+     4,
+     23
+    ],
+    [
+     "LUK",
+     8,
+     17,
+     8,
+     17
+    ],
+    [
+     "LUK",
+     12,
+     2,
+     12,
+     7
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 10:32-35; MARK 8:38; LUKE 9:26; 12:8-9, 51-53",
+   "source": "sources/calvin-matthew/calcom31.ix.lxxxviii.html",
+   "passages": [
+    [
+     "MAT",
+     10,
+     32,
+     10,
+     35
+    ],
+    [
+     "MRK",
+     8,
+     38,
+     8,
+     38
+    ],
+    [
+     "LUK",
+     9,
+     26,
+     9,
+     26
+    ],
+    [
+     "LUK",
+     12,
+     8,
+     12,
+     9
+    ],
+    [
+     "LUK",
+     12,
+     51,
+     12,
+     53
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 1:1-17; LUKE 3:23-38",
+   "source": "sources/calvin-matthew/calcom31.ix.xiv.html",
+   "passages": [
+    [
+     "MAT",
+     1,
+     1,
+     1,
+     17
+    ],
+    [
+     "LUK",
+     3,
+     23,
+     3,
+     38
+    ]
+   ]
+  },
+  {
+   "heading": "MARK 3:13-19; LUKE 6:12-19",
+   "source": "sources/calvin-luke/calcom31.ix.xl.html",
+   "passages": [
+    [
+     "MRK",
+     3,
+     13,
+     3,
+     19
+    ],
+    [
+     "LUK",
+     6,
+     12,
+     6,
+     19
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 5:1-12; LUKE 6:20-26",
+   "source": "sources/calvin-matthew/calcom31.ix.xli.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     1,
+     5,
+     12
+    ],
+    [
+     "LUK",
+     6,
+     20,
+     6,
+     26
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 5:13-16; MARK 9:49-50; 4:21; LUKE 14:34-35; 8:16; 11:33",
+   "source": "sources/calvin-matthew/calcom31.ix.xlii.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     13,
+     5,
+     16
+    ],
+    [
+     "MRK",
+     9,
+     49,
+     9,
+     50
+    ],
+    [
+     "MRK",
+     4,
+     21,
+     4,
+     21
+    ],
+    [
+     "LUK",
+     14,
+     34,
+     14,
+     35
+    ],
+    [
+     "LUK",
+     8,
+     16,
+     8,
+     16
+    ],
+    [
+     "LUK",
+     11,
+     33,
+     11,
+     33
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 5:17-19; LUKE 16:17",
+   "source": "sources/calvin-matthew/calcom31.ix.xliii.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     17,
+     5,
+     19
+    ],
+    [
+     "LUK",
+     16,
+     17,
+     16,
+     17
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 5:38-41; LUKE 6:29-30",
+   "source": "sources/calvin-matthew/calcom31.ix.xlix.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     38,
+     5,
+     41
+    ],
+    [
+     "LUK",
+     6,
+     29,
+     6,
+     30
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 5:23-26; LUKE 12:58-59",
+   "source": "sources/calvin-matthew/calcom31.ix.xlv.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     23,
+     5,
+     26
+    ],
+    [
+     "LUK",
+     12,
+     58,
+     12,
+     59
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 5:31-32; LUKE 16:18",
+   "source": "sources/calvin-matthew/calcom31.ix.xlvii.html",
+   "passages": [
+    [
+     "MAT",
+     5,
+     31,
+     5,
+     32
+    ],
+    [
+     "LUK",
+     16,
+     18,
+     16,
+     18
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 3:11-12; MARK 1:7-8; LUKE 3:15-18",
+   "source": "sources/calvin-matthew/calcom31.ix.xxix.html",
+   "passages": [
+    [
+     "MAT",
+     3,
+     11,
+     3,
+     12
+    ],
+    [
+     "MRK",
+     1,
+     7,
+     1,
+     8
+    ],
+    [
+     "LUK",
+     3,
+     15,
+     3,
+     18
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 3:1-6; MARK 1:1-6; LUKE 3:1-6",
+   "source": "sources/calvin-matthew/calcom31.ix.xxvii.html",
+   "passages": [
+    [
+     "MAT",
+     3,
+     1,
+     3,
+     6
+    ],
+    [
+     "MRK",
+     1,
+     1,
+     1,
+     6
+    ],
+    [
+     "LUK",
+     3,
+     1,
+     3,
+     6
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 3:7-10; LUKE 3:7-14",
+   "source": "sources/calvin-matthew/calcom31.ix.xxviii.html",
+   "passages": [
+    [
+     "MAT",
+     3,
+     7,
+     3,
+     10
+    ],
+    [
+     "LUK",
+     3,
+     7,
+     3,
+     14
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 3:13-17; MARK 1:9-11; LUKE 3:21-23",
+   "source": "sources/calvin-matthew/calcom31.ix.xxx.html",
+   "passages": [
+    [
+     "MAT",
+     3,
+     13,
+     3,
+     17
+    ],
+    [
+     "MRK",
+     1,
+     9,
+     1,
+     11
+    ],
+    [
+     "LUK",
+     3,
+     21,
+     3,
+     23
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 4:1-4; MARK 1:12-13; LUKE 4:1-4",
+   "source": "sources/calvin-matthew/calcom31.ix.xxxi.html",
+   "passages": [
+    [
+     "MAT",
+     4,
+     1,
+     4,
+     4
+    ],
+    [
+     "MRK",
+     1,
+     12,
+     1,
+     13
+    ],
+    [
+     "LUK",
+     4,
+     1,
+     4,
+     4
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 4:5-11; MARK 1:13; LUKE 4:5-13",
+   "source": "sources/calvin-matthew/calcom31.ix.xxxii.html",
+   "passages": [
+    [
+     "MAT",
+     4,
+     5,
+     4,
+     11
+    ],
+    [
+     "MRK",
+     1,
+     13,
+     1,
+     13
+    ],
+    [
+     "LUK",
+     4,
+     5,
+     4,
+     13
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 4:12, 17; MARK 1:14-15;",
+   "source": "sources/calvin-matthew/calcom31.ix.xxxiii.html",
+   "passages": [
+    [
+     "MAT",
+     4,
+     12,
+     4,
+     12
+    ],
+    [
+     "MAT",
+     4,
+     17,
+     4,
+     17
+    ],
+    [
+     "MRK",
+     1,
+     14,
+     1,
+     15
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 8:14-18; MARK 1:29-39; LUKE 4:38-44",
+   "source": "sources/calvin-matthew/calcom31.ix.xxxix.html",
+   "passages": [
+    [
+     "MAT",
+     8,
+     14,
+     8,
+     18
+    ],
+    [
+     "MRK",
+     1,
+     29,
+     1,
+     39
+    ],
+    [
+     "LUK",
+     4,
+     38,
+     4,
+     44
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 4:18-25; MARK 1:16-20; LUKE 5:1-11",
+   "source": "sources/calvin-matthew/calcom31.ix.xxxvii.html",
+   "passages": [
+    [
+     "MAT",
+     4,
+     18,
+     4,
+     25
+    ],
+    [
+     "MRK",
+     1,
+     16,
+     1,
+     20
+    ],
+    [
+     "LUK",
+     5,
+     1,
+     5,
+     11
+    ]
+   ]
+  },
+  {
+   "heading": "MARK 1:21-28; LUKE 4:31-36",
+   "source": "sources/calvin-luke/calcom31.ix.xxxviii.html",
+   "passages": [
+    [
+     "MRK",
+     1,
+     21,
+     1,
+     28
+    ],
+    [
+     "LUK",
+     4,
+     31,
+     4,
+     36
+    ]
+   ]
+  },
+  {
+   "heading": "MARK 6:12-13; LUKE 9:6",
+   "source": "sources/calvin-luke/calcom32.ii.i.html",
+   "passages": [
+    [
+     "MRK",
+     6,
+     12,
+     6,
+     13
+    ],
+    [
+     "LUK",
+     9,
+     6,
+     9,
+     6
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 11:1-6; LUKE 7:18-23",
+   "source": "sources/calvin-matthew/calcom32.ii.ii.html",
+   "passages": [
+    [
+     "MAT",
+     11,
+     1,
+     11,
+     6
+    ],
+    [
+     "LUK",
+     7,
+     18,
+     7,
+     23
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 11:7-15; LUKE 7:24-28",
+   "source": "sources/calvin-matthew/calcom32.ii.iii.html",
+   "passages": [
+    [
+     "MAT",
+     11,
+     7,
+     11,
+     15
+    ],
+    [
+     "LUK",
+     7,
+     24,
+     7,
+     28
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 11:16-19; Luke 7:29-35",
+   "source": "sources/calvin-matthew/calcom32.ii.iv.html",
+   "passages": [
+    [
+     "MAT",
+     11,
+     16,
+     11,
+     19
+    ],
+    [
+     "LUK",
+     7,
+     29,
+     7,
+     35
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 12:1-8; Mark 2:23-28; Luke 6:1-5",
+   "source": "sources/calvin-matthew/calcom32.ii.ix.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     1,
+     12,
+     8
+    ],
+    [
+     "MRK",
+     2,
+     23,
+     2,
+     28
+    ],
+    [
+     "LUK",
+     6,
+     1,
+     6,
+     5
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 16:5-12; Mark 8:14-21; Luke 12:1",
+   "source": "sources/calvin-matthew/calcom32.ii.l.html",
+   "passages": [
+    [
+     "MAT",
+     16,
+     5,
+     16,
+     12
+    ],
+    [
+     "MRK",
+     8,
+     14,
+     8,
+     21
+    ],
+    [
+     "LUK",
+     12,
+     1,
+     12,
+     1
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 16:13-19; Mark 8:27-29; Luke 9:18-20",
+   "source": "sources/calvin-matthew/calcom32.ii.lii.html",
+   "passages": [
+    [
+     "MAT",
+     16,
+     13,
+     16,
+     19
+    ],
+    [
+     "MRK",
+     8,
+     27,
+     8,
+     29
+    ],
+    [
+     "LUK",
+     9,
+     18,
+     9,
+     20
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 16:20-28; Mark 8:30-38, 9:1; Luke 9:21-27",
+   "source": "sources/calvin-matthew/calcom32.ii.liii.html",
+   "passages": [
+    [
+     "MAT",
+     16,
+     20,
+     16,
+     28
+    ],
+    [
+     "MRK",
+     8,
+     30,
+     8,
+     38
+    ],
+    [
+     "MRK",
+     9,
+     1,
+     9,
+     1
+    ],
+    [
+     "LUK",
+     9,
+     21,
+     9,
+     27
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 17:1-8; Mark 9:2-8; Luke 9:28-36",
+   "source": "sources/calvin-matthew/calcom32.ii.liv.html",
+   "passages": [
+    [
+     "MAT",
+     17,
+     1,
+     17,
+     8
+    ],
+    [
+     "MRK",
+     9,
+     2,
+     9,
+     8
+    ],
+    [
+     "LUK",
+     9,
+     28,
+     9,
+     36
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 18:6-10; Mark 9:42-48; Luke 17:1-2",
+   "source": "sources/calvin-matthew/calcom32.ii.lix.html",
+   "passages": [
+    [
+     "MAT",
+     18,
+     6,
+     18,
+     10
+    ],
+    [
+     "MRK",
+     9,
+     42,
+     9,
+     48
+    ],
+    [
+     "LUK",
+     17,
+     1,
+     17,
+     2
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 17:9-13; Mark9:9-13; Luke 9:36",
+   "source": "sources/calvin-matthew/calcom32.ii.lv.html",
+   "passages": [
+    [
+     "MAT",
+     17,
+     9,
+     17,
+     13
+    ],
+    [
+     "LUK",
+     9,
+     36,
+     9,
+     36
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 17:14-18; Mark 9:14-27; Luke 9:37-43",
+   "source": "sources/calvin-matthew/calcom32.ii.lvi.html",
+   "passages": [
+    [
+     "MAT",
+     17,
+     14,
+     17,
+     18
+    ],
+    [
+     "MRK",
+     9,
+     14,
+     9,
+     27
+    ],
+    [
+     "LUK",
+     9,
+     37,
+     9,
+     43
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 17:19-21; Mark 9:28-29; Luke 17:5-6",
+   "source": "sources/calvin-matthew/calcom32.ii.lvii.html",
+   "passages": [
+    [
+     "MAT",
+     17,
+     19,
+     17,
+     21
+    ],
+    [
+     "MRK",
+     9,
+     28,
+     9,
+     29
+    ],
+    [
+     "LUK",
+     17,
+     5,
+     17,
+     6
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 17:22-23, 18:1-5; Mark 9:30-37; Luke 9:43-48",
+   "source": "sources/calvin-matthew/calcom32.ii.lviii.html",
+   "passages": [
+    [
+     "MAT",
+     17,
+     22,
+     17,
+     23
+    ],
+    [
+     "MAT",
+     18,
+     1,
+     18,
+     5
+    ],
+    [
+     "MRK",
+     9,
+     30,
+     9,
+     37
+    ],
+    [
+     "LUK",
+     9,
+     43,
+     9,
+     48
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 18:11-14; Luke 15:1-10",
+   "source": "sources/calvin-matthew/calcom32.ii.lx.html",
+   "passages": [
+    [
+     "MAT",
+     18,
+     11,
+     18,
+     14
+    ],
+    [
+     "LUK",
+     15,
+     1,
+     15,
+     10
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 18:15-20; Luke 17:3",
+   "source": "sources/calvin-matthew/calcom32.ii.lxiii.html",
+   "passages": [
+    [
+     "MAT",
+     18,
+     15,
+     18,
+     20
+    ],
+    [
+     "LUK",
+     17,
+     3,
+     17,
+     3
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 18:21-35 Luke 17:4",
+   "source": "sources/calvin-matthew/calcom32.ii.lxiv.html",
+   "passages": [
+    [
+     "MAT",
+     18,
+     21,
+     18,
+     35
+    ],
+    [
+     "LUK",
+     17,
+     4,
+     17,
+     4
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 19:13-15; Mark 10:13-16; Luke 18:15-17",
+   "source": "sources/calvin-matthew/calcom32.ii.lxix.html",
+   "passages": [
+    [
+     "MAT",
+     19,
+     13,
+     19,
+     15
+    ],
+    [
+     "MRK",
+     10,
+     13,
+     10,
+     16
+    ],
+    [
+     "LUK",
+     18,
+     15,
+     18,
+     17
+    ]
+   ]
+  },
+  {
+   "heading": "MaTTHEW 19:1-2; Mark 9:38-40, 10:1; Luke 9:49-56",
+   "source": "sources/calvin-matthew/calcom32.ii.lxvi.html",
+   "passages": [
+    [
+     "MAT",
+     19,
+     1,
+     19,
+     2
+    ],
+    [
+     "MRK",
+     9,
+     38,
+     9,
+     40
+    ],
+    [
+     "MRK",
+     10,
+     1,
+     10,
+     1
+    ],
+    [
+     "LUK",
+     9,
+     49,
+     9,
+     56
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 19:3-9; Mark 10:2-12",
+   "source": "sources/calvin-matthew/calcom32.ii.lxvii.html",
+   "passages": [
+    [
+     "MAT",
+     19,
+     3,
+     19,
+     9
+    ],
+    [
+     "MRK",
+     10,
+     2,
+     10,
+     12
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 19:16-22; Mark 10:17-22; Luke 18:18-23",
+   "source": "sources/calvin-matthew/calcom32.ii.lxx.html",
+   "passages": [
+    [
+     "MAT",
+     19,
+     16,
+     19,
+     22
+    ],
+    [
+     "MRK",
+     10,
+     17,
+     10,
+     22
+    ],
+    [
+     "LUK",
+     18,
+     18,
+     18,
+     23
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 19:23-26; Mark 10:23-27; Luke 18:24-27",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxi.html",
+   "passages": [
+    [
+     "MAT",
+     19,
+     23,
+     19,
+     26
+    ],
+    [
+     "MRK",
+     10,
+     23,
+     10,
+     27
+    ],
+    [
+     "LUK",
+     18,
+     24,
+     18,
+     27
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 19:27-30; Mark 10:28-31; Luke 18:28-30; 22:28-30",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxii.html",
+   "passages": [
+    [
+     "MAT",
+     19,
+     27,
+     19,
+     30
+    ],
+    [
+     "MRK",
+     10,
+     28,
+     10,
+     31
+    ],
+    [
+     "LUK",
+     18,
+     28,
+     18,
+     30
+    ],
+    [
+     "LUK",
+     22,
+     28,
+     22,
+     30
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 20:17-19; Mark 10:32-34; Luke 18:31-34",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxiv.html",
+   "passages": [
+    [
+     "MAT",
+     20,
+     17,
+     20,
+     19
+    ],
+    [
+     "MRK",
+     10,
+     32,
+     10,
+     34
+    ],
+    [
+     "LUK",
+     18,
+     31,
+     18,
+     34
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 25:14-30; Luke 19:11-28",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxix.html",
+   "passages": [
+    [
+     "MAT",
+     25,
+     14,
+     25,
+     30
+    ],
+    [
+     "LUK",
+     19,
+     11,
+     19,
+     28
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 20:20-23; Mark 10:35-40",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxv.html",
+   "passages": [
+    [
+     "MAT",
+     20,
+     20,
+     20,
+     23
+    ],
+    [
+     "MRK",
+     10,
+     35,
+     10,
+     40
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 20:24-28; Mark 10:41-45; Luke 22:24-27",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxvi.html",
+   "passages": [
+    [
+     "MAT",
+     20,
+     24,
+     20,
+     28
+    ],
+    [
+     "MRK",
+     10,
+     41,
+     10,
+     45
+    ],
+    [
+     "LUK",
+     22,
+     24,
+     22,
+     27
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 20:29-34; Mark 10:46-52; Luke 18:35-43",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxvii.html",
+   "passages": [
+    [
+     "MAT",
+     20,
+     29,
+     20,
+     34
+    ],
+    [
+     "MRK",
+     10,
+     46,
+     10,
+     52
+    ],
+    [
+     "LUK",
+     18,
+     35,
+     18,
+     43
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 21:1-9; Mark 11:1-10; Luke 19:29-38",
+   "source": "sources/calvin-matthew/calcom32.ii.lxxx.html",
+   "passages": [
+    [
+     "MAT",
+     21,
+     1,
+     21,
+     9
+    ],
+    [
+     "MRK",
+     11,
+     1,
+     11,
+     10
+    ],
+    [
+     "LUK",
+     19,
+     29,
+     19,
+     38
+    ]
+   ]
+  },
+  {
+   "heading": "matthew 11:20-24; luke 10:13-16",
+   "source": "sources/calvin-matthew/calcom32.ii.vi.html",
+   "passages": [
+    [
+     "MAT",
+     11,
+     20,
+     11,
+     24
+    ],
+    [
+     "LUK",
+     10,
+     13,
+     10,
+     16
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 11:25-30; Luke 10:21-22",
+   "source": "sources/calvin-matthew/calcom32.ii.viii.html",
+   "passages": [
+    [
+     "MAT",
+     11,
+     25,
+     11,
+     30
+    ],
+    [
+     "LUK",
+     10,
+     21,
+     10,
+     22
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 12:9-13; Mark 3:1-5; Luke 6:6-10",
+   "source": "sources/calvin-matthew/calcom32.ii.x.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     9,
+     12,
+     13
+    ],
+    [
+     "MRK",
+     3,
+     1,
+     3,
+     5
+    ],
+    [
+     "LUK",
+     6,
+     6,
+     6,
+     10
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 12:14-21; Mark 3:6-12; Luke 6:11",
+   "source": "sources/calvin-matthew/calcom32.ii.xi.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     14,
+     12,
+     21
+    ],
+    [
+     "MRK",
+     3,
+     6,
+     3,
+     12
+    ],
+    [
+     "LUK",
+     6,
+     11,
+     6,
+     11
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 12:22-24; Mark 3:20-22; Luke 11:14-15",
+   "source": "sources/calvin-matthew/calcom32.ii.xii.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     22,
+     12,
+     24
+    ],
+    [
+     "MRK",
+     3,
+     20,
+     3,
+     22
+    ],
+    [
+     "LUK",
+     11,
+     14,
+     11,
+     15
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 12:25-32; Mark 3:23-30; Luke 11:16-23; 12:10",
+   "source": "sources/calvin-matthew/calcom32.ii.xiii.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     25,
+     12,
+     32
+    ],
+    [
+     "MRK",
+     3,
+     23,
+     3,
+     30
+    ],
+    [
+     "LUK",
+     11,
+     16,
+     11,
+     23
+    ],
+    [
+     "LUK",
+     12,
+     10,
+     12,
+     10
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 13:18-23; Mark 4:13-20; Luke 8:11-15",
+   "source": "sources/calvin-matthew/calcom32.ii.xix.html",
+   "passages": [
+    [
+     "MAT",
+     13,
+     18,
+     13,
+     23
+    ],
+    [
+     "MRK",
+     4,
+     13,
+     4,
+     20
+    ],
+    [
+     "LUK",
+     8,
+     11,
+     8,
+     15
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 14:1-2; Mark 6:14-16; Luke 9:7-9",
+   "source": "sources/calvin-matthew/calcom32.ii.xl.html",
+   "passages": [
+    [
+     "MAT",
+     14,
+     1,
+     14,
+     2
+    ],
+    [
+     "MRK",
+     6,
+     14,
+     6,
+     16
+    ],
+    [
+     "LUK",
+     9,
+     7,
+     9,
+     9
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 14:3-12; Mark 6:17-29",
+   "source": "sources/calvin-matthew/calcom32.ii.xli.html",
+   "passages": [
+    [
+     "MAT",
+     14,
+     3,
+     14,
+     12
+    ],
+    [
+     "MRK",
+     6,
+     17,
+     6,
+     29
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 14:13-21; Mark 6:30-44; Luke 9:10-17",
+   "source": "sources/calvin-matthew/calcom32.ii.xlii.html",
+   "passages": [
+    [
+     "MAT",
+     14,
+     13,
+     14,
+     21
+    ],
+    [
+     "MRK",
+     6,
+     30,
+     6,
+     44
+    ],
+    [
+     "LUK",
+     9,
+     10,
+     9,
+     17
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 14:22-33; Mark 6:45-52",
+   "source": "sources/calvin-matthew/calcom32.ii.xliii.html",
+   "passages": [
+    [
+     "MAT",
+     14,
+     22,
+     14,
+     33
+    ],
+    [
+     "MRK",
+     6,
+     45,
+     6,
+     52
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 14:34-36; Mark 6:53-56",
+   "source": "sources/calvin-matthew/calcom32.ii.xliv.html",
+   "passages": [
+    [
+     "MAT",
+     14,
+     34,
+     14,
+     36
+    ],
+    [
+     "MRK",
+     6,
+     53,
+     6,
+     56
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 16:1-4; Mark 8:11-13; Luke 12:54-57",
+   "source": "sources/calvin-matthew/calcom32.ii.xlix.html",
+   "passages": [
+    [
+     "MAT",
+     16,
+     1,
+     16,
+     4
+    ],
+    [
+     "MRK",
+     8,
+     11,
+     8,
+     13
+    ],
+    [
+     "LUK",
+     12,
+     54,
+     12,
+     57
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 15:1-9; Mark 7:1-13",
+   "source": "sources/calvin-matthew/calcom32.ii.xlv.html",
+   "passages": [
+    [
+     "MAT",
+     15,
+     1,
+     15,
+     9
+    ],
+    [
+     "MRK",
+     7,
+     1,
+     7,
+     13
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 15:10-20; Mark 7:14-23; Luke 6:39",
+   "source": "sources/calvin-matthew/calcom32.ii.xlvi.html",
+   "passages": [
+    [
+     "MAT",
+     15,
+     10,
+     15,
+     20
+    ],
+    [
+     "MRK",
+     7,
+     14,
+     7,
+     23
+    ],
+    [
+     "LUK",
+     6,
+     39,
+     6,
+     39
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 15:21-28; Mark 7:24-30",
+   "source": "sources/calvin-matthew/calcom32.ii.xlvii.html",
+   "passages": [
+    [
+     "MAT",
+     15,
+     21,
+     15,
+     28
+    ],
+    [
+     "MRK",
+     7,
+     24,
+     7,
+     30
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 15:29-39; Mark 7:31-37, 8:1-10",
+   "source": "sources/calvin-matthew/calcom32.ii.xlviii.html",
+   "passages": [
+    [
+     "MAT",
+     15,
+     29,
+     15,
+     39
+    ],
+    [
+     "MRK",
+     7,
+     31,
+     7,
+     37
+    ],
+    [
+     "MRK",
+     8,
+     1,
+     8,
+     10
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 12:43-45; Luke 11:24-26",
+   "source": "sources/calvin-matthew/calcom32.ii.xv.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     43,
+     12,
+     45
+    ],
+    [
+     "LUK",
+     11,
+     24,
+     11,
+     26
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 12:46-50; Mark 3:31-35; Luke 11:27-28; 8:19-21",
+   "source": "sources/calvin-matthew/calcom32.ii.xvi.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     46,
+     12,
+     50
+    ],
+    [
+     "MRK",
+     3,
+     31,
+     3,
+     35
+    ],
+    [
+     "LUK",
+     11,
+     27,
+     11,
+     28
+    ],
+    [
+     "LUK",
+     8,
+     19,
+     8,
+     21
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 12:38-42; Luke 11:16, 29-32",
+   "source": "sources/calvin-matthew/calcom32.ii.xvii.html",
+   "passages": [
+    [
+     "MAT",
+     12,
+     38,
+     12,
+     42
+    ],
+    [
+     "LUK",
+     11,
+     16,
+     11,
+     16
+    ],
+    [
+     "LUK",
+     11,
+     29,
+     11,
+     32
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 13:1-17; Mark 4:1-12, 24-25; Luke 8:1-10, 18; 10:23-24",
+   "source": "sources/calvin-matthew/calcom32.ii.xviii.html",
+   "passages": [
+    [
+     "MAT",
+     13,
+     1,
+     13,
+     17
+    ],
+    [
+     "MRK",
+     4,
+     1,
+     4,
+     12
+    ],
+    [
+     "MRK",
+     4,
+     24,
+     4,
+     25
+    ],
+    [
+     "LUK",
+     8,
+     1,
+     8,
+     10
+    ],
+    [
+     "LUK",
+     8,
+     18,
+     8,
+     18
+    ],
+    [
+     "LUK",
+     10,
+     23,
+     10,
+     24
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 13:31-35; Mark 4:26-34; Luke 13:18-22",
+   "source": "sources/calvin-matthew/calcom32.ii.xxi.html",
+   "passages": [
+    [
+     "MAT",
+     13,
+     31,
+     13,
+     35
+    ],
+    [
+     "MRK",
+     4,
+     26,
+     4,
+     34
+    ],
+    [
+     "LUK",
+     13,
+     18,
+     13,
+     22
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 22:1-14; Luke 14:15-24",
+   "source": "sources/calvin-matthew/calcom32.ii.xxxii.html",
+   "passages": [
+    [
+     "MAT",
+     22,
+     1,
+     22,
+     14
+    ],
+    [
+     "LUK",
+     14,
+     15,
+     14,
+     24
+    ]
+   ]
+  },
+  {
+   "heading": "Matthew 13:53-58; Mark 6:1-6",
+   "source": "sources/calvin-matthew/calcom32.ii.xxxix.html",
+   "passages": [
+    [
+     "MAT",
+     13,
+     53,
+     13,
+     58
+    ],
+    [
+     "MRK",
+     6,
+     1,
+     6,
+     6
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 21:10-22; MARK 11:11-24; LUKE 19:39-48",
+   "source": "sources/calvin-matthew/calcom33.ii.i.html",
+   "passages": [
+    [
+     "MAT",
+     21,
+     10,
+     21,
+     22
+    ],
+    [
+     "MRK",
+     11,
+     11,
+     11,
+     24
+    ],
+    [
+     "LUK",
+     19,
+     39,
+     19,
+     48
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 21:23-27; MARK 11:27-33; LUKE 20:1-8",
+   "source": "sources/calvin-matthew/calcom33.ii.ii.html",
+   "passages": [
+    [
+     "MAT",
+     21,
+     23,
+     21,
+     27
+    ],
+    [
+     "MRK",
+     11,
+     27,
+     11,
+     33
+    ],
+    [
+     "LUK",
+     20,
+     1,
+     20,
+     8
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 21:33-46; MARK 12:1-12; LUKE 20:9-19",
+   "source": "sources/calvin-matthew/calcom33.ii.iv.html",
+   "passages": [
+    [
+     "MAT",
+     21,
+     33,
+     21,
+     46
+    ],
+    [
+     "MRK",
+     12,
+     1,
+     12,
+     12
+    ],
+    [
+     "LUK",
+     20,
+     9,
+     20,
+     19
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 23:1-12; MARK 12:38-39; LUKE 11:43, 45-46; 20:45-46",
+   "source": "sources/calvin-matthew/calcom33.ii.ix.html",
+   "passages": [
+    [
+     "MAT",
+     23,
+     1,
+     23,
+     12
+    ],
+    [
+     "MRK",
+     12,
+     38,
+     12,
+     39
+    ],
+    [
+     "LUK",
+     11,
+     43,
+     11,
+     43
+    ],
+    [
+     "LUK",
+     11,
+     45,
+     11,
+     46
+    ],
+    [
+     "LUK",
+     20,
+     45,
+     20,
+     46
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 28:16-20; MARK 16:15-18",
+   "source": "sources/calvin-matthew/calcom33.ii.li.html",
+   "passages": [
+    [
+     "MAT",
+     28,
+     16,
+     28,
+     20
+    ],
+    [
+     "MRK",
+     16,
+     15,
+     16,
+     18
+    ]
+   ]
+  },
+  {
+   "heading": "MARK 16:19-20; LUKE 24:50-53",
+   "source": "sources/calvin-luke/calcom33.ii.lii.html",
+   "passages": [
+    [
+     "MRK",
+     16,
+     19,
+     16,
+     20
+    ],
+    [
+     "LUK",
+     24,
+     50,
+     24,
+     53
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 22:15-22; MARK 12:13-17; LUKE 20:20-26",
+   "source": "sources/calvin-matthew/calcom33.ii.v.html",
+   "passages": [
+    [
+     "MAT",
+     22,
+     15,
+     22,
+     22
+    ],
+    [
+     "MRK",
+     12,
+     13,
+     12,
+     17
+    ],
+    [
+     "LUK",
+     20,
+     20,
+     20,
+     26
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 22:23-33; MARK 12:18-27; LUKE 20:27-40",
+   "source": "sources/calvin-matthew/calcom33.ii.vi.html",
+   "passages": [
+    [
+     "MAT",
+     22,
+     23,
+     22,
+     33
+    ],
+    [
+     "MRK",
+     12,
+     18,
+     12,
+     27
+    ],
+    [
+     "LUK",
+     20,
+     27,
+     20,
+     40
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 22:34-40; MARK 12:28-34; LUKE 10:25-37",
+   "source": "sources/calvin-matthew/calcom33.ii.vii.html",
+   "passages": [
+    [
+     "MAT",
+     22,
+     34,
+     22,
+     40
+    ],
+    [
+     "MRK",
+     12,
+     28,
+     12,
+     34
+    ],
+    [
+     "LUK",
+     10,
+     25,
+     10,
+     37
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 22:41-46; MARK 12:35-37; LUKE 20:41-44",
+   "source": "sources/calvin-matthew/calcom33.ii.viii.html",
+   "passages": [
+    [
+     "MAT",
+     22,
+     41,
+     22,
+     46
+    ],
+    [
+     "MRK",
+     12,
+     35,
+     12,
+     37
+    ],
+    [
+     "LUK",
+     20,
+     41,
+     20,
+     44
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 23:13-15; MARK 12:40 LUKE 11:52; 20:47",
+   "source": "sources/calvin-matthew/calcom33.ii.x.html",
+   "passages": [
+    [
+     "MAT",
+     23,
+     13,
+     23,
+     15
+    ],
+    [
+     "MRK",
+     12,
+     40,
+     12,
+     40
+    ],
+    [
+     "LUK",
+     11,
+     52,
+     11,
+     52
+    ],
+    [
+     "LUK",
+     20,
+     47,
+     20,
+     47
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 23:23-28; LUKE 11:42, 44",
+   "source": "sources/calvin-matthew/calcom33.ii.xii.html",
+   "passages": [
+    [
+     "MAT",
+     23,
+     23,
+     23,
+     28
+    ],
+    [
+     "LUK",
+     11,
+     42,
+     11,
+     42
+    ],
+    [
+     "LUK",
+     11,
+     44,
+     11,
+     44
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 23:29-39 LUKE 11:47-51; 13:34-35; 11:53-54",
+   "source": "sources/calvin-matthew/calcom33.ii.xiii.html",
+   "passages": [
+    [
+     "MAT",
+     23,
+     29,
+     23,
+     39
+    ],
+    [
+     "LUK",
+     11,
+     47,
+     11,
+     51
+    ],
+    [
+     "LUK",
+     13,
+     34,
+     13,
+     35
+    ],
+    [
+     "LUK",
+     11,
+     53,
+     11,
+     54
+    ]
+   ]
+  },
+  {
+   "heading": "MARK 12:41-44; LUKE 21:1-4",
+   "source": "sources/calvin-luke/calcom33.ii.xiv.html",
+   "passages": [
+    [
+     "MRK",
+     12,
+     41,
+     12,
+     44
+    ],
+    [
+     "LUK",
+     21,
+     1,
+     21,
+     4
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 24:32-36; MARK 13:28-32; LUKE 21:29-33",
+   "source": "sources/calvin-matthew/calcom33.ii.xix.html",
+   "passages": [
+    [
+     "MAT",
+     24,
+     32,
+     24,
+     36
+    ],
+    [
+     "MRK",
+     13,
+     28,
+     13,
+     32
+    ],
+    [
+     "LUK",
+     21,
+     29,
+     21,
+     33
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:33-38; MARK 15:22-28; LUKE 23:33-34, 38",
+   "source": "sources/calvin-matthew/calcom33.ii.xl.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     33,
+     27,
+     38
+    ],
+    [
+     "MRK",
+     15,
+     22,
+     15,
+     28
+    ],
+    [
+     "LUK",
+     23,
+     33,
+     23,
+     34
+    ],
+    [
+     "LUK",
+     23,
+     38,
+     23,
+     38
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:39-44; MARK 15:29-32; LUKE 23:35-37, 39-42",
+   "source": "sources/calvin-matthew/calcom33.ii.xli.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     39,
+     27,
+     44
+    ],
+    [
+     "MRK",
+     15,
+     29,
+     15,
+     32
+    ],
+    [
+     "LUK",
+     23,
+     35,
+     23,
+     37
+    ],
+    [
+     "LUK",
+     23,
+     39,
+     23,
+     42
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:45-56; MARK 15:33-41; LUKE 23:44-49",
+   "source": "sources/calvin-matthew/calcom33.ii.xlii.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     45,
+     27,
+     56
+    ],
+    [
+     "MRK",
+     15,
+     33,
+     15,
+     41
+    ],
+    [
+     "LUK",
+     23,
+     44,
+     23,
+     49
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:57-61; MARK 15:42-47; LUKE 23:50-56",
+   "source": "sources/calvin-matthew/calcom33.ii.xliii.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     57,
+     27,
+     61
+    ],
+    [
+     "MRK",
+     15,
+     42,
+     15,
+     47
+    ],
+    [
+     "LUK",
+     23,
+     50,
+     23,
+     56
+    ]
+   ]
+  },
+  {
+   "heading": "MARK 16:13,14; LUKE 24:31-40",
+   "source": "sources/calvin-luke/calcom33.ii.xlix.html",
+   "passages": [
+    [
+     "MRK",
+     16,
+     13,
+     16,
+     13
+    ],
+    [
+     "MRK",
+     16,
+     14,
+     16,
+     14
+    ],
+    [
+     "LUK",
+     24,
+     31,
+     24,
+     40
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 28:1-7; MARK 16:1-7; LUKE 24:1-8",
+   "source": "sources/calvin-matthew/calcom33.ii.xlv.html",
+   "passages": [
+    [
+     "MAT",
+     28,
+     1,
+     28,
+     7
+    ],
+    [
+     "MRK",
+     16,
+     1,
+     16,
+     7
+    ],
+    [
+     "LUK",
+     24,
+     1,
+     24,
+     8
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 28:8-10; MARK 16:8-11; LUKE 24:9-12",
+   "source": "sources/calvin-matthew/calcom33.ii.xlvi.html",
+   "passages": [
+    [
+     "MAT",
+     28,
+     8,
+     28,
+     10
+    ],
+    [
+     "MRK",
+     16,
+     8,
+     16,
+     11
+    ],
+    [
+     "LUK",
+     24,
+     9,
+     24,
+     12
+    ]
+   ]
+  },
+  {
+   "heading": "MARK 16:12; LUKE 24:13-30",
+   "source": "sources/calvin-luke/calcom33.ii.xlviii.html",
+   "passages": [
+    [
+     "MRK",
+     16,
+     12,
+     16,
+     12
+    ],
+    [
+     "LUK",
+     24,
+     13,
+     24,
+     30
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 24:1-8; MARK 13:1-8; LUKE 21:5-11",
+   "source": "sources/calvin-matthew/calcom33.ii.xv.html",
+   "passages": [
+    [
+     "MAT",
+     24,
+     1,
+     24,
+     8
+    ],
+    [
+     "MRK",
+     13,
+     1,
+     13,
+     8
+    ],
+    [
+     "LUK",
+     21,
+     5,
+     21,
+     11
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 24:9-14; MARK 13:9-13; LUKE 21:12-19",
+   "source": "sources/calvin-matthew/calcom33.ii.xvi.html",
+   "passages": [
+    [
+     "MAT",
+     24,
+     9,
+     24,
+     14
+    ],
+    [
+     "MRK",
+     13,
+     9,
+     13,
+     13
+    ],
+    [
+     "LUK",
+     21,
+     12,
+     21,
+     19
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 24:15-28; MARK 13:14-23; LUKE 21:20-24; 17:22-25",
+   "source": "sources/calvin-matthew/calcom33.ii.xvii.html",
+   "passages": [
+    [
+     "MAT",
+     24,
+     15,
+     24,
+     28
+    ],
+    [
+     "MRK",
+     13,
+     14,
+     13,
+     23
+    ],
+    [
+     "LUK",
+     21,
+     20,
+     21,
+     24
+    ],
+    [
+     "LUK",
+     17,
+     22,
+     17,
+     25
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 24:29-31; MARK 13:24-27; LUKE 21:25-28",
+   "source": "sources/calvin-matthew/calcom33.ii.xviii.html",
+   "passages": [
+    [
+     "MAT",
+     24,
+     29,
+     24,
+     31
+    ],
+    [
+     "MRK",
+     13,
+     24,
+     13,
+     27
+    ],
+    [
+     "LUK",
+     21,
+     25,
+     21,
+     28
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 24:37-42; MARK 13:33; LUKE 17:26-37; 21:34-36",
+   "source": "sources/calvin-matthew/calcom33.ii.xx.html",
+   "passages": [
+    [
+     "MAT",
+     24,
+     37,
+     24,
+     42
+    ],
+    [
+     "MRK",
+     13,
+     33,
+     13,
+     33
+    ],
+    [
+     "LUK",
+     17,
+     26,
+     17,
+     37
+    ],
+    [
+     "LUK",
+     21,
+     34,
+     21,
+     36
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 24:43-51; MARK 13:34-37; LUKE 12:35-50",
+   "source": "sources/calvin-matthew/calcom33.ii.xxi.html",
+   "passages": [
+    [
+     "MAT",
+     24,
+     43,
+     24,
+     51
+    ],
+    [
+     "MRK",
+     13,
+     34,
+     13,
+     37
+    ],
+    [
+     "LUK",
+     12,
+     35,
+     12,
+     50
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 25:31-46; LUKE 21:37-38",
+   "source": "sources/calvin-matthew/calcom33.ii.xxiii.html",
+   "passages": [
+    [
+     "MAT",
+     25,
+     31,
+     25,
+     46
+    ],
+    [
+     "LUK",
+     21,
+     37,
+     21,
+     38
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:1-13; MARK 14:1-9; LUKE 22:1-2",
+   "source": "sources/calvin-matthew/calcom33.ii.xxiv.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     1,
+     26,
+     13
+    ],
+    [
+     "MRK",
+     14,
+     1,
+     14,
+     9
+    ],
+    [
+     "LUK",
+     22,
+     1,
+     22,
+     2
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:14-20; MARK 14:10-17; LUKE 22:3-14",
+   "source": "sources/calvin-matthew/calcom33.ii.xxv.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     14,
+     26,
+     20
+    ],
+    [
+     "MRK",
+     14,
+     10,
+     14,
+     17
+    ],
+    [
+     "LUK",
+     22,
+     3,
+     22,
+     14
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:21-25; MARK 14:18-21; LUKE 22:15-16, 21-23",
+   "source": "sources/calvin-matthew/calcom33.ii.xxvi.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     21,
+     26,
+     25
+    ],
+    [
+     "MRK",
+     14,
+     18,
+     14,
+     21
+    ],
+    [
+     "LUK",
+     22,
+     15,
+     22,
+     16
+    ],
+    [
+     "LUK",
+     22,
+     21,
+     22,
+     23
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:26-30; MARK 14:22-26; LUKE 22:17-20",
+   "source": "sources/calvin-matthew/calcom33.ii.xxvii.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     26,
+     26,
+     30
+    ],
+    [
+     "MRK",
+     14,
+     22,
+     14,
+     26
+    ],
+    [
+     "LUK",
+     22,
+     17,
+     22,
+     20
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:31-35; MARK 14:27-31; LUKE 22:31-34",
+   "source": "sources/calvin-matthew/calcom33.ii.xxviii.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     31,
+     26,
+     35
+    ],
+    [
+     "MRK",
+     14,
+     27,
+     14,
+     31
+    ],
+    [
+     "LUK",
+     22,
+     31,
+     22,
+     34
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:36-44; MARK 14:32-40; LUKE 22:39-46",
+   "source": "sources/calvin-matthew/calcom33.ii.xxx.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     36,
+     26,
+     44
+    ],
+    [
+     "MRK",
+     14,
+     32,
+     14,
+     40
+    ],
+    [
+     "LUK",
+     22,
+     39,
+     22,
+     46
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:45-50; MARK 14:41-46; LUKE 22:47-48",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxi.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     45,
+     26,
+     50
+    ],
+    [
+     "MRK",
+     14,
+     41,
+     14,
+     46
+    ],
+    [
+     "LUK",
+     22,
+     47,
+     22,
+     48
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:51-56; MARK 14:47-52; LUKE 22:49-53",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxii.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     51,
+     26,
+     56
+    ],
+    [
+     "MRK",
+     14,
+     47,
+     14,
+     52
+    ],
+    [
+     "LUK",
+     22,
+     49,
+     22,
+     53
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:57-61; MARK 14:53-59; LUKE 22:54",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxiii.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     57,
+     26,
+     61
+    ],
+    [
+     "MRK",
+     14,
+     53,
+     14,
+     59
+    ],
+    [
+     "LUK",
+     22,
+     54,
+     22,
+     54
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:62-68; MARK 14:60-65; LUKE 22:63-71",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxiv.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     62,
+     26,
+     68
+    ],
+    [
+     "MRK",
+     14,
+     60,
+     14,
+     65
+    ],
+    [
+     "LUK",
+     22,
+     63,
+     22,
+     71
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:24-32; MARK 15:15-21; LUKE 23:24-32",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxix.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     24,
+     27,
+     32
+    ],
+    [
+     "MRK",
+     15,
+     15,
+     15,
+     21
+    ],
+    [
+     "LUK",
+     23,
+     24,
+     23,
+     32
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 26:69-75; MARK 14:66-72; LUKE 22:55-62",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxv.html",
+   "passages": [
+    [
+     "MAT",
+     26,
+     69,
+     26,
+     75
+    ],
+    [
+     "MRK",
+     14,
+     66,
+     14,
+     72
+    ],
+    [
+     "LUK",
+     22,
+     55,
+     22,
+     62
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:1-10; MARK 15:1; LUKE 23:1",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxvi.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     1,
+     27,
+     10
+    ],
+    [
+     "MRK",
+     15,
+     1,
+     15,
+     1
+    ],
+    [
+     "LUK",
+     23,
+     1,
+     23,
+     1
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:11-14; MARK 15:2-5; LUKE 23:2-12",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxvii.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     11,
+     27,
+     14
+    ],
+    [
+     "MRK",
+     15,
+     2,
+     15,
+     5
+    ],
+    [
+     "LUK",
+     23,
+     2,
+     23,
+     12
+    ]
+   ]
+  },
+  {
+   "heading": "MATTHEW 27:15-23; MARK 15:6-14; LUKE 23:13-23",
+   "source": "sources/calvin-matthew/calcom33.ii.xxxviii.html",
+   "passages": [
+    [
+     "MAT",
+     27,
+     15,
+     27,
+     23
+    ],
+    [
+     "MRK",
+     15,
+     6,
+     15,
+     14
+    ],
+    [
+     "LUK",
+     23,
+     13,
+     23,
+     23
+    ]
+   ]
+  }
+ ]
+}
