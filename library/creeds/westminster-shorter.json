@@ -1,0 +1,768 @@
+{
+ "id": "westminster-shorter",
+ "title": "The Westminster Shorter Catechism",
+ "kind": "catechism",
+ "tradition": "Reformed (Presbyterian)",
+ "year": 1647,
+ "edition": "Philip Schaff, The Creeds of Christendom, with a History and Critical Notes, Vol. III, The Evangelical Protestant Creeds, with Translations (New York: Harper & Brothers, 1877), CCEL edition (from a printing marked 'Fourth Edition—Revised and Enlarged', Baker Book House paperback, Grand Rapids, 1977, reprinted by arrangement with Harper and Row; copyright 1877 by Harper & Brothers, 1905 and 1919 by David S. Schaff)",
+ "translation": null,
+ "published": 1877,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/creeds3.iv.xviii.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: Philip Schaff died in 1893; CCEL transcribes a later printing of Schaff, revised by David S. Schaff (copyright 1905 and 1919) and holding matter added up to 1928; confirm against a scan of the 1877 first edition that this document reads the same there, and David S. Schaff's dates if a revision of his is in it"
+ },
+ "notes": "The one hundred and seven questions, in the English column of Schaff's parallel English and Latin, conformed (Schaff says) to the edition of the Presbyterian Board; each section is a question with its answer (Question 74 is printed without the stop after its number). The Ten Commandments, the Lord's Prayer and the Creed printed after the questions are not included. Schaff's footnotes are left out; Scripture references CCEL marks in the text are its cites.",
+ "status": "ai_draft",
+ "sections": [
+  {
+   "id": "iv.xviii-p2.12",
+   "label": null,
+   "text": "Question. 1. What is the chief end of man?\n\nAnswer. Man's chief end is to glorify God, and to enjoy him forever.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.19",
+   "label": "Ques. 2",
+   "text": "Ques. 2. What rule hath God given to direct us how we may glorify and enjoy him?\n\nAns. The Word of God, which is contained in the Scriptures of the Old and New Testaments, is the only rule to direct us how we may glorify and enjoy him.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.27",
+   "label": "Ques. 3",
+   "text": "Ques. 3. What do the Scriptures principally teach?\n\nAns. The Scriptures principally teach what man is to believe concerning God, and what duty God requires of man.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.34",
+   "label": null,
+   "text": "Ques.4. What is GOD?\n\nAns. God is a Spirit, infinite, eternal, and unchangeable, in his being, wisdom, power, holiness, justice, goodness, and truth.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.46",
+   "label": "Ques. 5",
+   "text": "Ques. 5. Are there more Gods than one?\n\nAns. There is but one only, the living and true God.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.52",
+   "label": "Ques. 6",
+   "text": "Ques. 6. How many persons are there in the Godhead?\n\nAns. There are three persons in the Godhead: the Father, the Son, and the Holy Ghost; and these three are one God, the same in substance, equal in power and glory.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.58",
+   "label": "Ques. 7",
+   "text": "Ques. 7. What are the decrees of God?\n\nAns. The decrees of God are his eternal purpose according to the counsel of his will, whereby, for his own glory, he hath fore-ordained whatsoever comes to pass.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.64",
+   "label": "Ques. 8",
+   "text": "Ques. 8. How doth God execute his decrees?\n\nAns. God executeth his decrees in the works of creation and providence.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.70",
+   "label": "Ques. 9",
+   "text": "Ques. 9. What is the work of creation?\n\nAns. The work of creation is God's making all things of nothing, by the word of his power, in the space of six days, and all very good.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.76",
+   "label": "Ques. 10",
+   "text": "Ques. 10. How did God create man?\n\nAns. God created man, male and female, after his own image, in knowledge, righteousness, and holiness, with dominion over the creatures.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.87",
+   "label": "Ques. 11",
+   "text": "Ques. 11. What are God's works of providence?\n\nAns. God's works of providence are his most holy, wise, and powerful preserving and governing all his creatures, and all their actions.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.93",
+   "label": "Ques. 12",
+   "text": "Ques. 12. What special act of providence did God exercise towards man, in the estate wherein he was created?\n\nAns. When God had created man, he entered into a covenant of life with him, upon condition of perfect obedience; forbidding him to eat of the tree of knowledge of good and evil, upon pain of death.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.99",
+   "label": "Ques. 13",
+   "text": "Ques. 13. Did our first parents continue in the estate wherein they were created?\n\nAns. Our first parents, being left to the freedom of their own will, fell from the estate wherein they were created, by sinning against God.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.105",
+   "label": "Ques. 14",
+   "text": "Ques. 14. What is sin?\n\nAns. Sin is any want of conformity unto, or transgression of, the law of God.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.111",
+   "label": "Ques. 15",
+   "text": "Ques. 15. What was the sin whereby our first parents fell from the estate wherein they were created?\n\nAns. The sin whereby our first parents fell from the estate wherein they were created, was their eating the forbidden fruit.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.122",
+   "label": "Ques. 16",
+   "text": "Ques. 16. Did all mankind fall in Adam's first transgression?\n\nAns. The covenant being made with Adam, not only for himself, but for his posterity, all mankind descending from him by ordinary generation, sinned in him, and fell with him, in his first transgression.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.128",
+   "label": "Ques. 17",
+   "text": "Ques. 17. Into what estate did the fall bring mankind?\n\nAns. The fall brought mankind into an estate of sin and misery.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.134",
+   "label": "Ques. 18",
+   "text": "Ques. 18. Wherein consists the sinfulness of that estate whereinto man fell?\n\nAns. The sinfulness of that estate whereinto man fell, consists in the guilt of Adam's first sin, the want of original righteousness, and the corruption of his whole nature, which is commonly called original sin; together with all actual transgressions which proceed from it.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.141",
+   "label": "Ques. 19",
+   "text": "Ques. 19. What is the misery of that estate whereinto man fell?\n\nAns. All mankind by their fall lost communion with God, are under his wrath and curse, and so made liable to all the miseries in this life, to death itself, and to the pains of hell forever.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.153",
+   "label": "Ques. 20",
+   "text": "Ques. 20. Did God leave all mankind, to perish in the estate of sin and misery?\n\nAns. God, having out of his mere good pleasure, from all eternity, elected some to everlasting life, did enter into a covenant of grace, to deliver them out of the estate of sin and misery, and to bring them into an estate of salvation by a Redeemer.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.159",
+   "label": "Ques. 21",
+   "text": "Ques. 21. Who is the Redeemer of God's elect?\n\nAns. The only Redeemer of God's elect is the Lord Jesus Christ, who being the eternal Son of God became man, and so was, and continueth to be, God and man, in two distinct natures, and one person forever.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.168",
+   "label": "Ques. 22",
+   "text": "Ques. 22. How did Christ, being the Son of God, become man?\n\nAns. Christ, the Son of God, became man, by taking to himself a true body, and a reasonable soul, being conceived by the power of the Holy Ghost, in the womb of the Virgin Mary, and born of her, yet without sin.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.174",
+   "label": "Ques. 23",
+   "text": "Ques. 23. What offices doth Christ execute as our Redeemer?\n\nAns. Christ, as our Redeemer, executeth the offices of a Prophet, of a Priest, and of a King, both in his estate of humiliation and exaltation.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.185",
+   "label": "Ques. 24",
+   "text": "Ques. 24. How doth Christ execute the office of a Prophet?\n\nAns. Christ executeth the office of a Prophet, in revealing to us by his Word and Spirit, the will of God for our salvation.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.191",
+   "label": "Ques. 25",
+   "text": "Ques. 25. How doth Christ execute the office of a Priest?\n\nAns. Christ executeth the office of a Priest, in his once offering up of himself a sacrifice to satisfy divine justice, and reconcile us to God, and in making continual intercession for us.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.198",
+   "label": "Ques. 26",
+   "text": "Ques. 26. How doth Christ execute the office of a King?\n\nAns. Christ executeth the office of a King, in subduing us to himself, in ruling and defending us, and in restraining and conquering all his and our enemies.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.205",
+   "label": "Ques. 27",
+   "text": "Ques. 27. Wherein did Christ's humiliation consist?\n\nAns. Christ's humiliation consisted in his being born, and that in a low condition, made under the law, undergoing the miseries of this life, the wrath of God, and the cursed death of the cross; in being buried, and continuing under the power of death for a time.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.213",
+   "label": "Ques. 28",
+   "text": "Ques. 28. Wherein consisteth Christ's exaltation?\n\nAns. Christ's exaltation consisteth in his rising again from the dead on the third day, in ascending up into heaven, in sitting at the right hand of God the Father, and in coming to judge the world at the last day.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.219",
+   "label": "Ques. 29",
+   "text": "Ques. 29. How are we made partakers of the redemption purchased by Christ?\n\nAns. We are made partakers of the redemption purchased by Christ, by the effectual application of it to us by his Holy Spirit.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.225",
+   "label": "Ques. 30",
+   "text": "Ques. 30. How doth the Spirit apply to us the redemption purchased by Christ?\n\nAns. The Spirit applieth to us the redemption purchased by Christ, by working faith in us, and thereby uniting us to Christ in our effectual calling.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.231",
+   "label": "Ques. 31",
+   "text": "Ques. 31. What is effectual calling?\n\nAns. Effectual calling is the work of God's Spirit, whereby, convincing us of our sin and misery, enlightening our minds in the knowledge of Christ, and renewing our wills, he doth persuade and enable us to embrace Jesus Christ, freely offered to us in the gospel.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.237",
+   "label": "Ques. 32",
+   "text": "Ques. 32. What benefits do they that are effectually called partake of in this life?\n\nAns. They that are effectually called do in this life partake of justification, adoption, sanctification, and the several benefits which, in this life, do either accompany or flow from them.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.248",
+   "label": "Ques. 33",
+   "text": "Ques. 33. What is justification?\n\nAns. Justification is an act of God's free grace, wherein he pardoneth all our sins, and accepteth us as righteous in his sight, only for the righteousness of Christ imputed to us, and received by faith alone.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.254",
+   "label": "Ques. 34",
+   "text": "Ques. 34. What is adoption?\n\nAns. Adoption is an act of God's free grace, whereby we are received into the number, and have a right to all the privileges, of the sons of God.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.260",
+   "label": "Ques. 35",
+   "text": "Ques. 35. What is sanctification?\n\nAns. Sanctification is the work of God's free grace, whereby we are renewed in the whole man after the image of God, and are enabled more and more to die unto sin, and live unto righteousness.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.266",
+   "label": "Ques. 36",
+   "text": "Ques. 36. What are the benefits which in this life do accompany or flow from justification, adoption, and sanctification?\n\nAns. The benefits which in this life do accompany or flow from justification, adoption, and sanctification, are, assurance of God's love, peace of conscience, joy in the Holy Ghost, increase of grace, and perseverance therein to the end.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.277",
+   "label": "Ques. 37",
+   "text": "Ques. 37. What benefits do believers receive from Christ at death?\n\nAns. The souls of believers are, at their death, made perfect in holiness, and do immediately pass into glory; and their bodies, being still united to Christ, do rest in their graves till the resurrection.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.283",
+   "label": "Ques. 38",
+   "text": "Ques. 38. What benefits do believers receive from Christ at the resurrection?\n\nAns. At the resurrection, believers being raised up in glory, shall be openly acknowledged and acquitted in the day of judgment, and made perfectly blessed in the full enjoying of God to all eternity.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.289",
+   "label": "Ques. 39",
+   "text": "Ques. 39. What is the duty which God requireth of man?\n\nAns. The duty which God requireth of man is obedience to his revealed will.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.295",
+   "label": "Ques. 40",
+   "text": "Ques. 40. What did God at first reveal to man for the rule of his obedience?\n\nAns. The rule which God at first revealed to man, for his obedience, was the moral law.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.301",
+   "label": "Ques. 41",
+   "text": "Ques. 41. Wherein is the moral law summarily comprehended?\n\nAns. The moral law is summarily comprehended in the ten commandments.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.309",
+   "label": "Ques. 42",
+   "text": "Ques. 42. What is the sum of the ten commandments?\n\nAns. The sum of the ten commandments is, to love the Lord our God with all our heart, with all our soul, with all our strength, and with all our mind; and our neighbor as ourselves.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.315",
+   "label": "Ques. 43",
+   "text": "Ques. 43. What is the preface to the ten commandments?\n\nAns. The preface to the ten commandments is in these words: I am the Lord thy God, which brought thee out of the land of Egypt, out of the house of bondage.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.321",
+   "label": "Ques. 44",
+   "text": "Ques. 44. What doth the preface to the ten commandments teach us?\n\nAns. The preface to the ten commandments teacheth us, that because God is the Lord, and our God and Redeemer, therefore we are bound to keep all his commandments.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.327",
+   "label": "Ques. 45",
+   "text": "Ques. 45. Which is the first commandment?\n\nAns. The first commandment is, Thou shalt have no other gods before me.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.333",
+   "label": "Ques. 46",
+   "text": "Ques. 46. What is required in the first commandment?\n\nAns. The first commandment requireth us to know and acknowledge God, to be the only true God, and our God; and to worship and glorify him accordingly.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.341",
+   "label": "Ques. 47",
+   "text": "Ques. 47. What is forbidden in the first commandment?\n\nAns. The first commandment forbiddeth the denying, or not worshiping and glorifying the true God, as God, and our God; and the giving that worship and glory to any other which is due to him alone.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.347",
+   "label": "Ques. 48",
+   "text": "Ques. 48. What are we specially taught by these words, \"before me,\" in the first commandment?\n\nAns. These words, \"before me\" in the first commandment, teach us that God, who seeth all things, taketh notice of, and is much displeased with, the sin of having any other God.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.353",
+   "label": "Ques. 49",
+   "text": "Ques. 49. Which is the second commandment?\n\nAns. The second commandment is, Thou shalt not make unto thee any graven image, or any likeness of any thing that is in heaven above, or that is in the earth beneath, or that is in the water under the earth; thou shalt not bow down thyself to them, nor serve them; for I the Lord thy God am a jealous God, visiting the iniquity of the fathers upon the children, unto the third and fourth generation of them that hate me, and showing mercy unto thousands of them that love me and Jceep my commandments.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.361",
+   "label": "Ques. 50",
+   "text": "Ques. 50. What is required in the second commandment?\n\nAns. The second commandment requireth the receiving, observing, and keeping pure and entire, all such religious worship and ordinances as God hath appointed in his Word.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.367",
+   "label": "Ques. 51",
+   "text": "Ques. 51. What is forbidden in the second commandment?\n\nAns. The second commandment forbiddeth the worshiping of God by images, or any other way not appointed in his Word.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.373",
+   "label": "Ques. 52",
+   "text": "Ques. 52. What are the reasons annexed to the second commandment?\n\nAns. The reasons annexed to the second commandment are, God's sovereignty over us, his propriety in us, and the zeal he hath to his own worship.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.381",
+   "label": "Ques. 53",
+   "text": "Ques. 53. Which is the third commandment?\n\nAns. The third commandment is, Thou shalt not take the name of the Lord thy God in vain: for the Lord will not hold him guiltless that taketh his name in vain.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.387",
+   "label": "Ques. 54",
+   "text": "Ques. 54. What is required in the third commandment?\n\nAns. The third commandment requireth the holy and reverent use of God's names, titles, attributes, ordinances, word, and works.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.395",
+   "label": "Ques. 55",
+   "text": "Ques. 55. What is forbidden in the third commandment?\n\nAns. The third commandment forbiddeth all profaning or abusing of any thing whereby God maketh himself known.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.401",
+   "label": "Ques. 56",
+   "text": "Ques. 56. What is the reason annexed to the third commandment?\n\nAns. The reason annexed to the third commandment is, that however the breakers of this commandment may escape punishment from men, yet the Lord our God will not suffer them to escape his righteous judgment.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.407",
+   "label": "Ques. 57",
+   "text": "Ques. 57. Which is the fourth commandment?\n\nAns. The fourth commandment is, Remember the Sabbath-day to keep it holy. Six days shalt thou labor, and do all thy work: but the seventh day is the Sabbath of the Lord thy God: in it thou shalt not do any work, thou, nor thy son, nor thy daughter, thy man-servant, nor thy maid-servant, nor thy cattle, nor thy stranger that is within thy gates; for in six days the Lord made heaven and earth, the sea, and all that in them is, and rested the seventh day: wherefore the Lord blessed the Sabbath-day and hallowed it.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.413",
+   "label": "Ques. 58",
+   "text": "Ques. 58. What is required in the fourth commandment?\n\nAns. The fourth commandment requireth the keeping holy to God such set times as he hath appointed in his Word; expressly one whole day in seven, to be a holy Sabbath to himself.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.425",
+   "label": "Ques. 59",
+   "text": "Ques. 59. Which day of the seven hath God appointed to be the weekly Sabbath?\n\nAns. From the beginning of the world to the resurrection of Christ, God appointed the seventh day of the week to be the weekly Sabbath; and the first day of the week, ever since, to continue to the end of the world, which is the Christian Sabbath.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.432",
+   "label": "Ques. 60",
+   "text": "Ques. 60. How is the Sabbath to be sanctified?\n\nAns. The Sabbath is to be sanctified by a holy resting all that day, even from such worldly employments and recreations as are lawful on other days; and spending the whole time in the public and private exercises of God's worship, except so much as is to be taken up in the works of necessity and mercy.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.438",
+   "label": "Ques. 61",
+   "text": "Ques. 61. What isforbidden in the fourth commandment?\n\nAns. The fourth commandment forbiddeth the omission, or careless performance, of the duties required, and the profaning the day by idleness, or doing that which is in itself sinful, or by unnecessary thoughts, words, or works about our worldly employments and recreations.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.452",
+   "label": "Ques. 62",
+   "text": "Ques. 62. What are the reasons annexed to the fourth commandment?\n\nAns. The reasons annexed to the fourth commandment are, God's allowing us six days of the week for our own employments, his challenging a special propriety in the seventh, his own example, and his blessing the Sabbath-day.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.460",
+   "label": "Ques. 63",
+   "text": "Ques. 63. Whichis the fifth commandment?\n\nAns. The fifth commandment is, Honor thy father and thy mother: that thy days may be long upon the land which the Lord thy God giveth thee.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.467",
+   "label": "Ques. 64",
+   "text": "Ques. 64. What is required in the fifth commandment?\n\nAns. The fifth commandment requireth the preserving the honor of, and performing the duties belonging to, every one in their several places and relations, as superiors, inferiors, or equals.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.476",
+   "label": "Ques. 65",
+   "text": "Ques. 65. What is forbidden in the fifth commandment?\n\nAns. The fifth commandment forbiddeth the neglecting of, or doing any thing against, the honor and duty which belongeth to every one in their several places and relations.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.482",
+   "label": "Ques. 66",
+   "text": "Ques. 66. What is the reason annexed to the fifth commandment?\n\nAns. The reason annexed to the fifth commandment is, a promise of long life and prosperity (as far as it shall serve for God's glory, and their own good) to all such as keep this commandment.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.488",
+   "label": "Ques. 67",
+   "text": "Ques. 67. Which is the sixth commandment?\n\nAns. The sixth commandment is, Thou shalt not kill.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.494",
+   "label": "Ques. 68",
+   "text": "Ques. 68. What is required in the sixth commandment?\n\nAns. The sixth commandment requireth all lawful endeavors to preserve our own life, and the life of others.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.500",
+   "label": "Ques. 69",
+   "text": "Ques. 69. What is forbidden in the sixth commandment?\n\nAns. The sixth commandment forbiddeth the taking away of our own life, or the life of our neighbor unjustly, or whatsoever tendeth thereunto.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.506",
+   "label": "Ques. 70",
+   "text": "Ques. 70. Which is the seventh commandment?\n\nAns. The seventh commandment is, Thou shalt not commit adultery.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.517",
+   "label": "Ques. 71",
+   "text": "Ques. 71. What is required in the seventh commandment?\n\nAns. The seventh commandment requireth the preservation of our own and our neighbor's chastity, in heart, speech, and behavior.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.523",
+   "label": "Ques. 72",
+   "text": "Ques. 72. What is forbidden in the seventh commandment?\n\nAns. The seventh commandment forbiddeth all unchaste thoughts, words, and actions.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.529",
+   "label": "Ques. 73",
+   "text": "Ques. 73. Which is the eighth commandment?\n\nAns. The eighth commandment is, Thou shalt not steal.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.535",
+   "label": null,
+   "text": "Ques. 74 What is required in the eighth commandment?\n\nAns. The eighth commandment requireth the lawful procuring and furthering the wealth and outward estate of ourselves and others.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.541",
+   "label": "Ques. 75",
+   "text": "Ques. 75. What is forbidden in the eighth commandment?\n\nAns. The eighth commandment forbiddeth whatsoever doth, or may, unjustly hinder our own, or our neighbor's wealth or outward estate.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.547",
+   "label": "Ques. 76",
+   "text": "Ques. 76. Whichis the ninth commandment?\n\nAns. The ninth commandment is, Thou shalt not hear false witness against thy neighbor?",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.556",
+   "label": "Ques. 77",
+   "text": "Ques. 77. What is required in the ninth commandment?\n\nAns. The ninth commandment requireth the maintaining and promoting of truth between man and man, and of our own and our neighbor's good name, especially in witness-bearing.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.562",
+   "label": "Ques. 78",
+   "text": "Ques. 78. What is forbidden in the ninth commandment?\n\nAns. The ninth commandment forbiddeth whatsoever is prejudicial to truth, or injurious to our own or our neighbor's good name.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.568",
+   "label": "Ques. 79",
+   "text": "Ques. 79. Whichis the tenth commandment?\n\nAns. The tenth commandment is, Thou shalt not covet thy neighbor's house, thou shalt not covet thy neighbor's wife, nor his man-servant, nor his maid-servant, nor his ox, nor his ass, nor any thing that is thy neighbor's.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.575",
+   "label": "Ques. 80",
+   "text": "Ques. 80. What is required in the tenth commandment?\n\nAns. The tenth commandment requireth full contentment with our own condition, with a right and charitable frame of spirit toward our neighbor, and all that is his.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.581",
+   "label": "Ques. 81",
+   "text": "Ques. 81. What is forbidden in the tenth commandment?\n\nAns. The tenth commandment forbiddeth all discontentment with our own estate, envying or grieving at the good of our neighbor, and all inordinate motions or affections to any thing that is his.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.593",
+   "label": "Ques. 82",
+   "text": "Ques. 82. Is any man able perfectly to keep the commandments of God?\n\nAns. No mere man, since the fall, is able, in this life, perfectly to keep the commandments of God; but doth daily break them, in thought, word, and deed.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.599",
+   "label": "Ques. 83",
+   "text": "Ques. 83. Are all transgressions of the law equally heinous?\n\nAns. Some sins in themselves, and by reason of several aggravations, are more heinous in the sight of God than others.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.605",
+   "label": "Ques. 84",
+   "text": "Ques. 84. What doth every sin deserve?\n\nAns. Every sin deserveth God's wrath and curse, both in this life and that which is to come.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.611",
+   "label": "Ques. 85",
+   "text": "Ques. 85. What doth God require of us, that we may escape his wrath and curse, due to us for sin?\n\nAns. To escape the wrath and curse of God, due to us for sin, God requireth of us faith in Jesus Christ, repentance unto life, with the diligent use of all the outward means whereby Christ communicateth to us the benefits of redemption.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.619",
+   "label": "Ques. 86",
+   "text": "Ques. 86. What is faith in Jesus Christ?\n\nAns. Faith in Jesus Christ is a saving grace, whereby we receive and rest upon him alone for salvation, as he is offered to us in the gospel.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.625",
+   "label": "Ques. 87",
+   "text": "Ques. 87. What is repentance unto life?\n\nAns. Repentance unto life is a saving grace, whereby a sinner, out of a true sense of his sin, and apprehension of the mercy of God in Christ, doth, with grief and hatred of his sin, turn from it unto God, with full purpose of, and endeavor after, new obedience.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.632",
+   "label": "Ques. 88",
+   "text": "Ques. 88. What are the outward and ordinary means whereby Christ communicateth to us the benefits of redemption?\n\nAns. The outward and ordinary means whereby Christ communicateth to us the benefits of redemption, are his ordinances, especially the word, sacraments, and prayer; all which are made effectual to the elect for salvation.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.638",
+   "label": "Ques. 89",
+   "text": "Ques. 89. How is the word made effectual to salvation?\n\nAns. The Spirit of God maketh the reading, but especially the preaching of the word, an effectual means of convincing and converting sinners, and of building them up in holiness and comfort through faith unto salvation.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.649",
+   "label": "Ques. 90",
+   "text": "Ques. 90. How is the Word to be read and heard, that it may become effectual to salvation?\n\nAns. That the Word may become effectual to salvation, we must attend thereunto with diligence, preparation, and prayer; receive it with faith and love, lay it up in our hearts, and practice it in our lives.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.655",
+   "label": "Ques. 91",
+   "text": "Ques. 91. How do the sacraments become effectual means of salvation?\n\nAns. The sacraments become effectual means of salvation, not from any virtue in them, or in him that doth administer them, but only by the blessing of Christ, and the working of his Spirit in them that by faith receive them.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.661",
+   "label": "Ques. 92",
+   "text": "Ques. 92. What is a sacrament?\n\nAns. A sacrament is a holy ordinance instituted by Christ; wherein, by sensible signs, Christ and the benefits of the new covenant are represented, sealed, and applied to believers.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.667",
+   "label": "Ques. 93",
+   "text": "Ques. 93. Which are the sacraments of the New Testament?\n\nAns. The sacraments of the New Testament are Baptism and the Lord's Supper.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.673",
+   "label": "Ques. 94",
+   "text": "Ques. 94. What is Baptism?\n\nAns. Baptism is a sacrament, wherein the washing with water, in the name of the Father, and of the Son, and of the Holy Ghost, doth signify and seal our ingrafting into Christ and partaking of the benefits of the covenant of grace, and our engagement to be the Lord's.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.684",
+   "label": "Ques. 95",
+   "text": "Ques. 95. To whom is Baptism to be administered?\n\nAns. Baptism is not to be administered to any that are out of the visible Church, till they profess their faith in Christ, and obedience to him; but the infants of such as are members of the visible church, are to be baptized.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.690",
+   "label": "Ques. 96",
+   "text": "Ques. 96. What is the Lord's Supper?\n\nAns. The Lord's Supper is a sacrament, wherein, by giving and receiving bread and wine, according to Christ's appointment, his death is showed forth, and the worthy receivers are, not after a corporal and carnal manner, but by faith, made partakers of his body and blood, with all his benefits, to their spiritual nourishment and growth in grace.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.696",
+   "label": "Ques. 97",
+   "text": "Ques. 97. What is required to the worthy receiving of the Lord's Supper?\n\nAns. It is required of them that would worthily partake of the Lord's Supper, that they examine themselves of their knowledge to discern the Lord's body, of their faith to feed upon him, of their repentance, love, and new obedience; lest coming unworthily, they eat and drink judgment to themselves.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.707",
+   "label": "Ques. 98",
+   "text": "Ques. 98. What is prayer?\n\nAns. Prayer is an offering up of our desires unto God, for things agreeable to his will, in the name of Christ, with confession of our sins, and thankful acknowledgment of his mercies.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.713",
+   "label": "Ques. 99",
+   "text": "Ques. 99. What rule hath God given for our direction in prayer?\n\nAns. The whole Word of God is of use to direct us in prayer, but the special rule of direction is that form of prayer which Christ taught his disciples, commonly called, The Lord's Prayer.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.719",
+   "label": "Ques. 100",
+   "text": "Ques. 100. What doth the preface of the Lord's Prayer teach us?\n\nAns. The preface of the Lord's Prayer, which is, 'Our Father which art in heaven,' teacheth us to draw near to God with all holy reverence and confidence, as children to a father, able and ready to help us; and that we should pray with and for others.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.726",
+   "label": "Ques. 101",
+   "text": "Ques. 101. What do we pray for in the first petition?\n\nAns. In the first petition, which is, 'Hallowed be thy name,' we pray that God would enable us and others to glorify him in all that whereby he maketh himself known, and that he would dispose all things to his own glory.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.737",
+   "label": "Ques. 102",
+   "text": "Ques. 102. What do we pray for in the second petition?\n\nAns. In the second petition, which is, 'Thy kingdom, come,' we pray that Satan's kingdom may be destroyed, and that the kingdom of grace may be advanced, ourselves and others brought into it, and kept in it, and that the kingdom of glory may be hastened.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.744",
+   "label": "Ques. 103",
+   "text": "Ques. 103. What do we pray for in the third petition?\n\nAns. In the third petition, which is, 'Thy will be done on earth as it is in heaven,' we pray that God by his grace would make us able and willing to know, obey, and submit to his will in all things, as the angels do in heaven.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.750",
+   "label": "Ques. 104",
+   "text": "Ques. 104. What do we pray for in the fourth petition?\n\nAns. In the fourth petition, which is, ',' we pray that of God's free gift we may receive a competent portion of the good things of this life, and enjoy his blessing with them.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.758",
+   "label": "Ques. 105",
+   "text": "Ques. 105. What do we pray for in the fifth petition?\n\nAns. In the fifth petition, which is, 'And forgive us our debts as we forgive our debtors,' we pray that God, for Christ's sake, would freely pardon all our sins; which we are the rather encouraged to ask, because by his grace we are enabled from the heart to forgive others.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.764",
+   "label": "Ques. 106",
+   "text": "Ques. 106. What do we pray for in the sixth petition?\n\nAns. In the sixth petition, which is, 'And lead us not into temptation, but deliver us from evil,' we pray that God would either keep us from being tempted to sin, or support and deliver us when we are tempted.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  },
+  {
+   "id": "iv.xviii-p2.770",
+   "label": "Ques. 107",
+   "text": "Ques. 107. What doth the conclusion of the Lord's Prayer teach us?\n\nAns. The conclusion of the Lord's Prayer, which is, 'For thine is the kingdom, and the power and the glory forever, Amen,' teacheth us to take our encouragement in prayer from God only, and in our prayers to praise him; ascribing kingdom, power, and glory to him; and in testimony of our desire and assurance to be heard, we say, Amen.",
+   "source": "creeds3.iv.xviii.html",
+   "cites": []
+  }
+ ]
+}
