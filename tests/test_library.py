@@ -1004,7 +1004,7 @@ class Site(unittest.TestCase):
         self.assertIn("<h1>Tractate 1</h1>", page)
         # Section 13 is the passage Logia sets beside John 1:3 and the Catena quotes.
         sec = page[page.index('id="s13"'):page.index('id="s14"')]
-        self.assertIn('class="lg-held"', sec)
+        self.assertRegex(sec, r'class="lg-held[" ]')
         self.assertIn('href="/jhn/1/#v3-augustine">In Logia on John 1:3', sec)
         self.assertIn("Catena Aurea", sec)
         with open(os.path.join(build_site.SITE, "works", "chrysostom", "index.html"), encoding="utf-8") as f:
