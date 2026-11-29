@@ -3429,3 +3429,13 @@ section.lg-voice:focus { outline: 2px solid var(--accent-soft); outline-offset: 
 .cx-see[open] summary, .lg-see[open] summary { margin-bottom: 6px; }
 .cx-see p, .lg-see p { margin: 0 0 8px; }
 .cx-parallels { margin: 0 0 10px; font-size: 14px; }
+
+/* The original beside the English (library/originals/): the commentator's own
+   Latin or Greek, folded under the excerpt on verse pages and reader cards */
+.lg-orig, .cx-orig { margin: 12px 0 4px; border-left: 2px solid var(--line-strong); padding: 2px 0 2px 14px; }
+.lg-orig summary, .cx-orig summary { cursor: pointer; font-family: var(--sans); font-size: 13.5px; font-weight: 600; color: var(--accent); }
+.lg-orig-text, .cx-orig-text { font-family: var(--serif); font-size: 15.5px; line-height: 1.6; color: var(--text); margin-top: 8px; }
+.lg-orig-text p, .cx-orig-text p { margin: 0 0 10px; }
+.lg-orig-note, .cx-orig-note { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
+.lg-orig-note .lg-ai, .cx-orig-note .lg-ai { margin-left: 4px; }
+@media print { .lg-orig:not([open]) { display: none; } }
