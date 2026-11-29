@@ -861,8 +861,10 @@ footer.site .lg-foot-col h2 a:hover { color: var(--accent); }
 
 /* The commentators' lifetimes on one line of centuries (/commentators/),
    coloured by era from the early church's gold to the 1800s' indigo. */
-/* The five eras, each its own hue (ochre, plum, teal, indigo, brick) so the
+/* The five eras, each its own hue (ochre, plum, teal, steel blue, brick) so the
    Reformation and the Puritans, or the 1700s and 1800s, never look alike.
+   The Puritans and the 1700s are steel blue, not indigo, so their dots and
+   bars never read as links (the site's indigo).
    Each hue is mixed with the theme's text colour: darker on the light and
    sepia pages, lighter on dark and night, so text in --bg on an era colour,
    and an era colour as text, keep their contrast in every theme. */
@@ -870,7 +872,7 @@ html {
   --lg-era-0: color-mix(in oklab, #b27a12 62%, var(--text));
   --lg-era-1: color-mix(in oklab, #8a4fb0 62%, var(--text));
   --lg-era-2: color-mix(in oklab, #18877f 62%, var(--text));
-  --lg-era-3: color-mix(in oklab, #4848c8 62%, var(--text));
+  --lg-era-3: color-mix(in oklab, #2f72b4 62%, var(--text));
   --lg-era-4: color-mix(in oklab, #c2452f 62%, var(--text));
 }
 .lg-era-0 { --era: var(--lg-era-0); }
@@ -3731,3 +3733,162 @@ main > .lg-hero ~ .lg-block { margin-top: 64px; }
 .lg-orig-note, .cx-orig-note { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
 .lg-orig-note .lg-ai, .cx-orig-note .lg-ai { margin-left: 4px; }
 @media print { .lg-orig:not([open]) { display: none; } }
+
+/* ---- Round eight: the book arts, continued -------------------------------- */
+/* The divine name in capitals and small capitals ("The LORD", divine_caps in
+   scripts/build_site.py); full size where a label is already in capitals. */
+.lg-sc { font-size: .8em; letter-spacing: .04em; }
+:is(.eyebrow:not(.lg-trail), .label, .lg-rubric, .lg-finis-h, .lg-lead, .lg-ref, .cx-era) .lg-sc { font-size: inherit; letter-spacing: inherit; }
+/* A folded excerpt's fade no longer clips its hung opening quotation mark. */
+.lg-folded { margin-left: -.6em; padding-left: .6em; }
+/* Verse pages: a gold fleuron between one voice and the next, not a hairline. */
+.lg-verse-main .lg-voice { border-bottom: 0; }
+.lg-verse-main .lg-voice + .lg-voice::before { content: "❦"; display: block; text-align: center; font-family: var(--serif); font-size: 21px;
+  line-height: 1; color: var(--gold); margin: 6px 0 4px; }
+/* The verse a little larger, the largest words on its page after the title. */
+.lg-verse-main .lg-vtext p { font-size: calc(25px * var(--read-scale)); line-height: 1.45; text-wrap: pretty; }
+@media (max-width: 560px) { .lg-verse-main .lg-vtext p { font-size: calc(21px * var(--read-scale)); } }
+/* The Catena's Fathers in rubric red, as catenae wrote their names. */
+.lg-speaker { color: color-mix(in oklab, var(--wj) 85%, var(--text)); letter-spacing: .05em; }
+a.lg-speaker:hover { color: var(--wj); }
+/* A work's title in the display face's italic and the text colour; it links on hover. */
+.lg-vmeta a i, a.lg-wk-title i, .lg-start-text + .lg-quiet { font-family: var(--display); font-style: italic; font-weight: 400; }
+.lg-vmeta a, a.lg-wk-title { color: var(--text); }
+.lg-vmeta a:hover, a.lg-wk-title:hover { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+/* The voices rail as a book's contents: name, a dotted leader, the words. */
+@media (min-width: 1100px) {
+  .lg-vrail a { display: flex; align-items: baseline; gap: 6px; }
+  .lg-vrail a > b { flex: none; }
+  .lg-vrail .lg-vrail-bar-w { flex: 1 1 12px; width: auto; height: 0; margin: 0; border-radius: 0; background: none;
+    border-bottom: 1.5px dotted color-mix(in srgb, var(--era) 55%, var(--line-strong)); transform: translateY(-3px); }
+  .lg-vrail a > span { flex: none; font-family: var(--serif); font-size: 13.5px; }
+}
+/* The reader: a chapter opens with its number in gold, two lines tall. */
+.cx-bignum { float: left; font-family: var(--display); font-weight: 500; font-size: calc(68px * var(--read-scale)); line-height: .8;
+  margin: .1em .14em 0 0; color: var(--lg-gold-text); font-variant-numeric: lining-nums; }
+.cx-opens > .cx-vn { display: none; }
+.cx-opens.cx-poem { display: inline; padding-left: 0; text-indent: 0; }
+.cx-bignum:has(+ .cx-poem) { padding-bottom: .55em; }
+@media (max-width: 560px) { .cx-bignum { font-size: calc(54px * var(--read-scale)); } }
+/* Home: the motto's Greek, large and faint behind the headline. */
+.lg-palimpsest { position: absolute; z-index: -1; inset: 6px 0 auto; margin: 0; pointer-events: none; user-select: none; overflow: hidden;
+  font-family: var(--greek); font-size: clamp(54px, 9vw, 112px); line-height: 1.02; letter-spacing: .01em; text-align: center; text-wrap: balance;
+  color: color-mix(in srgb, var(--gold) 8%, transparent); max-height: 340px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent); mask-image: linear-gradient(to bottom, #000 55%, transparent); }
+:root[data-theme="contrast"] .lg-palimpsest { display: none; }
+/* Home: the verse of the day framed by a double rule, like a printed frontispiece,
+   in place of the coloured bar on top. */
+.votd.lg-votd::before { display: none; }
+.votd.lg-votd { border: 3px double color-mix(in srgb, var(--gold) 55%, var(--line)); border-radius: 4px; }
+.votd.lg-votd .eyebrow::before, .votd.lg-votd .eyebrow::after { content: "❧"; color: var(--gold); letter-spacing: 0; font-size: 13px; }
+.votd.lg-votd .eyebrow::after { display: inline-block; transform: scaleX(-1); }
+/* Home: the voices' seals in their full era colours. */
+.lg-votd .lg-face { background: var(--era); color: var(--bg); border-color: var(--era); }
+.lg-votd .lg-face-more { opacity: .8; }
+/* Read: the books with commentary as a shelf of spines, as tall as their commentary. */
+@media (min-width: 700px) {
+  .lg-shelf ul { display: flex; align-items: flex-end; gap: 4px; padding: 0 8px; border-bottom: 7px solid color-mix(in oklab, #6a4714 75%, var(--text));
+    grid-template-columns: none; grid-auto-rows: auto; }
+  .lg-shelf li { flex: 1 1 0; min-width: 0; max-width: 64px; }
+  .lg-shelf-card { height: calc(170px + var(--h, .5) * 130px); padding: 12px 0 10px; align-items: center; justify-content: space-between; gap: 6px;
+    border: 0; border-radius: 3px 3px 0 0; color: #f4e7c8; overflow: hidden;
+    background: linear-gradient(90deg, rgb(0 0 0 / .22), transparent 18%, rgb(255 255 255 / .08) 40%, transparent 70%, rgb(0 0 0 / .25)), var(--spine);
+    box-shadow: inset 0 10px 0 -8px #d9b765, inset 0 -10px 0 -8px #d9b765; }
+  .lg-shelf-card.lg-ot { --spine: #6e4b17; }
+  .lg-shelf-card.lg-nt { --spine: #34327e; }
+  .lg-shelf-card b { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 15px; letter-spacing: .02em; white-space: nowrap; color: #f6e8c4; }
+  .lg-shelf-card > span:not(.lg-spine-n), .lg-shelf-card .lg-cov-dots, .lg-shelf-card .lg-new-badge { display: none; }
+  .lg-shelf-card > span.lg-spine-n { writing-mode: vertical-rl; transform: rotate(180deg); font-size: 10.5px; color: #ecdcb2; white-space: nowrap; }
+  .lg-shelf-card:hover, .lg-shelf-card:focus-visible { filter: brightness(1.15); transform: translateY(-4px); }
+  @media (prefers-reduced-motion: no-preference) { .lg-shelf-card { transition: transform .2s ease, filter .2s ease; } }
+}
+.lg-spine-n { display: none; }
+@media (min-width: 700px) { .lg-shelf-card .lg-spine-n { display: block; } }
+/* A work's contents as a book's contents page: the chapter, its title, a dotted leader, the reading. */
+@media (min-width: 700px) {
+  .lg-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 440px), 1fr)); gap: 0 44px; }
+  .lg-tiles a { display: grid; grid-template-columns: 7.2em minmax(0, 1fr) auto; align-items: baseline; gap: 0 10px; height: auto; padding: 9px 2px;
+    border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; }
+  .lg-tiles b { font-family: var(--display); font-weight: 600; }
+  .lg-tile-title { display: flex; align-items: baseline; gap: 6px; min-width: 0; }
+  .lg-tile-title::after { content: ""; flex: 1 1 14px; border-bottom: 1.5px dotted var(--line-strong); transform: translateY(-4px); }
+  .lg-tiles .lg-quiet { margin: 0; padding: 0; font-family: var(--serif); font-size: 13.5px; white-space: nowrap; }
+  .lg-tiles .lg-tile-bar { display: none; }
+}
+/* A commentator's page opens like a book's title page: centred, the seal above the name. */
+@media (min-width: 700px) {
+  .lg-person-head { flex-direction: column; align-items: center; text-align: center; padding: 26px 28px 22px; }
+  .lg-person-head .lg-trail { justify-content: center; }
+  .lg-person-head h1::after { content: "◆"; display: block; margin: 10px auto 0; font-size: 9px; color: var(--gold);
+    background: linear-gradient(var(--gold), var(--gold)) left 50% / calc(50% - 12px) 1px no-repeat, linear-gradient(var(--gold), var(--gold)) right 50% / calc(50% - 12px) 1px no-repeat;
+    width: 140px; line-height: 1.4; }
+}
+/* Compare two voices as facing pages: a soft fold down the middle, each column's name as its running head. */
+@media (min-width: 881px) {
+  .lg-cmp-cols { gap: 56px; background: linear-gradient(90deg, transparent calc(50% - 26px), color-mix(in srgb, var(--text) 7%, transparent) 50%, transparent calc(50% + 26px)); }
+  .lg-cmp-col > h3 { text-align: center; padding-bottom: 6px; border-bottom: 1px solid var(--line-strong); }
+  .lg-cmp-col > h3 .lg-vq { display: none; }
+}
+/* A verse as a glossed page (gloss_dialog). */
+.lg-gloss { width: min(1240px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 1px solid var(--line); border-radius: var(--radius);
+  background: var(--bg); color: var(--text); box-shadow: var(--shadow-pop); }
+.lg-gloss::backdrop { background: rgb(0 0 0 / .5); }
+.lg-gloss[open] { margin: auto; }
+.lg-gloss .lg-cmp-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--bg); }
+.lg-gloss .lg-cmp-head h2 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 22px; }
+.lg-gloss-page { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 0; padding: 20px 22px 28px; align-items: start; }
+.lg-gloss-core { text-align: center; padding: 8px 26px; border-inline: 1px solid var(--line-strong); position: sticky; top: 70px; }
+.lg-gloss-ref { margin: 0; font: 600 12px var(--display); letter-spacing: .16em; text-transform: uppercase; color: var(--lg-gold-text); }
+.lg-gloss-verse { margin: 12px 0; font-family: var(--read-font); font-size: calc(26px * var(--read-scale)); line-height: 1.38; text-wrap: balance; }
+.lg-gloss-orig { margin: 0 0 14px; font-family: var(--greek); font-size: 16px; line-height: 1.6; color: var(--muted); }
+.lg-gloss-orig[lang="hbo"] { font-family: var(--hebrew); }
+.lg-gloss-core .lg-fleuron { margin: 0; }
+.lg-gloss-side { min-width: 0; padding: 0 22px; }
+.lg-gloss-nav { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 0 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+.lg-gloss-name { font: 600 16px var(--display); color: color-mix(in srgb, var(--era, var(--text)) 70%, var(--text)); text-align: center; }
+.lg-gloss-nav button { border: 1px solid var(--line); background: var(--surface); color: var(--text); width: 30px; height: 30px; border-radius: 50%; cursor: pointer; font-size: 17px; line-height: 1; }
+.lg-gloss-nav button:hover { border-color: var(--accent); color: var(--accent); }
+.lg-gloss-body { max-height: 52vh; overflow: hidden; -webkit-mask-image: linear-gradient(to bottom, #000 82%, transparent); mask-image: linear-gradient(to bottom, #000 82%, transparent); }
+.lg-gloss-body .lg-text { font-size: calc(14.5px * var(--read-scale)); line-height: 1.55; text-align: justify; hyphens: auto; -webkit-hyphens: auto; max-width: none; }
+.lg-gloss-full { display: inline-block; margin-top: 8px; font-size: 13.5px; font-weight: 600; }
+@media (max-width: 880px) {
+  .lg-gloss-page { grid-template-columns: minmax(0, 1fr); gap: 22px; padding: 16px; }
+  .lg-gloss-core { order: -1; position: static; border-inline: 0; border-bottom: 1px solid var(--line-strong); padding: 0 0 16px; }
+  .lg-gloss-side { padding: 0; }
+}
+/* A whole text's running head, in a slim bar once the title has scrolled away (web/logia.js). */
+.lg-rhead { position: fixed; left: 0; right: 0; top: var(--header-h); z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent);
+  border-bottom: 1px solid var(--line); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.lg-rhead .wrap { padding-block: 6px; text-align: center; }
+.lg-rhead span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--serif); font-size: 13px;
+  letter-spacing: .08em; text-transform: lowercase; font-variant-caps: small-caps; color: var(--muted); }
+@media print { .lg-rhead { display: none !important; } }
+/* Softer reading text on dark pages, less glare over a long homily. */
+:root:is([data-theme="dark"], [data-theme="night"]) :is(.lg-text, .cx-ex, .lg-whole, .cx-text) { color: color-mix(in oklab, var(--text) 88%, var(--bg)); }
+@media (prefers-color-scheme: dark) { :root:is(:not([data-theme]), [data-theme="auto"]) :is(.lg-text, .cx-ex, .lg-whole, .cx-text) { color: color-mix(in oklab, var(--text) 88%, var(--bg)); } }
+/* Cards warm to their voice's era colour on hover. */
+.lg-person:hover, .lg-person:focus-visible, a.lg-card[class*="lg-era-"]:hover { border-color: var(--era, var(--accent)); box-shadow: 0 0 0 1px var(--era, var(--accent)); }
+/* A focus ring in the house style: gold outside, the page inside, visible on every theme. */
+:where(.lg-verse-main, .lg-text-layout, .cx-panel, .lg-gloss, .lg-cmp, .lg-shelf, .lg-tiles, main) :focus-visible {
+  outline: 2px solid var(--gold); outline-offset: 2px; box-shadow: 0 0 0 2px var(--bg); }
+:root[data-theme="contrast"] :focus-visible { outline-color: Highlight; }
+/* Motion, once and gently. */
+@media (prefers-reduced-motion: no-preference) {
+  /* The chosen verse's gold stroke settles in under it. */
+  .cx-verse.cx-on { animation: lg-stroke .45s ease-out; }
+  /* Voices arrive in the order of history, a breath apart. */
+  .cx-card { animation: lg-arrive .35s ease-out both; }
+  .cx-card:nth-of-type(2) { animation-delay: 40ms; } .cx-card:nth-of-type(3) { animation-delay: 80ms; } .cx-card:nth-of-type(4) { animation-delay: 120ms; }
+  .cx-card:nth-of-type(5) { animation-delay: 160ms; } .cx-card:nth-of-type(6) { animation-delay: 200ms; } .cx-card:nth-of-type(n+7) { animation-delay: 240ms; }
+  /* The commentators' lifelines draw across the centuries on first view. */
+  @media (min-width: 601px) { .lg-tl-life::before { animation: lg-draw .9s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(var(--l, 0) * 6ms); } }
+}
+:root[data-motion="reduce"] :is(.cx-verse.cx-on, .cx-card, .lg-tl-life::before) { animation: none !important; }
+@keyframes lg-stroke { from { text-decoration-color: transparent; text-decoration-thickness: 0; } }
+@keyframes lg-arrive { from { opacity: 0; transform: translateY(5px); } }
+@keyframes lg-draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@media print { .lg-palimpsest, .cx-bignum { color: #8a6418 !important; } .lg-palimpsest { display: none; } }
+/* Portraits (scripts/fetch_portraits.py) as one matched set of engravings: ink and paper, ringed in the era's colour. */
+.lg-portrait { filter: grayscale(1) sepia(.4) contrast(1.06); }
+:root:is([data-theme="dark"], [data-theme="night"]) .lg-portrait { filter: grayscale(1) sepia(.4) brightness(.85); }

@@ -1750,6 +1750,78 @@
     cmp.addEventListener("click", function (e) { if (e.target === cmp) cmp.close(); });
   }
 
+  // A verse as a glossed page (gloss_dialog in scripts/build_site.py): the
+  // verse in the middle, the earliest voice on the left and the latest on
+  // the right; each side's arrows turn it to another voice on the page.
+  var gl = document.querySelector("dialog.lg-gloss"), glOpen = document.querySelector(".lg-gloss-open");
+  var glVerse = document.querySelector(".lg-vtext p");
+  if (gl && glOpen && gl.showModal && glVerse && voicesHere.length > 1) {
+    var glAt = [0, voicesHere.length - 1], glSides = gl.querySelectorAll(".lg-gloss-side");
+    var drawSide = function (k) {
+      var sec = voicesHere[glAt[k]], box = glSides[k], h = sec.querySelector("h3 a") || sec.querySelector("h3");
+      var dot = document.querySelector('.lg-vrail a[href="#' + sec.id + '"]'), era = dot && /lg-era-\d/.exec(dot.parentNode.className);
+      box.className = "lg-gloss-side" + (era ? " " + era[0] : "");
+      box.querySelector(".lg-gloss-name").textContent = h ? h.textContent.trim() : sec.id;
+      var text = sec.querySelector(".lg-text");
+      var body = box.querySelector(".lg-gloss-body");
+      body.innerHTML = "";
+      if (text) {
+        var c = text.cloneNode(true);
+        c.classList.remove("lg-folded", "lg-foldable");
+        c.querySelectorAll("[id]").forEach(function (x) { x.removeAttribute("id"); });
+        body.appendChild(c);
+      }
+      var full = box.querySelector(".lg-gloss-full");
+      full.href = "#" + sec.id;
+      full.textContent = gl.getAttribute("data-full").replace("{name}", h ? h.textContent.trim() : "") + " \u2193";
+    };
+    gl.addEventListener("click", function (ev) {
+      if (ev.target === gl) { gl.close(); return; }
+      if (ev.target.closest(".lg-gloss-full")) { gl.close(); return; }
+      var b = ev.target.closest("[data-d]"); if (!b) return;
+      var k = [].indexOf.call(glSides, b.closest(".lg-gloss-side")), n = voicesHere.length, d = +b.getAttribute("data-d");
+      var at = (glAt[k] + d + n) % n;
+      if (at === glAt[1 - k]) at = (at + d + n) % n;
+      glAt[k] = at;
+      drawSide(k);
+    });
+    gl.querySelector(".lg-cmp-close").addEventListener("click", function () { gl.close(); });
+    glOpen.hidden = false;
+    glOpen.addEventListener("click", function () {
+      gl.querySelector(".lg-gloss-verse").innerHTML = glVerse.innerHTML;
+      var orig = document.querySelector(".lg-vorig"), go = gl.querySelector(".lg-gloss-orig");
+      go.textContent = "";
+      if (orig) {
+        var oc = orig.cloneNode(true);
+        oc.querySelectorAll(".lg-vorig-more").forEach(function (x) { x.remove(); });
+        go.textContent = oc.textContent.trim();
+        go.setAttribute("lang", orig.getAttribute("lang") || "grc");
+        go.setAttribute("dir", orig.getAttribute("dir") || "ltr");
+      }
+      drawSide(0); drawSide(1);
+      gl.showModal();
+    });
+  }
+
+  // A whole text (a homily, a tractate): a running head, as printed books
+  // have, in a slim bar once the title has scrolled away: the author and the
+  // text ("Augustine of Hippo · Tractate 3").
+  (function () {
+    var layout = document.querySelector(".lg-text-layout"), h1 = layout && layout.querySelector(".page-head h1");
+    var by = layout && layout.querySelector(".lg-text-byline a");
+    if (!h1 || !("IntersectionObserver" in window)) return;
+    var bar = document.createElement("div");
+    bar.className = "lg-rhead";
+    bar.setAttribute("aria-hidden", "true");
+    bar.hidden = true;
+    bar.innerHTML = '<div class="wrap"><span></span></div>';
+    bar.querySelector("span").textContent = (by ? by.textContent.trim() + " \u00B7 " : "") + h1.textContent.trim();
+    document.body.appendChild(bar);
+    new IntersectionObserver(function (es) {
+      bar.hidden = es[0].isIntersecting || es[0].boundingClientRect.top > 0;
+    }).observe(h1);
+  })();
+
   // A sortable table (the most-discussed verses): a heading's button sorts
   // by its column's data-sort, highest first, then lowest on a second press.
   // "Show all" reveals the rows held back.
@@ -2656,7 +2728,10 @@
     var showLevel = function () {
       var lv = (window.LogiaPrefs && window.LogiaPrefs.get("level")) || document.documentElement.getAttribute("data-level") || "B";
       if (!vtext.hasAttribute("data-" + lv.toLowerCase())) lv = "B";
-      vtext.querySelector("p").textContent = vtext.getAttribute("data-" + lv.toLowerCase());
+      var vp = vtext.querySelector("p");
+      vp.textContent = vtext.getAttribute("data-" + lv.toLowerCase());
+      // The divine name in capitals and small capitals, as the build sets it.
+      vp.innerHTML = vp.innerHTML.replace(/\b(L)(ORD)\b|\b(G)(OD)\b/g, function (_, a, b, c, d) { return (a || c) + '<span class="lg-sc">' + (b || d) + "</span>"; });
       markSpeech(vtext);
       vlevels.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-level") === lv); });
     };

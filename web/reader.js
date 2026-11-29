@@ -97,17 +97,29 @@
   var LINES = / ?\\q ?/g, LINE = / ?\\q ?/;
   var DEFAULT_OPTION = { deity_pronoun: 1 };
   function wording(text) {
-    return String(text || "").replace(SPAN, function (_, name, opts) {
+    return typeset(String(text || "").replace(SPAN, function (_, name, opts) {
       var options = opts.split("|"), values = DATA.wording[name];
       var i = values && Prefs ? values.indexOf(Prefs.get(name)) : -1;
       if (i < 0) i = DEFAULT_OPTION[name] || 0;
       return i < options.length ? options[i] : options[0];
-    });
+    }));
+  }
+  // Typewriter marks set as a printer would: curly quotes and apostrophes,
+  // one ellipsis. Keep in step with TYPESET in scripts/build_site.py.
+  function typeset(text) {
+    return text.replace(/\.(?: ?\.){2}/g, "\u2026")
+      .replace(/"(?=[\w\u2018'(\[\u2014\u2013{])/g, "\u201C").replace(/"/g, "\u201D")
+      .replace(/(\w)'/g, "$1\u2019").replace(/'(?=\w)/g, "\u2018").replace(/'/g, "\u2019");
+  }
+  // The divine name in capitals and small capitals ("The LORD", "Lord GOD"),
+  // on text already escaped for HTML.
+  function divineCaps(html) {
+    return html.replace(/\b(L)(ORD)\b|\b(G)(OD)\b/g, function (_, a, b, c, d) { return (a || c) + '<span class="lg-sc">' + (b || d) + "</span>"; });
   }
   // On one line (the panel, notes): a poetic line break reads as a space.
   function flat(text) { return wording(text).replace(LINES, " "); }
   // In the passage: each poetic line on its own line.
-  function lined(text) { return esc(wording(text)).replace(LINES, '<br class="cx-q">'); }
+  function lined(text) { return divineCaps(esc(wording(text))).replace(LINES, '<br class="cx-q">'); }
   var HEBREW = DATA.source === "hbo";
   var SOURCE_LANG = HEBREW ? "hbo" : "grc";
   var DIR = HEBREW ? ' dir="rtl"' : "";
@@ -158,7 +170,11 @@
         // The gold count beside a verse number: how many voices comment on it.
         var n = works.filter(function (w) { return entriesFor(w, v).length; }).length;
         var label = n ? fmt(n === 1 ? U.verse_voices_one : U.verse_voices, { ref: REF(v), n: n }) : REF(v);
-        out.push('<span class="cx-verse' + (v === state.verse ? " cx-on" : "") + (n ? " cx-has" : "") + (poem ? " cx-poem" : "") + '" data-v="' + v +
+        // A chapter opens as printed Bibles open one: its number large, in
+        // gold, set into the first lines in place of the verse number 1.
+        var opens = v === 1 && FIRST === 1;
+        if (opens) out.push('<span class="cx-bignum" aria-hidden="true">' + DATA.chapter + "</span>");
+        out.push('<span class="cx-verse' + (opens ? " cx-opens" : "") + (v === state.verse ? " cx-on" : "") + (n ? " cx-has" : "") + (poem ? " cx-poem" : "") + '" data-v="' + v +
           '" tabindex="0" role="button" aria-label="' + esc(label) + '" title="' + esc(heatTitle(v)) + '"><span class="cx-vn">' + v + "</span>" +
           inner + "</span> ");
       });
@@ -318,7 +334,7 @@
   function renderPanel() {
     var v = state.verse;
     $("#ref").textContent = REF(v);
-    $("#ph-text").textContent = verseText(v);
+    $("#ph-text").innerHTML = divineCaps(esc(verseText(v)));
     $("#prev").disabled = v === FIRST; $("#next").disabled = v === LAST;
     var pos = { n: DATA.verses.indexOf(v) + 1, total: DATA.verses.length };
     $("#vpos").textContent = fmt(U.verse_of, pos);
@@ -486,12 +502,14 @@
     });
     return h + esc(text.slice(pos));
   }
-  // "Homily 2, section 8" from a work's divisions and an excerpt's locus.
+  // "Homily 2 §8" from a work's divisions and an excerpt's locus (locus_label
+  // in scripts/build_site.py).
   function locusLabel(w, locus) {
     if (!locus || !Array.isArray(w.divisions)) return "";
-    return locus.split(".").map(function (n, i) {
-      return (i ? w.divisions[i].toLowerCase() : w.divisions[i]) + " " + n;
-    }).join(", ");
+    return locus.split(".").reduce(function (out, n, i) {
+      var name = i ? w.divisions[i].toLowerCase() : w.divisions[i];
+      return out + (i && name === "section" ? " \u00A7" + n : (i ? ", " : "") + name + " " + n);
+    }, "");
   }
   // The Catena's quotations, both ways: under a Catena excerpt, the Father's
   // passage each comes from; under that passage, that the Catena quotes it.
@@ -925,7 +943,7 @@
         '<div class="cx-ex">' + excerptsHtml(w, entriesFor(w, v)) + "</div></section>";
     }).join("");
     $("#compare-ref").textContent = fmt(U.compare_on, { ref: REF(v) });
-    $("#compare-text").textContent = verseText(v);
+    $("#compare-text").innerHTML = divineCaps(esc(verseText(v)));
     $("#compare-picks").innerHTML = '<span class="cx-picks-label">' + esc(U.compare_pick) + "</span>" + chips;
     // With two chosen, the two across the whole chapter (its side-by-side page).
     var two = vs.filter(function (w) { return cmp.picked.indexOf(w.work_id) >= 0; });

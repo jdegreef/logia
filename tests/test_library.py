@@ -803,7 +803,18 @@ class Site(unittest.TestCase):
         plain = text.split('id="text">')[1].split("</div>")[0]
         self.assertNotIn("{{", plain)
         self.assertNotIn("\\q", plain)
-        self.assertIn("The LORD is my shepherd", plain)
+        # The divine name is set in capitals and small capitals, its letters unchanged.
+        self.assertIn("The L<span class=\"lg-sc\">ORD</span> is my shepherd", plain)
+        self.assertIn("The LORD is my shepherd", re.sub(r"<[^>]+>", "", plain))
+
+    def test_the_bible_text_is_typeset(self):
+        # Typewriter marks become curly quotes, apostrophes and one ellipsis; the words stay.
+        self.assertEqual(build_site.typeset('"Blessed are you," he said. It\'s \'so\'...'),
+                         "\u201cBlessed are you,\u201d he said. It\u2019s \u2018so\u2019\u2026")
+        page = '<title>The LORD</title><p title="LORD">The LORD GOD</p><script>LORD</script>'
+        self.assertEqual(build_site.divine_caps(page), '<title>The LORD</title><p title="LORD">The L<span class="lg-sc">ORD</span> '
+                         'G<span class="lg-sc">OD</span></p><script>LORD</script>')
+        self.assertEqual(build_site.locus_label({"divisions": ["Homily", "Section"]}, "15.2"), "Homily 15 \u00a72")
 
     def test_words_and_notes_are_a_file_of_their_own(self):
         text = self.read(os.path.join("jhn", "1", "index.html"))
@@ -1053,10 +1064,10 @@ class Site(unittest.TestCase):
         with open(os.path.join(build_site.SITE, "jhn", "1", "index.html"), encoding="utf-8") as f:
             data = json.loads(re.search(r'id="chapter-data">(.*?)</script>', f.read(), re.S)[1].replace("<\\/", "</"))
         rows = {(r["work_id"], r["where"]) for r in data["wholeTexts"]["12"]}
-        self.assertEqual(rows, {("chrysostom", "Homily 10, section 2"), ("augustine", "Tractate 2")})
+        self.assertEqual(rows, {("chrysostom", "Homily 10 §2"), ("augustine", "Tractate 2")})
         # No homily marks 1:2; Origen's first two books take in John 1:1-9 and 1:1-8.
         self.assertEqual({r["work_id"] for r in data["wholeTexts"]["2"]}, {"augustine", "origen"})
-        self.assertIn(("origen", "Book 2, section 4"), {(r["work_id"], r["where"]) for r in data["wholeTexts"]["2"]})
+        self.assertIn(("origen", "Book 2 §4"), {(r["work_id"], r["where"]) for r in data["wholeTexts"]["2"]})
 
     # --- Verse pages ---
 
