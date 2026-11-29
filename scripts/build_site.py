@@ -412,7 +412,9 @@ class Library:
                                       "cites": cites.get(entry["id"], []), "quotes": quotes.get(entry["id"], []),
                                       "quoted_in": quoted_in.get(entry["id"], []), "names": names.get(entry["id"], []),
                                       "scan": printed.get(entry["id"])})
+        self.fold_excerpts()
         self.by_id = {c["id"]: c for c in self.comments}
+        self.by_id.update({old: self.by_id[new] for old, new in self.folded_into.items() if new in self.by_id})
         # (work, book, chapter) of each page under /works/<work>/<book>/<chapter>/.
         self.work_chapter_pages = {(c["work"], *ref_parts(c["start"])[:2]) for c in self.comments}
         # Whole homilies and tractates (scripts/extract_texts.py), in order,
@@ -455,6 +457,65 @@ class Library:
             key=lambda bc: (order.index(bc[0]), int(bc[1])))
         self.chapters = [(b, int(c)) for b, c in self.chapters]
 
+    def fold_excerpts(self):
+        """Show the excerpts that are not commentary of their own as
+        library/folds.json says (scripts/find_folds.py): a heading over the
+        note that follows it, a Catena Father's name joined to his quotation,
+        a pointer with the notes it points to folded under it, and Wesley's
+        lists of parallel places with the cross-references. The excerpts'
+        words are not changed; a folded excerpt's id still leads to the note
+        it is shown with."""
+        folds = load(os.path.join(ROOT, "library", "folds.json"))["folds"]
+        by_id = {c["id"]: c for c in self.comments}
+        self.folded_into, self.see_notes, self.parallels = {}, {}, {}
+        dropped = set()
+        for c in self.comments:
+            f = folds.get(c["id"])
+            if not f:
+                continue
+            if f["kind"] == "heading" and f["into"] in by_id:
+                by_id[f["into"]]["heading"] = f["heading"]
+            elif f["kind"] == "speaker" and f["into"] in by_id:
+                into = by_id[f["into"]]
+                joint = c["text"] + (" " if c["text"].endswith(":") else "\n\n")
+                into["text"] = joint + into["text"]
+                for key in ("cites", "quotes", "names"):
+                    into[key] = [{**x, "at": x["at"] + len(joint)} for x in into[key]]
+            elif f["kind"] == "see":
+                c["see"] = [n for n in f["notes"] if n in by_id and n not in folds]
+                continue
+            elif f["kind"] == "refs":
+                key = ref_parts(c["start"])
+                self.parallels.setdefault(key, []).append({"work": c["work"], "refs": f["refs"], "id": c["id"]})
+                dropped.add(c["id"])
+                continue
+            else:
+                continue
+            self.folded_into[c["id"]] = f["into"]
+            dropped.add(c["id"])
+        self.comments = [c for c in self.comments if c["id"] not in dropped]
+
+    def see_rows(self, c):
+        """The notes an excerpt sends the reader to ("See on Mt 10:2-4"),
+        each with where it is and its words, to fold under the pointer."""
+        out = []
+        for nid in c.get("see", []):
+            n = self.by_id.get(nid)
+            if not n:
+                continue
+            b, ch, v = ref_parts(n["start"])
+            out.append({"id": nid, "ref": scripture.label(n["start"], n["end"]),
+                        "href": chapter_url(b, ch) + f"#v{v}-{n['work']}", "heading": n["heading"], "text": n["text"]})
+        return out
+
+    def parallels_on(self, book, chapter, verse):
+        """Wesley's lists of parallel places on a verse: [{author, links}]."""
+        out = []
+        for p in self.parallels.get((book, chapter, verse), []):
+            out.append({"author": self.author_of(p["work"])["name"],
+                        "links": [{"label": scripture.label(a, b), "href": self.verse_link(a)} for a, b in p["refs"]]})
+        return out
+
     def bible(self, book, chapter):
         return load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json"))
 
@@ -493,7 +554,7 @@ class Library:
                 "locus": c.get("locus"), "cites": self.cites_for(c), "quotes": self.quote_rows(c),
                 "quotedIn": self.quoted_in_rows(c), "names": self.name_rows(c), "inFull": self.in_full.get(c["id"]),
                 "words": len(c["text"].split()), "speakers": catena_speakers(c["work"], c["text"]),
-                "scan": c["scan"]})
+                "scan": c["scan"], **({"see": self.see_rows(c)} if c.get("see") else {})})
         return out
 
     # --- Links between texts (docs/references.md) ---
@@ -833,8 +894,8 @@ def nav_menus(lib):
                + row("/explore/most-cited/", t("nav.most_cited"), t("nav.most_cited_note"), "list")
                + row("/random/", t("nav.random"), t("nav.random_note"), "compass")
                + row("/quiz/", t("quiz.heading"), t("nav.quiz_note"), "star")
-               + "".join(row(f'/{c["book"].lower()}/{c["id"]}/', t(f'nav.collection_{c["id"]}'), t(f'nav.collection_{c["id"]}_note'), "list")
-                         for c in collections(lib))
+               + "".join(row(collection_path(c), t(f'nav.collection_{c["id"]}'), t(f'nav.collection_{c["id"]}_note'), "list")
+                         for c in collections(lib) if c.get("menu", True))
                + row("/most-discussed/", t("most.all_heading"), t("nav.most_note"), "users")
                + row("/who-names-whom/", t("names.heading"), t("names.nav_note"), "users")
                + "".join(row(f"/{b.lower()}/most-discussed/", t("nav.most", book=lib.books[b]["en"]), t("nav.most_note"), "users")
@@ -2412,7 +2473,7 @@ def book_page(lib, book):
         cards = [("list", f"/{b}/most-discussed/", t("most.heading", book=name), t("book.ways_most")),
                  ("plan", f"/{b}/lent/", t("plan.heading", book=name, n=40), t("book.ways_lent")),
                  ("index", f"/{b}/scripture-cited/", t("cited.heading", book=name), t("book.ways_cited"))]
-        cards += [("collection", f"/{b}/{col['id']}/", t("collections." + col["id"] + ".heading"), t("book.ways_collection"))
+        cards += [("collection", collection_path(col), t("collections." + col["id"] + ".heading"), t("book.ways_collection"))
                   for col in collections(lib) if col["book"] == book]
         cards += [("guide", g["path"], g["title"], t("book.ways_guide")) for g in guides() if g.get("book") in (book, None)]
         cards += [("differ", pg["path"], pg["title"], t("differ.book_way")) for pg, _on, _p in differ_pages(lib)
@@ -2890,6 +2951,7 @@ def chapter_page(lib, book, chapter, all_chapters):
             "wording": {name: list(values) for name, _d, values in DISPLAY_PREFS if name in WORDING},
             "wholeTexts": {str(v): lib.whole_on(f"{book}.{chapter}.{v}") for v in bible["verses"]},
             "related": lib.related(book, chapter, bible),
+            "parallels": {str(v): lib.parallels_on(book, chapter, v) for v in bible["verses"] if lib.parallels.get((book, chapter, v))},
             "books": {k: v["en"] for k, v in lib.books.items()}}
     gaps = verse_gaps(lib, book, chapter, bible["verses"], commentaries)
     data["gaps"] = gaps
@@ -3185,8 +3247,13 @@ def verse_excerpt(lib, c, book, chapter, verse):
     words = len(c["text"].split())
     fold = (f'<button type="button" class="lg-unfold" hidden>{e(t("verse.read_all", n=f"{words:,}"))}</button>'
             if words > FOLD_WORDS else "")
+    see = "".join(f'<details class="lg-see"><summary>{e(t("verse.see_note", ref=n["ref"]))}</summary>'
+                  + (f'<p class="lg-lemma">{e(n["heading"])}</p>' if n["heading"] else "")
+                  + "".join(f"<p>{e(para)}</p>" for para in n["text"].split("\n\n"))
+                  + f'<p class="lg-quiet"><a href="{e(n["href"])}">{e(t("verse.see_open", ref=n["ref"]))}</a></p></details>'
+                  for n in lib.see_rows(c))
     return (f'<article class="lg-excerpt lg-vx" id="{e(c["id"])}">{on}{heading}'
-            f'<div class="lg-text{" lg-foldable" if fold else ""}">{verse_html(lib, c["text"], c["cites"], catena_speakers(c["work"], c["text"]))}</div>{fold}'
+            f'<div class="lg-text{" lg-foldable" if fold else ""}">{verse_html(lib, c["text"], c["cites"], catena_speakers(c["work"], c["text"]))}</div>{fold}{see}'
             + (f'<ul class="lg-vx-more">{"".join(more)}</ul>' if more else "")
             + f'<p class="lg-vx-links lg-quiet">{" · ".join(where + links)} {build_more.scan_button(c)}</p>'
             f'{excerpt_actions(lib, c, verse_url(book, chapter, verse), extra=(reader,))}</article>')
@@ -3266,8 +3333,12 @@ def verse_notes(bible, verse, ref):
     return f'<section class="lg-block" id="notes"><h2>{e(t("verse.notes", ref=ref))}</h2>{"".join(out)}</section>'
 
 
-def verse_xrefs(lib, bible, verse):
+def verse_xrefs(lib, bible, verse, book=None, chapter=None):
     rows = []
+    # Wesley's notes that only list the parallel places, shown here as his.
+    for p in lib.parallels_on(book, chapter, verse) if book else []:
+        links = ", ".join(f'<a href="{e(x["href"])}">{e(x["label"])}</a>' if x["href"] else e(x["label"]) for x in p["links"])
+        rows.append(f'<li><b>{e(t("verse.parallels", author=p["author"]))}</b> {links}</li>')
     for x in bible["crossrefs"].get(str(verse), []):
         p = x.split(".")
         if len(p) < 3 or p[0] not in lib.books:
@@ -3540,7 +3611,7 @@ def verse_page(lib, book, chapter, verse, bible, pages_here, cited_by):
 <div class="lg-vbar"><nav class="lg-chbar" aria-label="{e(t("verse.contents"))}">{"".join(toc)}</nav>
 {compare_dialog(ref, chapter_url(book, chapter) + "side-by-side/") if voices_n > 1 else ""}</div></header>
 <section class="lg-block" id="voices" tabindex="-1"><h2>{e(t("verse.voices", ref=ref))}</h2><p class="dek lg-vlead">{e(lead)}</p>{build_more.verse_grid(lib, voices, book, chapter, verse)}{"".join(sections)}</section>
-{about_html}{cited_html}{whole_html}{verse_creeds(lib, book, chapter, verse, ref)}{verse_words(bible, verse)}{verse_notes(bible, verse, ref)}{verse_xrefs(lib, bible, verse)}
+{about_html}{cited_html}{whole_html}{verse_creeds(lib, book, chapter, verse, ref)}{verse_words(bible, verse)}{verse_notes(bible, verse, ref)}{verse_xrefs(lib, bible, verse, book, chapter)}
 <p class="lg-block"><a class="lg-more" href="{chapter_url(book, chapter)}#v{verse}">{e(t("verse.open_chapter", chapter=chapter_name))} {icon("arrow", 15)}</a></p>
 <nav class="lg-turns" aria-label="{e(t("verse.previous"))} / {e(t("verse.next"))}">{"".join(turns)}</nav>
 </div>{rail_html}
@@ -6136,6 +6207,12 @@ def collections(lib):
     return load(os.path.join(ROOT, "library", "collections.json"))["collections"]
 
 
+def collection_path(col):
+    """/<book>/<slug>/: a collection's id names its words in the catalog; its
+    slug, where it has one, is its address (two books can each have parables)."""
+    return f'/{col["book"].lower()}/{col.get("slug", col["id"])}/'
+
+
 def collection_items(lib, key, items):
     """The blocks of a collection or topic page, one per passage: its
     reference, each commentator's first words on it and a link to read them
@@ -6174,7 +6251,7 @@ def collection_page(lib, col):
     key = f'collections.{col["id"]}'
     book = col["book"]
     name = lib.books[book]["en"]
-    path = f'/{book.lower()}/{col["id"]}/'
+    path = collection_path(col)
     blocks, toc, total, _works = collection_items(lib, key, col["items"])
     note = f'<p class="lg-quiet">{e(t(key + ".note"))}</p>' if t(key + ".note") else ""
     body = f"""
@@ -6200,7 +6277,7 @@ def section_url(lib, book, at):
 
 
 def collection_links(lib, book):
-    return " · ".join(f'<a href="/{book.lower()}/{c["id"]}/">{e(t("collections." + c["id"] + ".heading"))}</a>'
+    return " · ".join(f'<a href="{collection_path(c)}">{e(t("collections." + c["id"] + ".heading"))}</a>'
                       for c in collections(lib) if c["book"] == book)
 
 
@@ -8093,6 +8170,20 @@ def work_books(lib, wid):
     return [lib.books[b]["en"] for b in lib.books if b in seen]
 
 
+def new_wanted():
+    """What the library still lacks for the Sunday readings (docs/coverage.json,
+    scripts/coverage.py): the books most read that Logia has none of."""
+    path = os.path.join(ROOT, "docs", "coverage.json")
+    if not os.path.exists(path):
+        return ""
+    lec = load(path)["lectionary"]
+    rows = "".join(f'<li><b>{e(x["book"])}</b> <span class="lg-quiet">{e(t("new.wanted_row", n=x["readings"]))}</span></li>'
+                   for x in lec["books_to_add"][:8])
+    return (f'<section class="lg-block" id="wanted"><h2>{e(t("new.wanted"))}</h2>'
+            f'<p>{e(t("new.wanted_dek", share=round(lec["share"] * 100), n=format(lec["readings"], ",")))}</p>'
+            f'<ol class="lg-wanted">{rows}</ol><p class="lg-quiet">{e(t("new.wanted_note", gospels=len(lec["thin_gospels"])))}</p></section>')
+
+
 def new_page(lib):
     days = {}
     for day, w in new_works(lib):
@@ -8113,7 +8204,7 @@ def new_page(lib):
 <h1>{e(t("new.heading"))}</h1><p class="dek">{e(t("new.dek"))}</p></header>
 <section class="lg-block" id="numbers"><h2>{e(t("new.numbers"))}</h2><ul class="lg-ab-stats lg-new-stats">{numbers}</ul>
 <p class="lg-quiet">{e(t("new.numbers_note"))}</p></section>
-<section class="lg-block" id="added"><h2>{e(t("new.added"))}</h2>{feed}{groups or f'<p class="lg-quiet">{e(t("new.no_history"))}</p>'}</section>"""
+<section class="lg-block" id="added"><h2>{e(t("new.added"))}</h2>{feed}{groups or f'<p class="lg-quiet">{e(t("new.no_history"))}</p>'}</section>{new_wanted()}"""
     return page(lib, t("new.title"), body, "/new/", current="/about/", description=t("new.description"),
                 ld=(breadcrumbs((t("about.title"), "/about/"), (t("new.title"), "/new/")),))
 

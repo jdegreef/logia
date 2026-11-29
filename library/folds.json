@@ -1,0 +1,3432 @@
+{
+ "about": "How the site shows the excerpts that are not commentary of their own (scripts/find_folds.py): a heading over the next note, a pointer with the notes it points to, a Catena Father's name joined to his quotation, or Wesley's list of parallel places shown with the cross-references. The excerpts are unchanged.",
+ "folds": {
+  "catena-matthew.MAT.16.18.4": {
+   "into": "catena-matthew.MAT.16.18.5",
+   "kind": "speaker"
+  },
+  "catena-matthew.MAT.18.12.3": {
+   "into": "catena-matthew.MAT.18.12.4",
+   "kind": "speaker"
+  },
+  "catena-matthew.MAT.26.26.4": {
+   "into": "catena-matthew.MAT.26.26.5",
+   "kind": "speaker"
+  },
+  "catena-matthew.MAT.26.26.9": {
+   "into": "catena-matthew.MAT.26.26.10",
+   "kind": "speaker"
+  },
+  "catena-matthew.MAT.27.31.4": {
+   "into": "catena-matthew.MAT.27.31.5",
+   "kind": "speaker"
+  },
+  "catena-matthew.MAT.27.42.2": {
+   "into": "catena-matthew.MAT.27.42.3",
+   "kind": "speaker"
+  },
+  "jfb-ecclesiastes.ECC.1.1-18.1": {
+   "heading": "Ec 1:1-18. Introduction.",
+   "into": "jfb-ecclesiastes.ECC.1.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.10.1-20.1": {
+   "heading": "Ec 10:1-20.",
+   "into": "jfb-ecclesiastes.ECC.10.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.11.1-10.1": {
+   "heading": "Ec 11:1-10.",
+   "into": "jfb-ecclesiastes.ECC.11.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.12.1-14.1": {
+   "heading": "Ec 12:1-14.",
+   "into": "jfb-ecclesiastes.ECC.12.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.3.10.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-ecclesiastes.ECC.1.13.1"
+   ]
+  },
+  "jfb-ecclesiastes.ECC.4.1-16.1": {
+   "heading": "Ec 4:1-16.",
+   "into": "jfb-ecclesiastes.ECC.4.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.5.1-19.1": {
+   "heading": "Ec 5:1-20.",
+   "into": "jfb-ecclesiastes.ECC.5.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.6.1-12.1": {
+   "heading": "Ec 6:1-12.",
+   "into": "jfb-ecclesiastes.ECC.6.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.7.1-29.1": {
+   "heading": "Ec 7:1-29.",
+   "into": "jfb-ecclesiastes.ECC.7.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.8.1-17.1": {
+   "heading": "Ec 8:1-17.",
+   "into": "jfb-ecclesiastes.ECC.8.1.1",
+   "kind": "heading"
+  },
+  "jfb-ecclesiastes.ECC.9.1-18.1": {
+   "heading": "Ec 9:1-18.",
+   "into": "jfb-ecclesiastes.ECC.9.1.1",
+   "kind": "heading"
+  },
+  "jfb-genesis.GEN.2.5-6.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-genesis.GEN.1.11.1"
+   ]
+  },
+  "jfb-hebrews.HEB.7.1-28.1": {
+   "heading": "Heb 7:1-28. Christ's High Priesthood after the Order of Melchisedec Superior to Aaron's.",
+   "into": "jfb-hebrews.HEB.7.1.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.1.26-38.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.1.18-25.1",
+    "jfb-matthew.MAT.1.18.1",
+    "jfb-matthew.MAT.1.19.1",
+    "jfb-matthew.MAT.1.20.1"
+   ]
+  },
+  "jfb-luke.LUK.1.26.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.1.16.1"
+   ]
+  },
+  "jfb-luke.LUK.1.39-56.1": {
+   "heading": "Lu 1:39-56. Visit of Mary to Elisabeth.",
+   "into": "jfb-luke.LUK.1.39.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.1.5-25.1": {
+   "heading": "Lu 1:5-25. Announcement of the Forerunner.",
+   "into": "jfb-luke.LUK.1.5.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.1.57-80.1": {
+   "heading": "Lu 1:57-80. Birth and Circumcision of John—Song of Zacharias and Progress of the Child.",
+   "into": "jfb-luke.LUK.1.59.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.10.23-24.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.13.16.1",
+    "jfb-matthew.MAT.13.17.1"
+   ]
+  },
+  "jfb-luke.LUK.10.25-37.1": {
+   "heading": "Lu 10:25-37. Question of a Lawyer and Parable of the Good Samaritan.",
+   "into": "jfb-luke.LUK.10.25.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.10.3-12.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.10.7.1",
+    "jfb-matthew.MAT.10.8.1",
+    "jfb-matthew.MAT.10.9.1",
+    "jfb-matthew.MAT.10.10.1"
+   ]
+  },
+  "jfb-luke.LUK.10.38-42.1": {
+   "heading": "Lu 10:38-42. Martha and Mary.",
+   "into": "jfb-luke.LUK.10.38.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.11.1-13.1": {
+   "heading": "Lu 11:1-13. The Disciples Taught to Pray.",
+   "into": "jfb-luke.LUK.11.1.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.11.14-36.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.22-37.1",
+    "jfb-matthew.MAT.12.22.1",
+    "jfb-matthew.MAT.12.23.1",
+    "jfb-matthew.MAT.12.24.1"
+   ]
+  },
+  "jfb-luke.LUK.11.2-4.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.6.9.1",
+    "jfb-matthew.MAT.6.9-13.1",
+    "jfb-matthew.MAT.6.9-13.2",
+    "jfb-matthew.MAT.6.10.1"
+   ]
+  },
+  "jfb-luke.LUK.11.29-32.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.39.1",
+    "jfb-matthew.MAT.12.40.1",
+    "jfb-matthew.MAT.12.41.1",
+    "jfb-matthew.MAT.12.42.1"
+   ]
+  },
+  "jfb-luke.LUK.11.37-54.1": {
+   "heading": "Lu 11:37-54. Denunciation of the Pharisees.",
+   "into": "jfb-luke.LUK.11.38.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.11.43.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.23.7.1",
+    "jfb-matthew.MAT.23.8.1",
+    "jfb-matthew.MAT.23.9.1"
+   ]
+  },
+  "jfb-luke.LUK.11.9-13.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.7.7-11.1",
+    "jfb-matthew.MAT.7.7.1",
+    "jfb-matthew.MAT.7.8.1",
+    "jfb-matthew.MAT.7.9.1"
+   ]
+  },
+  "jfb-luke.LUK.12.1-12.1": {
+   "heading": "Lu 12:1-12. Warning against Hypocrisy.",
+   "into": "jfb-luke.LUK.12.1-3.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.12.10.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.31.1",
+    "jfb-matthew.MAT.12.32.1",
+    "jfb-matthew.MAT.12.32.2"
+   ]
+  },
+  "jfb-luke.LUK.12.13-53.1": {
+   "heading": "Lu 12:13-53. Covetousness—Watchfulness—Superiority to Earthly Ties.",
+   "into": "jfb-luke.LUK.12.13.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.12.22-31.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.6.25.1",
+    "jfb-matthew.MAT.6.26.1",
+    "jfb-matthew.MAT.6.27.1",
+    "jfb-matthew.MAT.6.28.1"
+   ]
+  },
+  "jfb-luke.LUK.12.54-59.1": {
+   "heading": "Lu 12:54-59. Not Discerning the Signs of the Time.",
+   "into": "jfb-luke.LUK.12.54.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.13.10-17.1": {
+   "heading": "Lu 13:10-17. Woman of Eighteen Year's Infirmity Healed on the Sabbath.",
+   "into": "jfb-luke.LUK.13.11.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.13.18-30.1": {
+   "heading": "Lu 13:18-30. Miscellaneous Teachings.",
+   "into": "jfb-luke.LUK.13.18-21.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.13.31-35.1": {
+   "heading": "Lu 13:31-35. Message to Herod.",
+   "into": "jfb-luke.LUK.13.31.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.14.1-24.1": {
+   "heading": "Lu 14:1-24. Healing of a Dropsical Man, and Manifold Teachings at a Sabbath Feast.",
+   "into": "jfb-luke.LUK.14.2.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.14.25-35.1": {
+   "heading": "Lu 14:25-35. Address to Great Multitudes Travelling with Him.",
+   "into": "jfb-luke.LUK.14.25.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.14.3-6.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.11.1",
+    "jfb-matthew.MAT.12.12.1"
+   ]
+  },
+  "jfb-luke.LUK.15.1-32.1": {
+   "heading": "Lu 15:1-32. Publicans and Sinners Welcomed by Christ—Three Parables to Explain This.",
+   "into": "jfb-luke.LUK.15.1.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.15.11-32.1": {
+   "heading": "Lu 15:11-32. III. The Prodigal Son.",
+   "into": "jfb-luke.LUK.15.12.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.15.24.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.15.10.1"
+   ]
+  },
+  "jfb-luke.LUK.15.8-10.1": {
+   "heading": "Lu 15:8-10. II. The Lost Coin.",
+   "into": "jfb-luke.LUK.15.8.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.17.1-10.1": {
+   "heading": "Lu 17:1-10. Offenses—Faith—Humility.",
+   "into": "jfb-luke.LUK.17.1-2.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.17.1-2.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.18.1-9.1"
+   ]
+  },
+  "jfb-luke.LUK.17.11-19.1": {
+   "heading": "Lu 17:11-19. Ten Lepers Cleansed.",
+   "into": "jfb-luke.LUK.17.11-13.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.17.20-37.1": {
+   "heading": "Lu 17:20-37. Coming of the Kingdom of God and of the Son of Man.",
+   "into": "jfb-luke.LUK.17.20-25.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.17.3-4.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.18.15.1",
+    "jfb-matthew.MAT.18.21-35.1",
+    "jfb-matthew.MAT.18.21.1",
+    "jfb-matthew.MAT.18.22.1"
+   ]
+  },
+  "jfb-luke.LUK.18.1-8.1": {
+   "heading": "Lu 18:1-8. Parable of the Importunate Widow.",
+   "into": "jfb-luke.LUK.18.1-5.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.18.15-17.1": {
+   "heading": "Lu 18:15-17. Little Children Brought to Christ.",
+   "into": "jfb-luke.LUK.18.15.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.18.31-34.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.10.32-45.1",
+    "jfb-mark.MRK.10.32-34.1",
+    "jfb-mark.MRK.10.32.1",
+    "jfb-mark.MRK.10.33.1"
+   ]
+  },
+  "jfb-luke.LUK.18.9-14.1": {
+   "heading": "Lu 18:9-14. Parable of the Pharisee and the Publican.",
+   "into": "jfb-luke.LUK.18.11-12.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.19.28-44.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.21.1-9.1",
+    "jfb-matthew.MAT.21.10-22.1"
+   ]
+  },
+  "jfb-luke.LUK.19.45-48.1": {
+   "heading": "Lu 19:45-48. Second Cleansing of the Temple and Subsequent Teaching.",
+   "into": "jfb-luke.LUK.19.45-46.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.2.1-7.1": {
+   "heading": "Lu 2:1-7. Birth of Christ.",
+   "into": "jfb-luke.LUK.2.1.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.2.8-20.1": {
+   "heading": "Lu 2:8-20. Angelic Annunciation to the Shepherds—Their Visit to the Newborn Babe.",
+   "into": "jfb-luke.LUK.2.8.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.20.1-19.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.21.23-46.1",
+    "jfb-matthew.MAT.21.23-27.1",
+    "jfb-matthew.MAT.21.23.1"
+   ]
+  },
+  "jfb-luke.LUK.20.20-40.1": {
+   "heading": "Lu 20:20-40. Entangling Questions about Tribute and the Resurrection—The Replies.",
+   "into": "jfb-luke.LUK.20.20-26.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.20.22.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.17.24-27.1",
+    "jfb-matthew.MAT.17.24.1"
+   ]
+  },
+  "jfb-luke.LUK.21.1-4.1": {
+   "heading": "Lu 21:1-4. The Widow's Two Mites.",
+   "into": "jfb-luke.LUK.21.1.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.21.34-37.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.4.7-18.1",
+    "jfb-mark.MRK.4.7.1",
+    "jfb-mark.MRK.4.19.1"
+   ]
+  },
+  "jfb-luke.LUK.21.5-7.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.24.1-51.1"
+   ]
+  },
+  "jfb-luke.LUK.22.1-2.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.26.1-16.1"
+   ]
+  },
+  "jfb-luke.LUK.22.1-6.1": {
+   "heading": "Lu 22:1-6. Conspiracy of the Jewish Authorities to Put Jesus to Death—Compact with Judas.",
+   "into": "jfb-luke.LUK.22.1-2.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.22.39-46.1": {
+   "heading": "Lu 22:39-46. Agony in the Garden.",
+   "into": "jfb-luke.LUK.22.39.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.22.61.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.14.72.1"
+   ]
+  },
+  "jfb-luke.LUK.22.62.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.14.72.1"
+   ]
+  },
+  "jfb-luke.LUK.22.63-71.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.14.53-72.1",
+    "jfb-mark.MRK.14.53-54.1",
+    "jfb-mark.MRK.14.53.1",
+    "jfb-mark.MRK.14.54.1",
+    "jfb-luke.LUK.22.55-62.1",
+    "jfb-luke.LUK.22.61.1"
+   ]
+  },
+  "jfb-luke.LUK.22.7-38.1": {
+   "heading": "Lu 22:7-38. Last Passover—Institution of the Supper—Discourse at the Table.",
+   "into": "jfb-luke.LUK.22.7.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.23.1-5.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.15.1-20.1",
+    "jfb-mark.MRK.15.2.1",
+    "jfb-mark.MRK.15.3.1",
+    "jfb-mark.MRK.15.5.1"
+   ]
+  },
+  "jfb-luke.LUK.23.13-38.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.15.6.1",
+    "jfb-mark.MRK.15.7.1",
+    "jfb-mark.MRK.15.8.1"
+   ]
+  },
+  "jfb-luke.LUK.23.39-43.1": {
+   "heading": "Lu 23:39-43. The Two Thieves.",
+   "into": "jfb-luke.LUK.23.39.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.23.47-56.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.27.51-66.1",
+    "jfb-matthew.MAT.27.51.1",
+    "jfb-matthew.MAT.27.51.2",
+    "jfb-matthew.MAT.27.51.3",
+    "jfb-matthew.MAT.27.62-66.1",
+    "jfb-matthew.MAT.27.62.1"
+   ]
+  },
+  "jfb-luke.LUK.23.6-12.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.15.6.1"
+   ]
+  },
+  "jfb-luke.LUK.23.9.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.7.6.1"
+   ]
+  },
+  "jfb-luke.LUK.24.1-12.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.16.1-20.1",
+    "jfb-mark.MRK.16.1-8.1",
+    "jfb-mark.MRK.16.1.1",
+    "jfb-matthew.MAT.28.1-15.1",
+    "jfb-matthew.MAT.28.1-8.1",
+    "jfb-matthew.MAT.28.1.1"
+   ]
+  },
+  "jfb-luke.LUK.24.10.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.8.1-3.1",
+    "jfb-luke.LUK.8.1.1",
+    "jfb-luke.LUK.8.2.1",
+    "jfb-luke.LUK.8.3.1"
+   ]
+  },
+  "jfb-luke.LUK.24.13-35.1": {
+   "heading": "Lu 24:13-35. Christ Appears to the Two Going to Emmaus.",
+   "into": "jfb-luke.LUK.24.13.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.24.36-53.1": {
+   "heading": "Lu 24:36-53. Jesus Appears to the Assembled Disciples—His Ascension.",
+   "into": "jfb-luke.LUK.24.36.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.24.46.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.24.26.1"
+   ]
+  },
+  "jfb-luke.LUK.3.1-20.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.3.1-12.1",
+    "jfb-matthew.MAT.3.11.1",
+    "jfb-matthew.MAT.3.12.1",
+    "jfb-mark.MRK.6.17-29.1",
+    "jfb-mark.MRK.6.17.1"
+   ]
+  },
+  "jfb-luke.LUK.3.23-38.1": {
+   "heading": "Lu 3:23-38. Genealogy of Jesus.",
+   "into": "jfb-luke.LUK.3.23.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.4.1-13.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.4.1-11.1",
+    "jfb-matthew.MAT.4.1.1",
+    "jfb-matthew.MAT.4.1.2",
+    "jfb-matthew.MAT.4.1.3"
+   ]
+  },
+  "jfb-luke.LUK.4.33-37.1": {
+   "heading": "Lu 4:33-37. Demoniac Healed.",
+   "into": "jfb-luke.LUK.4.33.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.4.38-41.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.8.14-17.1"
+   ]
+  },
+  "jfb-luke.LUK.5.12-16.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.8.2.1",
+    "jfb-matthew.MAT.8.2.2",
+    "jfb-matthew.MAT.8.3.1",
+    "jfb-matthew.MAT.8.4.1"
+   ]
+  },
+  "jfb-luke.LUK.5.17-26.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.9.1-8.1"
+   ]
+  },
+  "jfb-luke.LUK.5.19.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.2.1-12.1"
+   ]
+  },
+  "jfb-luke.LUK.5.27-32.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.9.9-13.1",
+    "jfb-matthew.MAT.9.9.1",
+    "jfb-matthew.MAT.9.9.2",
+    "jfb-matthew.MAT.9.10-13.1",
+    "jfb-mark.MRK.2.13-17.1"
+   ]
+  },
+  "jfb-luke.LUK.5.3.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.13.2.1"
+   ]
+  },
+  "jfb-luke.LUK.6.1-5.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.1-8.1",
+    "jfb-matthew.MAT.12.1.1",
+    "jfb-matthew.MAT.12.2.1",
+    "jfb-matthew.MAT.12.3.1",
+    "jfb-mark.MRK.2.23-28.1"
+   ]
+  },
+  "jfb-luke.LUK.6.12-49.1": {
+   "heading": "Lu 6:12-49. The Twelve Apostles Chosen—Gathering Multitudes—Glorious Healing.",
+   "into": "jfb-luke.LUK.6.12-13.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.6.13-16.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.10.2.1",
+    "jfb-matthew.MAT.10.3.1",
+    "jfb-matthew.MAT.10.4.1"
+   ]
+  },
+  "jfb-luke.LUK.6.27-36.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.5.44.1",
+    "jfb-matthew.MAT.5.45.1",
+    "jfb-matthew.MAT.5.46.1",
+    "jfb-matthew.MAT.5.47.1",
+    "jfb-matthew.MAT.7.12.1",
+    "jfb-matthew.MAT.14.12-21.1"
+   ]
+  },
+  "jfb-luke.LUK.6.41-49.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.7.3.1",
+    "jfb-matthew.MAT.7.4.1",
+    "jfb-matthew.MAT.7.5.1",
+    "jfb-matthew.MAT.7.16.1",
+    "jfb-matthew.MAT.7.17.1",
+    "jfb-matthew.MAT.7.18.1"
+   ]
+  },
+  "jfb-luke.LUK.6.6-11.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.9-21.1",
+    "jfb-matthew.MAT.12.9-14.1",
+    "jfb-matthew.MAT.12.9.1",
+    "jfb-matthew.MAT.12.11.1",
+    "jfb-mark.MRK.3.1-12.1"
+   ]
+  },
+  "jfb-luke.LUK.7.1-10.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.8.5-13.1"
+   ]
+  },
+  "jfb-luke.LUK.7.11-17.1": {
+   "heading": "Lu 7:11-17. Widow of Nain's Son Raised to Life. (In Luke only).",
+   "into": "jfb-luke.LUK.7.11.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.7.18-35.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.11.2.1"
+   ]
+  },
+  "jfb-luke.LUK.7.36-50.1": {
+   "heading": "Lu 7:36-50. Christ's Feet Washed with Tears.",
+   "into": "jfb-luke.LUK.7.37-38.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.8.19-21.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.46-50.1",
+    "jfb-matthew.MAT.12.46.1",
+    "jfb-matthew.MAT.12.47.1",
+    "jfb-matthew.MAT.12.49.1"
+   ]
+  },
+  "jfb-luke.LUK.8.22-25.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.8.23-27.1",
+    "jfb-mark.MRK.4.35-41.1",
+    "jfb-mark.MRK.4.35.1",
+    "jfb-mark.MRK.4.36.1",
+    "jfb-mark.MRK.4.37.1"
+   ]
+  },
+  "jfb-luke.LUK.8.26-39.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.8.28-34.1",
+    "jfb-mark.MRK.5.1-20.1",
+    "jfb-mark.MRK.5.1.1",
+    "jfb-mark.MRK.5.2.1",
+    "jfb-mark.MRK.5.3.1"
+   ]
+  },
+  "jfb-luke.LUK.8.4-18.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.4.3-9.1",
+    "jfb-mark.MRK.4.3-14.1",
+    "jfb-mark.MRK.4.3.1",
+    "jfb-mark.MRK.4.4-15.1",
+    "jfb-mark.MRK.4.14.1",
+    "jfb-mark.MRK.4.15.1"
+   ]
+  },
+  "jfb-luke.LUK.8.40-56.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.9.18-26.1",
+    "jfb-mark.MRK.5.21-43.1",
+    "jfb-mark.MRK.5.21-24.1",
+    "jfb-mark.MRK.5.21.1",
+    "jfb-mark.MRK.5.22.1"
+   ]
+  },
+  "jfb-luke.LUK.8.55.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.5.43.1"
+   ]
+  },
+  "jfb-luke.LUK.9.1-6.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.10.1-5.1",
+    "jfb-matthew.MAT.10.1.1",
+    "jfb-matthew.MAT.10.2.1",
+    "jfb-matthew.MAT.10.3.1"
+   ]
+  },
+  "jfb-luke.LUK.9.10-17.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.6.32.1",
+    "jfb-mark.MRK.6.33.1",
+    "jfb-mark.MRK.6.34.1",
+    "jfb-mark.MRK.6.35.1"
+   ]
+  },
+  "jfb-luke.LUK.9.18-27.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.16.13-28.1",
+    "jfb-matthew.MAT.16.13-20.1",
+    "jfb-matthew.MAT.16.13.1",
+    "jfb-matthew.MAT.16.14.1",
+    "jfb-mark.MRK.8.27-38.1"
+   ]
+  },
+  "jfb-luke.LUK.9.28-36.1": {
+   "heading": "Lu 9:28-36. Jesus Transfigured.",
+   "into": "jfb-luke.LUK.9.28.1",
+   "kind": "heading"
+  },
+  "jfb-luke.LUK.9.37-45.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.9.14-32.1",
+    "jfb-mark.MRK.9.14-29.1",
+    "jfb-mark.MRK.9.14.1",
+    "jfb-mark.MRK.9.15.1"
+   ]
+  },
+  "jfb-luke.LUK.9.46-48.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.18.1-9.1"
+   ]
+  },
+  "jfb-luke.LUK.9.7-9.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.6.14-29.1",
+    "jfb-mark.MRK.6.14-16.1",
+    "jfb-mark.MRK.6.14.1",
+    "jfb-mark.MRK.6.15.1"
+   ]
+  },
+  "jfb-mark.MRK.1.1-8.1": {
+   "heading": "Mr 1:1-8. The Preaching and Baptism of John. ( = Mt 3:1-12; Lu 3:1-18).",
+   "into": "jfb-mark.MRK.1.1.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.10.35-45.1": {
+   "heading": "Ambitious Request of James and John—The Reply (Mr 10:35-45).",
+   "into": "jfb-mark.MRK.10.35.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.11.12-14.1": {
+   "heading": "The Barren Fig Tree Cursed (Mr 11:12-14).",
+   "into": "jfb-mark.MRK.11.12.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.11.20-26.1": {
+   "heading": "Lessons from the Cursing of the Fig Tree (Mr 11:20-26).",
+   "into": "jfb-mark.MRK.11.20.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.12.14-17.1": {
+   "heading": "Tribute to Cæsar (Mr 12:14-17).",
+   "into": "jfb-mark.MRK.12.14.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.12.18-27.1": {
+   "heading": "The Resurrection (Mr 12:18-27).",
+   "into": "jfb-mark.MRK.12.18.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.12.35-37.1": {
+   "heading": "Christ Baffles the Pharisees Regarding David (Mr 12:35-37).",
+   "into": "jfb-mark.MRK.12.35.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.12.38-40.1": {
+   "heading": "The Scribes Denounced (Mr 12:38-40).",
+   "into": "jfb-mark.MRK.12.38.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.13.5-31.1": {
+   "heading": "Prophecies of the Destruction of Jerusalem (Mr 13:5-31).",
+   "into": "jfb-mark.MRK.13.5.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.14.66-68.1": {
+   "heading": "Peter's First Denial of His Lord (Mr 14:66-68).",
+   "into": "jfb-mark.MRK.14.66.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.14.70-72.1": {
+   "heading": "Peter's Third Denial of His Lord (Mr 14:70-72).",
+   "into": "jfb-mark.MRK.14.70.2",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.16.1-8.1": {
+   "heading": "The Resurrection Announced to the Women (Mr 16:1-8).",
+   "into": "jfb-mark.MRK.16.1.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.16.1.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.8.2.1"
+   ]
+  },
+  "jfb-mark.MRK.16.9-18.1": {
+   "heading": "Appearances of Jesus after His Resurrection (Mr 16:9-18).",
+   "into": "jfb-mark.MRK.16.9.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.4.3-9.1": {
+   "heading": "Parable of the Sower (Mr 4:3-9, 13-20).",
+   "into": "jfb-mark.MRK.4.3-14.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.4.4-15.1": {
+   "heading": "First Case: The Wayside. (Mr 4:4, 15).",
+   "into": "jfb-mark.MRK.4.4.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.4.5-16.1": {
+   "heading": "Second Case: The Stony or rather, Rocky Ground. (Mr 4:5, 16).",
+   "into": "jfb-mark.MRK.4.5.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.4.7-18.1": {
+   "heading": "Third Case: The Thorny Ground. (Mr 4:7, 18, 19).",
+   "into": "jfb-mark.MRK.4.7.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.4.8-20.1": {
+   "heading": "Fourth Case: The Good Ground. (Mr 4:8, 20).",
+   "into": "jfb-mark.MRK.4.8.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.5.1-20.1": {
+   "heading": "Glorious Cure of the Gadarene Demoniac (Mr 5:1-20).",
+   "into": "jfb-mark.MRK.5.1.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.5.21-24.1": {
+   "heading": "Jairus' Daughter (Mr 5:21-24).",
+   "into": "jfb-mark.MRK.5.21.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.5.24-34.1": {
+   "heading": "The Woman with an Issue of Blood Healed (Mr 5:24-34).",
+   "into": "jfb-mark.MRK.5.24.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.5.35-43.1": {
+   "heading": "Jairus' Daughter Raised to Life (Mr 5:35-43).",
+   "into": "jfb-mark.MRK.5.35.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.6.14-16.1": {
+   "heading": "Herod's View of Christ (Mr 6:14-16).",
+   "into": "jfb-mark.MRK.6.14.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.6.17-29.1": {
+   "heading": "Account of the Baptist's Imprisonment and Death (Mr 6:17-29).",
+   "into": "jfb-mark.MRK.6.17.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.6.30-44.1": {
+   "heading": "Five Thousand Miraculously Fed (Mr 6:30-44).",
+   "into": "jfb-mark.MRK.6.30.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.7.31-37.1": {
+   "heading": "Deaf and Dumb Man Healed (Mr 7:31-37).",
+   "into": "jfb-mark.MRK.7.31.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.8.1-9.1": {
+   "heading": "Feeding of the Four Thousand (Mr 8:1-9).",
+   "into": "jfb-mark.MRK.8.1.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.8.10-13.1": {
+   "heading": "Sign from Heaven Sought (Mr 8:10-13).",
+   "into": "jfb-mark.MRK.8.10.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.8.14-21.1": {
+   "heading": "The Leaven of the Pharisees and Sadducees (Mr 8:14-21).",
+   "into": "jfb-mark.MRK.8.14.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.8.22-26.1": {
+   "heading": "Blind Man at Bethsaida Restored to Sight (Mr 8:22-26).",
+   "into": "jfb-mark.MRK.8.22.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.9.14-29.1": {
+   "heading": "Healing of the Demoniac Boy (Mr 9:14-29).",
+   "into": "jfb-mark.MRK.9.14.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.9.33-37.1": {
+   "heading": "Strife among the Twelve, with Relative Teaching (Mr 9:33-37).",
+   "into": "jfb-mark.MRK.9.33.1",
+   "kind": "heading"
+  },
+  "jfb-mark.MRK.9.38-41.1": {
+   "heading": "Incidental Rebuke of John for Exclusiveness (Mr 9:38-41).",
+   "into": "jfb-mark.MRK.9.38.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.1.1-17.1": {
+   "heading": "Mt 1:1-17. Genealogy of Christ. ( = Lu 3:23-38).",
+   "into": "jfb-matthew.MAT.1.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.1.18-25.1": {
+   "heading": "Mt 1:18-25. Birth of Christ.",
+   "into": "jfb-matthew.MAT.1.18.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.10.5-15.1": {
+   "heading": "Directions for the Present Mission (Mt 10:5-15).",
+   "into": "jfb-matthew.MAT.10.5.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.12.15-21.1": {
+   "heading": "Jesus Retires to Avoid Danger (Mt 12:15-21).",
+   "into": "jfb-matthew.MAT.12.15.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.12.16.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.8.4.1"
+   ]
+  },
+  "jfb-matthew.MAT.12.9-14.1": {
+   "heading": "Healing of a Withered Hand (Mt 12:9-14).",
+   "into": "jfb-matthew.MAT.12.9.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.13.1-3.1": {
+   "heading": "Introduction (Mt 13:1-3).",
+   "into": "jfb-matthew.MAT.13.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.13.1-52.1": {
+   "heading": "Mt 13:1-52. Jesus Teaches by Parables. ( = Mr 4:1-34; Lu 8:4-18; 13:18-20).",
+   "into": "jfb-matthew.MAT.13.1-3.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.13.10-17.1": {
+   "heading": "Reason for Teaching in Parables (Mt 13:10-17).",
+   "into": "jfb-matthew.MAT.13.10.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.13.31-32.1": {
+   "heading": "The Mustard Seed (Mt 13:31, 32).",
+   "into": "jfb-matthew.MAT.13.31.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.13.45-46.1": {
+   "heading": "The Pearl of Great Price (Mt 13:45, 46).",
+   "into": "jfb-matthew.MAT.13.45.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.13.53-58.1": {
+   "heading": "Mt 13:53-58. How Jesus Was Regarded by His Relatives. ( = Mr 6:1-6; Lu 4:16-30).",
+   "into": "jfb-matthew.MAT.13.53.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.14.1-2.1": {
+   "heading": "Herod's Theory of the Works of Christ (Mt 14:1, 2).",
+   "into": "jfb-matthew.MAT.14.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.14.32.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.6.50.1"
+   ]
+  },
+  "jfb-matthew.MAT.15.25.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.7.24-37.1"
+   ]
+  },
+  "jfb-matthew.MAT.17.22-23.1": {
+   "heading": "Second Announcement of His Death (Mt 17:22, 23).",
+   "into": "jfb-matthew.MAT.17.22.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.18.10-20.1": {
+   "heading": "Same Subject (Mt 18:10-20).",
+   "into": "jfb-matthew.MAT.18.10.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.18.21-35.1": {
+   "heading": "Parable of the Unmerciful Debtor (Mt 18:21-35).",
+   "into": "jfb-matthew.MAT.18.21.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.19.1-12.1": {
+   "heading": "Mt 19:1-12. Final Departure from Galilee—Divorce. ( = Mr 10:1-12; Lu 9:51).",
+   "into": "jfb-matthew.MAT.19.1-2.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.19.1-2.1": {
+   "heading": "Farewell to Galilee (Mt 19:1, 2).",
+   "into": "jfb-matthew.MAT.19.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.19.3-12.1": {
+   "heading": "Divorce (Mt 19:3-12).",
+   "into": "jfb-matthew.MAT.19.3.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.2.1-12.1": {
+   "heading": "Mt 2:1-12. Visit of the Magi to Jerusalem and Bethlehem.",
+   "into": "jfb-matthew.MAT.2.1-6.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.2.13-15.1": {
+   "heading": "The Flight into Egypt (Mt 2:13-15).",
+   "into": "jfb-matthew.MAT.2.13.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.21.23-27.1": {
+   "heading": "The Authority of Jesus Questioned, and the Reply (Mt 21:23-27).",
+   "into": "jfb-matthew.MAT.21.23.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.21.28-32.1": {
+   "heading": "Parable of the Two Sons (Mt 21:28-32).",
+   "into": "jfb-matthew.MAT.21.28.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.21.33-46.1": {
+   "heading": "Parable of the Wicked Husbandmen (Mt 21:33-46).",
+   "into": "jfb-matthew.MAT.21.33.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.27.51.1": {
+   "heading": "The Veil Rent (Mt 27:51).",
+   "into": "jfb-matthew.MAT.27.51.2",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.27.55-56.1": {
+   "heading": "The Galilean Women (Mt 27:55, 56).",
+   "into": "jfb-matthew.MAT.27.55.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.27.62-66.1": {
+   "heading": "The Sepulchre Guarded (Mt 27:62-66).",
+   "into": "jfb-matthew.MAT.27.62.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.28.1-8.1": {
+   "heading": "The Resurrection Announced to the Women (Mt 28:1-8).",
+   "into": "jfb-matthew.MAT.28.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.3.13-15.1": {
+   "heading": "Baptism of Christ (Mt 3:13-15).",
+   "into": "jfb-matthew.MAT.3.13.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.3.16-17.1": {
+   "heading": "Descent of the Spirit upon the Baptized Redeemer (Mt 3:16, 17).",
+   "into": "jfb-matthew.MAT.3.16.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.4.1-11.1": {
+   "heading": "Mt 4:1-11. Temptation of Christ. ( = Mr 1:12, 13; Lu 4:1-13).",
+   "into": "jfb-matthew.MAT.4.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.4.12-17.1": {
+   "heading": "Entry into Galilee (Mt 4:12-17).",
+   "into": "jfb-matthew.MAT.4.12.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.4.18-22.1": {
+   "heading": "Calling of Peter and Andrew James and John (Mt 4:18-22).",
+   "into": "jfb-matthew.MAT.4.18.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.4.23-25.1": {
+   "heading": "First Galilean Circuit (Mt 4:23-25).",
+   "into": "jfb-matthew.MAT.4.23.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.5.1-16.1": {
+   "heading": "Mt 5:1-16. The Beatitudes, and Their Bearing upon the World.",
+   "into": "jfb-matthew.MAT.5.1.3",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.5.17-20.1": {
+   "heading": "Exposition of Principles (Mt 5:17-20).",
+   "into": "jfb-matthew.MAT.5.17.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.5.33-37.1": {
+   "heading": "Same Subject Illustrated from the Third Commandment (Mt 5:33-37).",
+   "into": "jfb-matthew.MAT.5.33.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.5.43-48.1": {
+   "heading": "Same Subject—Love to Enemies (Mt 5:43-48).",
+   "into": "jfb-matthew.MAT.5.43.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.6.1-18.1": {
+   "heading": "Mt 6:1-18. Further Illustration of the Righteousness of the Kingdom—Its Unostentatiousness.",
+   "into": "jfb-matthew.MAT.6.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.6.2-4.1": {
+   "heading": "Almsgiving (Mt 6:2-4).",
+   "into": "jfb-matthew.MAT.6.2.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.6.5-6.1": {
+   "heading": "Prayer (Mt 6:5, 6).",
+   "into": "jfb-matthew.MAT.6.5.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.6.7-15.1": {
+   "heading": "Supplementary Directions and Model Prayer (Mt 6:7-15).",
+   "into": "jfb-matthew.MAT.6.7.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.7.1-5.1": {
+   "heading": "Censorious Judgment (Mt 7:1-5).",
+   "into": "jfb-matthew.MAT.7.1.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.7.28-29.1": {
+   "heading": "Effect of the Sermon on the Mount (Mt 7:28, 29).",
+   "into": "jfb-matthew.MAT.7.28.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.8.19-20.1": {
+   "heading": "I. The Rash or Precipitate Disciple (Mt 8:19, 20).",
+   "into": "jfb-matthew.MAT.8.19.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.9.10-13.1": {
+   "heading": "The Feast (Mt 9:10-13).",
+   "into": "jfb-matthew.MAT.9.10.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.9.27-31.1": {
+   "heading": "Two Blind Men Healed (Mt 9:27-31).",
+   "into": "jfb-matthew.MAT.9.27.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.9.32-34.1": {
+   "heading": "A Dumb Demoniac Healed (Mt 9:32-34).",
+   "into": "jfb-matthew.MAT.9.32.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.9.9-13.1": {
+   "heading": "Mt 9:9-13. Matthew's Call and Feast. ( = Mr 2:14-17; Lu 5:27-32).",
+   "into": "jfb-matthew.MAT.9.9.1",
+   "kind": "heading"
+  },
+  "jfb-matthew.MAT.9.9.1": {
+   "heading": "The Call of Matthew (Mt 9:9).",
+   "into": "jfb-matthew.MAT.9.9.2",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.11.1-31.1": {
+   "heading": "Pr 11:1-31.",
+   "into": "jfb-proverbs.PRO.11.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.12.1-28.1": {
+   "heading": "Pr 12:1-28.",
+   "into": "jfb-proverbs.PRO.12.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.13.1-25.1": {
+   "heading": "Pr 13:1-25.",
+   "into": "jfb-proverbs.PRO.13.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.14.1-35.1": {
+   "heading": "Pr 14:1-35.",
+   "into": "jfb-proverbs.PRO.14.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.15.1-33.1": {
+   "heading": "Pr 15:1-33.",
+   "into": "jfb-proverbs.PRO.15.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.16.1-33.1": {
+   "heading": "Pr 16:1-33.",
+   "into": "jfb-proverbs.PRO.16.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.17.1-28.1": {
+   "heading": "Pr 17:1-28.",
+   "into": "jfb-proverbs.PRO.17.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.18.1-24.1": {
+   "heading": "Pr 18:1-24.",
+   "into": "jfb-proverbs.PRO.18.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.19.1-29.1": {
+   "heading": "Pr 19:1-29.",
+   "into": "jfb-proverbs.PRO.19.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.20.1-30.1": {
+   "heading": "Pr 20:1-30.",
+   "into": "jfb-proverbs.PRO.20.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.21.1-31.1": {
+   "heading": "Pr 21:1-31.",
+   "into": "jfb-proverbs.PRO.21.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.22.1-29.1": {
+   "heading": "Pr 22:1-29.",
+   "into": "jfb-proverbs.PRO.22.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.23.1-35.1": {
+   "heading": "Pr 23:1-35.",
+   "into": "jfb-proverbs.PRO.23.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.24.1-34.1": {
+   "heading": "Pr 24:1-34.",
+   "into": "jfb-proverbs.PRO.24.1-2.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.25.1-28.1": {
+   "heading": "Pr 25:1-28.",
+   "into": "jfb-proverbs.PRO.25.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.26.1-28.1": {
+   "heading": "Pr 26:1-28.",
+   "into": "jfb-proverbs.PRO.26.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.27.1-27.1": {
+   "heading": "Pr 27:1-27.",
+   "into": "jfb-proverbs.PRO.27.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.28.1-28.1": {
+   "heading": "Pr 28:1-28.",
+   "into": "jfb-proverbs.PRO.28.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.29.1-27.1": {
+   "heading": "Pr 29:1-27.",
+   "into": "jfb-proverbs.PRO.29.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.30.1-33.1": {
+   "heading": "Pr 30:1-33.",
+   "into": "jfb-proverbs.PRO.30.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.31.1-31.1": {
+   "heading": "Pr 31:1-31.",
+   "into": "jfb-proverbs.PRO.31.1.1",
+   "kind": "heading"
+  },
+  "jfb-proverbs.PRO.31.1.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-proverbs.PRO.30.1-33.1",
+    "jfb-proverbs.PRO.30.1.1"
+   ]
+  },
+  "jfb-psalms.PSA.119.156.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-psalms.PSA.119.149.1"
+   ]
+  },
+  "jfb-psalms.PSA.121.1-8.1": {
+   "heading": "Ps 121:1-8. God's guardian care of His people celebrated.",
+   "into": "jfb-psalms.PSA.121.1.1",
+   "kind": "heading"
+  },
+  "jfb-psalms.PSA.123.1-4.1": {
+   "heading": "Ps 123:1-4. An earnest and expecting prayer for divine aid in distress.",
+   "into": "jfb-psalms.PSA.123.1.1",
+   "kind": "heading"
+  },
+  "jfb-psalms.PSA.130.1-8.1": {
+   "heading": "Ps 130:1-8. The penitent sinner's hope is in God's mercy only.",
+   "into": "jfb-psalms.PSA.130.1-2.1",
+   "kind": "heading"
+  },
+  "jfb-psalms.PSA.133.1-3.1": {
+   "heading": "Ps 133:1-3. The blessings of fraternal unity.",
+   "into": "jfb-psalms.PSA.133.1-2.1",
+   "kind": "heading"
+  },
+  "jfb-psalms.PSA.148.1-14.1": {
+   "heading": "Ps 148:1-14. The scope of this Psalm is the same as that of the preceding.",
+   "into": "jfb-psalms.PSA.148.1.1",
+   "kind": "heading"
+  },
+  "jfb-psalms.PSA.20.4.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-psalms.PSA.3.2.1"
+   ]
+  },
+  "wesley-mark.MRK.1.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.4.12",
+     "MAT.4.12"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.1.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.4.18",
+     "MAT.4.18"
+    ],
+    [
+     "LUK.5.1",
+     "LUK.5.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.1.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAL.3.1",
+     "MAL.3.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.1.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.4.31",
+     "LUK.4.31"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.1.29.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.8.14",
+     "MAT.8.14"
+    ],
+    [
+     "LUK.4.38",
+     "LUK.4.38"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.1.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.40.3",
+     "ISA.40.3"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.1.40.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.8.2",
+     "MAT.8.2"
+    ],
+    [
+     "LUK.5.12",
+     "LUK.5.12"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.1.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.3.13",
+     "MAT.3.13"
+    ],
+    [
+     "LUK.3.21",
+     "LUK.3.21"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.10.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.19.13",
+     "MAT.19.13"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.10.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.19.16",
+     "MAT.19.16"
+    ],
+    [
+     "LUK.18.18",
+     "LUK.18.18"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.10.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.5.31",
+     "MAT.5.31"
+    ],
+    [
+     "MAT.19.7",
+     "MAT.19.7"
+    ],
+    [
+     "LUK.16.18",
+     "LUK.16.18"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.10.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.24.1",
+     "DEU.24.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.10.46.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.20.29",
+     "MAT.20.29"
+    ],
+    [
+     "LUK.18.35",
+     "LUK.18.35"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.10.7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "GEN.2.24",
+     "GEN.2.24"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.11.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.21.10",
+     "MAT.21.10"
+    ],
+    [
+     "MAT.21.17",
+     "MAT.21.17"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.11.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.21.18",
+     "MAT.21.18"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.11.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.21.12",
+     "MAT.21.12"
+    ],
+    [
+     "LUK.19.45",
+     "LUK.19.45"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.11.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.56.7",
+     "ISA.56.7"
+    ],
+    [
+     "JER.7.11",
+     "JER.7.11"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.11.20.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.21.20",
+     "MAT.21.20"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.11.27.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.21.23",
+     "MAT.21.23"
+    ],
+    [
+     "LUK.20.1",
+     "LUK.20.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.21.43",
+     "MAT.21.43"
+    ],
+    [
+     "LUK.20.9",
+     "LUK.20.9"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.118.22",
+     "PSA.118.22"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.22.15",
+     "MAT.22.15"
+    ],
+    [
+     "LUK.20.20",
+     "LUK.20.20"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.21.23",
+     "MAT.21.23"
+    ],
+    [
+     "LUK.20.27",
+     "LUK.20.27"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.19.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.25.5",
+     "DEU.25.5"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.26.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EXO.3.6",
+     "EXO.3.6"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.35.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.22.41",
+     "MAT.22.41"
+    ],
+    [
+     "LUK.20.41",
+     "LUK.20.41"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.12.36.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.110.1",
+     "PSA.110.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.13.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.24.1",
+     "MAT.24.1"
+    ],
+    [
+     "LUK.21.5",
+     "LUK.21.5"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.13.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.24.14",
+     "MAT.24.14"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.13.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.24.23",
+     "MAT.24.23"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.13.28.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.24.32",
+     "MAT.24.32"
+    ],
+    [
+     "LUK.21.28",
+     "LUK.21.28"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.13.33.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.24.42",
+     "MAT.24.42"
+    ],
+    [
+     "LUK.21.34",
+     "LUK.21.34"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.13.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.21.12",
+     "LUK.21.12"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.1",
+     "MAT.26.1"
+    ],
+    [
+     "LUK.22.1",
+     "LUK.22.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.17",
+     "MAT.26.17"
+    ],
+    [
+     "LUK.22.7",
+     "LUK.22.7"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.20",
+     "MAT.26.20"
+    ],
+    [
+     "LUK.22.14",
+     "LUK.22.14"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.26.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.30",
+     "MAT.26.30"
+    ],
+    [
+     "LUK.22.39",
+     "LUK.22.39"
+    ],
+    [
+     "JHN.18.1",
+     "JHN.18.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.6",
+     "MAT.26.6"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.32.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.36",
+     "MAT.26.36"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.43.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.47",
+     "MAT.26.47"
+    ],
+    [
+     "LUK.22.47",
+     "LUK.22.47"
+    ],
+    [
+     "JHN.18.2",
+     "JHN.18.2"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.47.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.51",
+     "MAT.26.51"
+    ],
+    [
+     "LUK.22.49",
+     "LUK.22.49"
+    ],
+    [
+     "JHN.18.10",
+     "JHN.18.10"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.53.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.57",
+     "MAT.26.57"
+    ],
+    [
+     "LUK.22.54",
+     "LUK.22.54"
+    ],
+    [
+     "JHN.18.12",
+     "JHN.18.12"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.61.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.63",
+     "MAT.26.63"
+    ],
+    [
+     "LUK.22.67",
+     "LUK.22.67"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.14.66.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.26.69",
+     "MAT.26.69"
+    ],
+    [
+     "LUK.22.56",
+     "LUK.22.56"
+    ],
+    [
+     "JHN.18.25",
+     "JHN.18.25"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.1",
+     "MAT.27.2"
+    ],
+    [
+     "LUK.22.66",
+     "LUK.22.66"
+    ],
+    [
+     "LUK.23.1",
+     "LUK.23.1"
+    ],
+    [
+     "JHN.18.28",
+     "JHN.18.28"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.20.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.31",
+     "MAT.27.31"
+    ],
+    [
+     "JHN.19.16",
+     "JHN.19.16"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.33",
+     "MAT.27.33"
+    ],
+    [
+     "LUK.23.33",
+     "LUK.23.33"
+    ],
+    [
+     "JHN.19.17",
+     "JHN.19.17"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.28.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.53.12",
+     "ISA.53.12"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.29.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.39",
+     "MAT.27.39"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.12",
+     "MAT.27.12"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.33.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.45",
+     "MAT.27.45"
+    ],
+    [
+     "LUK.23.44",
+     "LUK.23.44"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.15.37.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.50",
+     "MAT.27.50"
+    ],
+    [
+     "LUK.23.46",
+     "LUK.23.46"
+    ],
+    [
+     "JHN.19.30",
+     "JHN.19.30"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.16.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.28.1",
+     "MAT.28.1"
+    ],
+    [
+     "LUK.24.1",
+     "LUK.24.1"
+    ],
+    [
+     "JHN.20.1",
+     "JHN.20.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.16.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.24.9",
+     "LUK.24.9"
+    ],
+    [
+     "JHN.20.18",
+     "JHN.20.18"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.16.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.24.13",
+     "LUK.24.13"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.16.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.24.36",
+     "LUK.24.36"
+    ],
+    [
+     "JHN.20.19",
+     "JHN.20.19"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.16.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JHN.20.11",
+     "JHN.20.11"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.2.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.9.9",
+     "MAT.9.9"
+    ],
+    [
+     "LUK.5.27",
+     "LUK.5.27"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.2.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.9.14",
+     "MAT.9.14"
+    ],
+    [
+     "LUK.5.33",
+     "LUK.5.33"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.2.23.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.12.1",
+     "MAT.12.1"
+    ],
+    [
+     "LUK.6.1",
+     "LUK.6.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.2.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.9.2",
+     "MAT.9.2"
+    ],
+    [
+     "LUK.5.18",
+     "LUK.5.18"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.3.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.10.2",
+     "MAT.10.2"
+    ],
+    [
+     "LUK.6.13",
+     "LUK.6.13"
+    ],
+    [
+     "ACT.1.13",
+     "ACT.1.13"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.3.28.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.12.31",
+     "MAT.12.31"
+    ],
+    [
+     "LUK.12.10",
+     "LUK.12.10"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.4.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.13.1",
+     "MAT.13.1"
+    ],
+    [
+     "LUK.8.4",
+     "LUK.8.4"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.4.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.10.26",
+     "MAT.10.26"
+    ],
+    [
+     "LUK.8.17",
+     "LUK.8.17"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.4.30.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.13.31",
+     "MAT.13.31"
+    ],
+    [
+     "LUK.13.18",
+     "LUK.13.18"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.4.35.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.8.23",
+     "MAT.8.23"
+    ],
+    [
+     "LUK.8.22",
+     "LUK.8.22"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.5.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.8.28",
+     "MAT.8.28"
+    ],
+    [
+     "LUK.8.26",
+     "LUK.8.26"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.5.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.9.1",
+     "MAT.9.1"
+    ],
+    [
+     "LUK.8.37",
+     "LUK.8.37"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.5.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.8.40",
+     "LUK.8.40"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.5.25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.9.20",
+     "MAT.9.20"
+    ],
+    [
+     "LUK.8.43",
+     "LUK.8.43"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.13.54",
+     "MAT.13.54"
+    ],
+    [
+     "LUK.4.16",
+     "LUK.4.16"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.10.11",
+     "MAT.10.11"
+    ],
+    [
+     "LUK.9.4",
+     "LUK.9.4"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.9.6",
+     "LUK.9.6"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.14.1",
+     "MAT.14.1"
+    ],
+    [
+     "LUK.9.7",
+     "LUK.9.7"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.30.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.9.10",
+     "LUK.9.10"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.31.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.14.13",
+     "MAT.14.13"
+    ],
+    [
+     "JHN.6.1",
+     "JHN.6.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.46.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.14.23",
+     "MAT.14.23"
+    ],
+    [
+     "JHN.6.15",
+     "JHN.6.15"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.53.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.14.34",
+     "MAT.14.34"
+    ],
+    [
+     "JHN.6.21",
+     "JHN.6.21"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.6.7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.10.1",
+     "MAT.10.1"
+    ],
+    [
+     "LUK.9.1",
+     "LUK.9.1"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.7.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EXO.20.12",
+     "EXO.20.12"
+    ],
+    [
+     "EXO.21.17",
+     "EXO.21.17"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.7.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.15.21",
+     "MAT.15.21"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.7.31.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.15.29",
+     "MAT.15.29"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.7.6.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.29.13",
+     "ISA.29.13"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.8.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.15.32",
+     "MAT.15.32"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.8.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.16.4",
+     "MAT.16.4"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.8.27.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.16.13",
+     "MAT.16.13"
+    ],
+    [
+     "LUK.9.18",
+     "LUK.9.18"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.8.31.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.16.21",
+     "MAT.16.21"
+    ],
+    [
+     "LUK.9.22",
+     "LUK.9.22"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.8.35.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.16.25",
+     "MAT.16.25"
+    ],
+    [
+     "LUK.9.24",
+     "LUK.9.24"
+    ],
+    [
+     "LUK.17.33",
+     "LUK.17.33"
+    ],
+    [
+     "JHN.12.25",
+     "JHN.12.25"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.9.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.17.14",
+     "MAT.17.14"
+    ],
+    [
+     "LUK.9.37",
+     "LUK.9.37"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.9.33.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.9.46",
+     "LUK.9.46"
+    ]
+   ]
+  },
+  "wesley-mark.MRK.9.36.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.18.2",
+     "MAT.18.2"
+    ],
+    [
+     "LUK.9.47",
+     "LUK.9.47"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.10.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.10.3",
+     "LUK.10.3"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.10.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.21.16",
+     "LUK.21.16"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.10.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.6.30",
+     "LUK.6.30"
+    ],
+    [
+     "JHN.15.20",
+     "JHN.15.20"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.10.40.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.18.5",
+     "MAT.18.5"
+    ],
+    [
+     "LUK.10.16",
+     "LUK.10.16"
+    ],
+    [
+     "JHN.13.20",
+     "JHN.13.20"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.11.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAL.3.1",
+     "MAL.3.1"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.11.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAL.4.5",
+     "MAL.4.5"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.12.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.3.22",
+     "MRK.3.22"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.12.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.3.1",
+     "MRK.3.1"
+    ],
+    [
+     "LUK.6.6",
+     "LUK.6.6"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.13.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.4.1",
+     "MRK.4.1"
+    ],
+    [
+     "LUK.8.4",
+     "LUK.8.4"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.13.35.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.78.2",
+     "PSA.78.2"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.14.35.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.6.45",
+     "MRK.6.45"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.15.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.7.1",
+     "MRK.7.1"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.15.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.7.24",
+     "MRK.7.24"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.16.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.12.54",
+     "LUK.12.54"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.16.5.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.8.14",
+     "MRK.8.14"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.17.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.9.14",
+     "MRK.9.14"
+    ],
+    [
+     "LUK.11.37",
+     "LUK.11.37"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.17.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.9.30",
+     "MRK.9.30"
+    ],
+    [
+     "LUK.9.44",
+     "LUK.9.44"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.18.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.15.4",
+     "LUK.15.4"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.19.19.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EXO.20.12",
+     "EXO.20.12"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.20.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.10.32",
+     "MRK.10.32"
+    ],
+    [
+     "LUK.18.31",
+     "LUK.18.31"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.20.29.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.10.46",
+     "MRK.10.46"
+    ],
+    [
+     "LUK.18.35",
+     "LUK.18.35"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.21.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.11.1",
+     "MRK.11.1"
+    ],
+    [
+     "LUK.19.29",
+     "LUK.19.29"
+    ],
+    [
+     "JHN.12.12",
+     "JHN.12.12"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.21.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.8.2",
+     "PSA.8.2"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.21.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.11.11",
+     "MRK.11.12"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.22.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.12.13",
+     "MRK.12.13"
+    ],
+    [
+     "LUK.20.20",
+     "LUK.20.20"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.22.23.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.12.18",
+     "MRK.12.18"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.22.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.25.5",
+     "DEU.25.5"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.22.34.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.12.28",
+     "MRK.12.28"
+    ],
+    [
+     "LUK.10.25",
+     "LUK.10.25"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.22.37.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.6.5",
+     "DEU.6.5"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.22.39.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LEV.19.18",
+     "LEV.19.18"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.22.42.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.20.41",
+     "LUK.20.41"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.23.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.20.26",
+     "MAT.20.26"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.23.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.12.40",
+     "MRK.12.40"
+    ],
+    [
+     "LUK.20.47",
+     "LUK.20.47"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.23.37.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.13.34",
+     "LUK.13.34"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.23.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.11.46",
+     "LUK.11.46"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.24.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.13.1",
+     "MRK.13.1"
+    ],
+    [
+     "LUK.21.5",
+     "LUK.21.5"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.24.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.10.22",
+     "MAT.10.22"
+    ],
+    [
+     "MRK.13.13",
+     "MRK.13.13"
+    ],
+    [
+     "LUK.21.17",
+     "LUK.21.17"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.24.23.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.13.21",
+     "MRK.13.21"
+    ],
+    [
+     "LUK.17.23",
+     "LUK.17.23"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.24.37.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.17.26",
+     "LUK.17.26"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.26.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.14.10",
+     "MRK.14.10"
+    ],
+    [
+     "LUK.22.3",
+     "LUK.22.3"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.26.20.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.14.17",
+     "MRK.14.17"
+    ],
+    [
+     "LUK.22.14",
+     "LUK.22.14"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.26.47.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.14.43",
+     "MRK.14.43"
+    ],
+    [
+     "LUK.22.47",
+     "LUK.22.47"
+    ],
+    [
+     "JHN.18.2",
+     "JHN.18.2"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.26.55.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.14.48",
+     "MRK.14.48"
+    ],
+    [
+     "LUK.22.52",
+     "LUK.22.52"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.26.6.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.14.3",
+     "MRK.14.3"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.27.38.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.15.27",
+     "MRK.15.27"
+    ],
+    [
+     "LUK.23.32",
+     "LUK.23.32"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.27.44.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.15.32",
+     "MRK.15.32"
+    ],
+    [
+     "LUK.23.33",
+     "LUK.23.33"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.28.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.16.1",
+     "MRK.16.1"
+    ],
+    [
+     "LUK.24.1",
+     "LUK.24.1"
+    ],
+    [
+     "JHN.20.1",
+     "JHN.20.1"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.3.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.1.9",
+     "MRK.1.9"
+    ],
+    [
+     "LUK.3.21",
+     "LUK.3.21"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.4.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.1.16",
+     "MRK.1.16"
+    ],
+    [
+     "LUK.5.1",
+     "LUK.5.1"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.6.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.11.25",
+     "MRK.11.25"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.6.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.11.34",
+     "LUK.11.34"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.7.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.6.31",
+     "LUK.6.31"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.7.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.6.47",
+     "LUK.6.47"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.8.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.1.32",
+     "MRK.1.32"
+    ],
+    [
+     "LUK.4.40",
+     "LUK.4.40"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.8.19.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.9.57",
+     "LUK.9.57"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.8.23.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.4.35",
+     "MRK.4.35"
+    ],
+    [
+     "LUK.8.22",
+     "LUK.8.22"
+    ]
+   ]
+  },
+  "wesley-matthew.MAT.9.32.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.11.14",
+     "LUK.11.14"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.10.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.28.16",
+     "ISA.28.16"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.10.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JOL.2.32",
+     "JOL.2.32"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.10.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.53.1",
+     "ISA.53.1"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.11.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "1KI.19.10",
+     "1KI.19.10"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.15.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.32.43",
+     "DEU.32.43"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.15.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.117.1",
+     "PSA.117.1"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.15.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.52.15",
+     "ISA.52.15"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.2.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.52.5",
+     "ISA.52.5"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.2.6.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.24.12",
+     "PRO.24.12"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.3.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.59.7",
+     "ISA.59.8"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.3.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.2.4",
+     "PSA.2.4"
+    ]
+   ]
+  },
+  "wesley-romans.ROM.9.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EXO.33.19",
+     "EXO.33.19"
+    ]
+   ]
+  },
+  "wesley.JHN.10.34.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.82.6",
+     "PSA.82.6"
+    ]
+   ]
+  },
+  "wesley.JHN.12.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.118.26",
+     "PSA.118.26"
+    ],
+    [
+     "MRK.11.8",
+     "MRK.11.8"
+    ],
+    [
+     "LUK.19.36",
+     "LUK.19.36"
+    ]
+   ]
+  },
+  "wesley.JHN.12.40.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.6.10",
+     "ISA.6.10"
+    ],
+    [
+     "MAT.13.14",
+     "MAT.13.14"
+    ],
+    [
+     "ACT.28.26",
+     "ACT.28.26"
+    ]
+   ]
+  },
+  "wesley.JHN.15.20.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JHN.13.16",
+     "JHN.13.16"
+    ],
+    [
+     "MAT.10.24",
+     "MAT.10.24"
+    ],
+    [
+     "LUK.6.40",
+     "LUK.6.40"
+    ]
+   ]
+  },
+  "wesley.JHN.15.25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.69.4",
+     "PSA.69.4"
+    ]
+   ]
+  },
+  "wesley.JHN.18.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.14.43",
+     "MRK.14.43"
+    ],
+    [
+     "LUK.22.47",
+     "LUK.22.47"
+    ]
+   ]
+  },
+  "wesley.JHN.18.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JHN.17.12",
+     "JHN.17.12"
+    ]
+   ]
+  },
+  "wesley.JHN.19.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.27.26",
+     "MAT.27.26"
+    ],
+    [
+     "MRK.15.15",
+     "MRK.15.15"
+    ]
+   ]
+  },
+  "wesley.JHN.2.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.69.9",
+     "PSA.69.9"
+    ]
+   ]
+  },
+  "wesley.JHN.20.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.28.1",
+     "MAT.28.1"
+    ],
+    [
+     "MRK.16.1",
+     "MRK.16.1"
+    ],
+    [
+     "LUK.24.1",
+     "LUK.24.1"
+    ]
+   ]
+  },
+  "wesley.JHN.20.19.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MRK.16.14",
+     "MRK.16.14"
+    ],
+    [
+     "LUK.24.36",
+     "LUK.24.36"
+    ]
+   ]
+  },
+  "wesley.JHN.4.44.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.13.57",
+     "MAT.13.57"
+    ]
+   ]
+  },
+  "wesley.JHN.6.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "MAT.14.22",
+     "MAT.14.22"
+    ],
+    [
+     "MRK.6.45",
+     "MRK.6.45"
+    ]
+   ]
+  },
+  "wesley.JHN.8.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.19.15",
+     "DEU.19.15"
+    ]
+   ]
+  }
+ }
+}

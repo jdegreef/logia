@@ -3422,3 +3422,10 @@ section.lg-voice:focus { outline: 2px solid var(--accent-soft); outline-offset: 
 .lg-sbk-table thead th.lg-sbk-a::before { background: color-mix(in srgb, var(--accent) 70%, var(--bg)); }
 .lg-sbk-table thead th:nth-child(3)::before { background: var(--gold); }
 .lg-sbk-table thead th.lg-sbk-b::before { background: color-mix(in srgb, var(--era-4, #c2452f) 60%, var(--bg)); }
+
+/* A pointer to a parallel note ("See on Mt 10:2-4") with that note folded under it (library/folds.json). */
+.cx-see, .lg-see { margin: 6px 0 12px; padding: 6px 10px; border-left: 2px solid var(--line); font-size: 15px; }
+.cx-see summary, .lg-see summary { cursor: pointer; color: var(--muted); font-size: 13.5px; }
+.cx-see[open] summary, .lg-see[open] summary { margin-bottom: 6px; }
+.cx-see p, .lg-see p { margin: 0 0 8px; }
+.cx-parallels { margin: 0 0 10px; font-size: 14px; }
