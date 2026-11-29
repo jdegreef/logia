@@ -500,15 +500,83 @@ html.signed-in header.site .tools > a.lg-saved-btn { display: grid; }
    the search and the brand keep their places from page to page; a book's
    pages add only the switcher. The brand already goes home, so Home is the
    first to go. */
-@media (max-width: 1440px) and (min-width: 941px) {
-  header.site .nav-link > .icon:first-child { display: none; }
+/* One look at every laptop width: the menus are words without icons (the
+   icons stay in the phone menu), and the search shows its name and key
+   wherever there is room for them. */
+@media (min-width: 941px) {
+  header.site .nav-link:not(.lg-nav-caret) > .icon:first-child { display: none; }
+}
+@media (max-width: 1259px) and (min-width: 941px) {
   header.site .search-btn { width: 38px; padding: 0; justify-content: center; }
   header.site :is(.search-label, .search-kbd) { display: none; }
 }
+/* Narrow laptops: the brand keeps its name on every page; Home, a book's
+   chapter arrows, the back pill's words and Sign in's word go first. */
 @media (max-width: 1180px) and (min-width: 941px) {
   header.site .nav-list > li:nth-child(2) { display: none; }
-  header.site .bar:has(.lg-where) :is(.lg-turn-btn, .brand-name) { display: none; }
+  header.site .bar:has(.lg-where) .lg-turn-btn { display: none; }
   header.site .bar { gap: 10px; }
+  header.site .sign-in-btn { width: 38px; padding: 0; justify-content: center; }
+  header.site .sign-in-btn span, header.site .lg-back span { display: none; }
+  /* The moon's switch is in Settings too; a long book name ends in "…"
+     (screen readers still hear all of it); the menus sit a little closer. */
+  header.site .lg-theme-btn { display: none; }
+  header.site .lg-where-name { max-width: 7.5em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  header.site .lg-split > .lg-nav-word { padding-left: 10px; padding-right: 3px; }
+  header.site .lg-split > .lg-nav-caret { padding-left: 2px; padding-right: 8px; }
+}
+
+/* Each section is two parts in one pill: the name, a link to the section's
+   page, and the arrow that opens its menu. */
+.lg-split { display: flex; align-items: center; flex-wrap: nowrap; border-radius: 999px; }
+.lg-split > .lg-nav-word { padding-right: 5px; border-radius: 999px 0 0 999px; }
+.lg-split > .lg-nav-caret { padding: 6px 10px 6px 5px; border-radius: 0 999px 999px 0; }
+.lg-split > .lg-nav-caret .caret { margin: 0; }
+.lg-split:has(> .lg-nav-word.active) { background: var(--accent-soft); box-shadow: inset 0 0 0 1.5px var(--accent); }
+.lg-split > .lg-nav-word.active { background: none; box-shadow: none; }
+.lg-split:has(> .lg-nav-word.active) > .lg-nav-caret { color: var(--accent); }
+.nav-list:has(.nav-trigger[aria-expanded="true"]) .lg-split:has(> .lg-nav-word.active):not(:has(> [aria-expanded="true"])) { background: none; box-shadow: none; }
+@media (max-width: 940px) {
+  .lg-split { flex-wrap: wrap; }
+  .lg-split > .lg-nav-word { flex: 1; width: auto; border-radius: var(--radius-sm); }
+  .lg-split > .lg-nav-caret { width: auto; flex: none; padding: 12px 14px; border-radius: var(--radius-sm); }
+  .lg-split > .dropdown { flex-basis: 100%; }
+  .lg-split:has(> .lg-nav-word.active) { box-shadow: none; border-radius: var(--radius-sm); }
+}
+
+/* The way back after following a reference (web/logia.js). */
+.lg-back {
+  display: inline-flex; align-items: center; gap: 6px; flex: none; height: 34px; padding: 0 12px 0 10px;
+  border: 1px solid var(--accent-soft-border); border-radius: 999px; background: var(--accent-soft);
+  color: var(--accent); font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap;
+}
+.lg-back:hover { border-color: var(--accent); }
+/* While it shows, Home (the brand goes home) and the search's words give it
+   room. */
+header.site .bar:has(.lg-back) :is(.nav-list > li:nth-child(2), .lg-turn-btn) { display: none; }
+.lg-back span { max-width: 6em; overflow: hidden; text-overflow: ellipsis; }
+@media (min-width: 941px) {
+  header.site .bar:has(.lg-back) .search-btn { width: 38px; padding: 0; justify-content: center; }
+  header.site .bar:has(.lg-back) :is(.search-label, .search-kbd) { display: none; }
+}
+@media (max-width: 1180px) { .lg-back { width: 34px; padding: 0; justify-content: center; } }
+@media (max-width: 640px) { .lg-back { display: none; } }
+
+/* One accent in the bar: gold is the brand's, indigo marks where you are,
+   and every round tool is the same ink. */
+header.site .prefs-btn { color: var(--muted); }
+header.site .prefs-btn:hover, header.site .prefs-btn[aria-expanded="true"] { color: var(--text); }
+
+/* Contrast mode (forced colours) drops backgrounds and shadows, so the
+   menu you are in keeps a real outline, and links and buttons in the bar
+   share one colour. */
+@media (forced-colors: active) {
+  header.site .nav-link { color: ButtonText; }
+  header.site :is(.nav-link[aria-current], .nav-link.active), header.site .lg-split:has(> .lg-nav-word.active) {
+    outline: 2px solid ButtonText; outline-offset: -2px;
+  }
+  header.site .lg-split > .lg-nav-word.active { outline: 0; }
+  header.site .lg-back { border-color: ButtonText; }
 }
 @media (max-width: 640px) {
   header.site .bar:has(.lg-where) .brand-name { display: none; }

@@ -1014,7 +1014,8 @@ def nav_data(lib):
     books = {code: {"name": b["en"], "n": b["chapters"], "has": sorted(c for bk, c in cov if bk == code)}
              for code, b in lib.books.items()}
     return {"books": books, "ui": {"chapters": t("nav.chapters_of"), "others": t("nav.other_books"),
-                                   "has": t("nav.has_commentary")}}
+                                   "has": t("nav.has_commentary"),
+                                   "back": t("nav.back_to", ref="{ref}")}}
 
 
 def where_switcher(lib, path):
@@ -1058,13 +1059,20 @@ def site_header(lib, current, path):
     home_on = current == "/"
     items = [f'<li><a class="nav-link" href="/"{" aria-current=page" if home_on else ""}>'
              f'{icon("home")}<span>{e(t("nav.home"))}</span></a></li>']
-    # Each panel is empty in the page (menus_file); a trigger's data-href is
-    # its section's page, where a reader goes if the panels can't be fetched.
+    # Each section is split in two: its name is a link to the section's
+    # page (so it opens in a new tab and can be copied), and the arrow beside
+    # it opens the panel. Each panel is empty in the page (menus_file); a
+    # trigger's data-href is where a reader goes if it can't be fetched.
     for key, label, ico, href, _panel, cls in nav_menus(lib):
+        on = current == href
+        here = ' aria-current="page"' if path == href else ""
+        menu = e(t("nav.open_menu", section=label))
         items.append(
-            f'<li class="nav-item"><button type="button" class="nav-link nav-trigger{" active" if current == href else ""}" '
-            f'aria-expanded="false" aria-controls="dd-{key}" data-href="{href}">{icon(ico)}<span>{e(label)}</span>'
-            f'{icon("chevron", 15, "icon caret")}</button><div class="dropdown {cls}" id="dd-{key}" hidden></div></li>')
+            f'<li class="nav-item lg-split"><a class="nav-link lg-nav-word{" active" if on else ""}" href="{href}"{here}>'
+            f'{icon(ico)}<span>{e(label)}</span></a>'
+            f'<button type="button" class="nav-link nav-trigger lg-nav-caret" aria-expanded="false" aria-controls="dd-{key}" '
+            f'data-href="{href}" aria-label="{menu}" title="{menu}">{icon("chevron", 15, "icon caret")}</button>'
+            f'<div class="dropdown {cls}" id="dd-{key}" hidden></div></li>')
     # On a phone the menu opens with the search and the reader's place.
     items.insert(0, f'<li class="lg-nav-phone"><button type="button" class="lg-nav-search" data-search-open aria-haspopup="dialog" '
                     f'aria-controls="palette">{SEARCH_ICON}<span>{e(t("search.placeholder"))}</span></button>'

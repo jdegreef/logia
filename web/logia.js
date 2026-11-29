@@ -2956,6 +2956,56 @@
     });
   }
 
+  // After following a reference to another chapter (a verse a commentator
+  // cites, a cross-reference), the header offers the way back to the place
+  // the reader left, for the next two pages or until they go back. Kept for
+  // the tab only (sessionStorage), as "logia-back".
+  (function () {
+    var KEY = "logia-back", holder = document.getElementById("nav-data");
+    var N = holder ? JSON.parse(holder.textContent) : null;
+    var BIBLE = /^\/([a-z0-9]{3})\/(\d+)\/(?:(\d+)\/)?/;
+    var here = location.pathname, mine = BIBLE.exec(here);
+    function place(path, hash) {
+      var m = BIBLE.exec(path), b = m && N && N.books[m[1].toUpperCase()];
+      if (!b) return null;
+      var v = m[3] || (/^#v(\d+)$/.exec(hash || "") || [])[1];
+      return b.name + " " + m[2] + (v ? ":" + v : "");
+    }
+    function get() { try { return JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) { return null; } }
+    function put(v) {
+      try { if (v) sessionStorage.setItem(KEY, JSON.stringify(v)); else sessionStorage.removeItem(KEY); } catch (e) { /* storage blocked */ }
+    }
+    document.addEventListener("click", function (e) {
+      if (!mine || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest("main a[href]");
+      if (!a || a.closest("nav, header, footer, .lg-chgrid") || /\b(prev|next)\b/.test(a.rel || "")) return;
+      var u = new URL(a.href, location.href), to = BIBLE.exec(u.pathname);
+      if (u.origin !== location.origin || !to || (to[1] === mine[1] && to[2] === mine[2])) return;
+      var at = a.closest('[id^="v"]'), n = at && /^v(\d+)(?:-|$)/.exec(at.id), hash = n ? "#v" + n[1] : "";
+      var label = place(here, hash);
+      if (label) put({ from: here + hash, label: label, hops: 0 });
+    });
+    var back = get();
+    if (!back || !back.from) return;
+    if (back.from.split("#")[0] === here || ++back.hops > 2) { put(null); return; }
+    put(back);
+    var bar = document.querySelector("header.site .bar");
+    var after = bar && (bar.querySelector(".lg-where") || bar.querySelector(".brand"));
+    if (!after || !N || !N.ui.back) return;
+    var text = N.ui.back.replace("{ref}", back.label);
+    var pill = document.createElement("a");
+    pill.className = "lg-back";
+    pill.href = back.from;
+    pill.title = text;
+    pill.setAttribute("aria-label", text);
+    pill.innerHTML = '<svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
+      'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>' +
+      "<span></span>";
+    pill.lastChild.textContent = back.label;
+    pill.addEventListener("click", function () { put(null); });
+    after.parentNode.insertBefore(pill, after.nextSibling);
+  })();
+
   // The phone's browser bar takes the colour of the theme the reader chose,
   // not only the system's light or dark.
   function barColour() {
