@@ -72,7 +72,18 @@ counts = {}
 for e in data['entries']:
     e['start'], e['end'] = scripture.english_span(e['start'], e['end'])
     (c1, v1), (c2, v2) = [tuple(int(x) for x in r.split('.')[1:]) for r in (e['start'], e['end'])]
-    key = f"ISA.{c1}.{v1}" + ('' if (c1, v1) == (c2, v2) else f"-{v2}" if c1 == c2 else f"-{c2}.{v2}")
+    if c1 != c2:   # an entry stays in one chapter: the one that holds most of its verses
+        if v2 >= scripture.last_verse('ISA', c1) - v1 + 1:
+            c1, v1 = c2, 1
+        else:
+            c2, v2 = c1, scripture.last_verse('ISA', c1)
+        e['start'], e['end'] = f'ISA.{c1}.{v1}', f'ISA.{c2}.{v2}'
+    key = f"ISA.{c1}.{v1}" + ('' if (c1, v1) == (c2, v2) else f"-{v2}")
+    e['key'] = key
+# a moved entry goes into verse order among the others
+data['entries'].sort(key=lambda e: [int(x) for x in e['start'].split('.')[1:]])
+for e in data['entries']:
+    key = e.pop('key')
     counts[key] = counts.get(key, 0) + 1
     e['id'] = f"{WORK}.{key}.{counts[key]}"
 os.makedirs(f'library/comments/{WORK}', exist_ok=True)

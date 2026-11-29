@@ -7482,15 +7482,6 @@
    "status": "detected"
   },
   {
-   "in": "jfb-isaiah.ISA.8.23-9.6.1",
-   "at": 0,
-   "text": "Isa 9:1-7",
-   "start": "ISA.8.23",
-   "end": "ISA.9.6",
-   "found": "source",
-   "status": "detected"
-  },
-  {
    "in": "jfb-isaiah.ISA.8.23.1",
    "at": 242,
    "text": "Isa 8:9",
@@ -7667,6 +7658,15 @@
    "text": "Mt 9:13",
    "start": "MAT.9.13",
    "end": "MAT.9.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-isaiah.ISA.9.1-6.1",
+   "at": 0,
+   "text": "Isa 9:1-7",
+   "start": "ISA.8.23",
+   "end": "ISA.9.6",
    "found": "source",
    "status": "detected"
   },
@@ -50295,15 +50295,6 @@
    "status": "detected"
   },
   {
-   "in": "jfb-isaiah.ISA.63.19-64.11.1",
-   "at": 0,
-   "text": "Isa 64:1-12",
-   "start": "ISA.63.19",
-   "end": "ISA.64.11",
-   "found": "source",
-   "status": "detected"
-  },
-  {
    "in": "jfb-isaiah.ISA.63.19.2",
    "at": 96,
    "text": "Ps 18:9",
@@ -50345,6 +50336,15 @@
    "text": "Jud 5:5",
    "start": "JDG.5.5",
    "end": "JDG.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-isaiah.ISA.64.1-11.1",
+   "at": 0,
+   "text": "Isa 64:1-12",
+   "start": "ISA.63.19",
+   "end": "ISA.64.11",
    "found": "source",
    "status": "detected"
   },
