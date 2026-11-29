@@ -1,0 +1,21 @@
+{
+ "id": "augustine-1john",
+ "author": "augustine",
+ "title": "Ten Homilies on the First Epistle of John",
+ "divisions": [
+  "Homily",
+  "Section"
+ ],
+ "edition": "Translated by H. Browne, revised by Joseph H. Myers; Nicene and Post-Nicene Fathers, Series 1, Vol. 7 (1888)",
+ "original_language": "Latin",
+ "translation": "Translated by the Rev. H. Browne, revised with additional notes by the Rev. Joseph H. Myers, Nicene and Post-Nicene Fathers, Series 1, Vol. 7 (1888)",
+ "published": 1888,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/npnf107.iv.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), H. Browne's and Joseph H. Myers's among them"
+ },
+ "source_kind": "digital",
+ "notes": "Augustine preached the ten homilies in Easter week, on 1 John 1:1 to 5:3 (CCEL npnf107.iv.iv to iv.xiii; scripts/extract/1john/build_augustine.py). Each homily's lesson, printed in full above it, is left out. Each numbered section goes on the first verse of the homily's lesson that its footnotes cite (the translator's footnotes, which CCEL links to the verse); a section with no such mark goes on with the verse before it, and sections before any mark on the lesson's first verse. Sections in a row on the same verse are kept together, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each entry's heading is the homily and its lesson as printed.",
+ "status": "ai_draft"
+}

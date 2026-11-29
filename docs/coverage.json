@@ -679,12 +679,19 @@
    "one_voice": 0,
    "no_voice_at": [],
    "one_voice_at": []
+  },
+  "1JN": {
+   "verses": 105,
+   "no_voice": 0,
+   "one_voice": 0,
+   "no_voice_at": [],
+   "one_voice_at": []
   }
  },
  "lectionary": {
   "readings": 1124,
-  "in_logia": 680,
-  "share": 0.605,
+  "in_logia": 687,
+  "share": 0.611,
   "books_to_add": [
    {
     "book": "Isaiah",
@@ -760,10 +767,6 @@
    },
    {
     "book": "1 Thessalonians",
-    "readings": 7
-   },
-   {
-    "book": "1 John",
     "readings": 7
    },
    {

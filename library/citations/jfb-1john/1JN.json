@@ -1,0 +1,3975 @@
+{
+ "work": "jfb-1john",
+ "book": "1JN",
+ "citations": [
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 63,
+   "text": "1Jo 1:4",
+   "start": "1JN.1.4",
+   "end": "1JN.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 156,
+   "text": "1Jo 1:1",
+   "start": "1JN.1.1",
+   "end": "1JN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 197,
+   "text": "1Jo 1:2",
+   "start": "1JN.1.2",
+   "end": "1JN.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 224,
+   "text": "1Jo 1:3",
+   "start": "1JN.1.3",
+   "end": "1JN.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 271,
+   "text": "1Jo 1:1",
+   "start": "1JN.1.1",
+   "end": "1JN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 391,
+   "text": "1Jo 1:2",
+   "start": "1JN.1.2",
+   "end": "1JN.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 448,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 477,
+   "text": "Joh 1:1",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 519,
+   "text": "Pr 8:23",
+   "start": "PRO.8.23",
+   "end": "PRO.8.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.1.1",
+   "at": 1613,
+   "text": "Ac 17:27",
+   "start": "ACT.17.27",
+   "end": "ACT.17.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.2.1",
+   "at": 120,
+   "text": "1Jo 1:3",
+   "start": "1JN.1.3",
+   "end": "1JN.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.2.1",
+   "at": 148,
+   "text": "1Jo 1:5",
+   "start": "1JN.1.5",
+   "end": "1JN.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.2.1",
+   "at": 212,
+   "text": "1Jo 1:4",
+   "start": "1JN.1.4",
+   "end": "1JN.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.2.1",
+   "at": 452,
+   "text": "1Jo 1:1",
+   "start": "1JN.1.1",
+   "end": "1JN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.2.1",
+   "at": 522,
+   "text": "Joh 1:1",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.3.1",
+   "at": 50,
+   "text": "1Jo 1:1",
+   "start": "1JN.1.1",
+   "end": "1JN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.3.1",
+   "at": 102,
+   "text": "1Jo 1:2",
+   "start": "1JN.1.2",
+   "end": "1JN.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.3.1",
+   "at": 1144,
+   "text": "1Jo 3:24",
+   "start": "1JN.3.24",
+   "end": "1JN.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 423,
+   "text": "Joh 4:36",
+   "start": "JHN.4.36",
+   "end": "JHN.4.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 438,
+   "text": "Php 2:2",
+   "start": "PHP.2.2",
+   "end": "PHP.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 467,
+   "text": "Php 2:16",
+   "start": "PHP.2.16",
+   "end": "PHP.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 477,
+   "text": "4:1",
+   "start": "PHP.4.1",
+   "end": "PHP.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 482,
+   "text": "2Jo 8",
+   "start": "2JN.1.8",
+   "end": "2JN.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 587,
+   "text": "Joh 15:11",
+   "start": "JHN.15.11",
+   "end": "JHN.15.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 598,
+   "text": "16:24",
+   "start": "JHN.16.24",
+   "end": "JHN.16.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.4.1",
+   "at": 911,
+   "text": "1Jo 1:3",
+   "start": "1JN.1.3",
+   "end": "1JN.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.5.1",
+   "at": 141,
+   "text": "1Jo 1:3",
+   "start": "1JN.1.3",
+   "end": "1JN.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.5.1",
+   "at": 695,
+   "text": "1Jo 2:8",
+   "start": "1JN.2.8",
+   "end": "1JN.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.6.1",
+   "at": 43,
+   "text": "1Jo 1:3",
+   "start": "1JN.1.3",
+   "end": "1JN.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.6.1",
+   "at": 237,
+   "text": "1Jo 2:8",
+   "start": "1JN.2.8",
+   "end": "1JN.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.6.1",
+   "at": 246,
+   "text": "11",
+   "start": "1JN.2.11",
+   "end": "1JN.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.6.1",
+   "at": 257,
+   "text": "1Jo 2:4",
+   "start": "1JN.2.4",
+   "end": "1JN.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.6.1",
+   "at": 317,
+   "text": "Eph 4:21",
+   "start": "EPH.4.21",
+   "end": "EPH.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 11,
+   "text": "Eph 5:8",
+   "start": "EPH.5.8",
+   "end": "EPH.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 20,
+   "text": "11-14",
+   "start": "EPH.5.11",
+   "end": "EPH.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 94,
+   "text": "1Jo 1:5",
+   "start": "1JN.1.5",
+   "end": "1JN.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 260,
+   "text": "1Jo 2:6",
+   "start": "1JN.2.6",
+   "end": "1JN.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 552,
+   "text": "1Jo 1:6",
+   "start": "1JN.1.6",
+   "end": "1JN.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 669,
+   "text": "1Jo 1:3",
+   "start": "1JN.1.3",
+   "end": "1JN.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 1147,
+   "text": "Joh 13:10",
+   "start": "JHN.13.10",
+   "end": "JHN.13.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.7.1",
+   "at": 1260,
+   "text": "1Jo 1:9",
+   "start": "1JN.1.9",
+   "end": "1JN.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.8.1",
+   "at": 80,
+   "text": "1Jo 1:7",
+   "start": "1JN.1.7",
+   "end": "1JN.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.8.1",
+   "at": 589,
+   "text": "1Jo 1:9",
+   "start": "1JN.1.9",
+   "end": "1JN.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.8.1",
+   "at": 1225,
+   "text": "1Jo 2:4",
+   "start": "1JN.2.4",
+   "end": "1JN.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.9.1",
+   "at": 753,
+   "text": "Heb 9:14",
+   "start": "HEB.9.14",
+   "end": "HEB.9.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.9.1",
+   "at": 781,
+   "text": "1Jo 1:7",
+   "start": "1JN.1.7",
+   "end": "1JN.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.9.1",
+   "at": 867,
+   "text": "1Jo 1:7",
+   "start": "1JN.1.7",
+   "end": "1JN.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.10.1",
+   "at": 16,
+   "text": "1Jo 1:8",
+   "start": "1JN.1.8",
+   "end": "1JN.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.10.1",
+   "at": 140,
+   "text": "1Jo 1:8",
+   "start": "1JN.1.8",
+   "end": "1JN.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.10.1",
+   "at": 491,
+   "text": "1Jo 1:6",
+   "start": "1JN.1.6",
+   "end": "1JN.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.10.1",
+   "at": 510,
+   "text": "1Jo 1:8",
+   "start": "1JN.1.8",
+   "end": "1JN.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.10.1",
+   "at": 633,
+   "text": "1Jo 5:10",
+   "start": "1JN.5.10",
+   "end": "1JN.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.10.1",
+   "at": 701,
+   "text": "1Jo 1:8",
+   "start": "1JN.1.8",
+   "end": "1JN.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.1.10.1",
+   "at": 780,
+   "text": "Joh 5:38",
+   "start": "JHN.5.38",
+   "end": "JHN.5.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.1.1",
+   "at": 179,
+   "text": "1Jo 2:12",
+   "start": "1JN.2.12",
+   "end": "1JN.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.1.1",
+   "at": 205,
+   "text": "1Jo 1:6-10",
+   "start": "1JN.1.6",
+   "end": "1JN.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.1.1",
+   "at": 519,
+   "text": "1Jo 1:5",
+   "start": "1JN.1.5",
+   "end": "1JN.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.1.1",
+   "at": 528,
+   "text": "7",
+   "start": "1JN.1.7",
+   "end": "1JN.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.1.1",
+   "at": 569,
+   "text": "1Jo 1:9",
+   "start": "1JN.1.9",
+   "end": "1JN.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.1.1",
+   "at": 589,
+   "text": "1Jo 2:1",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 125,
+   "text": "1Co 1:30",
+   "start": "1CO.1.30",
+   "end": "1CO.1.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 605,
+   "text": "1Jo 4:10",
+   "start": "1JN.4.10",
+   "end": "1JN.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 723,
+   "text": "Eze 44:29",
+   "start": "EZK.44.29",
+   "end": "EZK.44.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 758,
+   "text": "Ro 3:25",
+   "start": "ROM.3.25",
+   "end": "ROM.3.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 1093,
+   "text": "1Jo 5:21",
+   "start": "1JN.5.21",
+   "end": "1JN.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 1187,
+   "text": "1Jo 2:1",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 1196,
+   "text": "1Jo 1:7",
+   "start": "1JN.1.7",
+   "end": "1JN.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 1264,
+   "text": "2Pe 2:1",
+   "start": "2PE.2.1",
+   "end": "2PE.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 1396,
+   "text": "1Jo 4:14",
+   "start": "1JN.4.14",
+   "end": "1JN.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.2.1",
+   "at": 1429,
+   "text": "1Jo 5:19",
+   "start": "1JN.5.19",
+   "end": "1JN.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.3.1",
+   "at": 189,
+   "text": "1Jo 2:4",
+   "start": "1JN.2.4",
+   "end": "1JN.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.3.1",
+   "at": 198,
+   "text": "13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.3.1",
+   "at": 202,
+   "text": "14",
+   "start": "1JN.2.14",
+   "end": "1JN.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.3.1",
+   "at": 434,
+   "text": "1Jo 2:1",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.3.1",
+   "at": 443,
+   "text": "29",
+   "start": "1JN.2.29",
+   "end": "1JN.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 41,
+   "text": "1Jo 2:3",
+   "start": "1JN.2.3",
+   "end": "1JN.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 98,
+   "text": "1Jo 2:4",
+   "start": "1JN.2.4",
+   "end": "1JN.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 139,
+   "text": "1Jo 2:3",
+   "start": "1JN.2.3",
+   "end": "1JN.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 308,
+   "text": "1Jo 2:3",
+   "start": "1JN.2.3",
+   "end": "1JN.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 511,
+   "text": "1Jo 1:5",
+   "start": "1JN.1.5",
+   "end": "1JN.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 571,
+   "text": "1Jo 2:3",
+   "start": "1JN.2.3",
+   "end": "1JN.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 682,
+   "text": "1Jo 2:3",
+   "start": "1JN.2.3",
+   "end": "1JN.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 703,
+   "text": "1Jo 2:5",
+   "start": "1JN.2.5",
+   "end": "1JN.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.5.1",
+   "at": 729,
+   "text": "1Jo 2:6",
+   "start": "1JN.2.6",
+   "end": "1JN.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.6.1",
+   "at": 242,
+   "text": "Joh 20:15",
+   "start": "JHN.20.15",
+   "end": "JHN.20.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.7.1",
+   "at": 194,
+   "text": "1Jo 2:6",
+   "start": "1JN.2.6",
+   "end": "1JN.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.7.1",
+   "at": 275,
+   "text": "1Jo 2:9",
+   "start": "1JN.2.9",
+   "end": "1JN.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.7.1",
+   "at": 284,
+   "text": "10",
+   "start": "1JN.2.10",
+   "end": "1JN.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.8.1",
+   "at": 664,
+   "text": "Joh 13:34",
+   "start": "JHN.13.34",
+   "end": "JHN.13.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.8.1",
+   "at": 675,
+   "text": "35",
+   "start": "JHN.13.35",
+   "end": "JHN.13.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.8.2",
+   "at": 1099,
+   "text": "1Jo 2:5",
+   "start": "1JN.2.5",
+   "end": "1JN.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.8.2",
+   "at": 1108,
+   "text": "Joh 4:42",
+   "start": "JHN.4.42",
+   "end": "JHN.4.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.8.2",
+   "at": 1128,
+   "text": "Joh 6:55",
+   "start": "JHN.6.55",
+   "end": "JHN.6.55",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.8.2",
+   "at": 1653,
+   "text": "Joh 20:17",
+   "start": "JHN.20.17",
+   "end": "JHN.20.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.8.2",
+   "at": 1785,
+   "text": "1Jo 2:17",
+   "start": "1JN.2.17",
+   "end": "1JN.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.9-11.1",
+   "at": 218,
+   "text": "Lu 9:50",
+   "start": "LUK.9.50",
+   "end": "LUK.9.50",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.9-11.1",
+   "at": 386,
+   "text": "Lu 11:23",
+   "start": "LUK.11.23",
+   "end": "LUK.11.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.10.1",
+   "at": 695,
+   "text": "Joh 11:9",
+   "start": "JHN.11.9",
+   "end": "JHN.11.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.10.1",
+   "at": 705,
+   "text": "10",
+   "start": "JHN.11.10",
+   "end": "JHN.11.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 97,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 206,
+   "text": "1Jo 2:1",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 222,
+   "text": "1Jo 2:28",
+   "start": "1JN.2.28",
+   "end": "1JN.2.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 232,
+   "text": "3:18",
+   "start": "1JN.3.18",
+   "end": "1JN.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 238,
+   "text": "4:4",
+   "start": "1JN.4.4",
+   "end": "1JN.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 243,
+   "text": "5:21",
+   "start": "1JN.5.21",
+   "end": "1JN.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 262,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 272,
+   "text": "18",
+   "start": "1JN.2.18",
+   "end": "1JN.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 398,
+   "text": "Joh 13:33",
+   "start": "JHN.13.33",
+   "end": "JHN.13.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.12.1",
+   "at": 468,
+   "text": "Joh 21:5",
+   "start": "JHN.21.5",
+   "end": "JHN.21.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.13-14.1",
+   "at": 203,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.13-14.2",
+   "at": 848,
+   "text": "Mt 11:27",
+   "start": "MAT.11.27",
+   "end": "MAT.11.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.13-14.2",
+   "at": 1103,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.13-14.2",
+   "at": 1113,
+   "text": "14",
+   "start": "1JN.2.14",
+   "end": "1JN.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.14.1",
+   "at": 973,
+   "text": "Isa 40:30",
+   "start": "ISA.40.30",
+   "end": "ISA.40.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.14.1",
+   "at": 984,
+   "text": "31",
+   "start": "ISA.40.31",
+   "end": "ISA.40.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.14.1",
+   "at": 1106,
+   "text": "1Jo 2:18",
+   "start": "1JN.2.18",
+   "end": "1JN.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.14.2",
+   "at": 69,
+   "text": "1Jo 2:15-17",
+   "start": "1JN.2.15",
+   "end": "1JN.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.14.2",
+   "at": 82,
+   "text": "5:19",
+   "start": "1JN.5.19",
+   "end": "1JN.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.15.1",
+   "at": 53,
+   "text": "1Jo 5:19",
+   "start": "1JN.5.19",
+   "end": "1JN.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.15.1",
+   "at": 153,
+   "text": "1Jo 4:4",
+   "start": "1JN.4.4",
+   "end": "1JN.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.15.1",
+   "at": 162,
+   "text": "5:4",
+   "start": "1JN.5.4",
+   "end": "1JN.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 259,
+   "text": "Lu 4:3",
+   "start": "LUK.4.3",
+   "end": "LUK.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 593,
+   "text": "2Sa 11:2",
+   "start": "2SA.11.2",
+   "end": "2SA.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 619,
+   "text": "Jos 7:21",
+   "start": "JOS.7.21",
+   "end": "JOS.7.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 654,
+   "text": "Ps 119:37",
+   "start": "PSA.119.37",
+   "end": "PSA.119.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 680,
+   "text": "Ps 31:1",
+   "start": "PSA.31.2",
+   "end": "PSA.31.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 689,
+   "text": "Mt 5:28",
+   "start": "MAT.5.28",
+   "end": "MAT.5.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 792,
+   "text": "Lu 14:18",
+   "start": "LUK.14.18",
+   "end": "LUK.14.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 1450,
+   "text": "Mt 13:18-23",
+   "start": "MAT.13.18",
+   "end": "MAT.13.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 1463,
+   "text": "Mr 4:3-8",
+   "start": "MRK.4.3",
+   "end": "MRK.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 1741,
+   "text": "Ge 3:6",
+   "start": "GEN.3.6",
+   "end": "GEN.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.1",
+   "at": 1839,
+   "text": "Col 2:8",
+   "start": "COL.2.8",
+   "end": "COL.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.16.2",
+   "at": 91,
+   "text": "1Jo 2:12",
+   "start": "1JN.2.12",
+   "end": "1JN.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.17.1",
+   "at": 152,
+   "text": "1Jo 2:16",
+   "start": "1JN.2.16",
+   "end": "1JN.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.17.1",
+   "at": 263,
+   "text": "1Jo 2:3",
+   "start": "1JN.2.3",
+   "end": "1JN.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.17.1",
+   "at": 272,
+   "text": "6",
+   "start": "1JN.2.6",
+   "end": "1JN.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.17.1",
+   "at": 398,
+   "text": "Ps 55:19",
+   "start": "PSA.55.20",
+   "end": "PSA.55.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 34,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 431,
+   "text": "1Jo 2:15-17",
+   "start": "1JN.2.15",
+   "end": "1JN.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 501,
+   "text": "1Jo 4:5",
+   "start": "1JN.4.5",
+   "end": "1JN.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 550,
+   "text": "1Jo 2:19",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 577,
+   "text": "1Jo 2:22",
+   "start": "1JN.2.22",
+   "end": "1JN.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 663,
+   "text": "2Th 2:3-10",
+   "start": "2TH.2.3",
+   "end": "2TH.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 705,
+   "text": "Ac 20:29",
+   "start": "ACT.20.29",
+   "end": "ACT.20.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 715,
+   "text": "30",
+   "start": "ACT.20.30",
+   "end": "ACT.20.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 834,
+   "text": "Mt 24:5",
+   "start": "MAT.24.5",
+   "end": "MAT.24.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 843,
+   "text": "24",
+   "start": "MAT.24.24",
+   "end": "MAT.24.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.1",
+   "at": 1248,
+   "text": "2Th 2:4",
+   "start": "2TH.2.4",
+   "end": "2TH.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.2",
+   "at": 716,
+   "text": "Da 7:8",
+   "start": "DAN.7.8",
+   "end": "DAN.7.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.2",
+   "at": 724,
+   "text": "20",
+   "start": "DAN.7.20",
+   "end": "DAN.7.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.2",
+   "at": 765,
+   "text": "2Th 2:3",
+   "start": "2TH.2.3",
+   "end": "2TH.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.2",
+   "at": 824,
+   "text": "Re 11:7",
+   "start": "REV.11.7",
+   "end": "REV.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.18.2",
+   "at": 833,
+   "text": "17:8",
+   "start": "REV.17.8",
+   "end": "REV.17.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.19.1",
+   "at": 214,
+   "text": "1Jo 1:3",
+   "start": "1JN.1.3",
+   "end": "1JN.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.19.1",
+   "at": 1411,
+   "text": "1Jo 3:9",
+   "start": "1JN.3.9",
+   "end": "1JN.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.19.1",
+   "at": 1420,
+   "text": "5:18",
+   "start": "1JN.5.18",
+   "end": "1JN.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.19.1",
+   "at": 1612,
+   "text": "1Co 11:19",
+   "start": "1CO.11.19",
+   "end": "1CO.11.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 113,
+   "text": "1Jo 2:18",
+   "start": "1JN.2.18",
+   "end": "1JN.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 291,
+   "text": "1Jo 3:24",
+   "start": "1JN.3.24",
+   "end": "1JN.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 301,
+   "text": "4:13",
+   "start": "1JN.4.13",
+   "end": "1JN.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 307,
+   "text": "5:6",
+   "start": "1JN.5.6",
+   "end": "1JN.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 376,
+   "text": "1Jo 2:19",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 420,
+   "text": "Joh 1:33",
+   "start": "JHN.1.33",
+   "end": "JHN.1.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 430,
+   "text": "3:34",
+   "start": "JHN.3.34",
+   "end": "JHN.3.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 436,
+   "text": "15:26",
+   "start": "JHN.15.26",
+   "end": "JHN.15.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 443,
+   "text": "16:14",
+   "start": "JHN.16.14",
+   "end": "JHN.16.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 468,
+   "text": "1Jo 2:1",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 486,
+   "text": "1Jo 3:3",
+   "start": "1JN.3.3",
+   "end": "1JN.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 512,
+   "text": "Ac 3:14",
+   "start": "ACT.3.14",
+   "end": "ACT.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.20.1",
+   "at": 531,
+   "text": "Mr 1:24",
+   "start": "MRK.1.24",
+   "end": "MRK.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.21.1",
+   "at": 113,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.22.1",
+   "at": 79,
+   "text": "1Jo 2:21",
+   "start": "1JN.2.21",
+   "end": "1JN.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.23.1",
+   "at": 72,
+   "text": "1Jo 4:2",
+   "start": "1JN.4.2",
+   "end": "1JN.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.23.1",
+   "at": 81,
+   "text": "3",
+   "start": "1JN.4.3",
+   "end": "1JN.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.24.1",
+   "at": 119,
+   "text": "1Jo 3:9",
+   "start": "1JN.3.9",
+   "end": "1JN.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.24.1",
+   "at": 276,
+   "text": "1Jo 2:23",
+   "start": "1JN.2.23",
+   "end": "1JN.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.24.1",
+   "at": 499,
+   "text": "1Jo 2:27",
+   "start": "1JN.2.27",
+   "end": "1JN.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.25.1",
+   "at": 119,
+   "text": "1Jo 2:24",
+   "start": "1JN.2.24",
+   "end": "1JN.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.25.1",
+   "at": 179,
+   "text": "1Jo 1:1",
+   "start": "1JN.1.1",
+   "end": "1JN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.26.1",
+   "at": 18,
+   "text": "1Jo 2:18-25",
+   "start": "1JN.2.18",
+   "end": "1JN.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.26.1",
+   "at": 61,
+   "text": "1Jo 2:21",
+   "start": "1JN.2.21",
+   "end": "1JN.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.26.1",
+   "at": 74,
+   "text": "1Jo 2:14",
+   "start": "1JN.2.14",
+   "end": "1JN.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.27.1",
+   "at": 263,
+   "text": "1Jo 2:20",
+   "start": "1JN.2.20",
+   "end": "1JN.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.27.1",
+   "at": 292,
+   "text": "Joh 1:16",
+   "start": "JHN.1.16",
+   "end": "JHN.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.27.1",
+   "at": 531,
+   "text": "Jer 31:34",
+   "start": "JER.31.34",
+   "end": "JER.31.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.27.1",
+   "at": 542,
+   "text": "Joh 6:45",
+   "start": "JHN.6.45",
+   "end": "JHN.6.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.27.1",
+   "at": 552,
+   "text": "16:13",
+   "start": "JHN.16.13",
+   "end": "JHN.16.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.27.1",
+   "at": 1535,
+   "text": "1Jo 2:24",
+   "start": "1JN.2.24",
+   "end": "1JN.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.28.1",
+   "at": 48,
+   "text": "1Jo 2:12",
+   "start": "1JN.2.12",
+   "end": "1JN.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.28.1",
+   "at": 459,
+   "text": "1Jo 4:17",
+   "start": "1JN.4.17",
+   "end": "1JN.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.28.1",
+   "at": 477,
+   "text": "1Jo 3:21",
+   "start": "1JN.3.21",
+   "end": "1JN.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.28.1",
+   "at": 487,
+   "text": "5:14",
+   "start": "1JN.5.14",
+   "end": "1JN.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.29.1",
+   "at": 221,
+   "text": "1Jo 2:29-3:3",
+   "start": "1JN.2.29",
+   "end": "1JN.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.29.1",
+   "at": 492,
+   "text": "1Jo 3:1",
+   "start": "1JN.3.1",
+   "end": "1JN.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.29.1",
+   "at": 517,
+   "text": "1Jo 2:1",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.29.1",
+   "at": 526,
+   "text": "23",
+   "start": "1JN.2.23",
+   "end": "1JN.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.29.1",
+   "at": 1829,
+   "text": "Lu 7:47",
+   "start": "LUK.7.47",
+   "end": "LUK.7.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.2.29.1",
+   "at": 1838,
+   "text": "50",
+   "start": "LUK.7.50",
+   "end": "LUK.7.50",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.1.1",
+   "at": 140,
+   "text": "1Jo 2:29",
+   "start": "1JN.2.29",
+   "end": "1JN.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.1.1",
+   "at": 1349,
+   "text": "1Jo 5:1",
+   "start": "1JN.5.1",
+   "end": "1JN.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.2.2",
+   "at": 584,
+   "text": "Mal 1:6",
+   "start": "MAL.1.6",
+   "end": "MAL.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.2.2",
+   "at": 593,
+   "text": "Joh 14:3",
+   "start": "JHN.14.3",
+   "end": "JHN.14.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.2.2",
+   "at": 689,
+   "text": "1Jo 3:5",
+   "start": "1JN.3.5",
+   "end": "1JN.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.2.2",
+   "at": 698,
+   "text": "2:28",
+   "start": "1JN.2.28",
+   "end": "1JN.2.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.2.2",
+   "at": 1264,
+   "text": "Mt 19:28",
+   "start": "MAT.19.28",
+   "end": "MAT.19.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.2.3",
+   "at": 549,
+   "text": "Joh 1:18",
+   "start": "JHN.1.18",
+   "end": "JHN.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.2.3",
+   "at": 662,
+   "text": "2Co 3:18",
+   "start": "2CO.3.18",
+   "end": "2CO.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.3.1",
+   "at": 86,
+   "text": "1Jo 3:11",
+   "start": "1JN.3.11",
+   "end": "1JN.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.3.1",
+   "at": 96,
+   "text": "23",
+   "start": "1JN.3.23",
+   "end": "1JN.3.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.3.1",
+   "at": 206,
+   "text": "Joh 15:5",
+   "start": "JHN.15.5",
+   "end": "JHN.15.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.4.1",
+   "at": 44,
+   "text": "1Jo 3:1-3",
+   "start": "1JN.3.1",
+   "end": "1JN.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.4.1",
+   "at": 366,
+   "text": "1Jo 3:3",
+   "start": "1JN.3.3",
+   "end": "1JN.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.4.1",
+   "at": 437,
+   "text": "1Jo 3:7",
+   "start": "1JN.3.7",
+   "end": "1JN.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.5.1",
+   "at": 289,
+   "text": "1Jo 3:7",
+   "start": "1JN.3.7",
+   "end": "1JN.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.5.1",
+   "at": 321,
+   "text": "1Jo 3:3",
+   "start": "1JN.3.3",
+   "end": "1JN.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.6.1",
+   "at": 436,
+   "text": "1Jo 1:8-10",
+   "start": "1JN.1.8",
+   "end": "1JN.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.6.1",
+   "at": 448,
+   "text": "2:1",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.6.1",
+   "at": 453,
+   "text": "2",
+   "start": "1JN.2.2",
+   "end": "1JN.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.6.1",
+   "at": 817,
+   "text": "Mt 7:23",
+   "start": "MAT.7.23",
+   "end": "MAT.7.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.7-8.1",
+   "at": 370,
+   "text": "Ro 10:3-10",
+   "start": "ROM.10.3",
+   "end": "ROM.10.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.7-8.1",
+   "at": 501,
+   "text": "Lu 7:47",
+   "start": "LUK.7.47",
+   "end": "LUK.7.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.7-8.1",
+   "at": 510,
+   "text": "Joh 8:47",
+   "start": "JHN.8.47",
+   "end": "JHN.8.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.7-8.1",
+   "at": 750,
+   "text": "1Jo 3:9",
+   "start": "1JN.3.9",
+   "end": "1JN.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.8.1",
+   "at": 88,
+   "text": "1Jo 3:7",
+   "start": "1JN.3.7",
+   "end": "1JN.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.8.1",
+   "at": 123,
+   "text": "1Jo 3:10",
+   "start": "1JN.3.10",
+   "end": "1JN.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.8.1",
+   "at": 133,
+   "text": "Joh 8:44",
+   "start": "JHN.8.44",
+   "end": "JHN.8.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.1",
+   "at": 486,
+   "text": "1Jo 3:6",
+   "start": "1JN.3.6",
+   "end": "1JN.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.1",
+   "at": 495,
+   "text": "Joh 5:38",
+   "start": "JHN.5.38",
+   "end": "JHN.5.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.1",
+   "at": 531,
+   "text": "1Jo 1:8",
+   "start": "1JN.1.8",
+   "end": "1JN.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.1",
+   "at": 540,
+   "text": "9",
+   "start": "1JN.1.9",
+   "end": "1JN.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 510,
+   "text": "Ge 39:9",
+   "start": "GEN.39.9",
+   "end": "GEN.39.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1375,
+   "text": "1Jo 5:18",
+   "start": "1JN.5.18",
+   "end": "1JN.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1389,
+   "text": "Joh 8:34",
+   "start": "JHN.8.34",
+   "end": "JHN.8.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1407,
+   "text": "Ps 18:22",
+   "start": "PSA.18.23",
+   "end": "PSA.18.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1417,
+   "text": "23",
+   "start": "PSA.18.24",
+   "end": "PSA.18.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1421,
+   "text": "32:2",
+   "start": "PSA.32.2",
+   "end": "PSA.32.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1427,
+   "text": "3",
+   "start": "PSA.32.3",
+   "end": "PSA.32.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1430,
+   "text": "119:113",
+   "start": "PSA.119.113",
+   "end": "PSA.119.113",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.9.2",
+   "at": 1439,
+   "text": "176",
+   "start": "PSA.119.176",
+   "end": "PSA.119.176",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.10.1",
+   "at": 34,
+   "text": "1Jo 3:8",
+   "start": "1JN.3.8",
+   "end": "1JN.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.10.1",
+   "at": 43,
+   "text": "Ac 13:10",
+   "start": "ACT.13.10",
+   "end": "ACT.13.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.10.1",
+   "at": 172,
+   "text": "1Jo 2:29",
+   "start": "1JN.2.29",
+   "end": "1JN.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.10.1",
+   "at": 215,
+   "text": "1Jo 4:8",
+   "start": "1JN.4.8",
+   "end": "1JN.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.12.1",
+   "at": 127,
+   "text": "1Jo 3:8",
+   "start": "1JN.3.8",
+   "end": "1JN.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.12.1",
+   "at": 177,
+   "text": "1Jo 3:10",
+   "start": "1JN.3.10",
+   "end": "1JN.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.13.1",
+   "at": 106,
+   "text": "1Jo 3:12",
+   "start": "1JN.3.12",
+   "end": "1JN.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.14.1",
+   "at": 139,
+   "text": "Col 1:13",
+   "start": "COL.1.13",
+   "end": "COL.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.15.1",
+   "at": 39,
+   "text": "1Jo 3:14",
+   "start": "1JN.3.14",
+   "end": "1JN.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.15.1",
+   "at": 353,
+   "text": "1Jo 3:16",
+   "start": "1JN.3.16",
+   "end": "1JN.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.15.1",
+   "at": 817,
+   "text": "1Jo 3:14",
+   "start": "1JN.3.14",
+   "end": "1JN.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.17.1",
+   "at": 112,
+   "text": "1Jo 3:16",
+   "start": "1JN.3.16",
+   "end": "1JN.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.19.1",
+   "at": 64,
+   "text": "1Jo 3:18",
+   "start": "1JN.3.18",
+   "end": "1JN.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.19.1",
+   "at": 163,
+   "text": "1Jo 3:18",
+   "start": "1JN.3.18",
+   "end": "1JN.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.19.1",
+   "at": 399,
+   "text": "1Jo 3:18",
+   "start": "1JN.3.18",
+   "end": "1JN.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.19.1",
+   "at": 590,
+   "text": "Mt 28:14",
+   "start": "MAT.28.14",
+   "end": "MAT.28.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.19.1",
+   "at": 600,
+   "text": "Ac 12:20",
+   "start": "ACT.12.20",
+   "end": "ACT.12.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.19.1",
+   "at": 854,
+   "text": "Joh 8:9",
+   "start": "JHN.8.9",
+   "end": "JHN.8.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 466,
+   "text": "1Co 4:3",
+   "start": "1CO.4.3",
+   "end": "1CO.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 475,
+   "text": "4",
+   "start": "1CO.4.4",
+   "end": "1CO.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 660,
+   "text": "1Jo 3:19",
+   "start": "1JN.3.19",
+   "end": "1JN.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 681,
+   "text": "1Jo 3:20",
+   "start": "1JN.3.20",
+   "end": "1JN.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 1064,
+   "text": "1Jo 3:19",
+   "start": "1JN.3.19",
+   "end": "1JN.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 1501,
+   "text": "1Co 14:27",
+   "start": "1CO.14.27",
+   "end": "1CO.14.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 1512,
+   "text": "2Co 1:6",
+   "start": "2CO.1.6",
+   "end": "2CO.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.1",
+   "at": 1521,
+   "text": "8:23",
+   "start": "2CO.8.23",
+   "end": "2CO.8.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.2",
+   "at": 59,
+   "text": "1Jo 3:19",
+   "start": "1JN.3.19",
+   "end": "1JN.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.2",
+   "at": 190,
+   "text": "1Jo 3:20",
+   "start": "1JN.3.20",
+   "end": "1JN.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.2",
+   "at": 705,
+   "text": "1Jo 3:20",
+   "start": "1JN.3.20",
+   "end": "1JN.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.2",
+   "at": 715,
+   "text": "21",
+   "start": "1JN.3.21",
+   "end": "1JN.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.2",
+   "at": 817,
+   "text": "1Jo 3:19",
+   "start": "1JN.3.19",
+   "end": "1JN.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.2",
+   "at": 960,
+   "text": "1Jo 3:21",
+   "start": "1JN.3.21",
+   "end": "1JN.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.20.2",
+   "at": 1049,
+   "text": "1Jo 3:19",
+   "start": "1JN.3.19",
+   "end": "1JN.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.21.1",
+   "at": 57,
+   "text": "1Jo 3:20",
+   "start": "1JN.3.20",
+   "end": "1JN.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.21.1",
+   "at": 67,
+   "text": "21",
+   "start": "1JN.3.21",
+   "end": "1JN.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.21.1",
+   "at": 191,
+   "text": "1Jo 3:18",
+   "start": "1JN.3.18",
+   "end": "1JN.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.21.1",
+   "at": 271,
+   "text": "1Jo 3:19",
+   "start": "1JN.3.19",
+   "end": "1JN.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.22.1",
+   "at": 316,
+   "text": "Ps 66:18",
+   "start": "PSA.66.18",
+   "end": "PSA.66.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.22.1",
+   "at": 326,
+   "text": "34:15",
+   "start": "PSA.34.16",
+   "end": "PSA.34.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.22.1",
+   "at": 333,
+   "text": "145:18",
+   "start": "PSA.145.18",
+   "end": "PSA.145.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.22.1",
+   "at": 341,
+   "text": "19",
+   "start": "PSA.145.19",
+   "end": "PSA.145.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.24.1",
+   "at": 212,
+   "text": "1Jo 2:28",
+   "start": "1JN.2.28",
+   "end": "1JN.2.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.3.24.1",
+   "at": 450,
+   "text": "1Jo 4:1-6",
+   "start": "1JN.4.1",
+   "end": "1JN.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.1.1",
+   "at": 333,
+   "text": "1Jo 4:2",
+   "start": "1JN.4.2",
+   "end": "1JN.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.1.1",
+   "at": 342,
+   "text": "3",
+   "start": "1JN.4.3",
+   "end": "1JN.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.1.1",
+   "at": 845,
+   "text": "2Jo 7",
+   "start": "2JN.1.7",
+   "end": "2JN.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.2.1",
+   "at": 862,
+   "text": "Heb 2:9",
+   "start": "HEB.2.9",
+   "end": "HEB.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.2.1",
+   "at": 871,
+   "text": "10",
+   "start": "HEB.2.10",
+   "end": "HEB.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.2.1",
+   "at": 875,
+   "text": "14",
+   "start": "HEB.2.14",
+   "end": "HEB.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.2.1",
+   "at": 879,
+   "text": "16",
+   "start": "HEB.2.16",
+   "end": "HEB.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.2.1",
+   "at": 922,
+   "text": "Joh 15:13",
+   "start": "JHN.15.13",
+   "end": "JHN.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.2.1",
+   "at": 1067,
+   "text": "1Jo 4:9-11",
+   "start": "1JN.4.9",
+   "end": "1JN.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.2.1",
+   "at": 1079,
+   "text": "19",
+   "start": "1JN.4.19",
+   "end": "1JN.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.3.1",
+   "at": 92,
+   "text": "Mt 25:14",
+   "start": "MAT.25.14",
+   "end": "MAT.25.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.4.1",
+   "at": 99,
+   "text": "1Jo 5:4",
+   "start": "1JN.5.4",
+   "end": "1JN.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.4.1",
+   "at": 108,
+   "text": "5",
+   "start": "1JN.5.5",
+   "end": "1JN.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.4.1",
+   "at": 186,
+   "text": "2Pe 2:19",
+   "start": "2PE.2.19",
+   "end": "2PE.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.4.1",
+   "at": 197,
+   "text": "Joh 10:8",
+   "start": "JHN.10.8",
+   "end": "JHN.10.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.4.1",
+   "at": 207,
+   "text": "5",
+   "start": "JHN.10.5",
+   "end": "JHN.10.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.5.1",
+   "at": 313,
+   "text": "Joh 15:18",
+   "start": "JHN.15.18",
+   "end": "JHN.15.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.5.1",
+   "at": 324,
+   "text": "19",
+   "start": "JHN.15.19",
+   "end": "JHN.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.6.1",
+   "at": 134,
+   "text": "1Jo 4:5",
+   "start": "1JN.4.5",
+   "end": "1JN.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.6.1",
+   "at": 195,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.6.1",
+   "at": 205,
+   "text": "14",
+   "start": "1JN.2.14",
+   "end": "1JN.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.6.1",
+   "at": 230,
+   "text": "Joh 18:37",
+   "start": "JHN.18.37",
+   "end": "JHN.18.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.6.1",
+   "at": 302,
+   "text": "1Jo 4:2-6",
+   "start": "1JN.4.2",
+   "end": "1JN.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 33,
+   "text": "1Jo 2:29",
+   "start": "1JN.2.29",
+   "end": "1JN.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 167,
+   "text": "1Jo 4:9",
+   "start": "1JN.4.9",
+   "end": "1JN.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 180,
+   "text": "1Jo 3:16",
+   "start": "1JN.3.16",
+   "end": "1JN.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 196,
+   "text": "1Jo 4:9",
+   "start": "1JN.4.9",
+   "end": "1JN.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 217,
+   "text": "1Jo 4:13",
+   "start": "1JN.4.13",
+   "end": "1JN.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 231,
+   "text": "1Jo 3:24",
+   "start": "1JN.3.24",
+   "end": "1JN.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 257,
+   "text": "1Jo 4:13",
+   "start": "1JN.4.13",
+   "end": "1JN.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 293,
+   "text": "1Jo 4:7-21",
+   "start": "1JN.4.7",
+   "end": "1JN.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 357,
+   "text": "1Jo 4:2",
+   "start": "1JN.4.2",
+   "end": "1JN.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 432,
+   "text": "1Jo 4:10",
+   "start": "1JN.4.10",
+   "end": "1JN.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.7.1",
+   "at": 631,
+   "text": "1Jo 4:8",
+   "start": "1JN.4.8",
+   "end": "1JN.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.9.1",
+   "at": 211,
+   "text": "1Jo 4:9",
+   "start": "1JN.4.9",
+   "end": "1JN.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.9.1",
+   "at": 241,
+   "text": "1Jo 4:10",
+   "start": "1JN.4.10",
+   "end": "1JN.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.9.1",
+   "at": 270,
+   "text": "1Jo 4:14",
+   "start": "1JN.4.14",
+   "end": "1JN.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.11.1",
+   "at": 70,
+   "text": "1Jo 3:16",
+   "start": "1JN.3.16",
+   "end": "1JN.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 204,
+   "text": "1Jo 4:11",
+   "start": "1JN.4.11",
+   "end": "1JN.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 214,
+   "text": "1Jo 4:19",
+   "start": "1JN.4.19",
+   "end": "1JN.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 224,
+   "text": "20",
+   "start": "1JN.4.20",
+   "end": "1JN.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 233,
+   "text": "1Jo 4:12",
+   "start": "1JN.4.12",
+   "end": "1JN.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 268,
+   "text": "1Jo 4:11",
+   "start": "1JN.4.11",
+   "end": "1JN.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 543,
+   "text": "1Jo 4:8",
+   "start": "1JN.4.8",
+   "end": "1JN.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 552,
+   "text": "16",
+   "start": "1JN.4.16",
+   "end": "1JN.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 580,
+   "text": "1Jo 4:13-16",
+   "start": "1JN.4.13",
+   "end": "1JN.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 649,
+   "text": "1Jo 2:5",
+   "start": "1JN.2.5",
+   "end": "1JN.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 760,
+   "text": "1Jo 4:17-19",
+   "start": "1JN.4.17",
+   "end": "1JN.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.12.1",
+   "at": 781,
+   "text": "1Jo 2:5",
+   "start": "1JN.2.5",
+   "end": "1JN.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.13.1",
+   "at": 161,
+   "text": "1Jo 3:24",
+   "start": "1JN.3.24",
+   "end": "1JN.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.13.1",
+   "at": 356,
+   "text": "Ga 5:22",
+   "start": "GAL.5.22",
+   "end": "GAL.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.14.1",
+   "at": 156,
+   "text": "1Jo 4:13",
+   "start": "1JN.4.13",
+   "end": "1JN.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.14.1",
+   "at": 366,
+   "text": "1Jo 1:1",
+   "start": "1JN.1.1",
+   "end": "1JN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.16.1",
+   "at": 40,
+   "text": "1Jo 4:14",
+   "start": "1JN.4.14",
+   "end": "1JN.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.16.1",
+   "at": 246,
+   "text": "1Jo 4:9",
+   "start": "1JN.4.9",
+   "end": "1JN.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 17,
+   "text": "1Jo 3:19-21",
+   "start": "1JN.3.19",
+   "end": "1JN.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 269,
+   "text": "Lu 1:58",
+   "start": "LUK.1.58",
+   "end": "LUK.1.58",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 323,
+   "text": "2Jo 2",
+   "start": "2JN.1.2",
+   "end": "2JN.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 411,
+   "text": "1Jo 3:21",
+   "start": "1JN.3.21",
+   "end": "1JN.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 480,
+   "text": "1Jo 4:18",
+   "start": "1JN.4.18",
+   "end": "1JN.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 576,
+   "text": "1Jo 4:16",
+   "start": "1JN.4.16",
+   "end": "1JN.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 709,
+   "text": "Ac 24:25",
+   "start": "ACT.24.25",
+   "end": "ACT.24.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 719,
+   "text": "Ro 2:16",
+   "start": "ROM.2.16",
+   "end": "ROM.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 1023,
+   "text": "1Jo 3:14",
+   "start": "1JN.3.14",
+   "end": "1JN.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.17-18.1",
+   "at": 1199,
+   "text": "Eph 2:6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.18.1",
+   "at": 48,
+   "text": "1Jo 4:17",
+   "start": "1JN.4.17",
+   "end": "1JN.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.18.1",
+   "at": 176,
+   "text": "Heb 2:14",
+   "start": "HEB.2.14",
+   "end": "HEB.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.18.1",
+   "at": 186,
+   "text": "15",
+   "start": "HEB.2.15",
+   "end": "HEB.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.21.1",
+   "at": 26,
+   "text": "1Jo 4:20",
+   "start": "1JN.4.20",
+   "end": "1JN.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.4.21.1",
+   "at": 128,
+   "text": "Mt 22:39",
+   "start": "MAT.22.39",
+   "end": "MAT.22.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.1-21.1",
+   "at": 57,
+   "text": "1Jo 4:21",
+   "start": "1JN.4.21",
+   "end": "1JN.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.1.1",
+   "at": 29,
+   "text": "1Jo 4:21",
+   "start": "1JN.4.21",
+   "end": "1JN.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.1.1",
+   "at": 893,
+   "text": "1Jo 4:20",
+   "start": "1JN.4.20",
+   "end": "1JN.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.2.1",
+   "at": 638,
+   "text": "1Jo 4:20",
+   "start": "1JN.4.20",
+   "end": "1JN.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.2.1",
+   "at": 701,
+   "text": "1Jo 5:2",
+   "start": "1JN.5.2",
+   "end": "1JN.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.3.1",
+   "at": 223,
+   "text": "1Jo 5:4",
+   "start": "1JN.5.4",
+   "end": "1JN.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.4.1",
+   "at": 15,
+   "text": "1Jo 5:3",
+   "start": "1JN.5.3",
+   "end": "1JN.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.4.1",
+   "at": 463,
+   "text": "Joh 3:6",
+   "start": "JHN.3.6",
+   "end": "JHN.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.4.1",
+   "at": 472,
+   "text": "6:37",
+   "start": "JHN.6.37",
+   "end": "JHN.6.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.4.1",
+   "at": 478,
+   "text": "39",
+   "start": "JHN.6.39",
+   "end": "JHN.6.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.4.1",
+   "at": 1195,
+   "text": "Joh 12:31",
+   "start": "JHN.12.31",
+   "end": "JHN.12.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.4.1",
+   "at": 1206,
+   "text": "14:30",
+   "start": "JHN.14.30",
+   "end": "JHN.14.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.4.1",
+   "at": 1213,
+   "text": "16:11",
+   "start": "JHN.16.11",
+   "end": "JHN.16.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.5.1",
+   "at": 86,
+   "text": "1Jo 5:1",
+   "start": "1JN.5.1",
+   "end": "1JN.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.5.1",
+   "at": 183,
+   "text": "1Jo 5:4",
+   "start": "1JN.5.4",
+   "end": "1JN.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.5.1",
+   "at": 432,
+   "text": "1Jo 4:4",
+   "start": "1JN.4.4",
+   "end": "1JN.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.6.1",
+   "at": 32,
+   "text": "1Jo 5:5",
+   "start": "1JN.5.5",
+   "end": "1JN.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.6.1",
+   "at": 244,
+   "text": "1Jo 5:5",
+   "start": "1JN.5.5",
+   "end": "1JN.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.6.1",
+   "at": 300,
+   "text": "Joh 1:33",
+   "start": "JHN.1.33",
+   "end": "JHN.1.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.6.1",
+   "at": 310,
+   "text": "34",
+   "start": "JHN.1.34",
+   "end": "JHN.1.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.6.1",
+   "at": 403,
+   "text": "1Jo 5:8",
+   "start": "1JN.5.8",
+   "end": "1JN.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.6.1",
+   "at": 723,
+   "text": "Heb 9:12",
+   "start": "HEB.9.12",
+   "end": "HEB.9.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.6.2",
+   "at": 925,
+   "text": "1Jo 5:7",
+   "start": "1JN.5.7",
+   "end": "1JN.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.7.1",
+   "at": 1504,
+   "text": "1Jo 5:9",
+   "start": "1JN.5.9",
+   "end": "1JN.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.8.1",
+   "at": 275,
+   "text": "1Jo 5:10",
+   "start": "1JN.5.10",
+   "end": "1JN.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.8.1",
+   "at": 433,
+   "text": "1Jo 5:6",
+   "start": "1JN.5.6",
+   "end": "1JN.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.9.1",
+   "at": 580,
+   "text": "1Jo 5:1",
+   "start": "1JN.5.1",
+   "end": "1JN.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.9.1",
+   "at": 589,
+   "text": "5",
+   "start": "1JN.5.5",
+   "end": "1JN.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.10.1",
+   "at": 44,
+   "text": "1Jo 5:8",
+   "start": "1JN.5.8",
+   "end": "1JN.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.10.1",
+   "at": 172,
+   "text": "1Jo 5:1",
+   "start": "1JN.5.1",
+   "end": "1JN.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.10.1",
+   "at": 181,
+   "text": "5",
+   "start": "1JN.5.5",
+   "end": "1JN.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.10.1",
+   "at": 564,
+   "text": "1Jo 1:10",
+   "start": "1JN.1.10",
+   "end": "1JN.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.11.1",
+   "at": 108,
+   "text": "Joh 1:4",
+   "start": "JHN.1.4",
+   "end": "JHN.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.11.1",
+   "at": 117,
+   "text": "11:25",
+   "start": "JHN.11.25",
+   "end": "JHN.11.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.11.1",
+   "at": 124,
+   "text": "14:6",
+   "start": "JHN.14.6",
+   "end": "JHN.14.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.11.1",
+   "at": 139,
+   "text": "Col 2:9",
+   "start": "COL.2.9",
+   "end": "COL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.11.1",
+   "at": 162,
+   "text": "2Ti 1:10",
+   "start": "2TI.1.10",
+   "end": "2TI.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.12.1",
+   "at": 469,
+   "text": "So 6:3",
+   "start": "SNG.6.3",
+   "end": "SNG.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.13.1",
+   "at": 192,
+   "text": "1Jo 5:11",
+   "start": "1JN.5.11",
+   "end": "1JN.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.13.1",
+   "at": 425,
+   "text": "1Jo 5:12",
+   "start": "1JN.5.12",
+   "end": "1JN.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.13.1",
+   "at": 501,
+   "text": "Joh 20:30",
+   "start": "JHN.20.30",
+   "end": "JHN.20.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.13.1",
+   "at": 512,
+   "text": "31",
+   "start": "JHN.20.31",
+   "end": "JHN.20.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.13.1",
+   "at": 576,
+   "text": "1Jo 1:4",
+   "start": "1JN.1.4",
+   "end": "1JN.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.14.1",
+   "at": 29,
+   "text": "1Jo 4:17",
+   "start": "1JN.4.17",
+   "end": "1JN.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.14.1",
+   "at": 104,
+   "text": "1Jo 5:13",
+   "start": "1JN.5.13",
+   "end": "1JN.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.14.1",
+   "at": 114,
+   "text": "1Jo 3:19",
+   "start": "1JN.3.19",
+   "end": "1JN.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.14.1",
+   "at": 124,
+   "text": "22",
+   "start": "1JN.3.22",
+   "end": "1JN.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.16.2",
+   "at": 359,
+   "text": "1Sa 15:35",
+   "start": "1SA.15.35",
+   "end": "1SA.15.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.16.2",
+   "at": 370,
+   "text": "16:1",
+   "start": "1SA.16.1",
+   "end": "1SA.16.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.16.2",
+   "at": 376,
+   "text": "Mr 3:29",
+   "start": "MRK.3.29",
+   "end": "MRK.3.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.16.2",
+   "at": 472,
+   "text": "De 3:26",
+   "start": "DEU.3.26",
+   "end": "DEU.3.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.16.2",
+   "at": 657,
+   "text": "Joh 11:22",
+   "start": "JHN.11.22",
+   "end": "JHN.11.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.16.2",
+   "at": 1119,
+   "text": "1Jo 2:19",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 60,
+   "text": "1Jo 1:9",
+   "start": "1JN.1.9",
+   "end": "1JN.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 69,
+   "text": "3:4",
+   "start": "1JN.3.4",
+   "end": "1JN.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 296,
+   "text": "1Jo 5:11-13",
+   "start": "1JN.5.11",
+   "end": "1JN.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 547,
+   "text": "1Jo 5:1",
+   "start": "1JN.5.1",
+   "end": "1JN.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 556,
+   "text": "5",
+   "start": "1JN.5.5",
+   "end": "1JN.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 560,
+   "text": "1Jo 2:19",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 570,
+   "text": "22",
+   "start": "1JN.2.22",
+   "end": "1JN.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 574,
+   "text": "4:2",
+   "start": "1JN.4.2",
+   "end": "1JN.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 579,
+   "text": "3",
+   "start": "1JN.4.3",
+   "end": "1JN.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 582,
+   "text": "5:10",
+   "start": "1JN.5.10",
+   "end": "1JN.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 1085,
+   "text": "1Jo 5:16",
+   "start": "1JN.5.16",
+   "end": "1JN.5.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 1289,
+   "text": "Jas 5:14-18",
+   "start": "JAS.5.14",
+   "end": "JAS.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 1310,
+   "text": "Mt 12:31",
+   "start": "MAT.12.31",
+   "end": "MAT.12.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.17.1",
+   "at": 1320,
+   "text": "32",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.18.1",
+   "at": 171,
+   "text": "1Jo 5:18",
+   "start": "1JN.5.18",
+   "end": "1JN.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.18.1",
+   "at": 202,
+   "text": "1Jo 5:16",
+   "start": "1JN.5.16",
+   "end": "1JN.5.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.18.1",
+   "at": 212,
+   "text": "17",
+   "start": "1JN.5.17",
+   "end": "1JN.5.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.18.1",
+   "at": 820,
+   "text": "Jo 3:9",
+   "start": "JOB.3.9",
+   "end": "JOB.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.18.1",
+   "at": 1117,
+   "text": "Joh 17:15",
+   "start": "JHN.17.15",
+   "end": "JHN.17.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 95,
+   "text": "1Jo 5:18",
+   "start": "1JN.5.18",
+   "end": "1JN.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 105,
+   "text": "1Jo 2:13",
+   "start": "1JN.2.13",
+   "end": "1JN.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 115,
+   "text": "14",
+   "start": "1JN.2.14",
+   "end": "1JN.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 127,
+   "text": "1Jo 4:4",
+   "start": "1JN.4.4",
+   "end": "1JN.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 136,
+   "text": "Joh 17:14",
+   "start": "JHN.17.14",
+   "end": "JHN.17.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 147,
+   "text": "15",
+   "start": "JHN.17.15",
+   "end": "JHN.17.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 289,
+   "text": "1Jo 3:14",
+   "start": "1JN.3.14",
+   "end": "1JN.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.19.1",
+   "at": 308,
+   "text": "1Jo 5:20",
+   "start": "1JN.5.20",
+   "end": "1JN.5.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 443,
+   "text": "1Jo 5:21",
+   "start": "1JN.5.21",
+   "end": "1JN.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 523,
+   "text": "Re 3:7",
+   "start": "REV.3.7",
+   "end": "REV.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 769,
+   "text": "Joh 17:3",
+   "start": "JHN.17.3",
+   "end": "JHN.17.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 1044,
+   "text": "1Jo 1:2",
+   "start": "1JN.1.2",
+   "end": "1JN.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 1107,
+   "text": "1Jo 5:11",
+   "start": "1JN.5.11",
+   "end": "1JN.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 1117,
+   "text": "13",
+   "start": "1JN.5.13",
+   "end": "1JN.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 1392,
+   "text": "Re 3:7",
+   "start": "REV.3.7",
+   "end": "REV.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.20.1",
+   "at": 1473,
+   "text": "1Jo 5:21",
+   "start": "1JN.5.21",
+   "end": "1JN.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1john.1JN.5.21.1",
+   "at": 577,
+   "text": "Eph 5:5",
+   "start": "EPH.5.5",
+   "end": "EPH.5.5",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

@@ -1,0 +1,1695 @@
+{
+ "work": "delitzsch-proverbs",
+ "about": "The leaf of the archive.org scan each excerpt begins on (counted from 0) and the page number printed on it, found by scripts/find_pages.py. Excerpts not found are left out.",
+ "scans": [
+  {
+   "id": "biblicalcommentary01deli",
+   "files": [
+    {
+     "url": "https://archive.org/download/biblicalcommentary01deli/biblicalcommentary01deli_hocr_pageindex.json.gz",
+     "sha256": "101d20417bbb2108423a5bdeb2d2ca079f718e77545b33aba0da589c5101f1f9"
+    },
+    {
+     "url": "https://archive.org/download/biblicalcommentary01deli/biblicalcommentary01deli_hocr_searchtext.txt.gz",
+     "sha256": "ac8ddcb42db7d4774724000f212d0f2e7930890bc130023242a7721b7f065603"
+    },
+    {
+     "url": "https://archive.org/download/biblicalcommentary01deli/biblicalcommentary01deli_page_numbers.json",
+     "sha256": "22a1febd9cbd3e83fb92d2db4c527d947a18bbe0c0a865d53e207e68e94d9b82"
+    }
+   ]
+  },
+  {
+   "id": "biblicalcommentary02deli",
+   "files": [
+    {
+     "url": "https://archive.org/download/biblicalcommentary02deli/biblicalcommentary02deli_hocr_pageindex.json.gz",
+     "sha256": "092f02d6960c6e7354a4ba259e023a03219e4d3a7b0dc12ddd618c335d984f9b"
+    },
+    {
+     "url": "https://archive.org/download/biblicalcommentary02deli/biblicalcommentary02deli_hocr_searchtext.txt.gz",
+     "sha256": "15b26a849e73843e25a94a1c28ee10380f8e842a3c05a80c755711fab26c9e8f"
+    },
+    {
+     "url": "https://archive.org/download/biblicalcommentary02deli/biblicalcommentary02deli_page_numbers.json",
+     "sha256": "41bd0dd77caa3ad5223e59056b4dc16e063b7ba8c099bedf31aec8327b1b452d"
+    }
+   ]
+  }
+ ],
+ "retrieved": "2026-11-29",
+ "found": 330,
+ "missed": 0,
+ "pages": {
+  "delitzsch-proverbs.PRO.1.3-5.1": [
+   "biblicalcommentary01deli",
+   74,
+   "57"
+  ],
+  "delitzsch-proverbs.PRO.1.4.1": [
+   "biblicalcommentary01deli",
+   74,
+   "57"
+  ],
+  "delitzsch-proverbs.PRO.1.6.1": [
+   "biblicalcommentary01deli",
+   75,
+   "58"
+  ],
+  "delitzsch-proverbs.PRO.1.7.1": [
+   "biblicalcommentary01deli",
+   76,
+   "59"
+  ],
+  "delitzsch-proverbs.PRO.1.11.1": [
+   "biblicalcommentary01deli",
+   80,
+   "63"
+  ],
+  "delitzsch-proverbs.PRO.1.12.1": [
+   "biblicalcommentary01deli",
+   80,
+   "63"
+  ],
+  "delitzsch-proverbs.PRO.1.13-14.1": [
+   "biblicalcommentary01deli",
+   81,
+   "64"
+  ],
+  "delitzsch-proverbs.PRO.1.15.1": [
+   "biblicalcommentary01deli",
+   82,
+   "65"
+  ],
+  "delitzsch-proverbs.PRO.1.18.1": [
+   "biblicalcommentary01deli",
+   84,
+   "67"
+  ],
+  "delitzsch-proverbs.PRO.1.20.1": [
+   "biblicalcommentary01deli",
+   85,
+   "68"
+  ],
+  "delitzsch-proverbs.PRO.1.24-27.1": [
+   "biblicalcommentary01deli",
+   89,
+   "72"
+  ],
+  "delitzsch-proverbs.PRO.1.24-27.2": [
+   "biblicalcommentary01deli",
+   92,
+   "75"
+  ],
+  "delitzsch-proverbs.PRO.1.26-27.1": [
+   "biblicalcommentary01deli",
+   90,
+   "73"
+  ],
+  "delitzsch-proverbs.PRO.1.28-31.1": [
+   "biblicalcommentary01deli",
+   91,
+   "74"
+  ],
+  "delitzsch-proverbs.PRO.1.32-33.1": [
+   "biblicalcommentary01deli",
+   92,
+   "75"
+  ],
+  "delitzsch-proverbs.PRO.2.3-8.1": [
+   "biblicalcommentary01deli",
+   95,
+   "78"
+  ],
+  "delitzsch-proverbs.PRO.2.16-19.1": [
+   "biblicalcommentary01deli",
+   99,
+   "82"
+  ],
+  "delitzsch-proverbs.PRO.2.17-19.1": [
+   "biblicalcommentary01deli",
+   100,
+   "83"
+  ],
+  "delitzsch-proverbs.PRO.2.22.1": [
+   "biblicalcommentary01deli",
+   93,
+   "76"
+  ],
+  "delitzsch-proverbs.PRO.3.1-4.1": [
+   "biblicalcommentary01deli",
+   103,
+   "86"
+  ],
+  "delitzsch-proverbs.PRO.3.4.1": [
+   "biblicalcommentary01deli",
+   105,
+   "88"
+  ],
+  "delitzsch-proverbs.PRO.3.5-8.1": [
+   "biblicalcommentary01deli",
+   105,
+   "88"
+  ],
+  "delitzsch-proverbs.PRO.3.9-10.1": [
+   "biblicalcommentary01deli",
+   107,
+   "90"
+  ],
+  "delitzsch-proverbs.PRO.3.11-12.1": [
+   "biblicalcommentary01deli",
+   108,
+   "91"
+  ],
+  "delitzsch-proverbs.PRO.3.16-18.1": [
+   "biblicalcommentary01deli",
+   111,
+   "94"
+  ],
+  "delitzsch-proverbs.PRO.3.20.1": [
+   "biblicalcommentary01deli",
+   113,
+   "96"
+  ],
+  "delitzsch-proverbs.PRO.3.23-26.1": [
+   "biblicalcommentary01deli",
+   114,
+   "97"
+  ],
+  "delitzsch-proverbs.PRO.3.27-28.1": [
+   "biblicalcommentary01deli",
+   116,
+   "99"
+  ],
+  "delitzsch-proverbs.PRO.3.30-32.1": [
+   "biblicalcommentary01deli",
+   120,
+   "103"
+  ],
+  "delitzsch-proverbs.PRO.3.30-32.2": [
+   "biblicalcommentary01deli",
+   122,
+   "105"
+  ],
+  "delitzsch-proverbs.PRO.3.31-32.1": [
+   "biblicalcommentary01deli",
+   119,
+   "102"
+  ],
+  "delitzsch-proverbs.PRO.3.35.1": [
+   "biblicalcommentary01deli",
+   122,
+   "105"
+  ],
+  "delitzsch-proverbs.PRO.4.1-4.1": [
+   "biblicalcommentary01deli",
+   123,
+   "106"
+  ],
+  "delitzsch-proverbs.PRO.4.5-6.1": [
+   "biblicalcommentary01deli",
+   124,
+   "107"
+  ],
+  "delitzsch-proverbs.PRO.4.7-9.1": [
+   "biblicalcommentary01deli",
+   126,
+   "109"
+  ],
+  "delitzsch-proverbs.PRO.4.10-12.1": [
+   "biblicalcommentary01deli",
+   127,
+   "110"
+  ],
+  "delitzsch-proverbs.PRO.4.10-17.1": [
+   "biblicalcommentary01deli",
+   127,
+   "110"
+  ],
+  "delitzsch-proverbs.PRO.4.13-17.1": [
+   "biblicalcommentary01deli",
+   127,
+   "110"
+  ],
+  "delitzsch-proverbs.PRO.4.17.1": [
+   "biblicalcommentary01deli",
+   129,
+   "112"
+  ],
+  "delitzsch-proverbs.PRO.4.18-19.1": [
+   "biblicalcommentary01deli",
+   129,
+   "112"
+  ],
+  "delitzsch-proverbs.PRO.4.20-22.1": [
+   "biblicalcommentary01deli",
+   131,
+   "114"
+  ],
+  "delitzsch-proverbs.PRO.4.24.1": [
+   "biblicalcommentary01deli",
+   133,
+   "116"
+  ],
+  "delitzsch-proverbs.PRO.5.4-5.1": [
+   "biblicalcommentary01deli",
+   138,
+   "121"
+  ],
+  "delitzsch-proverbs.PRO.5.6.1": [
+   "biblicalcommentary01deli",
+   139,
+   "122"
+  ],
+  "delitzsch-proverbs.PRO.5.7-11.1": [
+   "biblicalcommentary01deli",
+   141,
+   "124"
+  ],
+  "delitzsch-proverbs.PRO.5.12-14.1": [
+   "biblicalcommentary01deli",
+   143,
+   "126"
+  ],
+  "delitzsch-proverbs.PRO.5.14.1": [
+   "biblicalcommentary01deli",
+   144,
+   "127"
+  ],
+  "delitzsch-proverbs.PRO.5.15-17.1": [
+   "biblicalcommentary01deli",
+   145,
+   "128"
+  ],
+  "delitzsch-proverbs.PRO.5.18-20.1": [
+   "biblicalcommentary01deli",
+   151,
+   "134"
+  ],
+  "delitzsch-proverbs.PRO.5.19.1": [
+   "biblicalcommentary01deli",
+   149,
+   "132"
+  ],
+  "delitzsch-proverbs.PRO.5.20.1": [
+   "biblicalcommentary01deli",
+   150,
+   "133"
+  ],
+  "delitzsch-proverbs.PRO.5.21-23.1": [
+   "biblicalcommentary01deli",
+   150,
+   "133"
+  ],
+  "delitzsch-proverbs.PRO.5.21-23.2": [
+   "biblicalcommentary01deli",
+   152,
+   "135"
+  ],
+  "delitzsch-proverbs.PRO.6.1-5.1": [
+   "biblicalcommentary01deli",
+   153,
+   "136"
+  ],
+  "delitzsch-proverbs.PRO.6.1-5.2": [
+   "biblicalcommentary01deli",
+   156,
+   "139"
+  ],
+  "delitzsch-proverbs.PRO.6.2-24.1": [
+   "biblicalcommentary01deli",
+   169,
+   "152"
+  ],
+  "delitzsch-proverbs.PRO.6.2-24.2": [
+   "biblicalcommentary01deli",
+   171,
+   "154"
+  ],
+  "delitzsch-proverbs.PRO.6.2-24.3": [
+   "biblicalcommentary01deli",
+   173,
+   "156"
+  ],
+  "delitzsch-proverbs.PRO.6.3.1": [
+   "biblicalcommentary01deli",
+   155,
+   "138"
+  ],
+  "delitzsch-proverbs.PRO.6.7.1": [
+   "biblicalcommentary01deli",
+   158,
+   "141"
+  ],
+  "delitzsch-proverbs.PRO.6.8.1": [
+   "biblicalcommentary01deli",
+   159,
+   "142"
+  ],
+  "delitzsch-proverbs.PRO.6.10-12.1": [
+   "biblicalcommentary01deli",
+   165,
+   "148"
+  ],
+  "delitzsch-proverbs.PRO.6.11.1": [
+   "biblicalcommentary01deli",
+   160,
+   "143"
+  ],
+  "delitzsch-proverbs.PRO.6.12-15.1": [
+   "biblicalcommentary01deli",
+   161,
+   "144"
+  ],
+  "delitzsch-proverbs.PRO.6.15.1": [
+   "biblicalcommentary01deli",
+   163,
+   "146"
+  ],
+  "delitzsch-proverbs.PRO.6.19.1": [
+   "biblicalcommentary01deli",
+   165,
+   "148"
+  ],
+  "delitzsch-proverbs.PRO.6.27-29.1": [
+   "biblicalcommentary01deli",
+   170,
+   "153"
+  ],
+  "delitzsch-proverbs.PRO.6.30-31.1": [
+   "biblicalcommentary01deli",
+   171,
+   "154"
+  ],
+  "delitzsch-proverbs.PRO.6.34-35.1": [
+   "biblicalcommentary01deli",
+   173,
+   "156"
+  ],
+  "delitzsch-proverbs.PRO.7.4-5.1": [
+   "biblicalcommentary01deli",
+   175,
+   "158"
+  ],
+  "delitzsch-proverbs.PRO.7.8-9.1": [
+   "biblicalcommentary01deli",
+   178,
+   "161"
+  ],
+  "delitzsch-proverbs.PRO.7.17-18.1": [
+   "biblicalcommentary01deli",
+   183,
+   "166"
+  ],
+  "delitzsch-proverbs.PRO.7.19-20.1": [
+   "biblicalcommentary01deli",
+   186,
+   "169"
+  ],
+  "delitzsch-proverbs.PRO.7.23.1": [
+   "biblicalcommentary01deli",
+   188,
+   "171"
+  ],
+  "delitzsch-proverbs.PRO.7.24-27.1": [
+   "biblicalcommentary01deli",
+   190,
+   "173"
+  ],
+  "delitzsch-proverbs.PRO.8.1-3.1": [
+   "biblicalcommentary01deli",
+   192,
+   "175"
+  ],
+  "delitzsch-proverbs.PRO.8.7.1": [
+   "biblicalcommentary01deli",
+   193,
+   "176"
+  ],
+  "delitzsch-proverbs.PRO.8.10-12.1": [
+   "biblicalcommentary01deli",
+   196,
+   "179"
+  ],
+  "delitzsch-proverbs.PRO.8.13-14.1": [
+   "biblicalcommentary01deli",
+   197,
+   "180"
+  ],
+  "delitzsch-proverbs.PRO.8.20-21.1": [
+   "biblicalcommentary01deli",
+   199,
+   "182"
+  ],
+  "delitzsch-proverbs.PRO.8.22.1": [
+   "biblicalcommentary01deli",
+   200,
+   "183"
+  ],
+  "delitzsch-proverbs.PRO.8.24-26.1": [
+   "biblicalcommentary01deli",
+   203,
+   "186"
+  ],
+  "delitzsch-proverbs.PRO.8.27.1": [
+   "biblicalcommentary01deli",
+   205,
+   "188"
+  ],
+  "delitzsch-proverbs.PRO.8.28-31.1": [
+   "biblicalcommentary01deli",
+   208,
+   "191"
+  ],
+  "delitzsch-proverbs.PRO.8.31.1": [
+   "biblicalcommentary01deli",
+   211,
+   "194"
+  ],
+  "delitzsch-proverbs.PRO.8.34.1": [
+   "biblicalcommentary01deli",
+   212,
+   "195"
+  ],
+  "delitzsch-proverbs.PRO.9.2.1": [
+   "biblicalcommentary01deli",
+   216,
+   "199"
+  ],
+  "delitzsch-proverbs.PRO.9.3.1": [
+   "biblicalcommentary01deli",
+   216,
+   "199"
+  ],
+  "delitzsch-proverbs.PRO.9.5.1": [
+   "biblicalcommentary01deli",
+   217,
+   "200"
+  ],
+  "delitzsch-proverbs.PRO.9.6.1": [
+   "biblicalcommentary01deli",
+   218,
+   "201"
+  ],
+  "delitzsch-proverbs.PRO.9.7-9.1": [
+   "biblicalcommentary01deli",
+   220,
+   "203"
+  ],
+  "delitzsch-proverbs.PRO.9.9.1": [
+   "biblicalcommentary01deli",
+   220,
+   "203"
+  ],
+  "delitzsch-proverbs.PRO.9.12.1": [
+   "biblicalcommentary01deli",
+   221,
+   "204"
+  ],
+  "delitzsch-proverbs.PRO.9.18.1": [
+   "biblicalcommentary01deli",
+   213,
+   "196"
+  ],
+  "delitzsch-proverbs.PRO.10.1-32.1": [
+   "biblicalcommentary01deli",
+   247,
+   "230"
+  ],
+  "delitzsch-proverbs.PRO.10.1-32.2": [
+   "biblicalcommentary01deli",
+   248,
+   "231"
+  ],
+  "delitzsch-proverbs.PRO.10.2.1": [
+   "biblicalcommentary01deli",
+   245,
+   "228"
+  ],
+  "delitzsch-proverbs.PRO.10.2.2": [
+   "biblicalcommentary01deli",
+   248,
+   "231"
+  ],
+  "delitzsch-proverbs.PRO.10.2-3.1": [
+   "biblicalcommentary01deli",
+   227,
+   "210"
+  ],
+  "delitzsch-proverbs.PRO.10.5.1": [
+   "biblicalcommentary01deli",
+   229,
+   "212"
+  ],
+  "delitzsch-proverbs.PRO.10.6.1": [
+   "biblicalcommentary01deli",
+   230,
+   "213"
+  ],
+  "delitzsch-proverbs.PRO.10.7.1": [
+   "biblicalcommentary01deli",
+   231,
+   "214"
+  ],
+  "delitzsch-proverbs.PRO.10.9.1": [
+   "biblicalcommentary01deli",
+   233,
+   "216"
+  ],
+  "delitzsch-proverbs.PRO.10.12-13.1": [
+   "biblicalcommentary01deli",
+   235,
+   "218"
+  ],
+  "delitzsch-proverbs.PRO.10.16.1": [
+   "biblicalcommentary01deli",
+   237,
+   "220"
+  ],
+  "delitzsch-proverbs.PRO.10.19.1": [
+   "biblicalcommentary01deli",
+   240,
+   "223"
+  ],
+  "delitzsch-proverbs.PRO.10.22-23.1": [
+   "biblicalcommentary01deli",
+   242,
+   "225"
+  ],
+  "delitzsch-proverbs.PRO.10.25-26.1": [
+   "biblicalcommentary01deli",
+   243,
+   "226"
+  ],
+  "delitzsch-proverbs.PRO.10.25-26.2": [
+   "biblicalcommentary01deli",
+   244,
+   "227"
+  ],
+  "delitzsch-proverbs.PRO.10.26.1": [
+   "biblicalcommentary01deli",
+   243,
+   "226"
+  ],
+  "delitzsch-proverbs.PRO.11.3.1": [
+   "biblicalcommentary01deli",
+   250,
+   "233"
+  ],
+  "delitzsch-proverbs.PRO.11.7.1": [
+   "biblicalcommentary01deli",
+   251,
+   "234"
+  ],
+  "delitzsch-proverbs.PRO.11.13-14.1": [
+   "biblicalcommentary01deli",
+   255,
+   "238"
+  ],
+  "delitzsch-proverbs.PRO.11.19.1": [
+   "biblicalcommentary01deli",
+   259,
+   "242"
+  ],
+  "delitzsch-proverbs.PRO.11.21.1": [
+   "biblicalcommentary01deli",
+   261,
+   "244"
+  ],
+  "delitzsch-proverbs.PRO.11.27.1": [
+   "biblicalcommentary01deli",
+   266,
+   "249"
+  ],
+  "delitzsch-proverbs.PRO.12.2-3.1": [
+   "biblicalcommentary01deli",
+   270,
+   "253"
+  ],
+  "delitzsch-proverbs.PRO.12.7.1": [
+   "biblicalcommentary01deli",
+   272,
+   "255"
+  ],
+  "delitzsch-proverbs.PRO.12.10.1": [
+   "biblicalcommentary01deli",
+   274,
+   "257"
+  ],
+  "delitzsch-proverbs.PRO.12.13.1": [
+   "biblicalcommentary01deli",
+   276,
+   "259"
+  ],
+  "delitzsch-proverbs.PRO.12.15.1": [
+   "biblicalcommentary01deli",
+   278,
+   "261"
+  ],
+  "delitzsch-proverbs.PRO.12.24-26.1": [
+   "biblicalcommentary01deli",
+   283,
+   "266"
+  ],
+  "delitzsch-proverbs.PRO.12.27.1": [
+   "biblicalcommentary01deli",
+   286,
+   "269"
+  ],
+  "delitzsch-proverbs.PRO.13.3.1": [
+   "biblicalcommentary01deli",
+   290,
+   "273"
+  ],
+  "delitzsch-proverbs.PRO.13.9.1": [
+   "biblicalcommentary01deli",
+   293,
+   "276"
+  ],
+  "delitzsch-proverbs.PRO.13.12.1": [
+   "biblicalcommentary01deli",
+   296,
+   "279"
+  ],
+  "delitzsch-proverbs.PRO.13.22.1": [
+   "biblicalcommentary01deli",
+   304,
+   "287"
+  ],
+  "delitzsch-proverbs.PRO.14.1-35.1": [
+   "biblicalcommentary01deli",
+   333,
+   "316"
+  ],
+  "delitzsch-proverbs.PRO.14.2.1": [
+   "biblicalcommentary01deli",
+   307,
+   "290"
+  ],
+  "delitzsch-proverbs.PRO.14.2-31.1": [
+   "biblicalcommentary01deli",
+   329,
+   "312"
+  ],
+  "delitzsch-proverbs.PRO.14.3.1": [
+   "biblicalcommentary01deli",
+   309,
+   "292"
+  ],
+  "delitzsch-proverbs.PRO.14.3.2": [
+   "biblicalcommentary01deli",
+   310,
+   "293"
+  ],
+  "delitzsch-proverbs.PRO.14.4.1": [
+   "biblicalcommentary01deli",
+   310,
+   "293"
+  ],
+  "delitzsch-proverbs.PRO.14.6-7.1": [
+   "biblicalcommentary01deli",
+   311,
+   "294"
+  ],
+  "delitzsch-proverbs.PRO.14.10.1": [
+   "biblicalcommentary01deli",
+   314,
+   "297"
+  ],
+  "delitzsch-proverbs.PRO.14.14.1": [
+   "biblicalcommentary01deli",
+   317,
+   "300"
+  ],
+  "delitzsch-proverbs.PRO.14.19.1": [
+   "biblicalcommentary01deli",
+   321,
+   "304"
+  ],
+  "delitzsch-proverbs.PRO.14.22.1": [
+   "biblicalcommentary01deli",
+   323,
+   "306"
+  ],
+  "delitzsch-proverbs.PRO.14.28-29.1": [
+   "biblicalcommentary01deli",
+   327,
+   "310"
+  ],
+  "delitzsch-proverbs.PRO.14.33-34.1": [
+   "biblicalcommentary01deli",
+   331,
+   "314"
+  ],
+  "delitzsch-proverbs.PRO.15.4.1": [
+   "biblicalcommentary01deli",
+   335,
+   "318"
+  ],
+  "delitzsch-proverbs.PRO.15.7.1": [
+   "biblicalcommentary01deli",
+   338,
+   "321"
+  ],
+  "delitzsch-proverbs.PRO.15.7-17.1": [
+   "biblicalcommentary01deli",
+   337,
+   "320"
+  ],
+  "delitzsch-proverbs.PRO.15.9-11.1": [
+   "biblicalcommentary01deli",
+   339,
+   "322"
+  ],
+  "delitzsch-proverbs.PRO.15.13-14.1": [
+   "biblicalcommentary01deli",
+   341,
+   "324"
+  ],
+  "delitzsch-proverbs.PRO.15.17-18.1": [
+   "biblicalcommentary01deli",
+   344,
+   "327"
+  ],
+  "delitzsch-proverbs.PRO.15.21-33.1": [
+   "biblicalcommentary01deli",
+   346,
+   "329"
+  ],
+  "delitzsch-proverbs.PRO.15.25.1": [
+   "biblicalcommentary01deli",
+   347,
+   "330"
+  ],
+  "delitzsch-proverbs.PRO.15.29-30.1": [
+   "biblicalcommentary01deli",
+   349,
+   "332"
+  ],
+  "delitzsch-proverbs.PRO.15.32-33.1": [
+   "biblicalcommentary01deli",
+   351,
+   "334"
+  ],
+  "delitzsch-proverbs.PRO.16.2.1": [
+   "biblicalcommentary01deli",
+   354,
+   "337"
+  ],
+  "delitzsch-proverbs.PRO.16.5.1": [
+   "biblicalcommentary01deli",
+   355,
+   "338"
+  ],
+  "delitzsch-proverbs.PRO.16.7-9.1": [
+   "biblicalcommentary01deli",
+   357,
+   "340"
+  ],
+  "delitzsch-proverbs.PRO.16.11.1": [
+   "biblicalcommentary01deli",
+   360,
+   "343"
+  ],
+  "delitzsch-proverbs.PRO.16.14.1": [
+   "biblicalcommentary01deli",
+   361,
+   "344"
+  ],
+  "delitzsch-proverbs.PRO.16.16-18.1": [
+   "biblicalcommentary01deli",
+   363,
+   "346"
+  ],
+  "delitzsch-proverbs.PRO.16.22-23.1": [
+   "biblicalcommentary01deli",
+   365,
+   "348"
+  ],
+  "delitzsch-proverbs.PRO.16.27-28.1": [
+   "biblicalcommentary01deli",
+   368,
+   "351"
+  ],
+  "delitzsch-proverbs.PRO.16.32-33.1": [
+   "biblicalcommentary01deli",
+   369,
+   "352"
+  ],
+  "delitzsch-proverbs.PRO.16.32-33.2": [
+   "biblicalcommentary01deli",
+   371,
+   "354"
+  ],
+  "delitzsch-proverbs.PRO.17.5.1": [
+   "biblicalcommentary01deli",
+   373,
+   "356"
+  ],
+  "delitzsch-proverbs.PRO.17.8.1": [
+   "biblicalcommentary01deli",
+   375,
+   "358"
+  ],
+  "delitzsch-proverbs.PRO.17.10.1": [
+   "biblicalcommentary01deli",
+   377,
+   "360"
+  ],
+  "delitzsch-proverbs.PRO.17.12-13.1": [
+   "biblicalcommentary01deli",
+   380,
+   "363"
+  ],
+  "delitzsch-proverbs.PRO.17.14.1": [
+   "biblicalcommentary01deli",
+   382,
+   "365"
+  ],
+  "delitzsch-proverbs.PRO.17.17.1": [
+   "biblicalcommentary01deli",
+   383,
+   "366"
+  ],
+  "delitzsch-proverbs.PRO.17.17.2": [
+   "biblicalcommentary01deli",
+   387,
+   "370"
+  ],
+  "delitzsch-proverbs.PRO.17.27.1": [
+   "biblicalcommentary01deli",
+   390,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.17.27.2": [
+   "biblicalcommentary01deli",
+   392,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.17.27.3": [
+   "biblicalcommentary01deli",
+   394,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.17.27.4": [
+   "biblicalcommentary01deli",
+   398,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.17.27.5": [
+   "biblicalcommentary01deli",
+   400,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.17.27.6": [
+   "biblicalcommentary01deli",
+   402,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.17.27.7": [
+   "biblicalcommentary01deli",
+   404,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.17.27.8": [
+   "biblicalcommentary01deli",
+   406,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.18.4.1": [
+   "biblicalcommentary02deli",
+   22,
+   "5"
+  ],
+  "delitzsch-proverbs.PRO.18.6-24.1": [
+   "biblicalcommentary02deli",
+   23,
+   "6"
+  ],
+  "delitzsch-proverbs.PRO.18.12-24.1": [
+   "biblicalcommentary02deli",
+   27,
+   "10"
+  ],
+  "delitzsch-proverbs.PRO.18.22.1": [
+   "biblicalcommentary02deli",
+   34,
+   "17"
+  ],
+  "delitzsch-proverbs.PRO.18.24.1": [
+   "biblicalcommentary02deli",
+   25,
+   "8"
+  ],
+  "delitzsch-proverbs.PRO.18.24.2": [
+   "biblicalcommentary02deli",
+   36,
+   "19"
+  ],
+  "delitzsch-proverbs.PRO.19.2.1": [
+   "biblicalcommentary02deli",
+   37,
+   "20"
+  ],
+  "delitzsch-proverbs.PRO.19.7.1": [
+   "biblicalcommentary02deli",
+   42,
+   "25"
+  ],
+  "delitzsch-proverbs.PRO.19.12-13.1": [
+   "biblicalcommentary02deli",
+   45,
+   "28"
+  ],
+  "delitzsch-proverbs.PRO.19.17-18.1": [
+   "biblicalcommentary02deli",
+   47,
+   "30"
+  ],
+  "delitzsch-proverbs.PRO.19.17-21.1": [
+   "biblicalcommentary02deli",
+   47,
+   "30"
+  ],
+  "delitzsch-proverbs.PRO.19.20.1": [
+   "biblicalcommentary02deli",
+   49,
+   "32"
+  ],
+  "delitzsch-proverbs.PRO.19.24.1": [
+   "biblicalcommentary02deli",
+   53,
+   "36"
+  ],
+  "delitzsch-proverbs.PRO.19.27-28.1": [
+   "biblicalcommentary02deli",
+   55,
+   "38"
+  ],
+  "delitzsch-proverbs.PRO.20.1-2.1": [
+   "biblicalcommentary02deli",
+   57,
+   "40"
+  ],
+  "delitzsch-proverbs.PRO.20.4.1": [
+   "biblicalcommentary02deli",
+   60,
+   "43"
+  ],
+  "delitzsch-proverbs.PRO.20.9-10.1": [
+   "biblicalcommentary02deli",
+   63,
+   "46"
+  ],
+  "delitzsch-proverbs.PRO.20.12.1": [
+   "biblicalcommentary02deli",
+   65,
+   "48"
+  ],
+  "delitzsch-proverbs.PRO.20.15.1": [
+   "biblicalcommentary02deli",
+   67,
+   "50"
+  ],
+  "delitzsch-proverbs.PRO.20.17-18.1": [
+   "biblicalcommentary02deli",
+   69,
+   "52"
+  ],
+  "delitzsch-proverbs.PRO.20.20.1": [
+   "biblicalcommentary02deli",
+   71,
+   "54"
+  ],
+  "delitzsch-proverbs.PRO.20.21-23.1": [
+   "biblicalcommentary02deli",
+   73,
+   "56"
+  ],
+  "delitzsch-proverbs.PRO.20.26-27.1": [
+   "biblicalcommentary02deli",
+   75,
+   "58"
+  ],
+  "delitzsch-proverbs.PRO.20.28-29.1": [
+   "biblicalcommentary02deli",
+   79,
+   "62"
+  ],
+  "delitzsch-proverbs.PRO.20.30.1": [
+   "biblicalcommentary02deli",
+   61,
+   "44"
+  ],
+  "delitzsch-proverbs.PRO.21.2-4.1": [
+   "biblicalcommentary02deli",
+   81,
+   "64"
+  ],
+  "delitzsch-proverbs.PRO.21.5.1": [
+   "biblicalcommentary02deli",
+   83,
+   "66"
+  ],
+  "delitzsch-proverbs.PRO.21.8.1": [
+   "biblicalcommentary02deli",
+   85,
+   "68"
+  ],
+  "delitzsch-proverbs.PRO.21.10.1": [
+   "biblicalcommentary02deli",
+   87,
+   "70"
+  ],
+  "delitzsch-proverbs.PRO.21.12.1": [
+   "biblicalcommentary02deli",
+   89,
+   "72"
+  ],
+  "delitzsch-proverbs.PRO.21.19-20.1": [
+   "biblicalcommentary02deli",
+   93,
+   "76"
+  ],
+  "delitzsch-proverbs.PRO.21.22-24.1": [
+   "biblicalcommentary02deli",
+   95,
+   "78"
+  ],
+  "delitzsch-proverbs.PRO.21.26-27.1": [
+   "biblicalcommentary02deli",
+   97,
+   "80"
+  ],
+  "delitzsch-proverbs.PRO.21.29.1": [
+   "biblicalcommentary02deli",
+   100,
+   "83"
+  ],
+  "delitzsch-proverbs.PRO.22.1-2.1": [
+   "biblicalcommentary02deli",
+   101,
+   "84"
+  ],
+  "delitzsch-proverbs.PRO.22.4.1": [
+   "biblicalcommentary02deli",
+   103,
+   "86"
+  ],
+  "delitzsch-proverbs.PRO.22.7.1": [
+   "biblicalcommentary02deli",
+   105,
+   "88"
+  ],
+  "delitzsch-proverbs.PRO.22.9-10.1": [
+   "biblicalcommentary02deli",
+   107,
+   "90"
+  ],
+  "delitzsch-proverbs.PRO.22.12.1": [
+   "biblicalcommentary02deli",
+   109,
+   "92"
+  ],
+  "delitzsch-proverbs.PRO.22.17-21.1": [
+   "biblicalcommentary02deli",
+   113,
+   "96"
+  ],
+  "delitzsch-proverbs.PRO.22.17-21.2": [
+   "biblicalcommentary02deli",
+   117,
+   "100"
+  ],
+  "delitzsch-proverbs.PRO.22.22-23.1": [
+   "biblicalcommentary02deli",
+   117,
+   "100"
+  ],
+  "delitzsch-proverbs.PRO.23.4-5.1": [
+   "biblicalcommentary02deli",
+   123,
+   "106"
+  ],
+  "delitzsch-proverbs.PRO.23.6-8.1": [
+   "biblicalcommentary02deli",
+   127,
+   "110"
+  ],
+  "delitzsch-proverbs.PRO.23.10-12.1": [
+   "biblicalcommentary02deli",
+   129,
+   "112"
+  ],
+  "delitzsch-proverbs.PRO.23.17-18.1": [
+   "biblicalcommentary02deli",
+   131,
+   "114"
+  ],
+  "delitzsch-proverbs.PRO.23.19-21.1": [
+   "biblicalcommentary02deli",
+   133,
+   "116"
+  ],
+  "delitzsch-proverbs.PRO.23.22-25.1": [
+   "biblicalcommentary02deli",
+   135,
+   "118"
+  ],
+  "delitzsch-proverbs.PRO.23.29-35.1": [
+   "biblicalcommentary02deli",
+   138,
+   "121"
+  ],
+  "delitzsch-proverbs.PRO.24.1-2.1": [
+   "biblicalcommentary02deli",
+   143,
+   "126"
+  ],
+  "delitzsch-proverbs.PRO.24.1-2.2": [
+   "biblicalcommentary02deli",
+   144,
+   "127"
+  ],
+  "delitzsch-proverbs.PRO.24.3-4.1": [
+   "biblicalcommentary02deli",
+   144,
+   "127"
+  ],
+  "delitzsch-proverbs.PRO.24.7.1": [
+   "biblicalcommentary02deli",
+   145,
+   "128"
+  ],
+  "delitzsch-proverbs.PRO.24.9.1": [
+   "biblicalcommentary02deli",
+   147,
+   "130"
+  ],
+  "delitzsch-proverbs.PRO.24.11-12.1": [
+   "biblicalcommentary02deli",
+   150,
+   "133"
+  ],
+  "delitzsch-proverbs.PRO.24.11-12.2": [
+   "biblicalcommentary02deli",
+   152,
+   "135"
+  ],
+  "delitzsch-proverbs.PRO.24.13-14.1": [
+   "biblicalcommentary02deli",
+   152,
+   "135"
+  ],
+  "delitzsch-proverbs.PRO.24.15-16.1": [
+   "biblicalcommentary02deli",
+   153,
+   "136"
+  ],
+  "delitzsch-proverbs.PRO.24.19-22.1": [
+   "biblicalcommentary02deli",
+   155,
+   "138"
+  ],
+  "delitzsch-proverbs.PRO.24.23-25.1": [
+   "biblicalcommentary02deli",
+   161,
+   "144"
+  ],
+  "delitzsch-proverbs.PRO.24.27.1": [
+   "biblicalcommentary02deli",
+   161,
+   "144"
+  ],
+  "delitzsch-proverbs.PRO.24.29.1": [
+   "biblicalcommentary02deli",
+   163,
+   "146"
+  ],
+  "delitzsch-proverbs.PRO.24.30-34.1": [
+   "biblicalcommentary02deli",
+   165,
+   "148"
+  ],
+  "delitzsch-proverbs.PRO.25.2.1": [
+   "biblicalcommentary01deli",
+   45,
+   "28"
+  ],
+  "delitzsch-proverbs.PRO.25.4-5.1": [
+   "biblicalcommentary01deli",
+   28,
+   "11"
+  ],
+  "delitzsch-proverbs.PRO.25.8-10.1": [
+   "biblicalcommentary02deli",
+   171,
+   "154"
+  ],
+  "delitzsch-proverbs.PRO.25.11.1": [
+   "biblicalcommentary02deli",
+   173,
+   "156"
+  ],
+  "delitzsch-proverbs.PRO.25.15.1": [
+   "biblicalcommentary02deli",
+   179,
+   "162"
+  ],
+  "delitzsch-proverbs.PRO.25.15.2": [
+   "biblicalcommentary02deli",
+   180,
+   "163"
+  ],
+  "delitzsch-proverbs.PRO.25.16.1": [
+   "biblicalcommentary02deli",
+   180,
+   "163"
+  ],
+  "delitzsch-proverbs.PRO.25.17.1": [
+   "biblicalcommentary02deli",
+   181,
+   "164"
+  ],
+  "delitzsch-proverbs.PRO.25.17-18.1": [
+   "biblicalcommentary02deli",
+   181,
+   "164"
+  ],
+  "delitzsch-proverbs.PRO.25.20.1": [
+   "biblicalcommentary02deli",
+   183,
+   "166"
+  ],
+  "delitzsch-proverbs.PRO.25.21-22.1": [
+   "biblicalcommentary02deli",
+   185,
+   "168"
+  ],
+  "delitzsch-proverbs.PRO.25.21-22.2": [
+   "biblicalcommentary02deli",
+   186,
+   "169"
+  ],
+  "delitzsch-proverbs.PRO.25.24-26.1": [
+   "biblicalcommentary02deli",
+   187,
+   "170"
+  ],
+  "delitzsch-proverbs.PRO.25.27.1": [
+   "biblicalcommentary02deli",
+   190,
+   "173"
+  ],
+  "delitzsch-proverbs.PRO.25.28.1": [
+   "biblicalcommentary02deli",
+   191,
+   "174"
+  ],
+  "delitzsch-proverbs.PRO.26.3-4.1": [
+   "biblicalcommentary02deli",
+   194,
+   "177"
+  ],
+  "delitzsch-proverbs.PRO.26.7.1": [
+   "biblicalcommentary02deli",
+   197,
+   "180"
+  ],
+  "delitzsch-proverbs.PRO.26.8.1": [
+   "biblicalcommentary02deli",
+   200,
+   "183"
+  ],
+  "delitzsch-proverbs.PRO.26.9.1": [
+   "biblicalcommentary02deli",
+   202,
+   "185"
+  ],
+  "delitzsch-proverbs.PRO.26.10.1": [
+   "biblicalcommentary02deli",
+   204,
+   "187"
+  ],
+  "delitzsch-proverbs.PRO.26.11.1": [
+   "biblicalcommentary02deli",
+   205,
+   "188"
+  ],
+  "delitzsch-proverbs.PRO.26.14-16.1": [
+   "biblicalcommentary02deli",
+   207,
+   "190"
+  ],
+  "delitzsch-proverbs.PRO.26.19.1": [
+   "biblicalcommentary02deli",
+   209,
+   "192"
+  ],
+  "delitzsch-proverbs.PRO.26.24-25.1": [
+   "biblicalcommentary02deli",
+   211,
+   "194"
+  ],
+  "delitzsch-proverbs.PRO.27.3.1": [
+   "biblicalcommentary02deli",
+   218,
+   "201"
+  ],
+  "delitzsch-proverbs.PRO.27.6.1": [
+   "biblicalcommentary02deli",
+   220,
+   "203"
+  ],
+  "delitzsch-proverbs.PRO.27.8.1": [
+   "biblicalcommentary02deli",
+   221,
+   "204"
+  ],
+  "delitzsch-proverbs.PRO.27.14-27.1": [
+   "biblicalcommentary02deli",
+   230,
+   "213"
+  ],
+  "delitzsch-proverbs.PRO.27.17.1": [
+   "biblicalcommentary02deli",
+   232,
+   "215"
+  ],
+  "delitzsch-proverbs.PRO.27.22.1": [
+   "biblicalcommentary02deli",
+   235,
+   "218"
+  ],
+  "delitzsch-proverbs.PRO.27.22.2": [
+   "biblicalcommentary02deli",
+   236,
+   "219"
+  ],
+  "delitzsch-proverbs.PRO.27.22.3": [
+   "biblicalcommentary02deli",
+   237,
+   "220"
+  ],
+  "delitzsch-proverbs.PRO.27.23-27.1": [
+   "biblicalcommentary02deli",
+   236,
+   "219"
+  ],
+  "delitzsch-proverbs.PRO.27.23-27.2": [
+   "biblicalcommentary02deli",
+   238,
+   "221"
+  ],
+  "delitzsch-proverbs.PRO.28.3.1": [
+   "biblicalcommentary02deli",
+   243,
+   "226"
+  ],
+  "delitzsch-proverbs.PRO.28.7-8.1": [
+   "biblicalcommentary02deli",
+   245,
+   "228"
+  ],
+  "delitzsch-proverbs.PRO.28.7-8.2": [
+   "biblicalcommentary02deli",
+   247,
+   "230"
+  ],
+  "delitzsch-proverbs.PRO.28.10.1": [
+   "biblicalcommentary02deli",
+   246,
+   "229"
+  ],
+  "delitzsch-proverbs.PRO.28.11.1": [
+   "biblicalcommentary02deli",
+   247,
+   "230"
+  ],
+  "delitzsch-proverbs.PRO.28.11.2": [
+   "biblicalcommentary02deli",
+   251,
+   "234"
+  ],
+  "delitzsch-proverbs.PRO.28.19-21.1": [
+   "biblicalcommentary02deli",
+   253,
+   "236"
+  ],
+  "delitzsch-proverbs.PRO.28.23.1": [
+   "biblicalcommentary02deli",
+   256,
+   "239"
+  ],
+  "delitzsch-proverbs.PRO.28.26-27.1": [
+   "biblicalcommentary02deli",
+   257,
+   "240"
+  ],
+  "delitzsch-proverbs.PRO.29.2.1": [
+   "biblicalcommentary02deli",
+   260,
+   "243"
+  ],
+  "delitzsch-proverbs.PRO.29.5-6.1": [
+   "biblicalcommentary02deli",
+   262,
+   "245"
+  ],
+  "delitzsch-proverbs.PRO.29.7-9.1": [
+   "biblicalcommentary02deli",
+   263,
+   "246"
+  ],
+  "delitzsch-proverbs.PRO.29.13.1": [
+   "biblicalcommentary02deli",
+   267,
+   "250"
+  ],
+  "delitzsch-proverbs.PRO.29.17-18.1": [
+   "biblicalcommentary02deli",
+   269,
+   "252"
+  ],
+  "delitzsch-proverbs.PRO.29.20.1": [
+   "biblicalcommentary02deli",
+   271,
+   "254"
+  ],
+  "delitzsch-proverbs.PRO.29.21.1": [
+   "biblicalcommentary02deli",
+   273,
+   "256"
+  ],
+  "delitzsch-proverbs.PRO.29.23-24.1": [
+   "biblicalcommentary02deli",
+   275,
+   "258"
+  ],
+  "delitzsch-proverbs.PRO.29.27.1": [
+   "biblicalcommentary02deli",
+   277,
+   "260"
+  ],
+  "delitzsch-proverbs.PRO.30.1.1": [
+   "biblicalcommentary02deli",
+   290,
+   "273"
+  ],
+  "delitzsch-proverbs.PRO.30.1.2": [
+   "biblicalcommentary02deli",
+   296,
+   "279"
+  ],
+  "delitzsch-proverbs.PRO.30.4.1": [
+   "biblicalcommentary02deli",
+   291,
+   "274"
+  ],
+  "delitzsch-proverbs.PRO.30.4.2": [
+   "biblicalcommentary02deli",
+   294,
+   "277"
+  ],
+  "delitzsch-proverbs.PRO.30.7-9.1": [
+   "biblicalcommentary02deli",
+   299,
+   "282"
+  ],
+  "delitzsch-proverbs.PRO.30.10.1": [
+   "biblicalcommentary02deli",
+   301,
+   "284"
+  ],
+  "delitzsch-proverbs.PRO.30.13-16.1": [
+   "biblicalcommentary02deli",
+   309,
+   "292"
+  ],
+  "delitzsch-proverbs.PRO.30.15-16.1": [
+   "biblicalcommentary02deli",
+   305,
+   "288"
+  ],
+  "delitzsch-proverbs.PRO.30.17.1": [
+   "biblicalcommentary02deli",
+   311,
+   "294"
+  ],
+  "delitzsch-proverbs.PRO.30.17.2": [
+   "biblicalcommentary02deli",
+   314,
+   "297"
+  ],
+  "delitzsch-proverbs.PRO.30.21-23.1": [
+   "biblicalcommentary02deli",
+   317,
+   "300"
+  ],
+  "delitzsch-proverbs.PRO.30.24-28.1": [
+   "biblicalcommentary02deli",
+   319,
+   "302"
+  ],
+  "delitzsch-proverbs.PRO.30.28.1": [
+   "biblicalcommentary02deli",
+   321,
+   "304"
+  ],
+  "delitzsch-proverbs.PRO.30.29-31.1": [
+   "biblicalcommentary02deli",
+   330,
+   "313"
+  ],
+  "delitzsch-proverbs.PRO.30.29-33.1": [
+   "biblicalcommentary02deli",
+   324,
+   "307"
+  ],
+  "delitzsch-proverbs.PRO.30.32-33.1": [
+   "biblicalcommentary02deli",
+   331,
+   "314"
+  ],
+  "delitzsch-proverbs.PRO.30.33.1": [
+   "biblicalcommentary02deli",
+   283,
+   "266"
+  ],
+  "delitzsch-proverbs.PRO.31.2.1": [
+   "biblicalcommentary02deli",
+   336,
+   "319"
+  ],
+  "delitzsch-proverbs.PRO.31.3.1": [
+   "biblicalcommentary02deli",
+   338,
+   "321"
+  ],
+  "delitzsch-proverbs.PRO.31.8-23.1": [
+   "biblicalcommentary02deli",
+   341,
+   "324"
+  ],
+  "delitzsch-proverbs.PRO.31.10.1": [
+   "biblicalcommentary02deli",
+   343,
+   "326"
+  ],
+  "delitzsch-proverbs.PRO.31.11.1": [
+   "biblicalcommentary02deli",
+   345,
+   "328"
+  ],
+  "delitzsch-proverbs.PRO.31.14-15.1": [
+   "biblicalcommentary02deli",
+   347,
+   "330"
+  ],
+  "delitzsch-proverbs.PRO.31.22.1": [
+   "biblicalcommentary02deli",
+   354,
+   "337"
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.1": [
+   "biblicalcommentary02deli",
+   359,
+   "342"
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.2": [
+   "biblicalcommentary02deli",
+   360,
+   "343"
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.3": [
+   "biblicalcommentary01deli",
+   396,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.4": [
+   "biblicalcommentary01deli",
+   391,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.5": [
+   "biblicalcommentary02deli",
+   374,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.6": [
+   "biblicalcommentary01deli",
+   398,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.7": [
+   "biblicalcommentary01deli",
+   395,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.8": [
+   "biblicalcommentary02deli",
+   386,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.9": [
+   "biblicalcommentary01deli",
+   399,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.10": [
+   "biblicalcommentary02deli",
+   391,
+   "18"
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.11": [
+   "biblicalcommentary01deli",
+   404,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.12": [
+   "biblicalcommentary02deli",
+   396,
+   "23"
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.13": [
+   "biblicalcommentary01deli",
+   404,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.14": [
+   "biblicalcommentary01deli",
+   401,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.15": [
+   "biblicalcommentary01deli",
+   400,
+   ""
+  ],
+  "delitzsch-proverbs.PRO.31.30-31.16": [
+   "biblicalcommentary01deli",
+   406,
+   ""
+  ]
+ }
+}
