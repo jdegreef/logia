@@ -1303,6 +1303,23 @@ class Site(unittest.TestCase):
         self.assertIn('href="/commentators/chrysostom/"', text)
         self.assertIn('href="/works/catena/fathers/"', self.read(os.path.join("works", "catena", "index.html")))
 
+    def test_the_catena_preface_is_copied_from_its_scan_and_linked_from_each_catena_work(self):
+        lib = build_site.Library()
+        x = lib.prefaces["catena-matthew"]
+        self.assertIs(lib.prefaces["catena"], x)
+        self.assertEqual(x["status"], "ai_draft")
+        files = {}
+        for f in json.load(open(os.path.join(build_site.ROOT, "sources", "manifest.json"), encoding="utf-8"))["files"]:
+            files.setdefault(f["work"], {})[os.path.basename(f["path"])] = f
+        with redirect_stdout(io.StringIO()):
+            self.assertEqual(verify_sources.check_prefaces({"prefaces"}, files)[1], 0)
+        text = self.read(os.path.join("works", "catena-matthew", "preface", "index.html"))
+        self.assertIn("is meant a string or series of passages", text)
+        self.assertIn("customary in MSS. of", text)          # a correction applied
+        self.assertNotIn("writh", text)
+        for wid in x["works"]:
+            self.assertIn('href="/works/catena-matthew/preface/"', self.read(os.path.join("works", wid, "index.html")))
+
     def test_each_era_page_shows_its_commentators_on_well_known_verses(self):
         lib = build_site.Library()
         for era in build_site.ERAS:

@@ -32190,6 +32190,15 @@
    "kind": "digital",
    "download_sha256": "a04f1456c449209f8bc45f5ccecb37dccd238abbd7f9360a03e24f08661d6534",
    "extract": "The whole page, as served."
+  },
+  {
+   "path": "sources/catena/catenaaureacomme00thomuoft.txt",
+   "work": "catena",
+   "url": "https://archive.org/stream/catenaaureacomme00thomuoft/catenaaureacomme00thomuoft_djvu.txt",
+   "retrieved": "2026-11-29",
+   "kind": "scan",
+   "download_sha256": "08f7fbe6f7da6fd979ba1f032a92cfc29d5ecf4e446022eb3326e979735b43f8",
+   "extract": "Characters 0-34147 of the scan's full text (the pages quoted, with a margin)."
   }
  ]
 }

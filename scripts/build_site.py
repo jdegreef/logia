@@ -425,6 +425,14 @@ class Library:
         self.work_chapter_pages = {(c["work"], *ref_parts(c["start"])[:2]) for c in self.comments}
         # Whole homilies and tractates (scripts/extract_texts.py), in order,
         # and where each excerpt begins in one.
+        # Prefaces of an edition, copied from its scan (scripts/extract/catena/build_preface.py),
+        # by each work they introduce.
+        self.prefaces = {}
+        for p in glob.glob(os.path.join(ROOT, "library", "prefaces", "*.json")):
+            x = load(p)
+            for wid in x["works"]:
+                if wid in self.works:
+                    self.prefaces[wid] = x
         self.texts = {}
         for p in glob.glob(os.path.join(ROOT, "library", "texts", "*", "*.json")):
             x = load(p)
@@ -5619,7 +5627,7 @@ def work_page(lib, wid):
                                    (a["name"], f'/commentators/{a["id"]}/'))}
 <h1>{e(w["title"])}</h1><p class="dek lg-tp-by">{t("work.by", name=f'<a href="/commentators/{a["id"]}/">{e(a["name"])}</a>')} ({e(a["dates"])})</p>
 {imprint}
-<p class="actions">{begin}<a class="button ghost" href="{e(w["full_text_url"])}" rel="noopener">{e(t("work.full_text"))} ↗</a>{f' <a class="button ghost" href="/works/{wid}/fathers/">{e(t("catena.heading"))}</a>' if wid == "catena" else ""}</p></header>
+<p class="actions">{begin}<a class="button ghost" href="{e(w["full_text_url"])}" rel="noopener">{e(t("work.full_text"))} ↗</a>{f' <a class="button ghost" href="/works/{wid}/fathers/">{e(t("catena.heading"))}</a>' if wid == "catena" else ""}{f' <a class="button ghost" href="{preface_url(lib.prefaces[wid])}">{e(t("preface.button", year=lib.prefaces[wid]["year"]))}</a>' if wid in lib.prefaces else ""}</p></header>
 {search_within(t("search.within_work", title=w["title"]), "work", wid, t("search.within_placeholder"))}
 {secbar}
 {contents}
@@ -5976,6 +5984,50 @@ def text_page(lib, wid, x):
     return page(lib, f'{a["name"]}, {name}', html_body, path, current="/commentators/",
                 head_title=head_title, ld=(chapter_ld, crumbs),
                 description=t("text.description", name=a["name"], title=w["title"], where=name), meta=citation_meta(a, w, name))
+
+
+def preface_url(x):
+    return f'/works/{x["works"][0]}/preface/'
+
+
+def preface_text(x, text):
+    """A paragraph of a preface with the scan's misreadings corrected, in order, as excerpts are."""
+    for c in x["corrections"]:
+        text = text.replace(c["from"], c["to"])
+    return text
+
+
+def preface_page(lib, x):
+    """The preface an edition printed, copied from its scan: what its editors
+    said about how it was made and what its labels mean."""
+    wid = x["works"][0]
+    w = lib.works[wid]
+    path = preface_url(x)
+    parts, words = [], []
+    for sec in x["sections"]:
+        paras = [preface_text(x, p) for p in sec["paragraphs"]]
+        words += paras
+        sid = sec["heading"].lower()
+        body = "".join(f'<p class="lg-dateline">{e(p)}</p>' if len(p) < 40 else f"<p>{e(p)}</p>" for p in paras)
+        sign = f'<p class="lg-signed">{e(sec["signed"])}</p>' if sec.get("signed") else ""
+        parts.append(f'<section class="lg-section" id="{e(sid)}"><h2>{e(sec["heading"])}</h2>{body}{sign}</section>')
+    others = [f'<a href="/works/{o}/">{e(lib.works[o]["title"].split(":")[0])}{e(" (" + name_list(work_books(lib, o)) + ")") if work_books(lib, o) else ""}</a>'
+              for o in x["works"] if o in lib.works]
+    minutes = t("commentators.minutes", n=reading_minutes(" ".join(words)))
+    body = f"""
+<article class="lg-work-main lg-preface">
+<header class="page-head"><p class="eyebrow"><a href="/works/{wid}/"><i>{e(w["title"].split(":")[0])}</i></a></p>
+<h1>{e(x["title"])}</h1><p class="dek">{e(t("preface.dek", by=x["by"], edition=x["edition"]))}</p>
+<p class="lg-quiet lg-text-byline">{e(t("preface.byline", minutes=minutes))} · <a href="{e(x["source_url"])}" rel="noopener">{e(t("preface.scan"))} ↗</a></p>
+<p class="lg-quiet">{e(t("preface.works"))} {" · ".join(others)}</p></header>
+<p class="lg-guide-draft">{ai_mark(x["status"])} {e(t("preface.draft_note"))}</p>
+<div class="lg-whole">{"".join(parts)}</div>
+<p class="lg-quiet lg-whole-note">{e(t("preface.note", n=len(x["corrections"])))}</p>
+{last_line()}
+</article>"""
+    crumbs = breadcrumbs((t("commentators.title"), "/commentators/"), (w["title"], f"/works/{wid}/"), (x["title"], path))
+    return path, page(lib, x["title"], body, path, current="/commentators/", ld=(crumbs,),
+                      description=t("preface.description", title=x["title"], by=x["by"]))
 
 
 def last_line():
@@ -9655,6 +9707,10 @@ def build():
         for x in lib.texts.get(wid, []):
             write(f"/works/{wid}/{x['locus']}/", text_page(lib, wid, x))
             pages.append(f"/works/{wid}/{x['locus']}/")
+    for x in {id(x): x for x in lib.prefaces.values()}.values():
+        path, text = preface_page(lib, x)
+        write(path, text)
+        pages.append(path)
     if "catena" in lib.works:
         path, text = catena_fathers_page(lib)
         write(path, text)
