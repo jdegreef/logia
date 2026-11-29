@@ -1,0 +1,1689 @@
+{
+ "work": "calvin-galatians",
+ "book": "GAL",
+ "citations": [
+  {
+   "in": "calvin-galatians.GAL.1.1.2",
+   "at": 159,
+   "text": "Hebrews 5:4",
+   "start": "HEB.5.4",
+   "end": "HEB.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.1.2",
+   "at": 1242,
+   "text": "Acts 14:23",
+   "start": "ACT.14.23",
+   "end": "ACT.14.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.1.2",
+   "at": 1318,
+   "text": "1 Timothy 5:17",
+   "start": "1TI.5.17",
+   "end": "1TI.5.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.1.3",
+   "at": 493,
+   "text": "Matthew 10:1",
+   "start": "MAT.10.1",
+   "end": "MAT.10.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.1.3",
+   "at": 667,
+   "text": "Acts 1:26",
+   "start": "ACT.1.26",
+   "end": "ACT.1.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.1.4",
+   "at": 229,
+   "text": "Acts 13:2,3",
+   "start": "ACT.13.2",
+   "end": "ACT.13.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.4.1",
+   "at": 1358,
+   "text": "Romans 8:32",
+   "start": "ROM.8.32",
+   "end": "ROM.8.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.4.2",
+   "at": 400,
+   "text": "1 John 5:19",
+   "start": "1JN.5.19",
+   "end": "1JN.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.4.2",
+   "at": 498,
+   "text": "John 17:15",
+   "start": "JHN.17.15",
+   "end": "JHN.17.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.4.4",
+   "at": 165,
+   "text": "John 3:16",
+   "start": "JHN.3.16",
+   "end": "JHN.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.8.1",
+   "at": 1370,
+   "text": "Genesis 8:9",
+   "start": "GEN.8.9",
+   "end": "GEN.8.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.8.4",
+   "at": 1103,
+   "text": "1 Corinthians 12:3",
+   "start": "1CO.12.3",
+   "end": "1CO.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.10.2",
+   "at": 869,
+   "text": "Acts 23:1",
+   "start": "ACT.23.1",
+   "end": "ACT.23.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.10.3",
+   "at": 985,
+   "text": "1 Peter 2:7",
+   "start": "1PE.2.7",
+   "end": "1PE.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.12.1",
+   "at": 948,
+   "text": "Acts 9:10",
+   "start": "ACT.9.10",
+   "end": "ACT.9.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.15.2",
+   "at": 966,
+   "text": "Jeremiah 1:5",
+   "start": "JER.1.5",
+   "end": "JER.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.19.1",
+   "at": 872,
+   "text": "Galatians 2:9",
+   "start": "GAL.2.9",
+   "end": "GAL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.1.19.1",
+   "at": 1203,
+   "text": "Acts 9:27",
+   "start": "ACT.9.27",
+   "end": "ACT.9.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.1.1",
+   "at": 107,
+   "text": "Acts 15:2",
+   "start": "ACT.15.2",
+   "end": "ACT.15.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.1.1",
+   "at": 415,
+   "text": "Acts 15:25",
+   "start": "ACT.15.25",
+   "end": "ACT.15.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.1.1",
+   "at": 870,
+   "text": "Acts 15:2",
+   "start": "ACT.15.2",
+   "end": "ACT.15.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.2.3",
+   "at": 1445,
+   "text": "1 Corinthians 3:3",
+   "start": "1CO.3.3",
+   "end": "1CO.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.2.3",
+   "at": 1569,
+   "text": "1 Corinthians 1:10",
+   "start": "1CO.1.10",
+   "end": "1CO.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.3.1",
+   "at": 453,
+   "text": "1 Corinthians 10:23",
+   "start": "1CO.10.23",
+   "end": "1CO.10.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.3.1",
+   "at": 538,
+   "text": "Acts 16:3",
+   "start": "ACT.16.3",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.3.1",
+   "at": 814,
+   "text": "Acts 20:35",
+   "start": "ACT.20.35",
+   "end": "ACT.20.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.3.1",
+   "at": 1236,
+   "text": "Romans 15:1",
+   "start": "ROM.15.1",
+   "end": "ROM.15.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.5.3",
+   "at": 363,
+   "text": "2 Corinthians 11:3",
+   "start": "2CO.11.3",
+   "end": "2CO.11.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.6.3",
+   "at": 390,
+   "text": "Deuteronomy 1:17",
+   "start": "DEU.1.17",
+   "end": "DEU.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.6.3",
+   "at": 1308,
+   "text": "Acts 10:34,35",
+   "start": "ACT.10.34",
+   "end": "ACT.10.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.6.3",
+   "at": 1322,
+   "text": "1 Peter 1:17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.7.1",
+   "at": 82,
+   "text": "Galatians 2:9",
+   "start": "GAL.2.9",
+   "end": "GAL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.7.2",
+   "at": 836,
+   "text": "Acts 13:2",
+   "start": "ACT.13.2",
+   "end": "ACT.13.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.7.2",
+   "at": 1413,
+   "text": "Mark 16:15",
+   "start": "MRK.16.15",
+   "end": "MRK.16.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.7.3",
+   "at": 801,
+   "text": "Acts 10:1",
+   "start": "ACT.10.1",
+   "end": "ACT.10.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.8.1",
+   "at": 612,
+   "text": "1 Corinthians 2:4",
+   "start": "1CO.2.4",
+   "end": "1CO.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.9.2",
+   "at": 158,
+   "text": "Acts 12:2",
+   "start": "ACT.12.2",
+   "end": "ACT.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.9.2",
+   "at": 416,
+   "text": "Acts 15:13",
+   "start": "ACT.15.13",
+   "end": "ACT.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.9.2",
+   "at": 520,
+   "text": "Acts 21:18",
+   "start": "ACT.21.18",
+   "end": "ACT.21.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.11.1",
+   "at": 249,
+   "text": "Acts 15:28",
+   "start": "ACT.15.28",
+   "end": "ACT.15.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.11.4",
+   "at": 206,
+   "text": "1 Corinthians 9:20",
+   "start": "1CO.9.20",
+   "end": "1CO.9.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.14.3",
+   "at": 252,
+   "text": "1 Timothy 5:20",
+   "start": "1TI.5.20",
+   "end": "1TI.5.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.1",
+   "at": 987,
+   "text": "1 Timothy 1:9",
+   "start": "1TI.1.9",
+   "end": "1TI.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.1",
+   "at": 1550,
+   "text": "Deuteronomy 4:7",
+   "start": "DEU.4.7",
+   "end": "DEU.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.2",
+   "at": 79,
+   "text": "Hebrews 12:16",
+   "start": "HEB.12.16",
+   "end": "HEB.12.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.2",
+   "at": 515,
+   "text": "Psalm 51:5",
+   "start": "PSA.51.7",
+   "end": "PSA.51.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.2",
+   "at": 811,
+   "text": "Romans 11:16",
+   "start": "ROM.11.16",
+   "end": "ROM.11.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.2",
+   "at": 1482,
+   "text": "Romans 10:3",
+   "start": "ROM.10.3",
+   "end": "ROM.10.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.4",
+   "at": 561,
+   "text": "Leviticus 18:5",
+   "start": "LEV.18.5",
+   "end": "LEV.18.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.17.1",
+   "at": 1322,
+   "text": "Jeremiah 1:5",
+   "start": "JER.1.5",
+   "end": "JER.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.17.1",
+   "at": 1335,
+   "text": "Galatians 1:15",
+   "start": "GAL.1.15",
+   "end": "GAL.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.18.1",
+   "at": 419,
+   "text": "1 John 3:8",
+   "start": "1JN.3.8",
+   "end": "1JN.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.20.1",
+   "at": 308,
+   "text": "Colossians 2:14",
+   "start": "COL.2.14",
+   "end": "COL.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.20.3",
+   "at": 1024,
+   "text": "Ephesians 2:6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.20.3",
+   "at": 1121,
+   "text": "Ephesians 2:19",
+   "start": "EPH.2.19",
+   "end": "EPH.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.20.3",
+   "at": 1185,
+   "text": "Philippians 3:20",
+   "start": "PHP.3.20",
+   "end": "PHP.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.20.4",
+   "at": 831,
+   "text": "1 John 4:10",
+   "start": "1JN.4.10",
+   "end": "1JN.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.20.4",
+   "at": 1186,
+   "text": "Romans 5:10",
+   "start": "ROM.5.10",
+   "end": "ROM.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.1.2",
+   "at": 1073,
+   "text": "Hebrews 6:6",
+   "start": "HEB.6.6",
+   "end": "HEB.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.1.2",
+   "at": 1606,
+   "text": "1 Corinthians 2:4",
+   "start": "1CO.2.4",
+   "end": "1CO.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.2.1",
+   "at": 499,
+   "text": "Acts 10:47",
+   "start": "ACT.10.47",
+   "end": "ACT.10.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.2.1",
+   "at": 622,
+   "text": "Acts 15:2, 12",
+   "start": "ACT.15.2",
+   "end": "ACT.15.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.2.1",
+   "at": 622,
+   "text": "Acts 15:2, 12",
+   "start": "ACT.15.12",
+   "end": "ACT.15.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.2.2",
+   "at": 105,
+   "text": "Romans 3:27",
+   "start": "ROM.3.27",
+   "end": "ROM.3.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.1",
+   "at": 427,
+   "text": "Romans 4:11",
+   "start": "ROM.4.11",
+   "end": "ROM.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.2",
+   "at": 210,
+   "text": "Romans 4:3",
+   "start": "ROM.4.3",
+   "end": "ROM.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.2",
+   "at": 1053,
+   "text": "Genesis 15:6",
+   "start": "GEN.15.6",
+   "end": "GEN.15.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.2",
+   "at": 1368,
+   "text": "Romans 3:28",
+   "start": "ROM.3.28",
+   "end": "ROM.3.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.2",
+   "at": 1381,
+   "text": "5:1",
+   "start": "ROM.5.1",
+   "end": "ROM.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.3",
+   "at": 926,
+   "text": "Romans 3:24",
+   "start": "ROM.3.24",
+   "end": "ROM.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.4",
+   "at": 213,
+   "text": "Habakkuk 2:4",
+   "start": "HAB.2.4",
+   "end": "HAB.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.4",
+   "at": 226,
+   "text": "Hebrews 10:38",
+   "start": "HEB.10.38",
+   "end": "HEB.10.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.4",
+   "at": 490,
+   "text": "Romans 4:2",
+   "start": "ROM.4.2",
+   "end": "ROM.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.5",
+   "at": 1530,
+   "text": "Genesis 15:1",
+   "start": "GEN.15.1",
+   "end": "GEN.15.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.6",
+   "at": 839,
+   "text": "Genesis 22:17",
+   "start": "GEN.22.17",
+   "end": "GEN.22.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.7.1",
+   "at": 703,
+   "text": "Romans 4:4,5",
+   "start": "ROM.4.4",
+   "end": "ROM.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.8.1",
+   "at": 323,
+   "text": "Acts 15:24",
+   "start": "ACT.15.24",
+   "end": "ACT.15.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.8.1",
+   "at": 529,
+   "text": "Romans 11:17, 24",
+   "start": "ROM.11.17",
+   "end": "ROM.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.8.1",
+   "at": 529,
+   "text": "Romans 11:17, 24",
+   "start": "ROM.11.24",
+   "end": "ROM.11.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.11.1",
+   "at": 322,
+   "text": "Habakkuk 2:4",
+   "start": "HAB.2.4",
+   "end": "HAB.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.11.1",
+   "at": 336,
+   "text": "Romans 1:17",
+   "start": "ROM.1.17",
+   "end": "ROM.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.12.2",
+   "at": 195,
+   "text": "Leviticus 18:5",
+   "start": "LEV.18.5",
+   "end": "LEV.18.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.12.2",
+   "at": 448,
+   "text": "Romans 10:9",
+   "start": "ROM.10.9",
+   "end": "ROM.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.13.2",
+   "at": 501,
+   "text": "Isaiah 53:6",
+   "start": "ISA.53.6",
+   "end": "ISA.53.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.13.3",
+   "at": 742,
+   "text": "John 8:29",
+   "start": "JHN.8.29",
+   "end": "JHN.8.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.13.3",
+   "at": 919,
+   "text": "Isaiah 53:5",
+   "start": "ISA.53.5",
+   "end": "ISA.53.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.13.3",
+   "at": 1016,
+   "text": "1 Corinthians 1:18",
+   "start": "1CO.1.18",
+   "end": "1CO.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.13.3",
+   "at": 1068,
+   "text": "1 Peter 1:12",
+   "start": "1PE.1.12",
+   "end": "1PE.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.14.2",
+   "at": 196,
+   "text": "Joel 2:28",
+   "start": "JOL.3.1",
+   "end": "JOL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.15.2",
+   "at": 626,
+   "text": "Hebrews 9:16, 17",
+   "start": "HEB.9.16",
+   "end": "HEB.9.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.16.2",
+   "at": 814,
+   "text": "Genesis 22:17",
+   "start": "GEN.22.17",
+   "end": "GEN.22.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.16.3",
+   "at": 267,
+   "text": "Genesis 21:12",
+   "start": "GEN.21.12",
+   "end": "GEN.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.16.3",
+   "at": 835,
+   "text": "Hosa 9:17",
+   "start": "HOS.9.17",
+   "end": "HOS.9.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.16.4",
+   "at": 594,
+   "text": "Genesis 21:12",
+   "start": "GEN.21.12",
+   "end": "GEN.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.16.5",
+   "at": 774,
+   "text": "Isaiah 66:8",
+   "start": "ISA.66.8",
+   "end": "ISA.66.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.18.1",
+   "at": 671,
+   "text": "Romans 4:14",
+   "start": "ROM.4.14",
+   "end": "ROM.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.18.1",
+   "at": 918,
+   "text": "Romans 4:16",
+   "start": "ROM.4.16",
+   "end": "ROM.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.1",
+   "at": 300,
+   "text": "Jeremiah 31:31",
+   "start": "JER.31.31",
+   "end": "JER.31.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.1",
+   "at": 1630,
+   "text": "Leviticus 18:5",
+   "start": "LEV.18.5",
+   "end": "LEV.18.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.1",
+   "at": 1646,
+   "text": "Deuteronomy 27:26",
+   "start": "DEU.27.26",
+   "end": "DEU.27.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.2",
+   "at": 520,
+   "text": "2 Timothy 3:16",
+   "start": "2TI.3.16",
+   "end": "2TI.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.2",
+   "at": 1341,
+   "text": "Romans 5:13",
+   "start": "ROM.5.13",
+   "end": "ROM.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.2",
+   "at": 1478,
+   "text": "Romans 3:20",
+   "start": "ROM.3.20",
+   "end": "ROM.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.2",
+   "at": 1560,
+   "text": "Romans 7:13",
+   "start": "ROM.7.13",
+   "end": "ROM.7.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.5",
+   "at": 143,
+   "text": "Acts 7:53",
+   "start": "ACT.7.53",
+   "end": "ACT.7.53",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.6",
+   "at": 764,
+   "text": "1 Timothy 2:5",
+   "start": "1TI.2.5",
+   "end": "1TI.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.6",
+   "at": 1067,
+   "text": "1 Peter 1:11",
+   "start": "1PE.1.11",
+   "end": "1PE.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.6",
+   "at": 1146,
+   "text": "1 Corinthians 10:4",
+   "start": "1CO.10.4",
+   "end": "1CO.10.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.6",
+   "at": 1215,
+   "text": "Exodus 3:2",
+   "start": "EXO.3.2",
+   "end": "EXO.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.19.6",
+   "at": 1511,
+   "text": "1 Peter 1:17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.20.2",
+   "at": 737,
+   "text": "Ephesians 2:14",
+   "start": "EPH.2.14",
+   "end": "EPH.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.20.2",
+   "at": 780,
+   "text": "Ephesians 2:13",
+   "start": "EPH.2.13",
+   "end": "EPH.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.22.1",
+   "at": 535,
+   "text": "Leviticus 18:5",
+   "start": "LEV.18.5",
+   "end": "LEV.18.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.22.2",
+   "at": 745,
+   "text": "1 John 3:14",
+   "start": "1JN.3.14",
+   "end": "1JN.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.25.1",
+   "at": 175,
+   "text": "Matthew 27:51",
+   "start": "MAT.27.51",
+   "end": "MAT.27.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.25.1",
+   "at": 1023,
+   "text": "2 Timothy 3:16, 17",
+   "start": "2TI.3.16",
+   "end": "2TI.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.26.1",
+   "at": 596,
+   "text": "John 1:12",
+   "start": "JHN.1.12",
+   "end": "JHN.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.27.2",
+   "at": 919,
+   "text": "Romans 6:5",
+   "start": "ROM.6.5",
+   "end": "ROM.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.1.4",
+   "at": 50,
+   "text": "1 Corinthians 3:2",
+   "start": "1CO.3.2",
+   "end": "1CO.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.1.4",
+   "at": 253,
+   "text": "Galatians 4:19",
+   "start": "GAL.4.19",
+   "end": "GAL.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.4.4",
+   "at": 455,
+   "text": "Matthew 27:51",
+   "start": "MAT.27.51",
+   "end": "MAT.27.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.5.1",
+   "at": 218,
+   "text": "Romans 8:23",
+   "start": "ROM.8.23",
+   "end": "ROM.8.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.6.1",
+   "at": 685,
+   "text": "2 Corinthians 1:22",
+   "start": "2CO.1.22",
+   "end": "2CO.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.6.1",
+   "at": 825,
+   "text": "2 Corinthians 5:5",
+   "start": "2CO.5.5",
+   "end": "2CO.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.6.3",
+   "at": 407,
+   "text": "Romans 8:15",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.6.3",
+   "at": 753,
+   "text": "Isaiah 45:23",
+   "start": "ISA.45.23",
+   "end": "ISA.45.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.9.1",
+   "at": 373,
+   "text": "Jeremiah 2:13",
+   "start": "JER.2.13",
+   "end": "JER.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.9.1",
+   "at": 1077,
+   "text": "Isaiah 65:1",
+   "start": "ISA.65.1",
+   "end": "ISA.65.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.10.1",
+   "at": 509,
+   "text": "Genesis 8:22",
+   "start": "GEN.8.22",
+   "end": "GEN.8.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.10.1",
+   "at": 990,
+   "text": "Romans 14:5",
+   "start": "ROM.14.5",
+   "end": "ROM.14.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.12.1",
+   "at": 531,
+   "text": "2 Timothy 4:2",
+   "start": "2TI.4.2",
+   "end": "2TI.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.14.2",
+   "at": 644,
+   "text": "Malachi 2:7",
+   "start": "MAL.2.7",
+   "end": "MAL.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.14.2",
+   "at": 898,
+   "text": "Luke 10:16",
+   "start": "LUK.10.16",
+   "end": "LUK.10.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.17.1",
+   "at": 1048,
+   "text": "2 Corinthians 11:2, 3",
+   "start": "2CO.11.2",
+   "end": "2CO.11.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.18.1",
+   "at": 264,
+   "text": "2 Corinthians 11:2",
+   "start": "2CO.11.2",
+   "end": "2CO.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.19.1",
+   "at": 294,
+   "text": "Hebrews 5:12",
+   "start": "HEB.5.12",
+   "end": "HEB.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.19.2",
+   "at": 413,
+   "text": "John 16:21",
+   "start": "JHN.16.21",
+   "end": "JHN.16.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.19.3",
+   "at": 727,
+   "text": "Hebrews 5:13, 14",
+   "start": "HEB.5.13",
+   "end": "HEB.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.19.3",
+   "at": 1055,
+   "text": "1 John 3:9",
+   "start": "1JN.3.9",
+   "end": "1JN.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.24.2",
+   "at": 447,
+   "text": "Galatians 3:25",
+   "start": "GAL.3.25",
+   "end": "GAL.3.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.24.2",
+   "at": 715,
+   "text": "Romans 8:15",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.24.2",
+   "at": 1768,
+   "text": "Galatians 3:24",
+   "start": "GAL.3.24",
+   "end": "GAL.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.26.1",
+   "at": 251,
+   "text": "Hebrews 11:13",
+   "start": "HEB.11.13",
+   "end": "HEB.11.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.26.1",
+   "at": 449,
+   "text": "John 1:13",
+   "start": "JHN.1.13",
+   "end": "JHN.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.26.1",
+   "at": 727,
+   "text": "1 Peter 1:23",
+   "start": "1PE.1.23",
+   "end": "1PE.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.26.1",
+   "at": 1081,
+   "text": "1 John 3:9",
+   "start": "1JN.3.9",
+   "end": "1JN.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.29.1",
+   "at": 817,
+   "text": "1 Samuel 16:7",
+   "start": "1SA.16.7",
+   "end": "1SA.16.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.29.2",
+   "at": 111,
+   "text": "Genesis 21:9",
+   "start": "GEN.21.9",
+   "end": "GEN.21.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.29.2",
+   "at": 963,
+   "text": "Matthew 27:43",
+   "start": "MAT.27.43",
+   "end": "MAT.27.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.30.2",
+   "at": 743,
+   "text": "Genesis 21:12",
+   "start": "GEN.21.12",
+   "end": "GEN.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.30.2",
+   "at": 1046,
+   "text": "Genesis 21:12",
+   "start": "GEN.21.12",
+   "end": "GEN.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.3.1",
+   "at": 697,
+   "text": "Acts 16:3",
+   "start": "ACT.16.3",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.3.1",
+   "at": 1048,
+   "text": "Romans 4:11",
+   "start": "ROM.4.11",
+   "end": "ROM.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.5.1",
+   "at": 707,
+   "text": "Hebrews 11:5",
+   "start": "HEB.11.5",
+   "end": "HEB.11.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.6.2",
+   "at": 339,
+   "text": "Galatians 6:15",
+   "start": "GAL.6.15",
+   "end": "GAL.6.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.10.2",
+   "at": 552,
+   "text": "Luke 17:1",
+   "start": "LUK.17.1",
+   "end": "LUK.17.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.11.2",
+   "at": 234,
+   "text": "Jude 1:16",
+   "start": "JUD.1.16",
+   "end": "JUD.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.12.2",
+   "at": 526,
+   "text": "1 Peter 5:8",
+   "start": "1PE.5.8",
+   "end": "1PE.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.14.2",
+   "at": 705,
+   "text": "Romans 8:8, 13",
+   "start": "ROM.8.8",
+   "end": "ROM.8.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.14.2",
+   "at": 705,
+   "text": "Romans 8:8, 13",
+   "start": "ROM.8.13",
+   "end": "ROM.8.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.14.3",
+   "at": 298,
+   "text": "Romans 13:10",
+   "start": "ROM.13.10",
+   "end": "ROM.13.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.14.3",
+   "at": 478,
+   "text": "Isaiah 58:7",
+   "start": "ISA.58.7",
+   "end": "ISA.58.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.15.1",
+   "at": 787,
+   "text": "Deuteronomy 13:3",
+   "start": "DEU.13.4",
+   "end": "DEU.13.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.17.1",
+   "at": 639,
+   "text": "Romans 6:6",
+   "start": "ROM.6.6",
+   "end": "ROM.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.17.1",
+   "at": 650,
+   "text": "Ephesians 4:22",
+   "start": "EPH.4.22",
+   "end": "EPH.4.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.17.1",
+   "at": 665,
+   "text": "Colossians 3:9",
+   "start": "COL.3.9",
+   "end": "COL.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.17.1",
+   "at": 1328,
+   "text": "Romans 8:7",
+   "start": "ROM.8.7",
+   "end": "ROM.8.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.18.1",
+   "at": 297,
+   "text": "Romans 6:14",
+   "start": "ROM.6.14",
+   "end": "ROM.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.18.1",
+   "at": 618,
+   "text": "Romans 8:15",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.19.1",
+   "at": 582,
+   "text": "Matthew 7:16",
+   "start": "MAT.7.16",
+   "end": "MAT.7.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.19.1",
+   "at": 596,
+   "text": "Luke 6:44",
+   "start": "LUK.6.44",
+   "end": "LUK.6.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.21.1",
+   "at": 444,
+   "text": "Isaiah 58:1",
+   "start": "ISA.58.1",
+   "end": "ISA.58.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.21.1",
+   "at": 659,
+   "text": "Jeremiah 44:4",
+   "start": "JER.44.4",
+   "end": "JER.44.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.21.1",
+   "at": 1094,
+   "text": "Romans 7:15",
+   "start": "ROM.7.15",
+   "end": "ROM.7.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.22.2",
+   "at": 65,
+   "text": "Romans 14:17",
+   "start": "ROM.14.17",
+   "end": "ROM.14.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.24.1",
+   "at": 564,
+   "text": "Romans 6:5",
+   "start": "ROM.6.5",
+   "end": "ROM.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.24.1",
+   "at": 1086,
+   "text": "Matthew 15:19",
+   "start": "MAT.15.19",
+   "end": "MAT.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.5.24.1",
+   "at": 1101,
+   "text": "Mark 7:21",
+   "start": "MRK.7.21",
+   "end": "MRK.7.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.4.2",
+   "at": 487,
+   "text": "2 Corinthians 1:12",
+   "start": "2CO.1.12",
+   "end": "2CO.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.4.2",
+   "at": 730,
+   "text": "Matthew 6:6",
+   "start": "MAT.6.6",
+   "end": "MAT.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.7.2",
+   "at": 594,
+   "text": "2 Corinthians 12:15",
+   "start": "2CO.12.15",
+   "end": "2CO.12.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.9.2",
+   "at": 101,
+   "text": "Matthew 10:22",
+   "start": "MAT.10.22",
+   "end": "MAT.10.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.14.3",
+   "at": 383,
+   "text": "Philippians 3:7, 8",
+   "start": "PHP.3.7",
+   "end": "PHP.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.15.1",
+   "at": 368,
+   "text": "2 Corinthians 5:17",
+   "start": "2CO.5.17",
+   "end": "2CO.5.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.15.1",
+   "at": 622,
+   "text": "Romans 6:4",
+   "start": "ROM.6.4",
+   "end": "ROM.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.16.1",
+   "at": 702,
+   "text": "Hebrews 8:5",
+   "start": "HEB.8.5",
+   "end": "HEB.8.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.16.2",
+   "at": 513,
+   "text": "Galatians 3:29",
+   "start": "GAL.3.29",
+   "end": "GAL.3.29",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 44217,
-   "marked": 40343,
-   "right": 38682,
-   "caught": 39150,
+   "found": 44564,
+   "marked": 40821,
+   "right": 39000,
+   "caught": 39468,
    "precision": 0.875,
-   "recall": 0.97
+   "recall": 0.967
   },
   "works": {
    "augustine": {
@@ -33,6 +33,14 @@
     "caught": 529,
     "precision": 0.84,
     "recall": 0.998
+   },
+   "calvin-galatians": {
+    "found": 209,
+    "marked": 187,
+    "right": 186,
+    "caught": 186,
+    "precision": 0.89,
+    "recall": 0.995
    },
    "calvin-genesis": {
     "found": 336,
@@ -113,6 +121,14 @@
     "caught": 547,
     "precision": 0.927,
     "recall": 0.804
+   },
+   "chrysostom-galatians": {
+    "found": 138,
+    "marked": 291,
+    "right": 132,
+    "caught": 132,
+    "precision": 0.957,
+    "recall": 0.454
    },
    "chrysostom-hebrews": {
     "found": 702,

@@ -62,7 +62,7 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
   with an English translation from 1930 or earlier.
 - **Romans**: Chrysostom, Calvin, Matthew Henry, Bengel, John Wesley,
   Charles Hodge, Godet and Haydock.
-- **Galatians**: Luther.
+- **Galatians**: Luther, Chrysostom and Calvin.
 - **1 John**: Augustine's Ten Homilies (1:1–5:3), Matthew Henry's
   commentary (by John Reynolds), John Wesley and Fausset
   (Jamieson-Fausset-Brown).
