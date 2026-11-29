@@ -1,0 +1,18 @@
+{
+ "id": "calvin-isaiah",
+ "author": "calvin",
+ "title": "Commentary on the Book of the Prophet Isaiah",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, tr. William Pringle, Edinburgh, 1850-53 (4 vols.); CCEL edition",
+ "original_language": "Latin",
+ "translation": "Translated from the original Latin by the Rev. William Pringle for the Calvin Translation Society (1850-53)",
+ "published": 1853,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom13.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), William Pringle's among them"
+ },
+ "source_kind": "digital",
+ "notes": "Isaiah 1-66 are CCEL calcom13-calcom16, a page a chapter (scripts/extract/isaiah/build_calvin.py). Every comment paragraph is kept, in the order printed: each of Calvin's comments opens with the verse number he prints and the italic words he comments on, with the paragraphs after it, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Paragraphs before a chapter's first number are on the whole chapter. Calvin numbers the verses as English Bibles do; each entry is set on the Open Word Bible's verses, which follow the Hebrew (English 9:1 is 8:23, and 64:1 is 63:19). The English and Latin text printed before each chapter, the dedication, the prefaces and the translator's footnotes are left out. Hebrew words are as the page prints them.",
+ "status": "ai_draft"
+}
