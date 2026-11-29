@@ -764,8 +764,21 @@ footer.site { padding-top: 40px; }
 .lg-foot-next-ref { grid-area: ref; font: 400 20px/1.3 var(--serif); }
 .lg-foot-next-title { color: var(--muted); font: 400 16px/1.3 var(--serif); }
 .lg-foot-next-go { grid-area: go; padding: 8px 16px; border-radius: 999px; background: var(--accent); color: var(--accent-contrast); font-size: 14px; font-weight: 600; white-space: nowrap; }
-.lg-foot-season { margin: -16px 0 28px; padding: 10px 16px; border-radius: var(--radius); background: var(--accent-soft); border: 1px solid var(--accent-soft-border); font-size: 15px; }
-.lg-foot-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, .8fr); gap: 32px 40px; align-items: start; }
+/* The top of the footer: the next chapter and the church year's day, one
+   card where a page has both; the day carries the season's colour. */
+.lg-foot-top { margin: -16px 0 28px; }
+.lg-foot-season { margin: 12px 0 0; padding: 10px 16px; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line);
+  border-left: 4px solid var(--season, var(--gold)); font-size: 15px; }
+.lg-foot-top > .lg-foot-season:first-child { margin-top: 0; }
+.lg-foot-top > .lg-foot-next { margin-bottom: 12px; }
+.lg-foot-top:has(> .lg-foot-next + .lg-foot-season:not([hidden])) > .lg-foot-next { margin-bottom: 0; }
+.lg-foot-top:has(> .lg-foot-next + .lg-foot-season:not([hidden])) > .lg-foot-next { border-radius: var(--radius) var(--radius) 0 0; border-bottom-color: transparent; }
+.lg-foot-top:has(> .lg-foot-next + .lg-foot-season:not([hidden])) > .lg-foot-season { margin-top: 0; border-radius: 0 0 var(--radius) var(--radius); border-top-color: var(--line); font-size: 14px; }
+.lg-foot-main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 32px 48px; align-items: start; }
+/* The map of the books and, under it, the most-discussed verses. */
+.lg-foot-about .lg-foot-most { margin-top: 24px; }
+.lg-foot-unit { font-weight: 500; text-transform: none; letter-spacing: 0; }
+.lg-foot-tag, .lg-foot-numbers, .lg-foot-promise, .lg-canon-key { text-wrap: balance; }
 .lg-foot-tag { color: var(--muted); margin: 10px 0 0; }
 /* The verse box: field and button as one control, flat on the footer. */
 footer.site .lg-foot-search { margin-top: 16px; max-width: 420px; gap: 0; }
@@ -777,11 +790,15 @@ footer.site .lg-foot-search .lg-sugg { top: auto; bottom: calc(100% + 6px); }
 .lg-foot-try a, .lg-foot-numbers a { color: var(--text); }
 .lg-foot-numbers b { font-variant-numeric: tabular-nums; }
 .lg-foot-actions { margin: 14px 0 0; }
-.lg-foot-actions .foot-resume { margin-top: 0; }
+.lg-foot-actions .foot-resume { margin-top: 0; background: var(--mark); border-color: color-mix(in oklab, var(--gold) 45%, var(--mark)); color: var(--text); }
 /* The books, in canon order: lit where Logia has commentary. */
-.lg-canon { list-style: none; margin: 0; padding: 0; display: grid !important; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 4px !important; }
+.lg-foot-part { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 3px 8px; align-items: start; }
+.lg-foot-part + .lg-foot-part { margin-top: 4px; }
+footer.site .lg-foot-part-h { margin: 0; padding-top: 4px; font-size: 12px; font-weight: 500; line-height: 1.3; color: var(--muted); text-transform: none; letter-spacing: 0; }
+footer.site .lg-foot-part .lg-canon { grid-template-columns: repeat(auto-fill, minmax(37px, 1fr)); gap: 3px !important; }
+.lg-canon { list-style: none; margin: 0; padding: 0; display: grid !important; grid-template-columns: repeat(auto-fill, minmax(42px, 1fr)); gap: 4px !important; }
 .lg-canon-b {
-  display: grid; place-items: center; height: 24px; border-radius: 5px; border: 1px dashed var(--line-strong);
+  display: grid; place-items: center; height: 24px; border-radius: 5px; border: 1px solid transparent; background: color-mix(in oklab, var(--line) 60%, transparent);
   font-size: 10.5px; color: var(--muted); text-decoration: none; white-space: nowrap; overflow: hidden;
 }
 .lg-canon-b abbr { text-decoration: none; }
@@ -806,7 +823,7 @@ footer.site .lg-foot-base { align-items: baseline; margin-top: 24px; }
 .lg-foot-sitemap { margin-top: 18px; }
 .lg-foot-sitemap > summary {
   display: inline-flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; padding: 6px 14px; border-radius: 999px;
-  background: var(--accent-soft); border: 1px solid var(--accent-soft-border); color: var(--accent); font-size: 14px; font-weight: 600;
+  background: transparent; border: 1px solid var(--line-strong); color: var(--text); font-size: 14px; font-weight: 600;
 }
 .lg-foot-sitemap > summary::-webkit-details-marker { display: none; }
 .lg-foot-sitemap > summary::after { content: "▾"; font-size: 12px; }
@@ -837,8 +854,7 @@ footer.site .lg-foot-col h2 a:hover { color: var(--accent); }
 .lg-top.docked { position: absolute; bottom: 24px; }
 @media print { .lg-top { display: none; } }
 @media (max-width: 1000px) {
-  .lg-foot-main { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
-  .lg-foot-about { grid-column: 1 / -1; }
+  .lg-foot-main { grid-template-columns: minmax(0, 1fr); }
   footer.site .lg-foot-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .lg-foot-sources-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -850,7 +866,10 @@ footer.site .lg-foot-col h2 a:hover { color: var(--accent); }
   body:has(.cx-panel):not(.lg-at-foot) .lg-top:not(.docked) { bottom: 140px; }
 }
 @media (max-width: 640px) {
-  .lg-foot-main { grid-template-columns: minmax(0, 1fr); }
+  /* On a phone the parts run on as one grid, as before, without their names. */
+  .lg-foot-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 5px; }
+  .lg-foot-part, footer.site .lg-foot-part .lg-canon { display: contents !important; }
+  footer.site .lg-foot-part-h { display: none; }
   .lg-foot-next-go { display: none; }
   footer.site .lg-foot-grid { grid-template-columns: minmax(0, 1fr); gap: 0; }
   footer.site .lg-foot-col { border-top: 1px solid var(--line); }
@@ -1760,7 +1779,7 @@ html {
 
 /* Home: the verses with the most excerpts */
 .lg-top-h { margin-top: 28px; }
-.lg-top { list-style: none; margin: 8px 0 0; padding: 0; }
+ul.lg-top { list-style: none; margin: 8px 0 0; padding: 0; }
 .lg-top a { display: grid; grid-template-columns: 116px minmax(0, 1fr) minmax(60px, 160px) 92px; gap: 12px; align-items: center;
   padding: 8px 0; border-top: 1px solid var(--line); text-decoration: none; color: inherit; font-size: 14px; }
 .lg-top li:last-child a { border-bottom: 1px solid var(--line); }
@@ -3828,3 +3847,9 @@ main > .lg-hero ~ .lg-block { margin-top: 64px; }
 :root[data-theme="contrast"] .lg-door-go, :root[data-theme="contrast"] .lg-thisday-go { text-decoration: underline; }
 .lg-season-banner .lg-advent { display: flex; justify-content: center; align-items: flex-end; gap: 8px; margin: 6px 0 4px; font-size: 13.5px; }
 @media (min-width: 1100px) { .lg-hero .lg-season-banner a { text-align: left; } .lg-hero .lg-season-banner .lg-advent { justify-content: flex-start; } }
+
+/* An edition's preface (/works/catena-matthew/preface/): the date under the
+   Advertisement and the initials that sign the Preface, set as the page prints them. */
+.lg-preface .lg-dateline { text-align: right; font-style: italic; }
+.lg-preface .lg-signed { text-align: right; font-variant: small-caps; letter-spacing: .06em; margin-top: 1em; }
+.lg-preface .lg-section h2 { margin-top: 2rem; }

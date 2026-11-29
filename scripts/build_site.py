@@ -425,6 +425,14 @@ class Library:
         self.work_chapter_pages = {(c["work"], *ref_parts(c["start"])[:2]) for c in self.comments}
         # Whole homilies and tractates (scripts/extract_texts.py), in order,
         # and where each excerpt begins in one.
+        # Prefaces of an edition, copied from its scan (scripts/extract/catena/build_preface.py),
+        # by each work they introduce.
+        self.prefaces = {}
+        for p in glob.glob(os.path.join(ROOT, "library", "prefaces", "*.json")):
+            x = load(p)
+            for wid in x["works"]:
+                if wid in self.works:
+                    self.prefaces[wid] = x
         self.texts = {}
         for p in glob.glob(os.path.join(ROOT, "library", "texts", "*", "*.json")):
             x = load(p)
@@ -1096,6 +1104,13 @@ FOOT_SOURCES = (("owb", OWB_SITE + "/"), ("sblgnt", "https://sblgnt.com/"),
                 ("openbible", "https://www.openbible.info/labs/cross-references/"),
                 ("commentary", "/about/#checked"))
 
+# How far ahead the footer's season line knows the lectionary's days.
+FOOT_SEASON_AHEAD = 180
+
+# The canon's parts, by their first book, for the footer's map of the books.
+CANON_PARTS = (("law", "GEN"), ("history", "JOS"), ("wisdom", "JOB"), ("prophets", "ISA"),
+               ("gospels", "MAT"), ("paul", "ROM"), ("letters", "HEB"), ("revelation", "REV"))
+
 # The most-discussed verses the footer shows: none with fewer excerpts than
 # this, so a book with little commentary yet doesn't look half done.
 FOOT_MOST_MIN = 10
@@ -1154,10 +1169,25 @@ def foot_most(lib, book):
     """The three most-discussed verses: in this book on a page in it, else in
     the whole library; only verses with at least FOOT_MOST_MIN excerpts."""
     books = sorted({b for b, _c in lib.coverage()}, key=list(lib.books).index)
+
+    def top(within):
+        return sorted(((n, -list(lib.books).index(b), b, ch, v) for b in within
+                       for (ch, v), n in verse_counts_cached(lib, b).items() if n >= FOOT_MOST_MIN),
+                      key=lambda r: (-r[0], -r[1], r[3], r[4]))
+
     mine = book in books
-    ranked = sorted(((n, -list(lib.books).index(b), b, ch, v) for b in ([book] if mine else books)
-                     for (ch, v), n in verse_counts_cached(lib, b).items() if n >= FOOT_MOST_MIN),
-                    key=lambda r: (-r[0], -r[1], r[3], r[4]))[:3]
+    ranked = top([book])[:3] if mine else []
+    if not ranked:
+        # Outside a book, or in one with no verse that clears the bar yet:
+        # the most-discussed verse of each of the three busiest books, so the
+        # list shows the library's breadth rather than one book three times.
+        mine, ranked, seen = False, [], set()
+        for r in top(books):
+            if r[2] not in seen:
+                seen.add(r[2])
+                ranked.append(r)
+            if len(ranked) == 3:
+                break
     if not ranked:
         return ""
     chips = "".join(f'<li><a class="book-chip" href="{verse_url(b, ch, v)}">{e(verse_ref(lib, b, ch, v))} '
@@ -1166,7 +1196,8 @@ def foot_most(lib, book):
     head = t("footer.most_in", book=lib.books[book]["en"]) if mine else t("footer.most")
     more = (f'<p class="lg-foot-more"><a href="/{book.lower()}/most-discussed/">{e(t("footer.most_all", book=lib.books[book]["en"]))}</a></p>'
             if mine else "")
-    return (f'<section class="lg-foot-most" aria-labelledby="foot-most"><h2 id="foot-most">{e(head)}</h2>'
+    return (f'<section class="lg-foot-most" aria-labelledby="foot-most"><h2 id="foot-most">{e(head)}'
+            f' <span class="lg-foot-unit">{e(t("footer.most_unit"))}</span></h2>'
             f'<ul class="book-chips">{chips}</ul>{more}</section>')
 
 
@@ -1178,7 +1209,18 @@ def foot_season(lib):
     days = [{"name": t(f"occasions.{oid}.name"), "href": t(f"occasions.{oid}.path"),
              "dates": [d.isoformat() for d in occasion_dates(data[oid], (year - 1, year, year + 1))]}
             for oid, *_rest in occasions(lib)]
-    return (f'<p class="lg-foot-season" hidden data-text="{e(t("footer.season"))}" data-go="{e(t("footer.season_go"))}" '
+    # The lectionary's Sundays and holy days for the next half year, each to
+    # its readings page, so that the line can name today; a day that also
+    # has its own page above keeps that page.
+    taken = {iso for d in days for iso in d["dates"]}
+    today = datetime.date.today()
+    first, last = (today - datetime.timedelta(days=1)).isoformat(), (today + datetime.timedelta(days=FOOT_SEASON_AHEAD)).isoformat()
+    for d in (sundays() or {"days": []})["days"]:
+        if first <= d["date"] <= last and d["date"] not in taken:
+            days.append({"name": d["name"].replace(" - ", " – "), "href": f'/readings/{d["date"]}/',
+                         "dates": [d["date"]], "go": t("footer.season_readings")})
+    return (f'<p class="lg-foot-season" hidden data-text="{e(t("footer.season"))}" data-today="{e(t("footer.season_today"))}" '
+            f'data-go="{e(t("footer.season_go"))}" '
             f'data-days="{e(json.dumps(days, ensure_ascii=False, separators=(",", ":")))}"></p>')
 
 
@@ -1214,11 +1256,21 @@ def build_footer(lib):
              ("/linker/", t("nav.linker")), (OWB_SITE + "/", t("nav.owb")), ("/new.xml", t("footer.feed"))]
 
     # Every book of the Bible in canon order, lit where Logia has commentary.
-    cells = "".join(f'<li><a class="lg-canon-b{" on" if b in covered else ""}" href="/{b.lower()}/">'
-                    f'<abbr title="{e(lib.books[b]["en"])}">{e(book_abbr(b))}</abbr></a></li>' for b in lib.books)
+    # Grouped into the canon's own parts: Law, History, ... Revelation.
+    order = list(lib.books)
+    starts = [order.index(first_book) for _key, first_book in CANON_PARTS if first_book in order] + [len(order)]
+    parts = []
+    for (key, _first), a, z in zip(CANON_PARTS, starts, starts[1:]):
+        cells = "".join(f'<li><a class="lg-canon-b{" on" if b in covered else ""}" href="/{b.lower()}/">'
+                        f'<abbr title="{e(lib.books[b]["en"])}">{e(book_abbr(b))}</abbr></a></li>' for b in order[a:z])
+        parts.append(f'<div class="lg-foot-part"><h3 class="lg-foot-part-h">{e(t("footer.canon_parts." + key))}</h3>'
+                     f'<ul class="lg-canon">{cells}</ul></div>')
+    ot = [b for b in order[:order.index("MAT")] if b in covered] if "MAT" in order else []
+    key = t("footer.canon_key", ot=len(ot), ot_total=order.index("MAT") if "MAT" in order else 0,
+            nt=len(covered) - len(ot), nt_total=len(order) - order.index("MAT") if "MAT" in order else 0)
     canon = (f'<section class="lg-foot-canon" aria-labelledby="foot-canon"><h2 id="foot-canon">'
-             f'{e(t("footer.canon", n=len(covered), total=len(lib.books)))}</h2><ul class="lg-canon">{cells}</ul>'
-             f'<p class="lg-canon-key"><span class="lg-canon-b on" aria-hidden="true"></span> {e(t("footer.canon_key"))}</p></section>')
+             f'{e(t("footer.canon", n=len(covered), total=len(lib.books)))}</h2><div class="lg-foot-parts">{"".join(parts)}</div>'
+             f'<p class="lg-canon-key"><span class="lg-canon-b on" aria-hidden="true"></span> {e(key)}</p></section>')
 
     # The library in one sentence, each number a link.
     numbers = e(t("footer.numbers", excerpts="\x01", commentators="\x02", verses="\x03"))
@@ -1236,8 +1288,8 @@ def build_footer(lib):
     keys = " ".join(f'<span><kbd>{e(k)}</kbd> {e(v)}</span>' for k, v in t("footer.keys"))
 
     head = f"""<footer class="site"><div class="wrap">
-<!--next-->
-{foot_season(lib)}
+<div class="lg-foot-top"><!--next-->
+{foot_season(lib)}</div>
 <div class="lg-foot-main"><div class="lg-foot-about">
 <a class="brand" href="/">{MARK}<span class="brand-name">Logia</span></a>
 <p class="lg-foot-tag">{e(t("footer.tagline"))}</p>
@@ -1248,9 +1300,9 @@ def build_footer(lib):
 <p class="lg-foot-try">{e(t("footer.try"))} {" · ".join(f'<a href="{h}">{e(x)}</a>' for x, h in t("footer.examples"))}</p>
 <p class="lg-foot-numbers">{numbers}</p>
 <p class="lg-foot-actions"><a class="foot-resume" href="{chapter_url(first, 1)}" data-resume="{e(t("home.resume"))}">{e(t("footer.start", ref=f'{lib.books[first]["en"]} 1'))}</a></p>
+<!--most-->
 </div>
 {canon}
-<!--most-->
 </div>
 <p class="lg-foot-promise"><a href="/about/rules/">{promise}</a></p>
 """
@@ -5665,7 +5717,7 @@ def work_page(lib, wid):
                                    (a["name"], f'/commentators/{a["id"]}/'))}
 <h1>{e(w["title"])}</h1><p class="dek lg-tp-by">{t("work.by", name=f'<a href="/commentators/{a["id"]}/">{e(a["name"])}</a>')} ({e(a["dates"])})</p>
 {imprint}
-<p class="actions">{begin}<a class="button ghost" href="{e(w["full_text_url"])}" rel="noopener">{e(t("work.full_text"))} ↗</a>{f' <a class="button ghost" href="/works/{wid}/fathers/">{e(t("catena.heading"))}</a>' if wid == "catena" else ""}</p></header>
+<p class="actions">{begin}<a class="button ghost" href="{e(w["full_text_url"])}" rel="noopener">{e(t("work.full_text"))} ↗</a>{f' <a class="button ghost" href="/works/{wid}/fathers/">{e(t("catena.heading"))}</a>' if wid == "catena" else ""}{f' <a class="button ghost" href="{preface_url(lib.prefaces[wid])}">{e(t("preface.button", year=lib.prefaces[wid]["year"]))}</a>' if wid in lib.prefaces else ""}</p></header>
 {search_within(t("search.within_work", title=w["title"]), "work", wid, t("search.within_placeholder"))}
 {secbar}
 {contents}
@@ -6022,6 +6074,50 @@ def text_page(lib, wid, x):
     return page(lib, f'{a["name"]}, {name}', html_body, path, current="/commentators/",
                 head_title=head_title, ld=(chapter_ld, crumbs),
                 description=t("text.description", name=a["name"], title=w["title"], where=name), meta=citation_meta(a, w, name))
+
+
+def preface_url(x):
+    return f'/works/{x["works"][0]}/preface/'
+
+
+def preface_text(x, text):
+    """A paragraph of a preface with the scan's misreadings corrected, in order, as excerpts are."""
+    for c in x["corrections"]:
+        text = text.replace(c["from"], c["to"])
+    return text
+
+
+def preface_page(lib, x):
+    """The preface an edition printed, copied from its scan: what its editors
+    said about how it was made and what its labels mean."""
+    wid = x["works"][0]
+    w = lib.works[wid]
+    path = preface_url(x)
+    parts, words = [], []
+    for sec in x["sections"]:
+        paras = [preface_text(x, p) for p in sec["paragraphs"]]
+        words += paras
+        sid = sec["heading"].lower()
+        body = "".join(f'<p class="lg-dateline">{e(p)}</p>' if len(p) < 40 else f"<p>{e(p)}</p>" for p in paras)
+        sign = f'<p class="lg-signed">{e(sec["signed"])}</p>' if sec.get("signed") else ""
+        parts.append(f'<section class="lg-section" id="{e(sid)}"><h2>{e(sec["heading"])}</h2>{body}{sign}</section>')
+    others = [f'<a href="/works/{o}/">{e(lib.works[o]["title"].split(":")[0])}{e(" (" + name_list(work_books(lib, o)) + ")") if work_books(lib, o) else ""}</a>'
+              for o in x["works"] if o in lib.works]
+    minutes = t("commentators.minutes", n=reading_minutes(" ".join(words)))
+    body = f"""
+<article class="lg-work-main lg-preface">
+<header class="page-head"><p class="eyebrow"><a href="/works/{wid}/"><i>{e(w["title"].split(":")[0])}</i></a></p>
+<h1>{e(x["title"])}</h1><p class="dek">{e(t("preface.dek", by=x["by"], edition=x["edition"]))}</p>
+<p class="lg-quiet lg-text-byline">{e(t("preface.byline", minutes=minutes))} · <a href="{e(x["source_url"])}" rel="noopener">{e(t("preface.scan"))} ↗</a></p>
+<p class="lg-quiet">{e(t("preface.works"))} {" · ".join(others)}</p></header>
+<p class="lg-guide-draft">{ai_mark(x["status"])} {e(t("preface.draft_note"))}</p>
+<div class="lg-whole">{"".join(parts)}</div>
+<p class="lg-quiet lg-whole-note">{e(t("preface.note", n=len(x["corrections"])))}</p>
+{last_line()}
+</article>"""
+    crumbs = breadcrumbs((t("commentators.title"), "/commentators/"), (w["title"], f"/works/{wid}/"), (x["title"], path))
+    return path, page(lib, x["title"], body, path, current="/commentators/", ld=(crumbs,),
+                      description=t("preface.description", title=x["title"], by=x["by"]))
 
 
 def last_line():
@@ -9701,6 +9797,10 @@ def build():
         for x in lib.texts.get(wid, []):
             write(f"/works/{wid}/{x['locus']}/", text_page(lib, wid, x))
             pages.append(f"/works/{wid}/{x['locus']}/")
+    for x in {id(x): x for x in lib.prefaces.values()}.values():
+        path, text = preface_page(lib, x)
+        write(path, text)
+        pages.append(path)
     if "catena" in lib.works:
         path, text = catena_fathers_page(lib)
         write(path, text)
