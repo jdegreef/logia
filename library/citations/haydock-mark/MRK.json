@@ -1,0 +1,492 @@
+{
+ "work": "haydock-mark",
+ "book": "MRK",
+ "citations": [
+  {
+   "in": "haydock-mark.MRK.1.2.1",
+   "at": 555,
+   "text": "v. 1",
+   "start": "MRK.1.1",
+   "end": "MRK.1.1",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.2.1",
+   "at": 702,
+   "text": "v. 3",
+   "start": "MRK.1.3",
+   "end": "MRK.1.3",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.6.1",
+   "at": 12,
+   "text": "Matt. 3:4",
+   "start": "MAT.3.4",
+   "end": "MAT.3.4",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.10.1",
+   "at": 86,
+   "text": "John 1:32",
+   "start": "JHN.1.32",
+   "end": "JHN.1.32",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.11.1",
+   "at": 386,
+   "text": "Matt. 3:17",
+   "start": "MAT.3.17",
+   "end": "MAT.3.17",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.13.1",
+   "at": 75,
+   "text": "Matt. 4:2",
+   "start": "MAT.4.2",
+   "end": "MAT.4.2",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.24.1",
+   "at": 48,
+   "text": "Luke 4:34",
+   "start": "LUK.4.34",
+   "end": "LUK.4.34",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.24.1",
+   "at": 235,
+   "text": "v. 34",
+   "start": "MRK.1.34",
+   "end": "MRK.1.34",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.34.1",
+   "at": 399,
+   "text": "Luke 4:41",
+   "start": "LUK.4.41",
+   "end": "LUK.4.41",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.2.10.1",
+   "at": 1033,
+   "text": "Matt. 16:19",
+   "start": "MAT.16.19",
+   "end": "MAT.16.19",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.2.17.1",
+   "at": 79,
+   "text": "Luke 5:33",
+   "start": "LUK.5.33",
+   "end": "LUK.5.33",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.2.18.1",
+   "at": 13,
+   "text": "Matt. 9:14",
+   "start": "MAT.9.14",
+   "end": "MAT.9.14",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.2.18.1",
+   "at": 29,
+   "text": "Luke 5:33",
+   "start": "LUK.5.33",
+   "end": "LUK.5.33",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.2.20.1",
+   "at": 150,
+   "text": "Matt. 9:15",
+   "start": "MAT.9.15",
+   "end": "MAT.9.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.2.28.1",
+   "at": 299,
+   "text": "v. 26",
+   "start": "MRK.2.26",
+   "end": "MRK.2.26",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.3.17.1",
+   "at": 148,
+   "text": "v. 13",
+   "start": "MRK.3.13",
+   "end": "MRK.3.13",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.3.17.1",
+   "at": 509,
+   "text": "Luke 9:54",
+   "start": "LUK.9.54",
+   "end": "LUK.9.54",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.3.22.1",
+   "at": 17,
+   "text": "Matt. 12:22",
+   "start": "MAT.12.22",
+   "end": "MAT.12.22",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.3.29.1",
+   "at": 16,
+   "text": "Matt. 12:32",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.4.12.1",
+   "at": 93,
+   "text": "Matt. 13:15",
+   "start": "MAT.13.15",
+   "end": "MAT.13.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.4.33.1",
+   "at": 48,
+   "text": "v. 12",
+   "start": "MRK.4.12",
+   "end": "MRK.4.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.5.7.1",
+   "at": 198,
+   "text": "Luke 8:31",
+   "start": "LUK.8.31",
+   "end": "LUK.8.31",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.5.36.1",
+   "at": 337,
+   "text": "v. 5",
+   "start": "MRK.5.5",
+   "end": "MRK.5.5",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.6.3.1",
+   "at": 441,
+   "text": "Luke 4:25",
+   "start": "LUK.4.25",
+   "end": "LUK.4.25",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.6.37.1",
+   "at": 36,
+   "text": "Matt. 18:28",
+   "start": "MAT.18.28",
+   "end": "MAT.18.28",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.7.2.1",
+   "at": 77,
+   "text": "v. 15",
+   "start": "MRK.7.15",
+   "end": "MRK.7.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.7.7.1",
+   "at": 28,
+   "text": "Matt. 15:9, 11",
+   "start": "MAT.15.11",
+   "end": "MAT.15.11",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.7.7.1",
+   "at": 28,
+   "text": "Matt. 15:9, 11",
+   "start": "MAT.15.9",
+   "end": "MAT.15.9",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.7.7.1",
+   "at": 410,
+   "text": "Luke 10:16",
+   "start": "LUK.10.16",
+   "end": "LUK.10.16",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.7.9.1",
+   "at": 72,
+   "text": "Ver. 17",
+   "start": "MRK.7.17",
+   "end": "MRK.7.17",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.8.15.1",
+   "at": 51,
+   "text": "v. 6",
+   "start": "MRK.8.6",
+   "end": "MRK.8.6",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.8.23.1",
+   "at": 562,
+   "text": "Matt. 11:21",
+   "start": "MAT.11.21",
+   "end": "MAT.11.21",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.9.48.1",
+   "at": 437,
+   "text": "Lev. 2:13",
+   "start": "LEV.2.13",
+   "end": "LEV.2.13",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.10.4.1",
+   "at": 109,
+   "text": "Deut. 24:1",
+   "start": "DEU.24.1",
+   "end": "DEU.24.1",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.10.7.1",
+   "at": 30,
+   "text": "Gen. 2:24",
+   "start": "GEN.2.24",
+   "end": "GEN.2.24",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.10.7.1",
+   "at": 45,
+   "text": "Matt. 19:5",
+   "start": "MAT.19.5",
+   "end": "MAT.19.5",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.10.42.1",
+   "at": 53,
+   "text": "Matt. 20:25",
+   "start": "MAT.20.25",
+   "end": "MAT.20.25",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.10.42.1",
+   "at": 70,
+   "text": "Luke 22:25",
+   "start": "LUK.22.25",
+   "end": "LUK.22.25",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.11.1.1",
+   "at": 443,
+   "text": "Acts 1:12",
+   "start": "ACT.1.12",
+   "end": "ACT.1.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.11.8.1",
+   "at": 872,
+   "text": "2 Cor. 2:15",
+   "start": "2CO.2.15",
+   "end": "2CO.2.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.11.10.1",
+   "at": 959,
+   "text": "Luke 19:38",
+   "start": "LUK.19.38",
+   "end": "LUK.19.38",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.11.13.1",
+   "at": 132,
+   "text": "Matt. 21:19",
+   "start": "MAT.21.19",
+   "end": "MAT.21.19",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.11.28.1",
+   "at": 373,
+   "text": "John 5:31, 36",
+   "start": "JHN.5.31",
+   "end": "JHN.5.31",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.11.28.1",
+   "at": 373,
+   "text": "John 5:31, 36",
+   "start": "JHN.5.36",
+   "end": "JHN.5.36",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.11.28.2",
+   "at": 370,
+   "text": "Rom. 10:15",
+   "start": "ROM.10.15",
+   "end": "ROM.10.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.12.1.1",
+   "at": 532,
+   "text": "v. 1",
+   "start": "MRK.12.1",
+   "end": "MRK.12.1",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.12.17.1",
+   "at": 278,
+   "text": "Luke 23:2",
+   "start": "LUK.23.2",
+   "end": "LUK.23.2",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.12.29.1",
+   "at": 91,
+   "text": "Deuteronomy 6:4",
+   "start": "DEU.6.4",
+   "end": "DEU.6.4",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.13.6.1",
+   "at": 835,
+   "text": "v. 22",
+   "start": "MRK.13.22",
+   "end": "MRK.13.22",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.14.3.1",
+   "at": 404,
+   "text": "John 12:3",
+   "start": "JHN.12.3",
+   "end": "JHN.12.3",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.14.45.1",
+   "at": 206,
+   "text": "Ps. 119:7",
+   "start": "PSA.119.7",
+   "end": "PSA.119.7",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.14.47.1",
+   "at": 45,
+   "text": "John 18:10",
+   "start": "JHN.18.10",
+   "end": "JHN.18.10",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.14.56.1",
+   "at": 408,
+   "text": "v. 59",
+   "start": "MRK.14.59",
+   "end": "MRK.14.59",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.14.63.1",
+   "at": 281,
+   "text": "Lev. 21:10",
+   "start": "LEV.21.10",
+   "end": "LEV.21.10",
+   "found": "pattern",
+   "status": "detected"
+  }
+ ]
+}

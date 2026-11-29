@@ -1,0 +1,18 @@
+{
+ "id": "haydock-mark",
+ "author": "haydock",
+ "title": "Catholic Family Bible and Commentary: Mark",
+ "divisions": "verse",
+ "edition": "Haydock's Catholic Family Bible and Commentary, New York: Edward Dunigan and Brother, 1859; text from an archive.org transcription of the notes (\"Haydock Catholic Bible Commentary\", transcriber not named), djvu OCR text",
+ "original_language": "English",
+ "translation": null,
+ "published": 1859,
+ "full_text_url": "https://archive.org/details/haydock-catholic-bible-comment-haydock-george-leo-3948",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain: Haydock died in 1849; the 1859 edition's editors and the transcription's maker are still to identify"
+ },
+ "source_kind": "scan",
+ "notes": "The notes follow the Douay-Rheims text and its verse numbers, which in Mark are the same as the Open Word Bible's. Haydock gathers other Catholic commentators and marks each note with its source (by the key printed before Matthew: A. the additional notes of this edition, B. Bristow, C. Calmet, Ch. Challoner, D. Du Hamel, E. Estius, J. Jansenius, M. Menochius, Po. Polus, P. Pastorini, T. Tirinus, V. Bible de Vence, W. Worthington, Wi. Witham; other authors by name), and the excerpts keep those marks. One excerpt per verse note (\"Ver. 1. ...\", or a range), up to about 350 words and cut at a sentence end. The introduction to the Gospel is not included. The source is the OCR of a typed transcription, not of the 1859 pages; where the transcription breaks a paragraph in mid-sentence, the two parts are joined. Its Greek is OCR noise and is left out, marked \" ... \" (12 places, listed in the script; among them 1:11, 3:16-17, 4:10, 8:10, a passage of Chrysostom on 14:22, 15:42-43 and Gregory of Nyssa on 16:19); the footnote marks it prints in the text are left out as in Matthew. Headings are left empty, as in Matthew. \"AIl\" and \"UIAIl\" for \"All\" are fixed in library/corrections/haydock-mark.json. The script that cut it is scripts/extract/mark/build_haydock.py.",
+ "status": "ai_draft"
+}

@@ -82,6 +82,183 @@
           "end": "JHN.11.44"
         }
       ]
+    },
+    {
+      "id": "canticles",
+      "book": "LUK",
+      "menu": false,
+      "items": [
+        {
+          "key": "magnificat",
+          "start": "LUK.1.46",
+          "end": "LUK.1.55"
+        },
+        {
+          "key": "benedictus",
+          "start": "LUK.1.68",
+          "end": "LUK.1.79"
+        },
+        {
+          "key": "gloria",
+          "start": "LUK.2.14",
+          "end": "LUK.2.14"
+        },
+        {
+          "key": "nunc-dimittis",
+          "start": "LUK.2.29",
+          "end": "LUK.2.32"
+        }
+      ]
+    },
+    {
+      "id": "parables",
+      "book": "MAT",
+      "menu": false,
+      "items": [
+        {
+          "key": "sower",
+          "start": "MAT.13.1",
+          "end": "MAT.13.23"
+        },
+        {
+          "key": "weeds",
+          "start": "MAT.13.24",
+          "end": "MAT.13.30"
+        },
+        {
+          "key": "mustard",
+          "start": "MAT.13.31",
+          "end": "MAT.13.33"
+        },
+        {
+          "key": "treasure",
+          "start": "MAT.13.44",
+          "end": "MAT.13.46"
+        },
+        {
+          "key": "net",
+          "start": "MAT.13.47",
+          "end": "MAT.13.50"
+        },
+        {
+          "key": "sheep",
+          "start": "MAT.18.10",
+          "end": "MAT.18.14"
+        },
+        {
+          "key": "unforgiving",
+          "start": "MAT.18.23",
+          "end": "MAT.18.35"
+        },
+        {
+          "key": "workers",
+          "start": "MAT.20.1",
+          "end": "MAT.20.16"
+        },
+        {
+          "key": "two-sons",
+          "start": "MAT.21.28",
+          "end": "MAT.21.32"
+        },
+        {
+          "key": "tenants",
+          "start": "MAT.21.33",
+          "end": "MAT.21.46"
+        },
+        {
+          "key": "banquet",
+          "start": "MAT.22.1",
+          "end": "MAT.22.14"
+        },
+        {
+          "key": "bridesmaids",
+          "start": "MAT.25.1",
+          "end": "MAT.25.13"
+        },
+        {
+          "key": "talents",
+          "start": "MAT.25.14",
+          "end": "MAT.25.30"
+        },
+        {
+          "key": "sheep-goats",
+          "start": "MAT.25.31",
+          "end": "MAT.25.46"
+        }
+      ]
+    },
+    {
+      "id": "parables-luke",
+      "slug": "parables",
+      "book": "LUK",
+      "menu": false,
+      "items": [
+        {
+          "key": "samaritan",
+          "start": "LUK.10.25",
+          "end": "LUK.10.37"
+        },
+        {
+          "key": "midnight",
+          "start": "LUK.11.5",
+          "end": "LUK.11.8"
+        },
+        {
+          "key": "rich-fool",
+          "start": "LUK.12.13",
+          "end": "LUK.12.21"
+        },
+        {
+          "key": "fig-tree",
+          "start": "LUK.13.6",
+          "end": "LUK.13.9"
+        },
+        {
+          "key": "dinner",
+          "start": "LUK.14.15",
+          "end": "LUK.14.24"
+        },
+        {
+          "key": "lost-sheep",
+          "start": "LUK.15.1",
+          "end": "LUK.15.7"
+        },
+        {
+          "key": "coin",
+          "start": "LUK.15.8",
+          "end": "LUK.15.10"
+        },
+        {
+          "key": "two-sons",
+          "start": "LUK.15.11",
+          "end": "LUK.15.32"
+        },
+        {
+          "key": "manager",
+          "start": "LUK.16.1",
+          "end": "LUK.16.13"
+        },
+        {
+          "key": "lazarus",
+          "start": "LUK.16.19",
+          "end": "LUK.16.31"
+        },
+        {
+          "key": "widow",
+          "start": "LUK.18.1",
+          "end": "LUK.18.8"
+        },
+        {
+          "key": "pharisee",
+          "start": "LUK.18.9",
+          "end": "LUK.18.14"
+        },
+        {
+          "key": "minas",
+          "start": "LUK.19.11",
+          "end": "LUK.19.27"
+        }
+      ]
     }
   ]
 }

@@ -158,6 +158,11 @@ def book_plan_page(lib, book, n_days):
                   ld=(B.breadcrumbs((t("plans.eyebrow"), "/plans/"), (heading, plan_url(book))),))
 
 
+# The Lent plans /plans/ offers, the Gospel of the lectionary year first:
+# Lent 2027 is in Year B, which reads Mark.
+LENT_PLANS = ("MRK", "JHN")
+
+
 def lent_books(lib):
     return list(dict.fromkeys(b for b, _c, _v in lib.voices_on))
 
@@ -184,7 +189,7 @@ def plans_page(lib):
                        t("plans.day_one", ref=passage_label(lib, ab, a_start, a_end)), "/advent.ics")]
     cards += [plan_card(t("plans.kicker_lent"), t("plan.heading", book=lib.books[b]["en"], n=40), t("plans.lent_row", year=B.LENT_YEAR),
                         f"/{b.lower()}/lent/", "", f"/{b.lower()}/lent.ics")
-              for b in lent_books(lib) if b == "JHN"]
+              for b in LENT_PLANS if b in lent_books(lib)]
     books = []
     for b, n in book_plans(lib):
         plan = book_plan_days(lib, b, n)

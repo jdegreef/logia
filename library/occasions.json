@@ -27,6 +27,17 @@
       }
     },
     {
+      "id": "holy-name",
+      "start": "LUK.2.15",
+      "end": "LUK.2.21",
+      "when": {
+        "fixed": "01-01"
+      },
+      "readings": {
+        "rcl": "Luke 2:15–21"
+      }
+    },
+    {
       "id": "epiphany",
       "start": "MAT.2.1",
       "end": "MAT.2.12",
@@ -37,6 +48,17 @@
         "rcl": "Matthew 2:1–12",
         "roman": "Matthew 2:1–12",
         "bcp": "Matthew 2:1–12"
+      }
+    },
+    {
+      "id": "presentation",
+      "start": "LUK.2.22",
+      "end": "LUK.2.40",
+      "when": {
+        "fixed": "02-02"
+      },
+      "readings": {
+        "rcl": "Luke 2:22–40"
       }
     },
     {
@@ -62,6 +84,39 @@
       "readings": {
         "rcl": "Luke 1:26–38",
         "roman": "Luke 1:26–38"
+      }
+    },
+    {
+      "id": "monday-of-holy-week",
+      "start": "JHN.12.1",
+      "end": "JHN.12.11",
+      "when": {
+        "easter": -6
+      },
+      "readings": {
+        "rcl": "John 12:1–11"
+      }
+    },
+    {
+      "id": "tuesday-of-holy-week",
+      "start": "JHN.12.20",
+      "end": "JHN.12.36",
+      "when": {
+        "easter": -5
+      },
+      "readings": {
+        "rcl": "John 12:20–36"
+      }
+    },
+    {
+      "id": "wednesday-of-holy-week",
+      "start": "JHN.13.21",
+      "end": "JHN.13.32",
+      "when": {
+        "easter": -4
+      },
+      "readings": {
+        "rcl": "John 13:21–32"
       }
     },
     {
@@ -114,6 +169,17 @@
       }
     },
     {
+      "id": "ascension",
+      "start": "LUK.24.44",
+      "end": "LUK.24.53",
+      "when": {
+        "easter": 39
+      },
+      "readings": {
+        "rcl": "Luke 24:44–53"
+      }
+    },
+    {
       "id": "pentecost",
       "start": "JHN.15.26",
       "end": "JHN.16.15",
@@ -122,6 +188,28 @@
       },
       "readings": {
         "rcl": "Year B: John 15:26–27; 16:4b–15"
+      }
+    },
+    {
+      "id": "visitation",
+      "start": "LUK.1.39",
+      "end": "LUK.1.57",
+      "when": {
+        "fixed": "05-31"
+      },
+      "readings": {
+        "rcl": "Luke 1:39–57"
+      }
+    },
+    {
+      "id": "holy-cross",
+      "start": "JHN.3.13",
+      "end": "JHN.3.17",
+      "when": {
+        "fixed": "09-14"
+      },
+      "readings": {
+        "rcl": "John 3:13–17"
       }
     }
   ]

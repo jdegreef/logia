@@ -24,6 +24,7 @@ Christian commentaries.
 | `library/guides/<lang>/<guide>.json` | Logia's own guides (where the traditions differ, the glossary, how to study a book): short framing notes, never commentary, each `ai_draft` until a named person reviews it; the commentators' words on its pages come from the excerpts |
 | `library/differ/<id>.json` | A passage the churches read differently: Logia's short framing note (`ai_draft` until reviewed), or a pointer to a guide's; the page shows every commentator on the passage and is published only when they come from enough traditions (`scripts/differ.py`, `library/families.json`) |
 | `library/creeds/<id>.json` | Creeds, conciliar decrees and confessions, copied section by section from CCEL by `scripts/extract_creeds.py`, with the Scripture each section cites |
+| `library/folds.json` | The excerpts that are not commentary of their own (a heading, a "See on" pointer, a Catena Father's name, Wesley's list of parallels) and how the site shows them, found by `scripts/find_folds.py`; the excerpts are unchanged |
 | `library/pages/<work>.json` | The archive.org scan leaf and printed page each scanned excerpt begins on, found by `scripts/find_pages.py` in archive.org's page index |
 | `library/lectionary/rcl.json` | The Revised Common Lectionary's Sundays and holy days for 2025–28 (references only), imported by `scripts/import_rcl.py` |
 | `library/identifiers.json` | Each commentator's, and each Father's work's, Wikidata item, Wikipedia article and Clavis Patrum number, fetched by `scripts/fetch_wikidata.py`, never typed |
@@ -49,7 +50,8 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
 - **Matthew**: Chrysostom (all but Homilies LIII, LVIII and LXXIX, which
   CCEL's pages break off), the Catena Aurea, Calvin, Matthew Henry, Ryle,
   John Wesley, Haydock and Jamieson (Jamieson-Fausset-Brown).
-- **Mark**: the Catena Aurea on the whole Gospel.
+- **Mark**: the Catena Aurea, Matthew Henry, John Wesley, Haydock and
+  Jamieson (Jamieson-Fausset-Brown), on the whole Gospel.
 - **Luke**: the Catena Aurea, Calvin, Matthew Henry and Jamieson
   (Jamieson-Fausset-Brown), on the whole Gospel.
 - **John**: Chrysostom, Augustine, the Catena Aurea, Calvin, Matthew Henry,
@@ -155,6 +157,8 @@ can point at a local API and site with `LOGIA_API_URL` and `LOGIA_OWB_URL`.
     python3 scripts/extract_texts.py --check  # whole texts up to date
     python3 scripts/extract_creeds.py --check # creeds and confessions up to date
     python3 scripts/find_pages.py --check     # scan pages name excerpts the library holds
+    python3 scripts/find_folds.py --check     # headings and pointers are folded as the excerpts say
+    python3 scripts/coverage.py --check       # docs/coverage.json: thin verses and Sunday readings
     python3 scripts/validate.py          # the data is well formed
     python3 scripts/verify_sources.py    # every excerpt is in its source
     python3 -m unittest discover -s tests -t .
