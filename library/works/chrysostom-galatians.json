@@ -1,0 +1,18 @@
+{
+ "id": "chrysostom-galatians",
+ "author": "chrysostom",
+ "title": "Commentary on the Epistle to the Galatians",
+ "divisions": "verse",
+ "edition": "The Oxford Translation (Library of the Fathers), revised with additional notes by Gross Alexander; Nicene and Post-Nicene Fathers, Series 1, Vol. 13 (1889)",
+ "original_language": "Greek",
+ "translation": "The Oxford translation for the Library of the Fathers, revised with additional notes by the Rev. Gross Alexander; Nicene and Post-Nicene Fathers, Series 1, Vol. 13 (1889)",
+ "published": 1889,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/npnf113.iii.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years); the Oxford translator is still to name, and Gross Alexander died in 1915"
+ },
+ "source_kind": "digital",
+ "notes": "Unlike his homilies, Chrysostom's work on Galatians is a continuous commentary by chapter and verse. Galatians 1–6 are CCEL npnf113 iii.iii.i to iii.iii.vi, a page a chapter (scripts/extract/galatians/build_chrysostom.py). Every paragraph is kept, in the order printed: a heading 'Verse 1–3' opens a passage, with the text Chrysostom prints for it, and a paragraph that opens 'Ver. 4.' opens a comment on that verse; each paragraph is on the verses of the heading or mark before it, in entries of up to about 350 words, and a paragraph cut between entries is marked with ' ...'. The translator's footnotes are left out.",
+ "status": "ai_draft"
+}
