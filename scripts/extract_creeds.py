@@ -231,6 +231,52 @@ DOCUMENTS = [
               "printed after Chapter XXXIII are not included.",
      "parts": [{"page": "creeds3.iv.xvii.ii.html", "from": "iv.xvii.ii-p3.12", "to": "iv.xvii.ii-p11.218", "cols": [1],
                 "indent": True, "omit": [["iv.xvii.ii-p3.79", "iv.xvii.ii-p3.261"]]}]},
+    {"id": "belgic", "title": "The Belgic Confession", "kind": "confession", "tradition": "Reformed",
+     "year": 1561, "edition": SCHAFF3,
+     "translation": "The English text (made from the Latin) authorized by the Reformed (Dutch) Church in America, "
+                    "as Schaff prints it",
+     "published": 1877,
+     "rights": {"basis": PD, "worldwide": "to confirm: Philip Schaff died in 1893; " + SCHAFF_PRINTING},
+     "notes": "The thirty-seven articles, as revised at the Synod of Dort (1619), in the English column of "
+              "Schaff's parallel French and English; each section is an article under its number and title. "
+              + NOTES_FOOTNOTES,
+     "parts": [{"page": "creeds3.iv.viii.html", "from": "iv.viii-p7.2", "to": None, "cols": [2],
+                "per_heading": True}]},
+    {"id": "remonstrance", "title": "The Five Arminian Articles (the Remonstrance)", "kind": "confession",
+     "tradition": "Reformed (Remonstrant)", "year": 1610, "edition": SCHAFF3,
+     "translation": "Not named on the page", "published": 1877,
+     "rights": {"basis": PD, "worldwide": "to confirm: Philip Schaff died in 1893; the translator; "
+                + SCHAFF_PRINTING},
+     "notes": "The five articles the Remonstrants laid before the States of Holland in 1610, which the Synod of "
+              "Dort answered; the English column of Schaff's parallel Dutch, Latin and English. "
+              + NOTES_FOOTNOTES,
+     "parts": [{"page": "creeds3.iv.xv.html", "from": "iv.xv-p2.5", "to": None, "cols": [3],
+                "per_heading": True}]},
+    {"id": "dort", "title": "The Canons of the Synod of Dort", "kind": "council", "tradition": "Reformed",
+     "year": 1619, "edition": SCHAFF3,
+     "translation": "The English text of the Constitution of the Reformed (Dutch) Church in America, as Schaff "
+                    "appends it",
+     "published": 1877,
+     "rights": {"basis": PD, "worldwide": "to confirm: Philip Schaff died in 1893; " + SCHAFF_PRINTING},
+     "notes": "The positive articles of the five heads of doctrine and the Conclusion, in the English Schaff "
+              "appends after the Latin; each section is an article (a paragraph that does not open with its "
+              "number goes on with it). That English does not include the Rejection of Errors, which Schaff "
+              "prints in Latin only; the Latin is not taken. The names of the subscribers are not included. "
+              + NOTES_FOOTNOTES,
+     "parts": [{"page": "creeds3.iv.xvi.html", "from": "iv.xvi-p359", "to": "iv.xvi-p426",
+                "starts": r"A[re]t\. [IVXL]+\. "},
+               {"page": "creeds3.iv.xvi.html", "from": "iv.xvi-p427", "to": "iv.xvi-p433"}]},
+    {"id": "westminster-shorter", "title": "The Westminster Shorter Catechism", "kind": "catechism",
+     "tradition": "Reformed (Presbyterian)", "year": 1647, "edition": SCHAFF3,
+     "translation": None, "published": 1877,
+     "rights": {"basis": PD, "worldwide": "to confirm: Philip Schaff died in 1893; " + SCHAFF_PRINTING},
+     "notes": "The one hundred and seven questions, in the English column of Schaff's parallel English and "
+              "Latin, conformed (Schaff says) to the edition of the Presbyterian Board; each section is a "
+              "question with its answer (Question 74 is printed without the stop after its number). The Ten "
+              "Commandments, the Lord's Prayer and the Creed printed after the questions are not included. "
+              + NOTES_FOOTNOTES,
+     "parts": [{"page": "creeds3.iv.xviii.html", "from": "iv.xviii-p2.12", "to": "iv.xviii-p2.773", "cols": [1],
+                "starts": r"(Question|Ques)\.\s?\d+\.? "}]},
     # Anglican
     {"id": "thirty-nine-articles", "title": "The Thirty-Nine Articles of Religion", "kind": "confession",
      "tradition": "Anglican", "year": 1571, "edition": SCHAFF3, "translation": None, "published": 1877,
