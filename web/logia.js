@@ -299,6 +299,12 @@
     a.textContent = fmt(a.getAttribute("data-resume"), { ref: last.ref });
     a.hidden = false;
     if (only && a.nextElementSibling) a.nextElementSibling.classList.add("ghost");
+    // In the footer, a reader who has a place to go back to no longer needs
+    // the first-visit examples beside it.
+    if (a.classList.contains("foot-resume")) {
+      var tryLine = a.closest("footer") && a.closest("footer").querySelector(".lg-foot-try");
+      if (tryLine) tryLine.hidden = true;
+    }
   }); };
   resume();
   document.addEventListener("logia:menus", resume);
@@ -2803,6 +2809,9 @@
 
     // The next day of the church year with a Logia page, within six weeks.
     var season = foot.querySelector(".lg-foot-season");
+    var iso = function (d) {
+      return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    };
     if (season) {
       var days = [], today = new Date(); today.setHours(0, 0, 0, 0);
       try { days = JSON.parse(season.getAttribute("data-days")); } catch (e) { /* none */ }
@@ -2813,12 +2822,19 @@
           if (at >= today && at - today <= 42 * 864e5 && (!soon || at < soon.at)) soon = { at: at, day: d };
         });
       });
-      if (soon) {
+      // Today's own day comes first: "Today is the First Sunday of Advent."
+      var now = null;
+      days.forEach(function (d) { if (d.dates.indexOf(iso(today)) >= 0 && !now) now = d; });
+      if (now) {
+        season.innerHTML = fmt(esc(season.getAttribute("data-today")), { name: "<b>" + esc(now.name) + "</b>" }) +
+          ' <a href="' + esc(now.href) + '">' + esc(now.go || season.getAttribute("data-go")) + "</a>";
+        season.hidden = false;
+      } else if (soon) {
         var when = "";
         try { when = soon.at.toLocaleDateString(document.documentElement.lang || undefined, { weekday: "long", day: "numeric", month: "long" }); }
         catch (e) { when = soon.at.toDateString(); }
         season.innerHTML = fmt(esc(season.getAttribute("data-text")), { date: esc(when), name: "<b>" + esc(soon.day.name) + "</b>" }) +
-          ' <a href="' + esc(soon.day.href) + '">' + esc(season.getAttribute("data-go")) + "</a>";
+          ' <a href="' + esc(soon.day.href) + '">' + esc(soon.day.go || season.getAttribute("data-go")) + "</a>";
         season.hidden = false;
       }
     }

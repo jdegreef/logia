@@ -1104,6 +1104,13 @@ FOOT_SOURCES = (("owb", OWB_SITE + "/"), ("sblgnt", "https://sblgnt.com/"),
                 ("openbible", "https://www.openbible.info/labs/cross-references/"),
                 ("commentary", "/about/#checked"))
 
+# How far ahead the footer's season line knows the lectionary's days.
+FOOT_SEASON_AHEAD = 180
+
+# The canon's parts, by their first book, for the footer's map of the books.
+CANON_PARTS = (("law", "GEN"), ("history", "JOS"), ("wisdom", "JOB"), ("prophets", "ISA"),
+               ("gospels", "MAT"), ("paul", "ROM"), ("letters", "HEB"), ("revelation", "REV"))
+
 # The most-discussed verses the footer shows: none with fewer excerpts than
 # this, so a book with little commentary yet doesn't look half done.
 FOOT_MOST_MIN = 10
@@ -1162,10 +1169,25 @@ def foot_most(lib, book):
     """The three most-discussed verses: in this book on a page in it, else in
     the whole library; only verses with at least FOOT_MOST_MIN excerpts."""
     books = sorted({b for b, _c in lib.coverage()}, key=list(lib.books).index)
+
+    def top(within):
+        return sorted(((n, -list(lib.books).index(b), b, ch, v) for b in within
+                       for (ch, v), n in verse_counts_cached(lib, b).items() if n >= FOOT_MOST_MIN),
+                      key=lambda r: (-r[0], -r[1], r[3], r[4]))
+
     mine = book in books
-    ranked = sorted(((n, -list(lib.books).index(b), b, ch, v) for b in ([book] if mine else books)
-                     for (ch, v), n in verse_counts_cached(lib, b).items() if n >= FOOT_MOST_MIN),
-                    key=lambda r: (-r[0], -r[1], r[3], r[4]))[:3]
+    ranked = top([book])[:3] if mine else []
+    if not ranked:
+        # Outside a book, or in one with no verse that clears the bar yet:
+        # the most-discussed verse of each of the three busiest books, so the
+        # list shows the library's breadth rather than one book three times.
+        mine, ranked, seen = False, [], set()
+        for r in top(books):
+            if r[2] not in seen:
+                seen.add(r[2])
+                ranked.append(r)
+            if len(ranked) == 3:
+                break
     if not ranked:
         return ""
     chips = "".join(f'<li><a class="book-chip" href="{verse_url(b, ch, v)}">{e(verse_ref(lib, b, ch, v))} '
@@ -1174,7 +1196,8 @@ def foot_most(lib, book):
     head = t("footer.most_in", book=lib.books[book]["en"]) if mine else t("footer.most")
     more = (f'<p class="lg-foot-more"><a href="/{book.lower()}/most-discussed/">{e(t("footer.most_all", book=lib.books[book]["en"]))}</a></p>'
             if mine else "")
-    return (f'<section class="lg-foot-most" aria-labelledby="foot-most"><h2 id="foot-most">{e(head)}</h2>'
+    return (f'<section class="lg-foot-most" aria-labelledby="foot-most"><h2 id="foot-most">{e(head)}'
+            f' <span class="lg-foot-unit">{e(t("footer.most_unit"))}</span></h2>'
             f'<ul class="book-chips">{chips}</ul>{more}</section>')
 
 
@@ -1186,7 +1209,18 @@ def foot_season(lib):
     days = [{"name": t(f"occasions.{oid}.name"), "href": t(f"occasions.{oid}.path"),
              "dates": [d.isoformat() for d in occasion_dates(data[oid], (year - 1, year, year + 1))]}
             for oid, *_rest in occasions(lib)]
-    return (f'<p class="lg-foot-season" hidden data-text="{e(t("footer.season"))}" data-go="{e(t("footer.season_go"))}" '
+    # The lectionary's Sundays and holy days for the next half year, each to
+    # its readings page, so that the line can name today; a day that also
+    # has its own page above keeps that page.
+    taken = {iso for d in days for iso in d["dates"]}
+    today = datetime.date.today()
+    first, last = (today - datetime.timedelta(days=1)).isoformat(), (today + datetime.timedelta(days=FOOT_SEASON_AHEAD)).isoformat()
+    for d in (sundays() or {"days": []})["days"]:
+        if first <= d["date"] <= last and d["date"] not in taken:
+            days.append({"name": d["name"].replace(" - ", " – "), "href": f'/readings/{d["date"]}/',
+                         "dates": [d["date"]], "go": t("footer.season_readings")})
+    return (f'<p class="lg-foot-season" hidden data-text="{e(t("footer.season"))}" data-today="{e(t("footer.season_today"))}" '
+            f'data-go="{e(t("footer.season_go"))}" '
             f'data-days="{e(json.dumps(days, ensure_ascii=False, separators=(",", ":")))}"></p>')
 
 
@@ -1222,11 +1256,21 @@ def build_footer(lib):
              ("/linker/", t("nav.linker")), (OWB_SITE + "/", t("nav.owb")), ("/new.xml", t("footer.feed"))]
 
     # Every book of the Bible in canon order, lit where Logia has commentary.
-    cells = "".join(f'<li><a class="lg-canon-b{" on" if b in covered else ""}" href="/{b.lower()}/">'
-                    f'<abbr title="{e(lib.books[b]["en"])}">{e(book_abbr(b))}</abbr></a></li>' for b in lib.books)
+    # Grouped into the canon's own parts: Law, History, ... Revelation.
+    order = list(lib.books)
+    starts = [order.index(first_book) for _key, first_book in CANON_PARTS if first_book in order] + [len(order)]
+    parts = []
+    for (key, _first), a, z in zip(CANON_PARTS, starts, starts[1:]):
+        cells = "".join(f'<li><a class="lg-canon-b{" on" if b in covered else ""}" href="/{b.lower()}/">'
+                        f'<abbr title="{e(lib.books[b]["en"])}">{e(book_abbr(b))}</abbr></a></li>' for b in order[a:z])
+        parts.append(f'<div class="lg-foot-part"><h3 class="lg-foot-part-h">{e(t("footer.canon_parts." + key))}</h3>'
+                     f'<ul class="lg-canon">{cells}</ul></div>')
+    ot = [b for b in order[:order.index("MAT")] if b in covered] if "MAT" in order else []
+    key = t("footer.canon_key", ot=len(ot), ot_total=order.index("MAT") if "MAT" in order else 0,
+            nt=len(covered) - len(ot), nt_total=len(order) - order.index("MAT") if "MAT" in order else 0)
     canon = (f'<section class="lg-foot-canon" aria-labelledby="foot-canon"><h2 id="foot-canon">'
-             f'{e(t("footer.canon", n=len(covered), total=len(lib.books)))}</h2><ul class="lg-canon">{cells}</ul>'
-             f'<p class="lg-canon-key"><span class="lg-canon-b on" aria-hidden="true"></span> {e(t("footer.canon_key"))}</p></section>')
+             f'{e(t("footer.canon", n=len(covered), total=len(lib.books)))}</h2><div class="lg-foot-parts">{"".join(parts)}</div>'
+             f'<p class="lg-canon-key"><span class="lg-canon-b on" aria-hidden="true"></span> {e(key)}</p></section>')
 
     # The library in one sentence, each number a link.
     numbers = e(t("footer.numbers", excerpts="\x01", commentators="\x02", verses="\x03"))
@@ -1244,8 +1288,8 @@ def build_footer(lib):
     keys = " ".join(f'<span><kbd>{e(k)}</kbd> {e(v)}</span>' for k, v in t("footer.keys"))
 
     head = f"""<footer class="site"><div class="wrap">
-<!--next-->
-{foot_season(lib)}
+<div class="lg-foot-top"><!--next-->
+{foot_season(lib)}</div>
 <div class="lg-foot-main"><div class="lg-foot-about">
 <a class="brand" href="/">{MARK}<span class="brand-name">Logia</span></a>
 <p class="lg-foot-tag">{e(t("footer.tagline"))}</p>
@@ -1256,9 +1300,9 @@ def build_footer(lib):
 <p class="lg-foot-try">{e(t("footer.try"))} {" · ".join(f'<a href="{h}">{e(x)}</a>' for x, h in t("footer.examples"))}</p>
 <p class="lg-foot-numbers">{numbers}</p>
 <p class="lg-foot-actions"><a class="foot-resume" href="{chapter_url(first, 1)}" data-resume="{e(t("home.resume"))}">{e(t("footer.start", ref=f'{lib.books[first]["en"]} 1'))}</a></p>
+<!--most-->
 </div>
 {canon}
-<!--most-->
 </div>
 <p class="lg-foot-promise"><a href="/about/rules/">{promise}</a></p>
 """
