@@ -1,7 +1,7 @@
 # How the Mark commentaries were cut from their sources
 
 The scripts that made `library/comments/<work>/MRK.json` for henry-mark,
-wesley-mark and jfb-mark, kept as a record, like `../matthew/`. They are the
+wesley-mark, jfb-mark, haydock-mark and calvin-mark, kept as a record, like `../matthew/`. They are the
 Matthew and Romans scripts with the book changed, use the helpers in
 `../romans/` (`fetch_ccel.py` saved the CCEL pages, `ccelparas.py` reads them,
 `chunk.py` packs entries) and are run from the repository root. They are not
@@ -18,3 +18,6 @@ describes in words what its script does.
   the garbled Greek it leaves out is listed in `GREEK`. The source is the
   same archive.org transcription as Matthew's, saved from its `/download/`
   text (Mark with a 2,000-character margin).
+- `build_calvin.py`: Calvin's Harmony from the section pages already saved
+  for calvin-matthew and calvin-luke; the pages it uses are copied to
+  `sources/calvin-mark/`.
