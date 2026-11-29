@@ -1414,7 +1414,15 @@ CSS_PARTS = {
                                  r"|\.lg-strip-(?:left|right|both|none)(?![\w-])"),
     "logia-compare.css": re.compile(r"\.lg-cc-(?:cols|pick|slot|doc|texts)(?![\w-])"),
     "logia-saved.css": re.compile(r"\.lg-saved-(?:colls|empty|export|list|sample|tools|tabs|n|eg|kept|hl)(?![\w-])"),
+    # A plan's own page (web/plans.js): its ticks, start date and catching up.
+    "logia-plan.css": re.compile(r"\.lg-pp-(?:tick|today|done|date|group|behind|finished|head)(?![\w-])|\.lg-plan-tools(?![\w-])"),
+    # The chapter reader's who-wrote grid, era jumps, presets and focus.
+    "logia-reader.css": re.compile(r"\.cx-(?:wg|wg-[\w-]+|who-grid|era-jumps|focus|focus-btn|presets)(?![\w-])"),
 }
+# Where web/plans.js has something to do (see page()).
+PLAN_MARKS = ('id="plan-tools"', 'data-plan="', 'id="plan-end"', 'data-read-count', 'data-study="plans"', "data-votd=")
+# A page that holds one of these gets that part without asking for it.
+CSS_AUTO = {"logia-plan.css": 'id="plan-tools"', "logia-reader.css": 'class="cx-layout"'}
 
 
 def split_css(css):
@@ -1549,6 +1557,7 @@ def page(lib, title, body, path, current="", description="", scripts=(), styles=
     {language: path}, names the same page in other languages (hreflang,
     docs/languages.md); English is x-default. Empty until a second language
     ships, so no page has one yet."""
+    styles = tuple(styles) + tuple(x for x, mark in CSS_AUTO.items() if mark in body and x not in styles)
     # A long title (over 60 letters, such as a Differ page's question) steps down a size.
     body = re.sub(r"<h1>(.*?)</h1>", lambda m: m[0] if len(re.sub(r"<[^>]+>", "", m[1])) <= 60 else f'<h1 class="lg-long">{m[1]}</h1>',
                   body, count=1, flags=re.S)
@@ -1557,7 +1566,11 @@ def page(lib, title, body, path, current="", description="", scripts=(), styles=
     full = full_title(title, head_title)
     description = description or t("site.description")
     own = e(SITE_URL + (canonical_path or path))
-    js = "".join(f'\n<script src="{asset(s)}" defer></script>' for s in ("site.js", "account.js", "logia.js", "study.js", "plans.js") + tuple(scripts))
+    # web/plans.js only where a plan's progress shows: a plan's page, the
+    # plans list, home, a book, a day's reading and the saved page.
+    # A plan's day is a chapter, a passage or a verse: /jhn/3/, /mrk/1/12-13/, /jhn/3/16/.
+    plans = ("plans.js",) if re.match(r"/[a-z0-9]{3}/\d+/", path) or any(m in body for m in PLAN_MARKS) else ()
+    js = "".join(f'\n<script src="{asset(s)}" defer></script>' for s in ("site.js", "account.js", "logia.js", "study.js", *plans) + tuple(scripts))
     # Citation tags (Highwire), for Zotero and other reference managers: (name, content) pairs.
     tags = "".join(f'\n<meta name="{e(k)}" content="{e(v)}">' for k, v in meta)
     account_text = json.dumps(CATALOG["account"]["ui"], ensure_ascii=False).replace("</", "<\\/")
@@ -6311,7 +6324,7 @@ def saved_page(lib):
 <section class="lg-block" id="recent" data-study="recent"></section>
 <section class="lg-block" id="searches" data-study="searches"></section>
 <section class="lg-block" id="offline" data-study="offline" hidden></section>"""
-    return page(lib, t("account.saved_title"), body, "/saved/", noindex=True, styles=("logia-saved.css",))
+    return page(lib, t("account.saved_title"), body, "/saved/", noindex=True, styles=("logia-saved.css", "logia-plan.css"))
 
 
 def offline_page(lib):
