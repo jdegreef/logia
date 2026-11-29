@@ -938,10 +938,12 @@ class Site(unittest.TestCase):
 
     def test_a_commentator_page_opens_ways_into_the_work(self):
         text = self.read("commentators/chrysostom/index.html")
-        # A passage to start with in each of the four books, the verse beside each row, where each
+        # A passage to start with in each of his books, the verse beside each row, where each
         # sits in its homily, and the homilies themselves as a second tab.
         start = text.split('id="start"', 1)[1].split("</section>", 1)[0]
-        self.assertEqual(len(re.findall(r'<li data-book="\w+" data-rank="\d+"><a', start)), 4)
+        files = glob.glob(os.path.join(build_site.ROOT, "library", "comments", "chrysostom*", "*.json"))
+        books = {build_site.load(p)["book"] for p in files}
+        self.assertEqual(len(re.findall(r'<li data-book="\w+" data-rank="\d+"><a', start)), len(books))
         # A long list keeps its closed chapters' rows in files of their own (LAZY_LIST).
         self.assertIn('data-src="/commentators/chrysostom/ch/jhn-1.html"', text)
         rows = self.read("commentators/chrysostom/ch/jhn-1.html")
