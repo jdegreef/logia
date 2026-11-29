@@ -13,6 +13,9 @@ repository root. They are not part of the site build or CI. Each work's
 - `build_wesley.py`: one excerpt per verse note, whole.
 - `build_haydock.py`: one excerpt per `Ver.` note, up to about 350 words; the
   garbled Greek it leaves out is listed in `GREEK`.
+- `build_augustine_mount.py`: Augustine's Sermon on the Mount, each numbered
+  section on the verse whose words it quotes first, matched against the King
+  James Version of Matthew 5-7 saved beside the sources.
 
 The Haydock source was saved with the same steps as `../romans/fetch_scan.py`
 (the full text of the `/stream/` view, Matthew with a 2,000-character margin),

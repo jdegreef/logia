@@ -1,0 +1,18 @@
+{
+ "id": "augustine-sermon-mount",
+ "author": "augustine",
+ "title": "Our Lord's Sermon on the Mount, According to Matthew",
+ "divisions": "verse",
+ "edition": "Translated by William Findlay, revised and annotated by D. S. Schaff; Nicene and Post-Nicene Fathers, Series 1, Vol. 6 (1888)",
+ "original_language": "Latin",
+ "translation": "Translated by the Rev. William Findlay, revised and annotated by the Rev. D. S. Schaff, Nicene and Post-Nicene Fathers, Series 1, Vol. 6 (1888)",
+ "published": 1888,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/npnf106.v.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), William Findlay's and D. S. Schaff's among them"
+ },
+ "source_kind": "digital",
+ "notes": "De Sermone Domini in Monte, in two books: Book I on Matthew 5 (CCEL npnf106 v.ii.i to v.ii.xxiii), Book II on Matthew 6 and 7 (v.iii.i to v.iii.xxv); scripts/extract/matthew/build_augustine_mount.py. Every numbered section is kept, in the order printed. Each goes on the verse of the sermon whose words it quotes first, matched by its words against the King James Version (whose words the translator follows; CCEL's text, saved beside the sources), from four verses before the section before to eight after it; a section whose quotations match no verse goes on the verse the translator's footnotes cite in the sermon, or else on the verse before it. The placing is by words, not read from the page, and can put a section on a verse Augustine quotes in passing. Sections in a row on the same verse are kept together, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. The translator's footnotes are left out.",
+ "status": "ai_draft"
+}
