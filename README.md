@@ -57,7 +57,8 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
   Jamieson (Jamieson-Fausset-Brown), on the whole Gospel; Calvin's Harmony
   where he expounds a passage under Mark.
 - **Luke**: the Catena Aurea, Calvin, Matthew Henry and Jamieson
-  (Jamieson-Fausset-Brown), on the whole Gospel.
+  (Jamieson-Fausset-Brown), on the whole Gospel, and Cyril of Alexandria's
+  sermons (Payne Smith, 1859).
 - **John**: Chrysostom, Augustine, the Catena Aurea, Calvin, Matthew Henry,
   Bengel, J. C. Ryle, Westcott, John Wesley and Cornelius a Lapide on the
   whole Gospel; Cyril of Alexandria (all but John 10:19–12:50, whose books

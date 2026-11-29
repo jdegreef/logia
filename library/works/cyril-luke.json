@@ -1,0 +1,18 @@
+{
+ "id": "cyril-luke",
+ "author": "cyril",
+ "title": "Commentary upon the Gospel according to S. Luke",
+ "divisions": "verse",
+ "edition": "A Commentary upon the Gospel according to S. Luke, by S. Cyril, Patriarch of Alexandria, now first translated into English from an ancient Syriac version by R. Payne Smith (Oxford: University Press, 1859), 2 vols.; text from Roger Pearse's transcription (2008), mirrored on CCEL (pearse/morefathers)",
+ "original_language": "Greek",
+ "translation": "R. Payne Smith (1859), from the Syriac version of the Nitrian manuscripts in the British Museum and from the Greek fragments in Mai and Cramer",
+ "published": 1859,
+ "full_text_url": "https://www.ccel.org/ccel/pearse/morefathers/files/cyril_on_luke_00_eintro.htm",
+ "rights": {
+  "basis": "public domain: published before 1931 (US); the online transcription is placed in the public domain by Roger Pearse",
+  "worldwide": "public domain: R. Payne Smith died in 1895"
+ },
+ "source_kind": "digital",
+ "notes": "Cyril's sermons on Luke (scripts/extract/luke/build_cyril.py). Within a sermon Cyril quotes the Gospel a verse or a passage at a time, and his comment up to the next quotation goes on those verses; most later sermons take one passage each, so their entries are on the whole passage. The quotation is the heading where it is short, and otherwise the entry's first paragraph. What a sermon says before its first quotation goes with that quotation, and a sermon headed \"The same subject continued\" goes on the passage of the one before. A passage that runs into the next chapter stays in its first chapter (19:45-48; 20:1-8 is on 19:45-48). The edition prints 4:11 over Luke 4:22 (\"And all bare Him witness\"); it is set on 4:22. Sermon headings, the translator's notes on his manuscripts, the 1859 page numbers and the footnotes are left out; a paragraph the translator took from another source keeps his mark (\"[From Mai.]\"), and the asterisks that mark lost text are kept. Many sermons survive only in part. Entries are up to about 350 words; a paragraph cut between entries is marked with ' ...'.",
+ "status": "ai_draft"
+}
