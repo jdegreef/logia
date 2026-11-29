@@ -2335,9 +2335,9 @@ a.lg-hm:hover, a.lg-hm:focus-visible { outline: 2px solid var(--accent); outline
 }
 /* On a phone the search comes straight after the motto, before the headline. */
 @media (max-width: 640px) {
-  .lg-hero { display: flex; flex-direction: column; }
-  .lg-hero > .lg-motto { order: -2; }
-  .lg-hero > .hero-search { order: -1; margin: 0 0 18px; }
+  .lg-hero-lead { display: flex; flex-direction: column; }
+  .lg-hero-lead > .lg-motto { order: -2; }
+  .lg-hero-lead > .hero-search { order: -1; margin: 0 0 18px; }
 }
 
 /* Saved comments: collections to filter by, export, and which are kept on
@@ -3731,3 +3731,100 @@ main > .lg-hero ~ .lg-block { margin-top: 64px; }
 .lg-orig-note, .cx-orig-note { font-family: var(--sans); font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
 .lg-orig-note .lg-ai, .cx-orig-note .lg-ai { margin-left: 4px; }
 @media print { .lg-orig:not([open]) { display: none; } }
+
+/* Home, fifty-ideas round: the first screen, the verse card, the season
+   line, the ribbon, the Sundays and the book cards. */
+/* The hero's ruled lines without the notebook's two margin rules, which
+   framed nothing on the first screen. */
+.lg-hero::before { background: repeating-linear-gradient(to bottom, transparent 0 31px, color-mix(in srgb, var(--line-strong) 13%, transparent) 31px 32px); }
+.lg-hero .hero-sub { text-wrap: balance; max-width: 46ch; margin-inline: auto; }
+.lg-hero .lg-votd { margin: 26px auto 0; }
+/* Wide screens: the lead and the verse of the day side by side. */
+@media (min-width: 1100px) {
+  .lg-hero { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 48px; align-items: center;
+    max-width: 1160px; text-align: left; padding-top: 44px; }
+  .lg-hero-lead { grid-column: 1; }
+  .lg-hero .lg-votd { grid-column: 2; margin: 0; }
+  .lg-hero-foot { grid-column: 1 / -1; }
+  .lg-hero h1 { margin-left: 0; max-width: 13ch; font-size: clamp(40px, 3.7vw, 50px); }
+  .lg-hero .hero-sub { margin-left: 0; max-width: 40ch; font-size: 17px; }
+  .lg-hero .hero-search { margin: 22px 0 0; max-width: none; }
+  .lg-hero .lg-try { justify-content: flex-start; }
+  .lg-hero .lg-season-banner { margin-left: 0; }
+  .lg-hero .lg-vv { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .lg-hero .votd-text { font-size: 21px; }
+}
+/* Each voice's rule in its era's colour, and its "Keep reading" on the
+   same line as its neighbours'. */
+.lg-votd .lg-vv li[class*="lg-era-"] { border-top-color: color-mix(in srgb, var(--era) 75%, var(--line)); display: flex; flex-direction: column; }
+.lg-votd .lg-vv-more:not([open]) { flex: 1; display: flex; flex-direction: column; }
+.lg-votd .lg-vv-more:not([open]) summary { flex: 1; display: flex; flex-direction: column; }
+.lg-votd .lg-vv-more:not([open]) .lg-vv-open { display: block; margin-top: auto; padding-top: 6px; }
+/* Phones: the three voices as a row to swipe, the next one showing at the edge. */
+@media (max-width: 560px) {
+  .lg-votd .lg-vv { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: -18px; padding: 0 18px 4px;
+    scroll-padding-inline: 18px; scrollbar-width: none; }
+  .lg-votd .lg-vv::-webkit-scrollbar { display: none; }
+  .lg-votd .lg-vv > li { flex: 0 0 84%; scroll-snap-align: start; }
+}
+/* The verse of the day fades in when the reader's own day replaces the built one. */
+.lg-votd.lg-votd-wait .lg-votd-panel { opacity: 0; }
+.lg-votd .lg-votd-panel { transition: opacity .35s ease; }
+@media (prefers-reduced-motion: reduce) { .lg-votd .lg-votd-panel { transition: none; } }
+/* The church year's line under the search: quiet, with the Advent candles lit to today. */
+.lg-season-banner a { background: none; border: 0; border-radius: 0; padding: 4px 0; display: block; text-align: center;
+  font-weight: 600; font-size: 15px; color: var(--accent); text-decoration: none; }
+.lg-season-banner a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.lg-season-banner .lg-candles { display: inline-flex; align-items: flex-end; gap: 4px; }
+.lg-candles i { position: relative; width: 6px; height: 17px; border-radius: 1px; background: #6d3fa3; opacity: .55; }
+.lg-candles i.lg-rose { background: #c46f8e; }
+.lg-candles i.lg-lit { opacity: 1; }
+.lg-candles i.lg-lit::before { content: ""; position: absolute; left: -1px; top: -9px; width: 8px; height: 9px;
+  border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #f0b440; box-shadow: 0 0 6px #f0b440; }
+.lg-season-banner .lg-advent-week { color: var(--muted); font-weight: 500; }
+/* Ribbon: a short era name where a band is narrow. */
+.lg-rb-band { container-type: inline-size; }
+.lg-rb-short { display: none; }
+@container (max-width: 92px) { .lg-rb-long { display: none; } .lg-rb-short { display: inline; } }
+.lg-rb-dots { height: 46px; }
+@media (min-width: 1100px) { .lg-hero .lg-ribbon { max-width: none; } }
+.lg-rb-band { background: color-mix(in srgb, var(--era) 10%, var(--bg)); }
+.lg-rb-names { position: relative; height: 20px; }
+.lg-rb-name { position: absolute; top: 3px; transform: translateX(-50%); font-size: 11.5px; font-weight: 600; color: var(--text); text-decoration: none; white-space: nowrap; }
+.lg-rb-name::before { content: ""; position: absolute; left: 50%; top: -4px; width: 1px; height: 4px; background: var(--line-strong); }
+.lg-rb-name:hover { color: var(--accent); }
+.lg-rb-name:last-child { transform: translateX(-80%); }
+/* Where to begin: this Sunday and the two after it, in one row. */
+.lg-thisday-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; margin: 0 0 14px; }
+.lg-thisday-wrap .lg-thisday { margin: 0; max-width: none; }
+.lg-thisday.lg-thisday-next { border-left-color: var(--line-strong); }
+.lg-thisday.lg-thisday-next b { font-size: 18px; }
+.lg-thisday-next .lg-thisday-this { display: none; }
+:root[data-season] .lg-thisday:not(.lg-thisday-next) { border-left-color: var(--season, var(--gold)); }
+/* Start reading: the two links always on two lines, at the foot of the card. */
+.lg-bookcard-go { flex-direction: column; gap: 2px; }
+/* A chapter with nothing on it yet is hatched. */
+.lg-bookcard-heat i.lg-none { background: repeating-linear-gradient(135deg, transparent 0 2px, color-mix(in srgb, var(--muted) 45%, transparent) 2px 3px);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--muted) 22%, transparent); }
+/* A book of more than 60 chapters (Psalms) as a block of rows, a visible cell for each. */
+.lg-bookcard-heat.lg-dense { display: grid; grid-template-columns: repeat(30, minmax(0, 1fr)); gap: 1px; height: auto; }
+.lg-bookcard-heat.lg-dense i { aspect-ratio: 1; }
+/* Four to a row on wide screens, the richest books two columns wide, so the last row is full. */
+@media (min-width: 1060px) {
+  .lg-bookcards { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-flow: row dense; }
+  .lg-bookcard:has(.lg-bookcard-known) { grid-column: auto; }
+  .lg-bookcard.lg-bookcard-wide { grid-column: span 2; }
+}
+/* The voices, on a phone: each era as one paragraph of names, like a printed index. */
+@media (max-width: 640px) {
+  .lg-era-rows .lg-people-flow { display: block; line-height: 1.7; }
+  .lg-era-rows .lg-people-flow li { display: inline; }
+  .lg-era-rows .lg-people-flow a { display: inline; padding: 0; }
+  .lg-era-rows .lg-people-flow li + li::before { content: " · "; color: var(--muted); }
+}
+.lg-era-rows h3 { color: var(--era, var(--muted)); }
+/* The contrast theme underlines links; in a card that is one link, only its last line. */
+:root[data-theme="contrast"] a.lg-door, :root[data-theme="contrast"] a.lg-thisday { text-decoration: none; }
+:root[data-theme="contrast"] .lg-door-go, :root[data-theme="contrast"] .lg-thisday-go { text-decoration: underline; }
+.lg-season-banner .lg-advent { display: flex; justify-content: center; align-items: flex-end; gap: 8px; margin: 6px 0 4px; font-size: 13.5px; }
+@media (min-width: 1100px) { .lg-hero .lg-season-banner a { text-align: left; } .lg-hero .lg-season-banner .lg-advent { justify-content: flex-start; } }
