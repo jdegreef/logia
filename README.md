@@ -45,7 +45,7 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
   (Jamieson-Fausset-Brown).
 - **Job**: Gregory the Great's Morals.
 - **Psalms**: Augustine, Calvin, Matthew Henry, Fausset (Jamieson-Fausset-Brown)
-  and Spurgeon's Treasury of David (Psalms 111–119 still to come from Spurgeon).
+  and Spurgeon's Treasury of David (all but Psalms 54, 60 and 123).
 - **Proverbs** and **Ecclesiastes**: Matthew Henry, Fausset and Charles Bridges.
 - **Song of Songs**: Bernard of Clairvaux's sermons (1:1–3:3).
 - **Isaiah**: Calvin, Matthew Henry and Fausset (Jamieson-Fausset-Brown).

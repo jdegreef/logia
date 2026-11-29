@@ -3,7 +3,7 @@
  "author": "spurgeon",
  "title": "The Treasury of David",
  "divisions": "verse",
- "edition": "C. H. Spurgeon, The Treasury of David: containing an original exposition of the Book of Psalms (London: Passmore and Alabaster, 1869-85), Vols. I-IV and VI in the 1881 printing; archive.org scans \"thetreasuryofdav01spuruoft\", \"thetreasuryofdav02spuruoft\", \"thetreasuryofdav03spuruoft\", \"treasuryofdavid04spuruoft\" and \"treasuryofdavid06spuruoft\" (University of Toronto), djvu OCR text",
+ "edition": "C. H. Spurgeon, The Treasury of David: containing an original exposition of the Book of Psalms (London: Passmore and Alabaster, 1869-85), Vols. I-VI in the 1881 printing (archive.org lists Vol. V under London: Marshall Brothers); archive.org scans \"thetreasuryofdav01spuruoft\", \"thetreasuryofdav02spuruoft\", \"thetreasuryofdav03spuruoft\", \"treasuryofdavid04spuruoft\", \"thetreasuryofdav00spuruoft\" (Vol. V) and \"treasuryofdavid06spuruoft\" (University of Toronto), djvu OCR text",
  "original_language": "English",
  "translation": null,
  "published": 1881,
@@ -13,6 +13,6 @@
   "worldwide": "public domain: Spurgeon died in 1892"
  },
  "source_kind": "scan",
- "notes": "Only Spurgeon's own Exposition is taken, not the Explanatory Notes and Quaint Sayings he gathered from other writers. Volume V (Psalms 111-119) is not among the scans used, and Psalms 54, 60 and 123 are left out because their verse numbers could not be read; elsewhere a comment whose verse could not be placed is left out. Spurgeon prints the King James Version's verse numbers, which in a psalm with a title are one or two lower than the Hebrew numbers the Open Word Bible uses: each excerpt is set on the Open Word Bible's verse, found by the difference in the number of verses. Each excerpt is Spurgeon's comment on one verse (\"10. ...\") or on the group of verses he prints before it, up to about 350 words and cut at a sentence end. Misreadings are corrected in library/corrections/spurgeon.json only where the same scan prints the word correctly many times.",
+ "notes": "Only Spurgeon's own Exposition is taken, not the Explanatory Notes and Quaint Sayings he gathered from other writers. Psalms 54, 60 and 123 are left out because their verse numbers could not be read; elsewhere a comment whose verse could not be placed is left out. Spurgeon prints the King James Version's verse numbers, which in a psalm with a title are one or two lower than the Hebrew numbers the Open Word Bible uses: each excerpt is set on the Open Word Bible's verse, found by the difference in the number of verses. Each excerpt is Spurgeon's comment on one verse (\"10. ...\") or on the group of verses he prints before it, up to about 350 words and cut at a sentence end. Misreadings are corrected in library/corrections/spurgeon.json only where the same scan prints the word correctly many times. Volume V (Psalms 111-119) is cut by scripts/extract/psalms/build_spurgeon5.py; in it the book prints the headings of Psalm 119:169-176 the wrong way round (\"NOTES ON VERSES 169 TO 176\" over the exposition), and the script follows the content, not the heading.",
  "status": "ai_draft"
 }
