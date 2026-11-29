@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 44564,
-   "marked": 40821,
-   "right": 39000,
-   "caught": 39468,
-   "precision": 0.875,
-   "recall": 0.967
+   "found": 56687,
+   "marked": 52324,
+   "right": 49942,
+   "caught": 50870,
+   "precision": 0.881,
+   "recall": 0.972
   },
   "works": {
    "augustine": {
@@ -57,6 +57,14 @@
     "caught": 165,
     "precision": 0.932,
     "recall": 0.917
+   },
+   "calvin-isaiah": {
+    "found": 2306,
+    "marked": 2087,
+    "right": 2061,
+    "caught": 2060,
+    "precision": 0.894,
+    "recall": 0.987
    },
    "calvin-luke": {
     "found": 531,
@@ -186,6 +194,14 @@
     "precision": 0.968,
     "recall": 0.956
    },
+   "henry-isaiah": {
+    "found": 3639,
+    "marked": 3491,
+    "right": 3439,
+    "caught": 3438,
+    "precision": 0.945,
+    "recall": 0.985
+   },
    "henry-luke": {
     "found": 1741,
     "marked": 1682,
@@ -265,6 +281,14 @@
     "caught": 1873,
     "precision": 0.939,
     "recall": 0.986
+   },
+   "jfb-isaiah": {
+    "found": 6178,
+    "marked": 5925,
+    "right": 5442,
+    "caught": 5904,
+    "precision": 0.881,
+    "recall": 0.996
    },
    "jfb-luke": {
     "found": 1075,
