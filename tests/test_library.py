@@ -812,8 +812,8 @@ class Site(unittest.TestCase):
         self.assertEqual(build_site.typeset('"Blessed are you," he said. It\'s \'so\'...'),
                          "\u201cBlessed are you,\u201d he said. It\u2019s \u2018so\u2019\u2026")
         page = '<title>The LORD</title><p title="LORD">The LORD GOD</p><script>LORD</script>'
-        self.assertEqual(build_site.divine_caps(page), '<title>The LORD</title><p title="LORD">The L<span class="lg-sc">ORD</span> '
-                         'G<span class="lg-sc">OD</span></p><script>LORD</script>')
+        self.assertEqual(build_site.divine_caps(page), '<title>The LORD</title><p title="LORD">'
+                         'The L<span class="lg-sc">ORD</span> G<span class="lg-sc">OD</span></p><script>LORD</script>')
         self.assertEqual(build_site.locus_label({"divisions": ["Homily", "Section"]}, "15.2"), "Homily 15 \u00a72")
 
     def test_words_and_notes_are_a_file_of_their_own(self):
@@ -1313,6 +1313,23 @@ class Site(unittest.TestCase):
         self.assertIn(f'<span class="lg-bar-n">{len(labels["CHRYS."])}</span>', text)
         self.assertIn('href="/commentators/chrysostom/"', text)
         self.assertIn('href="/works/catena/fathers/"', self.read(os.path.join("works", "catena", "index.html")))
+
+    def test_the_catena_preface_is_copied_from_its_scan_and_linked_from_each_catena_work(self):
+        lib = build_site.Library()
+        x = lib.prefaces["catena-matthew"]
+        self.assertIs(lib.prefaces["catena"], x)
+        self.assertEqual(x["status"], "ai_draft")
+        files = {}
+        for f in json.load(open(os.path.join(build_site.ROOT, "sources", "manifest.json"), encoding="utf-8"))["files"]:
+            files.setdefault(f["work"], {})[os.path.basename(f["path"])] = f
+        with redirect_stdout(io.StringIO()):
+            self.assertEqual(verify_sources.check_prefaces({"prefaces"}, files)[1], 0)
+        text = self.read(os.path.join("works", "catena-matthew", "preface", "index.html"))
+        self.assertIn("is meant a string or series of passages", text)
+        self.assertIn("customary in MSS. of", text)          # a correction applied
+        self.assertNotIn("writh", text)
+        for wid in x["works"]:
+            self.assertIn('href="/works/catena-matthew/preface/"', self.read(os.path.join("works", wid, "index.html")))
 
     def test_each_era_page_shows_its_commentators_on_well_known_verses(self):
         lib = build_site.Library()

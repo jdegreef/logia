@@ -17,6 +17,8 @@ compares the two.
   scripts/extract_creeds.py) is checked like a digital excerpt against one
   column of its page: Schaff prints the English beside the Latin or German
   in a table, so each column is read as a text of its own.
+- A paragraph of an edition's preface (library/prefaces/) is checked
+  against its scan like an excerpt, before the preface's corrections.
 - A scan source (archive.org OCR) mixes margin notes, running heads and page
   numbers into its lines, so it is checked in runs of six words: at least
   MIN_SCAN_SHARE of an excerpt's words must lie in a run found in the scan.
@@ -29,6 +31,7 @@ Exit status 1 if any excerpt fails.
     python3 scripts/verify_sources.py           # every work
     python3 scripts/verify_sources.py calvin    # one work
     python3 scripts/verify_sources.py creeds    # the creeds and confessions (or one: westminster)
+    python3 scripts/verify_sources.py prefaces  # the prefaces of editions
 """
 import glob
 import html
@@ -282,6 +285,45 @@ def check_originals(only, files):
     return paras, bad
 
 
+def check_prefaces(only, files):
+    """Every paragraph of an edition's preface (library/prefaces/, from
+    scripts/extract/catena/build_preface.py) in its scan, as it is before
+    the preface's corrections; and no correction types Greek or Hebrew."""
+    paras = bad = 0
+    for path in sorted(glob.glob(os.path.join(ROOT, "library", "prefaces", "*.json"))):
+        x = json.load(open(path, encoding="utf-8"))
+        if only and "prefaces" not in only and not set(x["works"]) & only:
+            continue
+        name = os.path.relpath(path, ROOT)
+        meta = next((files[w][x["source"]] for w in files if x["source"] in files[w]), None)
+        if not meta:
+            print(f"{name}: source {x['source']} is not in sources/manifest.json")
+            bad += 1
+            continue
+        src = source_letters(os.path.join(ROOT, meta["path"]))
+        raw = source_original(os.path.join(ROOT, meta["path"]))
+        body = []
+        for sec in x["sections"]:
+            for n, p in enumerate(sec["paragraphs"]):
+                paras += 1
+                body.append(p)
+                check = check_digital if meta["kind"] == "digital" else check_scan
+                problem = check(p, src) or check_original(p, raw)
+                if problem:
+                    bad += 1
+                    print(f"{name}: {sec['heading']} paragraph {n + 1}: {problem}")
+        text = "\n".join(body)
+        for c in x["corrections"]:
+            if c["from"] not in text:
+                bad += 1
+                print(f"{name}: correction {c['from']!r} matches nothing any more; remove it")
+            if ORIGINAL.search(c["to"]):
+                bad += 1
+                print(f"{name}: correction {c['from']!r} would type Greek or Hebrew; leave it out instead")
+            text = text.replace(c["from"], c["to"])
+    return paras, bad
+
+
 def main(argv):
     manifest = json.load(open(os.path.join(ROOT, "sources", "manifest.json"), encoding="utf-8"))
     files = {}
@@ -351,7 +393,10 @@ def main(argv):
     sections, creeds_bad = check_creeds(only, files)
     if sections:
         print(f"{sections - creeds_bad} of {sections} sections of creeds and confessions found in their sources")
-    return 1 if failures or bad or creeds_bad or orig_bad else 0
+    pref, pref_bad = check_prefaces(only, files)
+    if pref:
+        print(f"{pref - pref_bad} of {pref} paragraphs of prefaces found in their sources")
+    return 1 if failures or bad or creeds_bad or orig_bad or pref_bad else 0
 
 
 if __name__ == "__main__":

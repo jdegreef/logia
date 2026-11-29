@@ -299,6 +299,12 @@
     a.textContent = fmt(a.getAttribute("data-resume"), { ref: last.ref });
     a.hidden = false;
     if (only && a.nextElementSibling) a.nextElementSibling.classList.add("ghost");
+    // In the footer, a reader who has a place to go back to no longer needs
+    // the first-visit examples beside it.
+    if (a.classList.contains("foot-resume")) {
+      var tryLine = a.closest("footer") && a.closest("footer").querySelector(".lg-foot-try");
+      if (tryLine) tryLine.hidden = true;
+    }
   }); };
   resume();
   document.addEventListener("logia:menus", resume);
@@ -318,14 +324,16 @@
     draw();
   }
 
-  // Home: "This Sunday", the first of the coming days on or after today.
+  // Home: "This Sunday", the first of the coming days on or after today,
+  // and the two after it.
   (function () {
-    var now = new Date(), shown = false;
+    var now = new Date(), shown = 0;
     var today = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
     document.querySelectorAll(".lg-thisday[data-date]").forEach(function (a) {
-      var on = !shown && a.getAttribute("data-date") >= today;
+      var on = shown < 3 && a.getAttribute("data-date") >= today;
       a.hidden = !on;
-      if (on) shown = true;
+      a.classList.toggle("lg-thisday-next", on && shown > 0);
+      if (on) shown++;
     });
   })();
 
@@ -343,6 +351,24 @@
       });
     });
     if (best) best.hidden = false;
+    // Before Christmas, the Advent candles: one for each Sunday that has come.
+    var wreath = best && best.querySelector("[data-advent]");
+    if (wreath) {
+      var xmas = bestDay.split("-"), d = new Date(+xmas[0], +xmas[1] - 1, +xmas[2]);
+      d.setDate(d.getDate() - (d.getDay() || 7) - 21);
+      var lit = 0, html = "";
+      for (var k = 0; k < 4; k++) {
+        var s = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 7 * k);
+        var on = s <= now;
+        if (on) lit = k + 1;
+        html += '<i class="' + (k === 2 ? "lg-rose " : "") + (on ? "lg-lit" : "") + '"></i>';
+      }
+      if (lit) {
+        wreath.innerHTML = '<span class="lg-candles" aria-hidden="true">' + html + '</span>' +
+          '<span class="lg-advent-week">' + wreath.getAttribute("data-advent").replace("{n}", lit) + '</span>';
+        wreath.hidden = false;
+      }
+    }
   })();
 
   // The verse of the day as a picture to share (1200 x 630): the verse, the
@@ -605,12 +631,21 @@
       dateLabel.hidden = false;
     } catch (e) { /* no date formatting */ }
     if (want !== +votd.getAttribute("data-votd")) {
+      // Hold the card's place and fade the reader's day in, so the page
+      // below does not jump and the built day's verse does not flash.
+      votd.style.minHeight = votd.offsetHeight + "px";
+      votd.classList.add("lg-votd-wait");
+      var done = function () { votd.classList.remove("lg-votd-wait"); };
+      var late = setTimeout(done, 1500);
       fetch("/votd/" + want + ".html").then(function (r) { return r.ok ? r.text() : null; }).then(function (html) {
-        if (!html) return;
-        var panel = votd.querySelector(".lg-votd-panel");
-        if (panel) panel.outerHTML = html;
-        votd.setAttribute("data-votd", want);
-      }).catch(function () { /* keep the built day's verse */ });
+        clearTimeout(late);
+        if (html) {
+          var panel = votd.querySelector(".lg-votd-panel");
+          if (panel) panel.outerHTML = html;
+          votd.setAttribute("data-votd", want);
+        }
+        requestAnimationFrame(done);
+      }).catch(done);
     }
   }
 
@@ -2878,6 +2913,9 @@
 
     // The next day of the church year with a Logia page, within six weeks.
     var season = foot.querySelector(".lg-foot-season");
+    var iso = function (d) {
+      return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+    };
     if (season) {
       var days = [], today = new Date(); today.setHours(0, 0, 0, 0);
       try { days = JSON.parse(season.getAttribute("data-days")); } catch (e) { /* none */ }
@@ -2888,12 +2926,19 @@
           if (at >= today && at - today <= 42 * 864e5 && (!soon || at < soon.at)) soon = { at: at, day: d };
         });
       });
-      if (soon) {
+      // Today's own day comes first: "Today is the First Sunday of Advent."
+      var now = null;
+      days.forEach(function (d) { if (d.dates.indexOf(iso(today)) >= 0 && !now) now = d; });
+      if (now) {
+        season.innerHTML = fmt(esc(season.getAttribute("data-today")), { name: "<b>" + esc(now.name) + "</b>" }) +
+          ' <a href="' + esc(now.href) + '">' + esc(now.go || season.getAttribute("data-go")) + "</a>";
+        season.hidden = false;
+      } else if (soon) {
         var when = "";
         try { when = soon.at.toLocaleDateString(document.documentElement.lang || undefined, { weekday: "long", day: "numeric", month: "long" }); }
         catch (e) { when = soon.at.toDateString(); }
         season.innerHTML = fmt(esc(season.getAttribute("data-text")), { date: esc(when), name: "<b>" + esc(soon.day.name) + "</b>" }) +
-          ' <a href="' + esc(soon.day.href) + '">' + esc(season.getAttribute("data-go")) + "</a>";
+          ' <a href="' + esc(soon.day.href) + '">' + esc(soon.day.go || season.getAttribute("data-go")) + "</a>";
         season.hidden = false;
       }
     }
@@ -3014,6 +3059,56 @@
       pick.setAttribute("aria-expanded", open ? "true" : "false");
     });
   }
+
+  // After following a reference to another chapter (a verse a commentator
+  // cites, a cross-reference), the header offers the way back to the place
+  // the reader left, for the next two pages or until they go back. Kept for
+  // the tab only (sessionStorage), as "logia-back".
+  (function () {
+    var KEY = "logia-back", holder = document.getElementById("nav-data");
+    var N = holder ? JSON.parse(holder.textContent) : null;
+    var BIBLE = /^\/([a-z0-9]{3})\/(\d+)\/(?:(\d+)\/)?/;
+    var here = location.pathname, mine = BIBLE.exec(here);
+    function place(path, hash) {
+      var m = BIBLE.exec(path), b = m && N && N.books[m[1].toUpperCase()];
+      if (!b) return null;
+      var v = m[3] || (/^#v(\d+)$/.exec(hash || "") || [])[1];
+      return b.name + " " + m[2] + (v ? ":" + v : "");
+    }
+    function get() { try { return JSON.parse(sessionStorage.getItem(KEY) || "null"); } catch (e) { return null; } }
+    function put(v) {
+      try { if (v) sessionStorage.setItem(KEY, JSON.stringify(v)); else sessionStorage.removeItem(KEY); } catch (e) { /* storage blocked */ }
+    }
+    document.addEventListener("click", function (e) {
+      if (!mine || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest && e.target.closest("main a[href]");
+      if (!a || a.closest("nav, header, footer, .lg-chgrid") || /\b(prev|next)\b/.test(a.rel || "")) return;
+      var u = new URL(a.href, location.href), to = BIBLE.exec(u.pathname);
+      if (u.origin !== location.origin || !to || (to[1] === mine[1] && to[2] === mine[2])) return;
+      var at = a.closest('[id^="v"]'), n = at && /^v(\d+)(?:-|$)/.exec(at.id), hash = n ? "#v" + n[1] : "";
+      var label = place(here, hash);
+      if (label) put({ from: here + hash, label: label, hops: 0 });
+    });
+    var back = get();
+    if (!back || !back.from) return;
+    if (back.from.split("#")[0] === here || ++back.hops > 2) { put(null); return; }
+    put(back);
+    var bar = document.querySelector("header.site .bar");
+    var after = bar && (bar.querySelector(".lg-where") || bar.querySelector(".brand"));
+    if (!after || !N || !N.ui.back) return;
+    var text = N.ui.back.replace("{ref}", back.label);
+    var pill = document.createElement("a");
+    pill.className = "lg-back";
+    pill.href = back.from;
+    pill.title = text;
+    pill.setAttribute("aria-label", text);
+    pill.innerHTML = '<svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
+      'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></svg>' +
+      "<span></span>";
+    pill.lastChild.textContent = back.label;
+    pill.addEventListener("click", function () { put(null); });
+    after.parentNode.insertBefore(pill, after.nextSibling);
+  })();
 
   // The phone's browser bar takes the colour of the theme the reader chose,
   // not only the system's light or dark.

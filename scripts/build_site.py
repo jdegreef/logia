@@ -466,6 +466,14 @@ class Library:
         self.work_chapter_pages = {(c["work"], *ref_parts(c["start"])[:2]) for c in self.comments}
         # Whole homilies and tractates (scripts/extract_texts.py), in order,
         # and where each excerpt begins in one.
+        # Prefaces of an edition, copied from its scan (scripts/extract/catena/build_preface.py),
+        # by each work they introduce.
+        self.prefaces = {}
+        for p in glob.glob(os.path.join(ROOT, "library", "prefaces", "*.json")):
+            x = load(p)
+            for wid in x["works"]:
+                if wid in self.works:
+                    self.prefaces[wid] = x
         self.texts = {}
         for p in glob.glob(os.path.join(ROOT, "library", "texts", "*", "*.json")):
             x = load(p)
@@ -1047,7 +1055,8 @@ def nav_data(lib):
     books = {code: {"name": b["en"], "n": b["chapters"], "has": sorted(c for bk, c in cov if bk == code)}
              for code, b in lib.books.items()}
     return {"books": books, "ui": {"chapters": t("nav.chapters_of"), "others": t("nav.other_books"),
-                                   "has": t("nav.has_commentary")}}
+                                   "has": t("nav.has_commentary"),
+                                   "back": t("nav.back_to", ref="{ref}")}}
 
 
 def where_switcher(lib, path):
@@ -1091,13 +1100,20 @@ def site_header(lib, current, path):
     home_on = current == "/"
     items = [f'<li><a class="nav-link" href="/"{" aria-current=page" if home_on else ""}>'
              f'{icon("home")}<span>{e(t("nav.home"))}</span></a></li>']
-    # Each panel is empty in the page (menus_file); a trigger's data-href is
-    # its section's page, where a reader goes if the panels can't be fetched.
+    # Each section is split in two: its name is a link to the section's
+    # page (so it opens in a new tab and can be copied), and the arrow beside
+    # it opens the panel. Each panel is empty in the page (menus_file); a
+    # trigger's data-href is where a reader goes if it can't be fetched.
     for key, label, ico, href, _panel, cls in nav_menus(lib):
+        on = current == href
+        here = ' aria-current="page"' if path == href else ""
+        menu = e(t("nav.open_menu", section=label))
         items.append(
-            f'<li class="nav-item"><button type="button" class="nav-link nav-trigger{" active" if current == href else ""}" '
-            f'aria-expanded="false" aria-controls="dd-{key}" data-href="{href}">{icon(ico)}<span>{e(label)}</span>'
-            f'{icon("chevron", 15, "icon caret")}</button><div class="dropdown {cls}" id="dd-{key}" hidden></div></li>')
+            f'<li class="nav-item lg-split"><a class="nav-link lg-nav-word{" active" if on else ""}" href="{href}"{here}>'
+            f'{icon(ico)}<span>{e(label)}</span></a>'
+            f'<button type="button" class="nav-link nav-trigger lg-nav-caret" aria-expanded="false" aria-controls="dd-{key}" '
+            f'data-href="{href}" aria-label="{menu}" title="{menu}">{icon("chevron", 15, "icon caret")}</button>'
+            f'<div class="dropdown {cls}" id="dd-{key}" hidden></div></li>')
     # On a phone the menu opens with the search and the reader's place.
     items.insert(0, f'<li class="lg-nav-phone"><button type="button" class="lg-nav-search" data-search-open aria-haspopup="dialog" '
                     f'aria-controls="palette">{SEARCH_ICON}<span>{e(t("search.placeholder"))}</span></button>'
@@ -1136,6 +1152,13 @@ FOOT_SOURCES = (("owb", OWB_SITE + "/"), ("sblgnt", "https://sblgnt.com/"),
                 ("oshb", "https://hb.openscriptures.org/"),
                 ("openbible", "https://www.openbible.info/labs/cross-references/"),
                 ("commentary", "/about/#checked"))
+
+# How far ahead the footer's season line knows the lectionary's days.
+FOOT_SEASON_AHEAD = 180
+
+# The canon's parts, by their first book, for the footer's map of the books.
+CANON_PARTS = (("law", "GEN"), ("history", "JOS"), ("wisdom", "JOB"), ("prophets", "ISA"),
+               ("gospels", "MAT"), ("paul", "ROM"), ("letters", "HEB"), ("revelation", "REV"))
 
 # The most-discussed verses the footer shows: none with fewer excerpts than
 # this, so a book with little commentary yet doesn't look half done.
@@ -1195,10 +1218,25 @@ def foot_most(lib, book):
     """The three most-discussed verses: in this book on a page in it, else in
     the whole library; only verses with at least FOOT_MOST_MIN excerpts."""
     books = sorted({b for b, _c in lib.coverage()}, key=list(lib.books).index)
+
+    def top(within):
+        return sorted(((n, -list(lib.books).index(b), b, ch, v) for b in within
+                       for (ch, v), n in verse_counts_cached(lib, b).items() if n >= FOOT_MOST_MIN),
+                      key=lambda r: (-r[0], -r[1], r[3], r[4]))
+
     mine = book in books
-    ranked = sorted(((n, -list(lib.books).index(b), b, ch, v) for b in ([book] if mine else books)
-                     for (ch, v), n in verse_counts_cached(lib, b).items() if n >= FOOT_MOST_MIN),
-                    key=lambda r: (-r[0], -r[1], r[3], r[4]))[:3]
+    ranked = top([book])[:3] if mine else []
+    if not ranked:
+        # Outside a book, or in one with no verse that clears the bar yet:
+        # the most-discussed verse of each of the three busiest books, so the
+        # list shows the library's breadth rather than one book three times.
+        mine, ranked, seen = False, [], set()
+        for r in top(books):
+            if r[2] not in seen:
+                seen.add(r[2])
+                ranked.append(r)
+            if len(ranked) == 3:
+                break
     if not ranked:
         return ""
     chips = "".join(f'<li><a class="book-chip" href="{verse_url(b, ch, v)}">{e(verse_ref(lib, b, ch, v))} '
@@ -1207,7 +1245,8 @@ def foot_most(lib, book):
     head = t("footer.most_in", book=lib.books[book]["en"]) if mine else t("footer.most")
     more = (f'<p class="lg-foot-more"><a href="/{book.lower()}/most-discussed/">{e(t("footer.most_all", book=lib.books[book]["en"]))}</a></p>'
             if mine else "")
-    return (f'<section class="lg-foot-most" aria-labelledby="foot-most"><h2 id="foot-most">{e(head)}</h2>'
+    return (f'<section class="lg-foot-most" aria-labelledby="foot-most"><h2 id="foot-most">{e(head)}'
+            f' <span class="lg-foot-unit">{e(t("footer.most_unit"))}</span></h2>'
             f'<ul class="book-chips">{chips}</ul>{more}</section>')
 
 
@@ -1219,7 +1258,18 @@ def foot_season(lib):
     days = [{"name": t(f"occasions.{oid}.name"), "href": t(f"occasions.{oid}.path"),
              "dates": [d.isoformat() for d in occasion_dates(data[oid], (year - 1, year, year + 1))]}
             for oid, *_rest in occasions(lib)]
-    return (f'<p class="lg-foot-season" hidden data-text="{e(t("footer.season"))}" data-go="{e(t("footer.season_go"))}" '
+    # The lectionary's Sundays and holy days for the next half year, each to
+    # its readings page, so that the line can name today; a day that also
+    # has its own page above keeps that page.
+    taken = {iso for d in days for iso in d["dates"]}
+    today = datetime.date.today()
+    first, last = (today - datetime.timedelta(days=1)).isoformat(), (today + datetime.timedelta(days=FOOT_SEASON_AHEAD)).isoformat()
+    for d in (sundays() or {"days": []})["days"]:
+        if first <= d["date"] <= last and d["date"] not in taken:
+            days.append({"name": d["name"].replace(" - ", " – "), "href": f'/readings/{d["date"]}/',
+                         "dates": [d["date"]], "go": t("footer.season_readings")})
+    return (f'<p class="lg-foot-season" hidden data-text="{e(t("footer.season"))}" data-today="{e(t("footer.season_today"))}" '
+            f'data-go="{e(t("footer.season_go"))}" '
             f'data-days="{e(json.dumps(days, ensure_ascii=False, separators=(",", ":")))}"></p>')
 
 
@@ -1255,11 +1305,21 @@ def build_footer(lib):
              ("/linker/", t("nav.linker")), (OWB_SITE + "/", t("nav.owb")), ("/new.xml", t("footer.feed"))]
 
     # Every book of the Bible in canon order, lit where Logia has commentary.
-    cells = "".join(f'<li><a class="lg-canon-b{" on" if b in covered else ""}" href="/{b.lower()}/">'
-                    f'<abbr title="{e(lib.books[b]["en"])}">{e(book_abbr(b))}</abbr></a></li>' for b in lib.books)
+    # Grouped into the canon's own parts: Law, History, ... Revelation.
+    order = list(lib.books)
+    starts = [order.index(first_book) for _key, first_book in CANON_PARTS if first_book in order] + [len(order)]
+    parts = []
+    for (key, _first), a, z in zip(CANON_PARTS, starts, starts[1:]):
+        cells = "".join(f'<li><a class="lg-canon-b{" on" if b in covered else ""}" href="/{b.lower()}/">'
+                        f'<abbr title="{e(lib.books[b]["en"])}">{e(book_abbr(b))}</abbr></a></li>' for b in order[a:z])
+        parts.append(f'<div class="lg-foot-part"><h3 class="lg-foot-part-h">{e(t("footer.canon_parts." + key))}</h3>'
+                     f'<ul class="lg-canon">{cells}</ul></div>')
+    ot = [b for b in order[:order.index("MAT")] if b in covered] if "MAT" in order else []
+    key = t("footer.canon_key", ot=len(ot), ot_total=order.index("MAT") if "MAT" in order else 0,
+            nt=len(covered) - len(ot), nt_total=len(order) - order.index("MAT") if "MAT" in order else 0)
     canon = (f'<section class="lg-foot-canon" aria-labelledby="foot-canon"><h2 id="foot-canon">'
-             f'{e(t("footer.canon", n=len(covered), total=len(lib.books)))}</h2><ul class="lg-canon">{cells}</ul>'
-             f'<p class="lg-canon-key"><span class="lg-canon-b on" aria-hidden="true"></span> {e(t("footer.canon_key"))}</p></section>')
+             f'{e(t("footer.canon", n=len(covered), total=len(lib.books)))}</h2><div class="lg-foot-parts">{"".join(parts)}</div>'
+             f'<p class="lg-canon-key"><span class="lg-canon-b on" aria-hidden="true"></span> {e(key)}</p></section>')
 
     # The library in one sentence, each number a link.
     numbers = e(t("footer.numbers", excerpts="\x01", commentators="\x02", verses="\x03"))
@@ -1277,8 +1337,8 @@ def build_footer(lib):
     keys = " ".join(f'<span><kbd>{e(k)}</kbd> {e(v)}</span>' for k, v in t("footer.keys"))
 
     head = f"""<footer class="site"><div class="wrap">
-<!--next-->
-{foot_season(lib)}
+<div class="lg-foot-top"><!--next-->
+{foot_season(lib)}</div>
 <div class="lg-foot-main"><div class="lg-foot-about">
 <a class="brand" href="/">{MARK}<span class="brand-name">Logia</span></a>
 <p class="lg-foot-tag">{e(t("footer.tagline"))}</p>
@@ -1289,9 +1349,9 @@ def build_footer(lib):
 <p class="lg-foot-try">{e(t("footer.try"))} {" · ".join(f'<a href="{h}">{e(x)}</a>' for x, h in t("footer.examples"))}</p>
 <p class="lg-foot-numbers">{numbers}</p>
 <p class="lg-foot-actions"><a class="foot-resume" href="{chapter_url(first, 1)}" data-resume="{e(t("home.resume"))}">{e(t("footer.start", ref=f'{lib.books[first]["en"]} 1'))}</a></p>
+<!--most-->
 </div>
 {canon}
-<!--most-->
 </div>
 <p class="lg-foot-promise"><a href="/about/rules/">{promise}</a></p>
 """
@@ -1774,7 +1834,7 @@ def home_verse_panel(lib, ref, pid):
                 f'<p class="lg-vv-text lg-vv-full">{e(snippet(lead, 120))}</p>'
                 f'<p class="lg-vv-src"><a href="{excerpt_href(lib, c)}">{e(t("home.read_whole", name=short_name(a)))} {icon("arrow", 13)}</a></p></details>'
                 if short != lead else f'<p class="lg-vv-text">{e(lead)}</p>')
-        voices.append(f'<li><p class="lg-vv-who"><a href="/commentators/{a["id"]}/"><b>{e(a["name"])}</b></a> '
+        voices.append(f'<li class="lg-era-{ERAS.index(a["era"])}"><p class="lg-vv-who"><a href="/commentators/{a["id"]}/"><b>{e(a["name"])}</b></a> '
                       f'<span>{e(t("eras." + a["era"]))} · {e(a["dates"])}</span></p>{body}</li>')
     href = chapter_url(book, chapter) + f"#v{verse}"
     label = f'{cname(lib, book)} {chapter}:{verse}'
@@ -1876,7 +1936,7 @@ def home_sunday(lib):
         n = sum(len(cs) for _w, cs in voices)
         count = t("sundays.n" if len(voices) != 1 else "sundays.n_one", n=f"{n:,}", k=len(voices)) if n else t("sundays.none_yet")
         cards.append(f'<a class="lg-thisday" href="/readings/{d["date"]}/" data-date="{d["date"]}" hidden>'
-                     f'<span class="label">{e(t("home.this_sunday"))} · {e(day_label(d["date"]))}</span>'
+                     f'<span class="label"><span class="lg-thisday-this">{e(t("home.this_sunday"))} · </span>{e(day_label(d["date"]))}</span>'
                      f'<b>{e(d["name"])}</b><span>{e(t("sundays.gospel"))} {e(gospel)}</span>'
                      f'<span class="lg-quiet">{e(count)}</span><span class="lg-thisday-go">{e(t("home.this_sunday_go"))} {icon("arrow", 14)}</span></a>')
     return f'<div class="lg-thisday-wrap">{"".join(cards)}</div>' if cards else ""
@@ -1893,37 +1953,65 @@ def home_doors(lib):
             f'{home_sunday(lib)}<ul>{items}</ul></section>')
 
 
+def ribbon_scale(lib):
+    """The home ribbon's scale: each era a band whose width is shared between
+    its years and its voices, so the crowded centuries get room enough for a
+    dot each, and a year placed by its era's band. Returns the bands as
+    [(era, start, end, left, width)] and pos(year)."""
+    people = Counter(a["era"] for a in lib.authors.values())
+    first = min(born(a) for a in lib.authors.values())
+    spans = [(era, min(a, first // 100 * 100) if i == 0 else a, b) for i, (era, a, b) in enumerate(ERA_SPANS) if people.get(era)]
+    years = sum(b - a for _e, a, b in spans)
+    voices = sum(people[e] for e, _a, _b in spans)
+    weights = [.4 * (b - a) / years + .6 * people[e] / voices for e, a, b in spans]
+    bands, left = [], 0.0
+    for (era, a, b), w in zip(spans, weights):
+        bands.append((era, a, b, left, w * 100))
+        left += w * 100
+
+    def pos(y):
+        for _era, a, b, x, w in bands:
+            if y < b or (_era == bands[-1][0]):
+                return x + max(0.0, min(1.0, (y - a) / (b - a))) * w
+        return 100.0
+    return bands, pos
+
+
 def home_ribbon(lib):
     """The eras as one ribbon from the first commentator to 1900: each era a
     band in its colour, linked to its page, and each voice a dot at the
-    middle of their life, linked to theirs. Dots too close to share a line
-    stack in up to five. Wide screens only; phones keep the era row."""
-    lo, hi, fold, pos = timeline_scale(lib)
-    spans = [(era, min(a, lo) if i == 0 else a, b) for i, (era, a, b) in enumerate(ERA_SPANS)]
-    if fold:
-        fa, fb = fold
-        spans = [(era, fb if fa <= a < fb else a, fa if fa < b <= fb else b) for era, a, b in spans]
+    middle of their life, linked to theirs. A band's width is shared between
+    its years and its voices (ribbon_scale), so a crowded century has room;
+    dots too close to share a line stack in up to three. Four well-known
+    voices are named under the line. Wide screens only; phones keep the era
+    row."""
+    bands_, pos = ribbon_scale(lib)
     bands = []
-    for era, a, b in spans:
-        if b <= a:
-            continue
-        people = [x for x in lib.ordered_authors() if x["era"] == era]
-        bands.append(f'<a class="lg-rb-band lg-era-{ERAS.index(era)}" href="{era_url(era)}" style="left:{pos(a):.2f}%;width:{pos(b) - pos(a):.2f}%" '
-                     f'title="{e(", ".join(x["name"] for x in people))}"><b>{e(t("eras_short." + era))}</b>'
+    for era, _a, _b, x, w in bands_:
+        people = [p for p in lib.ordered_authors() if p["era"] == era]
+        bands.append(f'<a class="lg-rb-band lg-era-{ERAS.index(era)}" href="{era_url(era)}" style="left:{x:.2f}%;width:{w:.2f}%" '
+                     f'title="{e(", ".join(p["name"] for p in people))}"><b><span class="lg-rb-long">{e(t("eras_short." + era))}</span>'
+                     f'<span class="lg-rb-short" aria-hidden="true">{e(t("eras_tiny." + era))}</span></b>'
                      f'<span>{e(t("home.era_voices", n=len(people)))}</span></a>')
-    if fold:
-        bands.append(f'<span class="lg-rb-fold" style="left:{pos(fa):.2f}%;width:{FOLD_WIDTH:.2f}%" aria-hidden="true"></span>')
-    dots, lanes = [], [-9.0] * 5
+    dots, lanes = [], [-9.0] * 3
+    named = []
     for a in sorted(lib.authors.values(), key=born):
         x = pos((born(a) + a["died"]) / 2)
-        lane = next((i for i, end in enumerate(lanes) if x - end > 1.4), min(range(5), key=lambda i: lanes[i]))
+        lane = next((i for i, end in enumerate(lanes) if x - end > 1.0), min(range(3), key=lambda i: lanes[i]))
         lanes[lane] = x
         dots.append(f'<a class="lg-rb-dot lg-era-{ERAS.index(a["era"])}" href="/commentators/{a["id"]}/" style="left:{x:.2f}%;--lane:{lane}" '
                     f'title="{e(t("home.ribbon_voice", name=a["name"], dates=a["dates"]))}" aria-label="{e(t("home.ribbon_voice", name=a["name"], dates=a["dates"]))}"></a>')
-    years = "".join(f'<span style="left:{pos(y):.2f}%">{y}</span>' for y in (lo, 1000, 1500, 1900)
-                    if lo <= y <= hi and not (fold and fold[0] - 50 < y < fold[1] + 50))
+        if a["id"] in HOME_RIBBON_NAMES:
+            named.append(f'<a class="lg-rb-name" href="/commentators/{a["id"]}/" style="left:{x:.2f}%" tabindex="-1">{e(short_name(a))}</a>')
+    years = "".join(f'<span style="left:{x:.2f}%">{a}</span>' for _era, a, _b, x, _w in bands_)
+    years += f'<span style="left:100%">{bands_[-1][2] if bands_[-1][2] < 1950 else 1900}</span>'
     return (f'<div class="lg-ribbon" role="group" aria-label="{e(t("home.era_row"))}"><div class="lg-rb-dots">{"".join(dots)}</div>'
-            f'<div class="lg-rb-bands">{"".join(bands)}</div><div class="lg-rb-years" aria-hidden="true">{years}</div></div>')
+            f'<div class="lg-rb-bands">{"".join(bands)}</div><div class="lg-rb-names" aria-hidden="true">{"".join(named)}</div>'
+            f'<div class="lg-rb-years" aria-hidden="true">{years}</div></div>')
+
+
+# The voices named under the home ribbon, one an era where there is room.
+HOME_RIBBON_NAMES = ("augustine", "aquinas", "calvin", "spurgeon")
 
 
 def motto_greek(lib):
@@ -1975,7 +2063,8 @@ def home_hero(lib, cov, example=""):
         days = occasion_dates(data[oid], (year, year + 1, year + 2))
         spans = ",".join(f"{(d - datetime.timedelta(days=lead)).isoformat()}:{d.isoformat()}" for d in days)
         banners.append(f'<p class="lg-season-banner" data-season="{spans}" hidden><a href="{e(t(f"occasions.{oid}.path"))}">'
-                       f'<span aria-hidden="true">✦</span> {e(t("home.season", name=t(f"occasions.{oid}.name"), ref=passage_ref(lib, book, st, en)))}</a></p>')
+                       + (f'<span class="lg-advent" data-advent="{e(t("home.advent_week"))}" hidden></span>' if oid == "christmas" else "")
+                       + f'<span aria-hidden="true">✦</span> {e(t("home.season", name=t(f"occasions.{oid}.name"), ref=passage_ref(lib, book, st, en)))}</a></p>')
     season = "".join(banners)
     chips = []
     b, c, v = ref_parts(HOME_TRY[0])
@@ -1987,19 +2076,26 @@ def home_hero(lib, cov, example=""):
         chips.append(f'<a href="/commentators/{a["id"]}/">{e(short_name(a))} <i>{e(t("home.kind_commentator"))}</i></a>')
     trust = "".join(f'<li><a href="{h}">{e(t("home.trust." + k))}</a></li>'
                     for k, h in (("free", "/about/"), ("public", "/about/"), ("copied", "/about/"), ("data", "/open-data/")))
+    # On a wide screen the lead (motto, headline, search, Try, season) and the
+    # verse of the day sit side by side, so the search is on the first screen;
+    # the eras run under both.
     return f"""
 <section class="hero lg-hero">
-{motto_greek(lib)}<p class="eyebrow lg-motto">{motto}</p>
+{motto_greek(lib)}<div class="lg-hero-lead">
+<p class="eyebrow lg-motto">{motto}</p>
 <h1>{e(t("home.title"))}</h1>
 <p class="hero-sub">{e(t("home.lead"))}</p>
 {home_continue(lib)}
-{example}
 {search_box(lib, "home-q", key_hint=True, inline=False)}
 <p class="hero-try lg-try"><span>{e(t("search.try"))}</span> {" ".join(chips)}</p>
 {season}
+</div>
+{example}
+<div class="lg-hero-foot">
 {ribbon}<ul class="lg-era-row" aria-label="{e(t("home.era_row"))}">{names}</ul>
 <p class="lg-books"><a class="lg-books-all" href="/read/">{e(t("home.browse"))} {icon("arrow", 14)}</a></p>
 <ul class="lg-trust">{trust}</ul>
+</div>
 </section>"""
 
 
@@ -2042,14 +2138,24 @@ def home_page(lib):
     # said on each, where to start and its most-discussed verse. The full
     # chapter grid is on each book's page.
     cards_ = []
-    for book in dict.fromkeys(b for b, _c in sorted(cov, key=lambda bc: lib.chapters.index(bc))):
+    books_ = list(dict.fromkeys(b for b, _c in sorted(cov, key=lambda bc: lib.chapters.index(bc))))
+    # On wide screens the cards sit four to a row. The book with well-known
+    # passages, then the books with the most voices, take two columns, as
+    # many as it takes to fill the last row.
+    voices_in = {b: len({lib.works[c["work"]]["author"] for c in lib.comments_in_book(b)}) for b in books_}
+    ranked = sorted(books_, key=lambda b: (not any(x == b for x, _c in HOME_PASSAGES), -voices_in[b], books_.index(b)))
+    k = next(k for k in range(1, 5) if (len(books_) + k) % 4 == 0)
+    wide = set(ranked[:k])
+    for book in books_:
         mine = lib.comments_in_book(book)
         voices = len({lib.works[c["work"]]["author"] for c in mine})
         per = Counter(ref_parts(c["start"])[1] for c in mine)
         most = max(per.values()) or 1
         # Each cell carries its count; its name ("John 3: 473 excerpts") is
         # written on hover (web/logia.js), from the card's data-heat-label.
-        heat = "".join(f'<i style="opacity:{.15 + .85 * per.get(ch, 0) / most:.2f}" data-n="{per.get(ch, 0)}"></i>'
+        # A chapter with nothing on it yet is hatched, not the palest gold.
+        heat = "".join(f'<i style="opacity:{.15 + .85 * per.get(ch, 0) / most:.2f}" data-n="{per.get(ch, 0)}"></i>' if per.get(ch, 0)
+                       else '<i class="lg-none" data-n="0"></i>'
                        for ch in range(1, lib.books[book]["chapters"] + 1))
         top, n = Counter(c["start"] for c in mine).most_common(1)[0]
         tb, tc, tv = ref_parts(top)
@@ -2060,7 +2166,7 @@ def home_page(lib):
         known_html = (f'<span class="lg-bookcard-known"><span>{e(t("home.known_in"))}</span> '
                       + " · ".join(f'<a href="{chapter_url(book, c)}" title="{e(cname(lib, book))} {c}">{e(title)}</a>' for c, title in known)
                       + "</span>") if known else ""
-        cards_.append(f'<li class="lg-bookcard" data-book="/{book.lower()}/" data-name="{e(lib.books[book]["en"])}" '
+        cards_.append(f'<li class="lg-bookcard{" lg-bookcard-wide" if book in wide else ""}" data-book="/{book.lower()}/" data-name="{e(lib.books[book]["en"])}" '
                       f'data-heat-label="{e(t("book.heat_chapter", ref=cname(lib, book) + " {ch}", n="{n}"))}"><a class="lg-bookcard-name" href="/{book.lower()}/"><b>{e(lib.books[book]["en"])}</b>'
                       f'<span>{e(t("home.n_voices", n=voices))} · {e(t("home.n_chapters", n=lib.books[book]["chapters"]))}</span></a>'
                       f'<span class="lg-bookcard-heat{" lg-dense" if lib.books[book]["chapters"] > 60 else ""}" aria-hidden="true">{heat}</span>'
@@ -2078,7 +2184,7 @@ def home_page(lib):
         # By birth, as the dates read ("1812-1900" first among those dying later).
         people = sorted((a for a in lib.ordered_authors() if a["era"] == era), key=born)
         if people:
-            voices += (f'<section><h3 class="label">{e(t("eras." + era))}</h3><ul class="lg-people lg-people-flow">'
+            voices += (f'<section class="lg-era-{ERAS.index(era)}"><h3 class="label">{e(t("eras." + era))}</h3><ul class="lg-people lg-people-flow">'
                        + "".join(f'<li><a href="/commentators/{a["id"]}/"><b>{e(a["name"])}</b> '
                                  f'<span>{e(a["dates"])}</span></a></li>' for a in people) + "</ul></section>")
     # The first screen shows the idea: today's verse with three voices from
@@ -5697,7 +5803,7 @@ def work_page(lib, wid):
                                    (a["name"], f'/commentators/{a["id"]}/'))}
 <h1>{e(w["title"])}</h1><p class="dek lg-tp-by">{t("work.by", name=f'<a href="/commentators/{a["id"]}/">{e(a["name"])}</a>')} ({e(a["dates"])})</p>
 {imprint}
-<p class="actions">{begin}<a class="button ghost" href="{e(w["full_text_url"])}" rel="noopener">{e(t("work.full_text"))} ↗</a>{f' <a class="button ghost" href="/works/{wid}/fathers/">{e(t("catena.heading"))}</a>' if wid == "catena" else ""}</p></header>
+<p class="actions">{begin}<a class="button ghost" href="{e(w["full_text_url"])}" rel="noopener">{e(t("work.full_text"))} ↗</a>{f' <a class="button ghost" href="/works/{wid}/fathers/">{e(t("catena.heading"))}</a>' if wid == "catena" else ""}{f' <a class="button ghost" href="{preface_url(lib.prefaces[wid])}">{e(t("preface.button", year=lib.prefaces[wid]["year"]))}</a>' if wid in lib.prefaces else ""}</p></header>
 {search_within(t("search.within_work", title=w["title"]), "work", wid, t("search.within_placeholder"))}
 {secbar}
 {contents}
@@ -6054,6 +6160,50 @@ def text_page(lib, wid, x):
     return page(lib, f'{a["name"]}, {name}', html_body, path, current="/commentators/",
                 head_title=head_title, ld=(chapter_ld, crumbs),
                 description=t("text.description", name=a["name"], title=w["title"], where=name), meta=citation_meta(a, w, name))
+
+
+def preface_url(x):
+    return f'/works/{x["works"][0]}/preface/'
+
+
+def preface_text(x, text):
+    """A paragraph of a preface with the scan's misreadings corrected, in order, as excerpts are."""
+    for c in x["corrections"]:
+        text = text.replace(c["from"], c["to"])
+    return text
+
+
+def preface_page(lib, x):
+    """The preface an edition printed, copied from its scan: what its editors
+    said about how it was made and what its labels mean."""
+    wid = x["works"][0]
+    w = lib.works[wid]
+    path = preface_url(x)
+    parts, words = [], []
+    for sec in x["sections"]:
+        paras = [preface_text(x, p) for p in sec["paragraphs"]]
+        words += paras
+        sid = sec["heading"].lower()
+        body = "".join(f'<p class="lg-dateline">{e(p)}</p>' if len(p) < 40 else f"<p>{e(p)}</p>" for p in paras)
+        sign = f'<p class="lg-signed">{e(sec["signed"])}</p>' if sec.get("signed") else ""
+        parts.append(f'<section class="lg-section" id="{e(sid)}"><h2>{e(sec["heading"])}</h2>{body}{sign}</section>')
+    others = [f'<a href="/works/{o}/">{e(lib.works[o]["title"].split(":")[0])}{e(" (" + name_list(work_books(lib, o)) + ")") if work_books(lib, o) else ""}</a>'
+              for o in x["works"] if o in lib.works]
+    minutes = t("commentators.minutes", n=reading_minutes(" ".join(words)))
+    body = f"""
+<article class="lg-work-main lg-preface">
+<header class="page-head"><p class="eyebrow"><a href="/works/{wid}/"><i>{e(w["title"].split(":")[0])}</i></a></p>
+<h1>{e(x["title"])}</h1><p class="dek">{e(t("preface.dek", by=x["by"], edition=x["edition"]))}</p>
+<p class="lg-quiet lg-text-byline">{e(t("preface.byline", minutes=minutes))} · <a href="{e(x["source_url"])}" rel="noopener">{e(t("preface.scan"))} ↗</a></p>
+<p class="lg-quiet">{e(t("preface.works"))} {" · ".join(others)}</p></header>
+<p class="lg-guide-draft">{ai_mark(x["status"])} {e(t("preface.draft_note"))}</p>
+<div class="lg-whole">{"".join(parts)}</div>
+<p class="lg-quiet lg-whole-note">{e(t("preface.note", n=len(x["corrections"])))}</p>
+{last_line()}
+</article>"""
+    crumbs = breadcrumbs((t("commentators.title"), "/commentators/"), (w["title"], f"/works/{wid}/"), (x["title"], path))
+    return path, page(lib, x["title"], body, path, current="/commentators/", ld=(crumbs,),
+                      description=t("preface.description", title=x["title"], by=x["by"]))
 
 
 def last_line():
@@ -9735,6 +9885,10 @@ def build():
         for x in lib.texts.get(wid, []):
             write(f"/works/{wid}/{x['locus']}/", text_page(lib, wid, x))
             pages.append(f"/works/{wid}/{x['locus']}/")
+    for x in {id(x): x for x in lib.prefaces.values()}.values():
+        path, text = preface_page(lib, x)
+        write(path, text)
+        pages.append(path)
     if "catena" in lib.works:
         path, text = catena_fathers_page(lib)
         write(path, text)
