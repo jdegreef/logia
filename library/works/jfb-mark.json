@@ -1,0 +1,18 @@
+{
+ "id": "jfb-mark",
+ "author": "brown",
+ "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: Mark",
+ "divisions": "verse",
+ "edition": "Robert Jamieson, A. R. Fausset and David Brown, Commentary Critical and Explanatory on the Whole Bible (1871); the Gospels are David Brown's; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1871,
+ "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author and editor named (life + 70 years); David Brown died in 1897"
+ },
+ "source_kind": "digital",
+ "notes": "Mark 1-16 are CCEL jfb xi.ii ii-xvii, a page a chapter. Every note on Mark is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '13-16.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a section ('Mr 1:1-8. The Preaching and Baptism of John.') and the headings within one are on the verses they name, with any paragraph that follows them before the next verse note. Brown's notes on verses of John and Luke he sets inside Mark (from 'Joh 18:22:' or 'Lu 22:61:' to the next note on Mark) are on those books and are left out, as are the chapter headings and the introduction to the book. Notes on the same verses are kept together in entries of up to about 350 words. Where the Open Word Bible leaves a verse out, Brown's note on it stays on that verse number. The script that cut it is scripts/extract/mark/build_jfb.py.",
+ "status": "ai_draft"
+}

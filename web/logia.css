@@ -3715,3 +3715,9 @@ a[href*="archive.org"][title] { background-image: repeating-linear-gradient(0deg
 /* The home page's sections, one even gap apart. */
 main > .lg-hero ~ .lg-block { margin-top: 64px; }
 @media (max-width: 600px) { main > .lg-hero ~ .lg-block { margin-top: 48px; } }
+/* A pointer to a parallel note ("See on Mt 10:2-4") with that note folded under it (library/folds.json). */
+.cx-see, .lg-see { margin: 6px 0 12px; padding: 6px 10px; border-left: 2px solid var(--line); font-size: 15px; }
+.cx-see summary, .lg-see summary { cursor: pointer; color: var(--muted); font-size: 13.5px; }
+.cx-see[open] summary, .lg-see[open] summary { margin-bottom: 6px; }
+.cx-see p, .lg-see p { margin: 0 0 8px; }
+.cx-parallels { margin: 0 0 10px; font-size: 14px; }

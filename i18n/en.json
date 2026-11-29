@@ -735,6 +735,9 @@
     "word_for_word": "Word for word:",
     "no_xrefs": "No cross-references for this verse.",
     "xref_credit": "Cross-references from OpenBible.info (CC BY), most voted first.",
+    "see_note": "The note on {ref} it points to",
+    "see_open": "Read it with {ref}",
+    "parallels": "{author} compares:",
     "categories": {
       "grammar": "Grammar",
       "word_sense": "Word sense",
@@ -1414,6 +1417,9 @@
     "uncertain": "Uncertain",
     "xrefs": "Cross-references",
     "xref_credit": "Cross-references from OpenBible.info (CC BY), most voted first.",
+    "see_note": "The note on {ref} it points to",
+    "see_open": "Read it with {ref}",
+    "parallels": "{author} compares:",
     "open_chapter": "Read {chapter} with all its commentary",
     "nearby": "Every verse in the chapter",
     "nearby_title": "{ref}: {n} excerpts",
@@ -1485,6 +1491,14 @@
       "intro": "On the Epiphany, 6 January, the Revised Common Lectionary, the Roman Missal and the Book of Common Prayer read the coming of the wise men, Matthew 2:1–12.",
       "read": "Revised Common Lectionary, Roman Missal and Book of Common Prayer: Matthew 2:1–12."
     },
+    "presentation": {
+      "name": "The Presentation of the Lord",
+      "season": "Epiphany",
+      "path": "/presentation/",
+      "heading": "The Gospel for the Presentation of the Lord: {ref}",
+      "intro": "On 2 February, forty days after Christmas, the Revised Common Lectionary reads Jesus brought to the temple, with Simeon's song and Anna's thanks, Luke 2:22–40.",
+      "read": "Revised Common Lectionary: Luke 2:22–40."
+    },
     "ash-wednesday": {
       "name": "Ash Wednesday",
       "season": "Lent",
@@ -1501,12 +1515,44 @@
       "intro": "On 25 March, nine months before Christmas, the Revised Common Lectionary and the Roman Missal read the angel's message to Mary, Luke 1:26–38. When the day falls in Holy Week or Easter Week it is kept later.",
       "read": "Revised Common Lectionary and Roman Missal: Luke 1:26–38."
     },
+    "monday-of-holy-week": {
+      "name": "Monday of Holy Week",
+      "season": "Holy Week",
+      "path": "/monday-of-holy-week/",
+      "heading": "The Gospel for Monday of Holy Week: {ref}",
+      "intro": "On the Monday of Holy Week the Revised Common Lectionary reads Mary anointing Jesus at Bethany, John 12:1–11.",
+      "read": "Revised Common Lectionary: John 12:1–11."
+    },
+    "tuesday-of-holy-week": {
+      "name": "Tuesday of Holy Week",
+      "season": "Holy Week",
+      "path": "/tuesday-of-holy-week/",
+      "heading": "The Gospel for Tuesday of Holy Week: {ref}",
+      "intro": "On the Tuesday of Holy Week the Revised Common Lectionary reads the Greeks who ask to see Jesus, and the grain of wheat that falls into the ground, John 12:20–36.",
+      "read": "Revised Common Lectionary: John 12:20–36."
+    },
+    "wednesday-of-holy-week": {
+      "name": "Wednesday of Holy Week",
+      "season": "Holy Week",
+      "path": "/wednesday-of-holy-week/",
+      "heading": "The Gospel for Wednesday of Holy Week: {ref}",
+      "intro": "On the Wednesday of Holy Week the Revised Common Lectionary reads Jesus foretelling his betrayal, and Judas going out into the night, John 13:21–32.",
+      "read": "Revised Common Lectionary: John 13:21–32."
+    },
     "christmas": {
       "name": "Christmas Day",
       "season": "Christmas",
       "path": "/christmas/",
       "intro": "John's prologue is read on Christmas Day. The Revised Common Lectionary and the Book of Common Prayer read John 1:1–14, and the Roman Missal reads John 1:1–18 at the Mass during the Day. Below is what the church has said about it, from the early church to the 1800s.",
       "read": "Revised Common Lectionary and Book of Common Prayer: John 1:1–14. Roman Missal: John 1:1–18."
+    },
+    "holy-name": {
+      "name": "The Holy Name of Jesus",
+      "season": "Christmas",
+      "path": "/holy-name/",
+      "heading": "The Gospel for the Holy Name of Jesus: {ref}",
+      "intro": "On 1 January, the eighth day of Christmas, the Revised Common Lectionary reads the shepherds' visit and the naming of Jesus, Luke 2:15–21.",
+      "read": "Revised Common Lectionary: Luke 2:15–21."
     },
     "maundy-thursday": {
       "name": "Maundy Thursday",
@@ -1537,12 +1583,36 @@
       "intro": "On the Sunday after Easter the Revised Common Lectionary and the Roman Missal read John 20:19–31 every year: Jesus appears to the disciples, and then to Thomas. The Orthodox Church reads it on Thomas Sunday.",
       "read": "Revised Common Lectionary and Roman Missal, every year: John 20:19–31. Orthodox: Thomas Sunday."
     },
+    "ascension": {
+      "name": "The Ascension",
+      "season": "Easter",
+      "path": "/ascension/",
+      "heading": "The Gospel for the Ascension: {ref}",
+      "intro": "On Ascension Day, the fortieth day of Easter, the Revised Common Lectionary reads Luke's account of Jesus blessing the disciples and being carried up into heaven, Luke 24:44–53.",
+      "read": "Revised Common Lectionary: Luke 24:44–53."
+    },
     "pentecost": {
       "name": "Pentecost",
       "season": "Pentecost",
       "path": "/pentecost/",
       "intro": "At Pentecost in Year B, the year that begins in Advent 2026, the Revised Common Lectionary reads Jesus's promise of the Advocate, John 15:26–27 and 16:4b–15. This page shows the whole of John 15:26–16:15.",
       "read": "Revised Common Lectionary, Year B: John 15:26–27; 16:4b–15."
+    },
+    "visitation": {
+      "name": "The Visitation",
+      "season": "Easter or after Pentecost",
+      "path": "/visitation/",
+      "heading": "The Gospel for the Visitation: {ref}",
+      "intro": "On 31 May the Revised Common Lectionary reads Mary's visit to Elizabeth and the Magnificat, Luke 1:39–57.",
+      "read": "Revised Common Lectionary: Luke 1:39–57."
+    },
+    "holy-cross": {
+      "name": "Holy Cross Day",
+      "season": "After Pentecost",
+      "path": "/holy-cross/",
+      "heading": "The Gospel for Holy Cross Day: {ref}",
+      "intro": "On 14 September the Revised Common Lectionary reads Jesus's words to Nicodemus: as Moses lifted up the serpent, so must the Son of Man be lifted up, John 3:13–17.",
+      "read": "Revised Common Lectionary: John 3:13–17."
     }
   },
   "open_data": {
@@ -1812,6 +1882,64 @@
         "walking": "Walking on the sea",
         "blind": "The man born blind",
         "lazarus": "Lazarus raised"
+      }
+    },
+    "canticles": {
+      "heading": "The Gospel canticles in Luke",
+      "title": "The Magnificat, Benedictus, Gloria and Nunc Dimittis: what the church fathers and later commentators said",
+      "description": "The four songs of Luke 1–2 that the church sings every day, with what the Fathers in the Catena Aurea, Calvin, Matthew Henry and others wrote on each.",
+      "dek": "Luke's first two chapters hold four songs that the church has sung at its daily prayers since early times: Mary's, Zechariah's, the angels' and Simeon's. Here is each in the Open Word Bible, with what the commentators in Logia wrote on it.",
+      "note": "Each is known by its first words in Latin: Magnificat (“my soul magnifies”), Benedictus (“blessed”), Gloria in excelsis (“glory in the highest”) and Nunc dimittis (“now you let depart”).",
+      "items": {
+        "magnificat": "The Magnificat: Mary's song",
+        "benedictus": "The Benedictus: Zechariah's song",
+        "gloria": "The Gloria: the angels' song",
+        "nunc-dimittis": "The Nunc Dimittis: Simeon's song"
+      }
+    },
+    "parables": {
+      "heading": "The parables in Matthew",
+      "title": "The parables of Jesus in Matthew: what the church fathers and later commentators said",
+      "description": "Fourteen parables in the Gospel of Matthew, from the sower to the sheep and the goats, with what Chrysostom, the Fathers in the Catena Aurea, Calvin, Matthew Henry, Wesley and others wrote on each.",
+      "dek": "Here are the parables of Matthew's Gospel in order, each in the Open Word Bible, with what the commentators in Logia wrote on it.",
+      "note": "Lists of the parables differ, since a short saying with an image can be counted as one or not.",
+      "items": {
+        "sower": "The sower",
+        "weeds": "The weeds among the wheat",
+        "mustard": "The mustard seed and the yeast",
+        "treasure": "The hidden treasure and the pearl",
+        "net": "The net",
+        "sheep": "The sheep that strays",
+        "unforgiving": "The servant who would not forgive",
+        "workers": "The workers in the vineyard",
+        "two-sons": "The two sons",
+        "tenants": "The wicked tenants",
+        "banquet": "The wedding banquet",
+        "bridesmaids": "The ten bridesmaids",
+        "talents": "The talents",
+        "sheep-goats": "The sheep and the goats"
+      }
+    },
+    "parables-luke": {
+      "heading": "The parables in Luke",
+      "title": "The parables of Jesus in Luke: what the church fathers and later commentators said",
+      "description": "Thirteen parables in the Gospel of Luke, from the good Samaritan to the prodigal son, with what the Fathers in the Catena Aurea, Calvin, Matthew Henry and Jamieson-Fausset-Brown wrote on each.",
+      "dek": "Many of Jesus's best-known parables are told only in Luke. Here they are in order, each in the Open Word Bible, with what the commentators in Logia wrote on it.",
+      "note": "Lists of the parables differ, since a short saying with an image can be counted as one or not.",
+      "items": {
+        "samaritan": "The good Samaritan",
+        "midnight": "The friend at midnight",
+        "rich-fool": "The rich fool",
+        "fig-tree": "The barren fig tree",
+        "dinner": "The great dinner",
+        "lost-sheep": "The lost sheep",
+        "coin": "The lost coin",
+        "two-sons": "The prodigal son and his brother",
+        "manager": "The shrewd manager",
+        "lazarus": "The rich man and Lazarus",
+        "widow": "The widow and the judge",
+        "pharisee": "The Pharisee and the tax collector",
+        "minas": "The ten minas"
       }
     }
   },
@@ -2118,6 +2246,10 @@
     },
     "added": "Added, newest first",
     "row_note": "{books} · {n} excerpts",
+    "wanted": "Still to come, by the Sunday readings",
+    "wanted_dek": "{share}% of the {n} readings of the Revised Common Lectionary are in a book Logia has commentary on. These are the books that would bring in the most of the rest:",
+    "wanted_row": "{n} readings",
+    "wanted_note": "{gospels} Sunday Gospel readings have fewer than four commentaries on them so far. The list is worked out from the library each time it changes.",
     "feed": "Follow by feed",
     "feed_note": "Paste this address into a feed reader to hear of each new commentary.",
     "feed_title": "New on Logia",

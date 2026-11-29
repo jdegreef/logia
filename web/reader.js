@@ -345,7 +345,7 @@
     $("#n-comm").textContent = voices.length;
     $("#n-words").textContent = DATA.wordCounts[v] || 0;
     $("#n-notes").textContent = rs.reduce(function (sum, r) { return sum + r.notes; }, 0);
-    $("#n-xref").textContent = (DATA.crossrefs[v] || []).length;
+    $("#n-xref").textContent = (DATA.crossrefs[v] || []).length + ((DATA.parallels || {})[v] || []).length;
     document.querySelectorAll(".cx-tabs button").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === state.tab); });
     renderRail();
     var keep = $("#pb").scrollTop;
@@ -547,6 +547,16 @@
           esc(fmt(U.read_it_on, { ref: r.ref })) + "</a></div></div>";
       }).join("") + "</section>";
   }
+  // A pointer to the commentator's note on a parallel passage ("See on
+  // Mt 10:2-4"), with that note folded under it (library/folds.json).
+  function seeNotes(e) {
+    return (e.see || []).map(function (n) {
+      return '<details class="cx-see"><summary>' + esc(fmt(U.see_note, { ref: n.ref })) + "</summary>" +
+        (n.heading ? '<div class="cx-lemma">' + esc(n.heading) + "</div>" : "") +
+        n.text.split(/\n\s*\n/).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") +
+        '<p class="cx-hint"><a href="' + esc(n.href) + '">' + esc(fmt(U.see_open, { ref: n.ref })) + "</a></p></details>";
+    }).join("");
+  }
   // A voice's excerpts on a verse: where each sits, its lemma, its text.
   function excerptsHtml(w, es) {
     return es.map(function (e) {
@@ -555,7 +565,7 @@
       var range = where ? '<div class="cx-range">' + esc(where) + "</div>" : "";
       var lemma = e.heading && e.excerpt.replace(/^\s*\d+\.\s*/, "").toLowerCase().indexOf(e.heading.toLowerCase()) !== 0
         ? '<div class="cx-lemma' + (RUNHEAD.test(e.heading) ? " cx-runhead" : "") + '">' + esc(e.heading) + "</div>" : "";
-      return range + lemma + paras(linked(e.excerpt, e.cites, e.speakers)) + traced(e);
+      return range + lemma + paras(linked(e.excerpt, e.cites, e.speakers)) + seeNotes(e) + traced(e);
     }).join("");
   }
   // Under a voice's name: how much it says here and where in the work, and
@@ -846,8 +856,14 @@
   }
   function xrefTab() {
     var xs = DATA.crossrefs[state.verse] || [];
-    if (!xs.length) return '<p class="cx-empty">' + esc(U.no_xrefs) + "</p>";
-    return '<div class="cx-xr">' + xs.map(function (x) {
+    // Wesley's notes that only list the parallel places, shown here as his.
+    var theirs = ((DATA.parallels || {})[state.verse] || []).map(function (p) {
+      return '<p class="cx-parallels"><b>' + esc(fmt(U.parallels, { author: p.author })) + "</b> " + p.links.map(function (x) {
+        return x.href ? '<a href="' + esc(x.href) + '">' + esc(x.label) + "</a>" : esc(x.label);
+      }).join(", ") + "</p>";
+    }).join("");
+    if (!xs.length) return theirs || '<p class="cx-empty">' + esc(U.no_xrefs) + "</p>";
+    return theirs + '<div class="cx-xr">' + xs.map(function (x) {
       // Every chapter of the Bible is in Logia, so a reference opens here.
       var p = x.split(".");
       var verse = (p[2] || "").split("-")[0];
