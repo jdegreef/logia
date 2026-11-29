@@ -615,18 +615,13 @@
   "LUK": {
    "verses": 1149,
    "no_voice": 1,
-   "one_voice": 8,
+   "one_voice": 3,
    "no_voice_at": [
     "LUK.6.18"
    ],
    "one_voice_at": [
     "LUK.4.37",
-    "LUK.12.55",
-    "LUK.15.9",
-    "LUK.17.35",
-    "LUK.20.35",
     "LUK.20.40",
-    "LUK.22.8",
     "LUK.22.23"
    ]
   },
@@ -860,19 +855,6 @@
     "readings": 1
    }
   ],
-  "thin_gospels": [
-   {
-    "date": "2028-03-05",
-    "day": "First Sunday in Lent",
-    "reading": "Luke 4:1-13",
-    "works": 3
-   },
-   {
-    "date": "2028-10-01",
-    "day": "Proper 21 (26)",
-    "reading": "Luke 16:19-31",
-    "works": 3
-   }
-  ]
+  "thin_gospels": []
  }
 }
