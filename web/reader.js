@@ -44,8 +44,31 @@
   }
   var shownBy = function (w) {
     // A voice opened since "Only unread" was chosen stays, so it doesn't vanish as it is read.
-    return state.eras.has(w.era) && state.kinds.has(w.kind) && !(state.unread && isHeard(w, state.verse) && !(state.kept || {})[w.work_id]);
+    return state.eras.has(w.era) && state.kinds.has(w.kind) && !(state.unread && isHeard(w, state.verse) && !(state.kept || {})[w.work_id]) &&
+      inPreset(w);
   };
+  // A fair spread in one tap (the presets over the filter, logia-preset):
+  // one voice from each era, or one from each family of churches (early,
+  // Catholic, Orthodox, Protestant), the one who wrote most on the verse;
+  // or only the voices the reader has pinned.
+  try { state.preset = localStorage.getItem("logia-preset") || ""; } catch (e) { state.preset = ""; }
+  function presetPicks(v, field) {
+    var best = {};
+    works.forEach(function (w) {
+      var es = entriesFor(w, v);
+      if (!es.length) return;
+      var n = es.reduce(function (k, e) { return k + (e.excerpt || "").length; }, 0), g = w[field];
+      if (!best[g] || n > best[g].n) best[g] = { n: n, id: w.work_id };
+    });
+    var ids = {};
+    Object.keys(best).forEach(function (g) { ids[best[g].id] = true; });
+    return ids;
+  }
+  function inPreset(w) {
+    if (state.preset === "pinned") return isPinned(w) || !pinned.length;
+    if (state.preset === "era" || state.preset === "kind") return !!presetPicks(state.verse, state.preset)[w.work_id];
+    return true;
+  }
   var Account = window.LogiaAccount;
   var CHAPTER = DATA.book + "." + DATA.chapter;
   // A comment's key: <work>.<BOOK>.<chapter>.<verse> (backend/logia/ in open-word-bible).
@@ -284,9 +307,10 @@
   // (or filtered out) are faded.
   function renderRail() {
     var lo = 200, hi = 1950, pos = function (y) { return ((y - lo) / (hi - lo)) * 100; };
-    // At most two rows, dots allowed to touch: a flat strip, so the first
-    // voices fit above the fold.
-    var width = $("#rail").offsetWidth || 480, DOT = 11, ROWS = 2;
+    // At most three rows, dots a hair apart: a flat strip, so the first
+    // voices fit above the fold, and voices who died within a few years of
+    // each other (Delitzsch, Spurgeon, Fausset) still each show whole.
+    var width = $("#rail").offsetWidth || 480, DOT = 14, ROWS = 3;
     var h = "", rows = [];
     [300, 600, 900, 1200, 1500, 1800].forEach(function (t) { h += '<span class="cx-tick" style="left:' + pos(t) + '%">' + t + "</span>"; });
     works.slice().sort(function (a, b) { return a.died - b.died; }).forEach(function (w) {
@@ -296,6 +320,8 @@
       while (row < ROWS - 1 && rows[row] !== undefined && px - rows[row] < DOT) row++;
       // Still touching on the last row: step aside, with a hairline back to the year.
       var dx = rows[row] !== undefined && px - rows[row] < DOT ? rows[row] + DOT - px : 0;
+      // Never past the strip's right end, where the panel would cut it off.
+      if (px + dx > width - DOT / 2) dx = Math.max(0, width - DOT / 2 - px);
       if (dx) { px += dx; x = px / width * 100; }
       rows[row] = px;
       h += '<button type="button" class="cx-dot lg-era-' + ERAS.indexOf(w.era) + (on ? "" : " cx-off") + (dx ? " cx-nudged" : "") +
@@ -609,8 +635,8 @@
   // Under a voice's name: how much it says here and where in the work, and
   // for a Catena, the Fathers it quotes.
   function facts(w, es, words) {
-    // Where in the work, and how many excerpts when more than one; the
-    // reading time sits apart, on the right.
+    // Where in the work, how many excerpts when more than one, and the
+    // reading time.
     var bits = [];
     var firsts = es.map(function (e) { return e.locus ? +e.locus.split(".")[0] : NaN; }).filter(function (n) { return !isNaN(n); });
     if (firsts.length && Array.isArray(w.divisions) && w.divisions.length) {
@@ -622,7 +648,10 @@
     es.forEach(function (e) { (e.speakers || []).forEach(function (s) { if (who.indexOf(s.who) < 0) who.push(s.who); }); });
     var names = who.map(function (k) { return (U.fathers || {})[k]; }).filter(Boolean);
     var quoting = names.length ? '<div class="cx-quoting">' + esc(fmt(U.quoting, { names: names.join(", ") })) + "</div>" : "";
-    return '<div class="cx-facts"><span>' + esc(bits.join(" · ")) + '</span><span class="cx-time">' + esc(fmt(U.facts_time, { min: Math.max(1, Math.round(words / 200)) })) + "</span></div>" + quoting;
+    // The reading time ends the same line in every row, so it never sits
+    // alone where a voice has no homily or count to show.
+    bits.push(fmt(U.facts_time, { min: Math.max(1, Math.round(words / 200)) }));
+    return '<div class="cx-facts"><span>' + esc(bits.join(" · ")) + "</span></div>" + quoting;
   }
   // Two rows of filter chips over the voices on a verse: the eras, then the
   // traditions, each with how many voices on this verse it holds. A chip is
@@ -642,8 +671,12 @@
     // "Filter · 10 voices", or "Filter · 3 of 10 voices" when some are hidden.
     var shownN = on.filter(shownBy).length;
     var label = shownN === on.length ? fmt(U.filter_all, { n: on.length }) : fmt(U.filter_some, { n: shownN, total: on.length });
+    var presets = [["", U.preset_all], ["era", U.preset_era], ["kind", U.preset_kind]].concat(pinned.length ? [["pinned", U.pinned]] : [])
+      .map(function (p) { return '<button type="button" class="cx-chip" data-preset="' + p[0] + '" aria-pressed="' + (state.preset === p[0]) + '">' + esc(p[1]) + "</button>"; }).join("");
     return '<details class="cx-filter-box"' + (state.filtersOpen ? " open" : "") + '><summary class="cx-chip' + (shownN < on.length ? " cx-filter-on" : "") + '">' +
-      ICON.filter + esc(label) + '</summary><div class="cx-filters">' + row("era", ERAS, U.show_eras, U.eras, state.eras, "era", U.filter_era) +
+      ICON.filter + esc(label) + '</summary><div class="cx-filters">' +
+      '<div class="cx-chips cx-presets" role="group" aria-label="' + esc(U.preset_label) + '"><span class="cx-chips-label" aria-hidden="true">' + esc(U.preset_title) + "</span>" + presets + "</div>" +
+      row("era", ERAS, U.show_eras, U.eras, state.eras, "era", U.filter_era) +
       row("kind", KINDS, U.show_kinds, U.kinds, state.kinds, "kind", U.filter_kind) +
       (off ? '<button type="button" class="cx-chip-all" data-show-all>' + esc(fmt(U.show_all, { n: on.length })) + "</button>" : "") +
       (on.some(function (w) { return isHeard(w, v); })
@@ -671,10 +704,17 @@
       var ws = works.filter(function (w) { return w.era === era && shownBy(w) && entriesFor(w, v).length && !isPinned(w); });
       if (ws.length) groups.push({ label: U.eras[era], ws: ws, era: ERAS.indexOf(era) });
     });
+    // With many voices, a row that jumps to each era's heading in the panel.
+    var eraGroups = groups.filter(function (g) { return g.era >= 0; });
+    if (eraGroups.length >= 3 && shown.length >= 5) {
+      h += '<nav class="cx-era-jumps" aria-label="' + esc(U.era_jumps) + '">' + eraGroups.map(function (g) {
+        return '<button type="button" class="lg-era-' + g.era + '" data-jump-era="' + g.era + '">' + esc(g.label) + ' <span class="cx-chip-n">' + g.ws.length + "</span></button>";
+      }).join("") + "</nav>";
+    }
     groups.forEach(function (g) {
       var ws = g.ws;
       any = true;
-      h += '<div class="cx-era' + (g.era >= 0 ? " lg-era-" + g.era : "") + '">' + esc(g.label) + "</div>";
+      h += '<div class="cx-era' + (g.era >= 0 ? " lg-era-" + g.era : "") + '"' + (g.era >= 0 ? ' id="era-' + g.era + '"' : "") + ">" + esc(g.label) + "</div>";
       ws.forEach(function (w) {
         var es = entriesFor(w, v);
         var body = excerptsHtml(w, es);
@@ -701,7 +741,7 @@
           facts(w, es, words) +
           (open ? "" : '<button type="button" class="cx-peek" data-toggle="' + w.work_id + '">' + esc(peek) + "</button>") +
           '<div class="cx-body" id="cb-' + w.work_id + '"' + (open ? "" : " hidden") + ">" +
-          '<div class="cx-work"><a href="' + w.work_url + '"><i>' + esc(w.title) + "</i></a> · " + esc(w.edition_short) + "</div>" +
+          '<div class="cx-work"><a href="' + w.work_url + '" title="' + esc(w.title) + '"><i>' + esc(w.short || w.title) + "</i></a> · " + esc(w.edition_short) + "</div>" +
           '<div class="cx-ex' + (long ? " cx-clamp" : "") + '">' + body + "</div>" + originalHtml(w, es) +
           '<div class="cx-more">' + (long ? '<button type="button" data-expand>' + esc(fmt(U.read_all, { n: words.toLocaleString() })) + "</button>" : "") +
           (es[0].inFull ? '<a href="' + esc(es[0].inFull) + '">' +
@@ -939,7 +979,7 @@
     var cols = vs.filter(function (w) { return cmp.picked.indexOf(w.work_id) >= 0; }).map(function (w) {
       return '<section class="cx-col"><div class="cx-who"><a href="' + w.author_url + '"><b>' + esc(w.author) + "</b></a>" +
         '<span class="cx-d">' + esc(w.author_dates) + "</span></div>" +
-        '<div class="cx-work">' + esc(U.eras[w.era]) + " · <i>" + esc(w.title) + "</i></div>" +
+        '<div class="cx-work">' + esc(U.eras[w.era]) + " · <i>" + esc(w.short || w.title) + "</i></div>" +
         '<div class="cx-ex">' + excerptsHtml(w, entriesFor(w, v)) + "</div></section>";
     }).join("");
     $("#compare-ref").textContent = fmt(U.compare_on, { ref: REF(v) });
@@ -1117,6 +1157,61 @@
   }
   $("#prev").addEventListener("click", function () { step(-1); });
   $("#next").addEventListener("click", function () { step(1); });
+  // On a phone, a sideways swipe on the panel's head moves one verse (an
+  // up or down drag still moves the sheet).
+  (function () {
+    var head = document.querySelector(".cx-ph"), x0 = null, y0 = 0;
+    if (!head) return;
+    head.addEventListener("touchstart", function (e) { if (e.touches.length === 1) { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; } }, { passive: true });
+    head.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy) && !e.target.closest("#rail, .cx-tabs")) step(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  })();
+
+  // Who comments on which verse: one row per voice, one cell per verse,
+  // drawn when the box is first opened. A cell opens that voice on that verse.
+  (function () {
+    var box = document.getElementById("who-grid"), body = document.getElementById("who-grid-body");
+    if (!box || !body) return;
+    box.addEventListener("toggle", function () {
+      if (!box.open) return;
+      var ws = works.slice().sort(function (a, b) { return a.died - b.died; });
+      body.style.setProperty("--n", DATA.verses.length);
+      body.innerHTML = '<div class="cx-wg-head" aria-hidden="true"><span></span><span class="cx-wg-cells">' + DATA.verses.map(function (v) {
+        return "<i>" + (v === 1 || v % 5 === 0 ? v : "") + "</i>";
+      }).join("") + "</span><span></span></div>" + ws.map(function (w) {
+        var n = 0, cells = DATA.verses.map(function (v) {
+          if (!entriesFor(w, v).length) return "<i></i>";
+          n++;
+          return '<a class="lg-era-' + ERAS.indexOf(w.era) + (v === state.verse ? " cx-wg-cur" : "") + '" href="#v' + v + "-" + w.work_id + '" title="' +
+            esc(fmt(U.who_cell, { name: w.short_name || w.author, ref: REF(v) })) + '" aria-label="' + esc(fmt(U.who_cell, { name: w.short_name || w.author, ref: REF(v) })) + '"></a>';
+        }).join("");
+        return '<div class="cx-wg-row"><span class="cx-wg-name">' + esc(w.short_name || w.author) + '</span><span class="cx-wg-cells">' + cells +
+          '</span><span class="cx-wg-n">' + n + "</span></div>";
+      }).join("");
+    });
+  })();
+
+  // Focus: the chapter on its own, without the panel, the gutter or the
+  // tip. Picking a verse brings the commentary back.
+  (function () {
+    var btn = document.getElementById("focus");
+    if (!btn) return;
+    btn.hidden = false;
+    var set = function (on) {
+      document.body.classList.toggle("cx-focus", on);
+      btn.setAttribute("aria-pressed", on);
+      if (on) sheet("min");
+      requestAnimationFrame(drawGutter);
+    };
+    btn.addEventListener("click", function () { set(!document.body.classList.contains("cx-focus")); });
+    $("#text").addEventListener("click", function (e) {
+      if (document.body.classList.contains("cx-focus") && e.target.closest(".cx-verse")) set(false);
+    });
+  })();
   // The left and right arrow keys move a verse, when nothing else uses them:
   // not while typing, in a menu, the panel's tabs or the compare dialog.
   document.addEventListener("keydown", function (e) {
@@ -1158,6 +1253,20 @@
       refresh();
       var again = document.querySelector('[data-toggle="' + wid + '"].cx-toggle');
       if (again) again.focus();
+      return;
+    }
+    var jump = e.target.closest("[data-jump-era]");
+    if (jump) {
+      var head = document.getElementById("era-" + jump.getAttribute("data-jump-era"));
+      if (head) head.scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      return;
+    }
+    var preset = e.target.closest("[data-preset]");
+    if (preset) {
+      state.preset = preset.getAttribute("data-preset");
+      try { localStorage.setItem("logia-preset", state.preset); } catch (err) { /* storage blocked */ }
+      renderPanel();
+      var p2 = document.querySelector('[data-preset="' + state.preset + '"]'); if (p2) p2.focus();
       return;
     }
     if (e.target.closest("[data-unread]")) {

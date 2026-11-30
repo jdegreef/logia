@@ -25,6 +25,22 @@
   }
   function put(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); return true; } catch (e) { return false; } }
   function title() { return document.title.replace(/ · Logia$/, ""); }
+  // The page's short name ("Matthew 5:3", "Augustine on John 1"), not the
+  // title written for search engines; page() in scripts/build_site.py.
+  function label() {
+    var m = document.querySelector('meta[name="logia:label"]');
+    return (m && m.getAttribute("content")) || title();
+  }
+  // "today", "yesterday", "3 days ago", else the date itself.
+  function when(iso) {
+    if (!iso) return "";
+    var d = new Date(iso + "T00:00:00"), now = new Date();
+    var days = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - d) / 864e5);
+    if (days === 0) return T.today || iso;
+    if (days === 1) return T.yesterday || iso;
+    if (days > 1 && days < 7) return fmt(T.days_ago, { n: days }) || iso;
+    return iso;
+  }
 
   // The device asks for more contrast and the reader picks the paper mode on
   // purpose: remember it, so the boot script stops choosing contrast for them.
@@ -344,7 +360,7 @@
   var READABLE = /^\/(?:[0-9a-z]{3}\/\d+\/(?:\d+(?:-[\d.]+)?\/)?|works\/[a-z0-9-]+\/(?:\d+|[0-9a-z]{3}\/\d+)\/)$/;
   if (READABLE.test(location.pathname)) {
     var recent = get("logia-recent", []).filter(function (r) { return r.p !== location.pathname; });
-    recent.unshift({ p: location.pathname, t: title(), at: new Date().toISOString().slice(0, 10) });
+    recent.unshift({ p: location.pathname, t: label(), at: new Date().toISOString().slice(0, 10) });
     put("logia-recent", recent.slice(0, 20));
   }
 
@@ -364,7 +380,8 @@
       var rs = get("logia-recent", []);
       recentList.innerHTML = "<h2>" + esc(T.recent_heading) + "</h2>" + (rs.length
         ? '<ol class="lg-recent">' + rs.map(function (r) {
-          return '<li><a href="' + esc(r.p) + '">' + esc(r.t) + '</a> <span class="lg-quiet">' + esc(r.at) + "</span></li>";
+          // Older entries kept the long title: show its first part.
+          return '<li><a href="' + esc(r.p) + '">' + esc(String(r.t).split(/ meaning: | · |: (?=\d+ commentators)/)[0]) + '</a> <span class="lg-quiet">' + esc(when(r.at)) + "</span></li>";
         }).join("") + '</ol><p><button type="button" class="button ghost" data-clear>' + esc(T.recent_clear) + "</button></p>"
         : '<p class="lg-quiet">' + esc(T.recent_none) + "</p>");
     };

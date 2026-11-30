@@ -114,8 +114,12 @@ def advent_page(lib):
 <h1>{e(t("plans.advent_heading"))}</h1><p class="dek">{e(t("plans.advent_dek", year=ADVENT_YEAR))}</p>
 {calendar_link("/advent.ics")}</header>
 {advent_wreath()}
+{B.plan_tools()}
 <ol class="lg-plan-days">{"".join(rows)}</ol>
 <p class="lg-quiet">{e(t("plans.advent_note"))} <a href="{e(t("occasions.christmas.path"))}">{e(t("plans.christmas_link"))}</a></p>
+{B.plan_data(f"advent-{ADVENT_YEAR}", t("plans.advent_heading"), "/advent/", [
+        {"label": passage_label(lib, book, start, end), "href": passage_href(lib, book, start, end), "date": d.isoformat(),
+         "paths": [passage_href(lib, book, start, end).split("#")[0]]} for d, book, start, end, _n in days], dated=True)}
 </article>"""
     return B.page(lib, t("plans.advent_heading"), body, "/advent/", current="/read/",
                   head_title=t("plans.advent_title", year=ADVENT_YEAR) + " · Logia",
@@ -163,8 +167,12 @@ def book_plan_page(lib, book, n_days):
 <article class="lg-verse lg-plan">
 <header class="page-head"><p class="eyebrow"><a href="/plans/">{e(t("plans.eyebrow"))}</a> · <a href="/{book.lower()}/">{e(name)}</a></p>
 <h1>{e(heading)}</h1><p class="dek">{e(t("plans.book_dek", book=name, n=len(days), chapters=lib.books[book]["chapters"]))}</p></header>
+{B.plan_tools()}
 <ol class="lg-plan-days">{"".join(rows)}</ol>
 <p class="lg-quiet">{e(t("plans.book_note"))}</p>
+{B.plan_data(f"book-{book.lower()}-{n_days}", heading, plan_url(book), [
+        {"label": chapters_label(name, chs), "href": B.chapter_url(book, chs[0]), "paths": [B.chapter_url(book, c) for c in chs]}
+        for chs in days])}
 </article>"""
     return B.page(lib, heading, body, plan_url(book), current="/read/", description=t("plans.book_description", book=name, n=len(days)),
                   ld=(B.breadcrumbs((t("plans.eyebrow"), "/plans/"), (heading, plan_url(book))),))
@@ -184,31 +192,47 @@ def calendar_link(href):
             f'<span class="lg-quiet">{e(t("plans.calendar_note"))}</span></p>')
 
 
-def plan_card(kicker, heading, row, href, first="", ics=""):
+def plan_card(kicker, heading, row, href, first="", ics="", pid=""):
     """A reading plan on /plans/: what kind and how long, its name, when it
-    runs, what day 1 holds, then Open and the calendar."""
+    runs, what day 1 holds, then Open and the calendar. web/plans.js shows
+    the reader's progress on a plan they have started (data-plan)."""
     first_html = f'<p class="lg-plan-first">{e(first)}</p>' if first else ""
     cal = (f'<a class="button ghost" href="{ics}" download>{B.icon("star", 15)} {e(t("plans.calendar_short"))}</a>' if ics else "")
-    return (f'<li class="lg-plan-card"><p class="lg-plan-kicker">{e(kicker)}</p><h3><a href="{href}">{e(heading)}</a></h3>'
+    return (f'<li class="lg-plan-card"{f' data-plan="{pid}"' if pid else ""}><p class="lg-plan-kicker">{e(kicker)}</p><h3><a href="{href}">{e(heading)}</a></h3>'
             f'<p class="lg-quiet">{e(row)}</p>{first_html}'
             f'<p class="lg-plan-go"><a class="button" href="{href}">{e(t("plans.start"))}</a>{cal}</p></li>')
+
+
+def chapters_label(name, chs):
+    """A day's chapters: "John 1", "John 1, 2", or a run as "Psalms 1–8"."""
+    if len(chs) > 2 and chs == list(range(chs[0], chs[-1] + 1)):
+        return f"{name} {chs[0]}–{chs[-1]}"
+    return ", ".join(f"{B.one(name)} {c}" for c in chs)
+
+
+def lent_first(lib, book):
+    """What day 1 of a Lent plan reads, as the plan's own page lists it."""
+    days = B.plan_days(lib, book, len(B.lent_days(B.LENT_YEAR)))
+    first = days[0]
+    return B.passage_ref(lib, book, first[0][1], first[-1][2])
 
 
 def plans_page(lib):
     days = advent_days(lib)
     _d, ab, a_start, a_end, _n = days[0]
     cards = [plan_card(t("plans.kicker_advent"), t("plans.advent_heading"), t("plans.advent_row"), "/advent/",
-                       t("plans.day_one", ref=passage_label(lib, ab, a_start, a_end)), "/advent.ics")]
+                       t("plans.day_one", ref=passage_label(lib, ab, a_start, a_end)), "/advent.ics", f"advent-{ADVENT_YEAR}")]
     cards += [plan_card(t("plans.kicker_lent"), t("plan.heading", book=lib.books[b]["en"], n=40), t("plans.lent_row", year=B.LENT_YEAR),
-                        f"/{b.lower()}/lent/", "", f"/{b.lower()}/lent.ics")
+                        f"/{b.lower()}/lent/", t("plans.day_one", ref=lent_first(lib, b)), f"/{b.lower()}/lent.ics", f"lent-{b.lower()}-{B.LENT_YEAR}")
               for b in LENT_PLANS if b in lent_books(lib)]
     books = []
     for b, n in book_plans(lib):
         plan = book_plan_days(lib, b, n)
         name = lib.books[b]["en"]
-        first = ", ".join(f"{B.one(name)} {c}" for c in plan[0])
+        first = chapters_label(name, plan[0])
         books.append(plan_card(t("plans.kicker_book", n=len(plan)), t("plans.book_heading", book=name, n=len(plan)),
-                               t("plans.book_row", chapters=lib.books[b]["chapters"]), plan_url(b), t("plans.day_one", ref=first)))
+                               t("plans.book_row", chapters=lib.books[b]["chapters"]), plan_url(b), t("plans.day_one", ref=first),
+                               pid=f"book-{b.lower()}-{n}"))
     body = f"""
 <header class="page-head"><p class="eyebrow">{e(t("occasions.eyebrow"))}</p>
 <h1>{e(t("plans.heading"))}</h1><p class="dek">{e(t("plans.dek"))}</p></header>
