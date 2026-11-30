@@ -4066,7 +4066,7 @@ a.lg-speaker:hover { color: var(--wj); }
 @media (prefers-reduced-motion: no-preference) {
   /* The chosen verse's gold stroke settles in under it. */
   .cx-verse.cx-on { animation: lg-stroke .45s ease-out; }
-  /* Voices arrive in the order of history, a breath apart. */
+  /* Voices arrive in the order of history, a breath apart (a slide only: a fade would fail contrast while it runs). */
   .cx-card { animation: lg-arrive .35s ease-out both; }
   .cx-card:nth-of-type(2) { animation-delay: 40ms; } .cx-card:nth-of-type(3) { animation-delay: 80ms; } .cx-card:nth-of-type(4) { animation-delay: 120ms; }
   .cx-card:nth-of-type(5) { animation-delay: 160ms; } .cx-card:nth-of-type(6) { animation-delay: 200ms; } .cx-card:nth-of-type(n+7) { animation-delay: 240ms; }
@@ -4075,7 +4075,7 @@ a.lg-speaker:hover { color: var(--wj); }
 }
 :root[data-motion="reduce"] :is(.cx-verse.cx-on, .cx-card, .lg-tl-life::before) { animation: none !important; }
 @keyframes lg-stroke { from { text-decoration-color: transparent; text-decoration-thickness: 0; } }
-@keyframes lg-arrive { from { opacity: 0; transform: translateY(5px); } }
+@keyframes lg-arrive { from { transform: translateY(6px); } }
 @keyframes lg-draw { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 @media print { .lg-palimpsest, .cx-bignum { color: #8a6418 !important; } .lg-palimpsest { display: none; } }
 /* Portraits (scripts/fetch_portraits.py) as one matched set of engravings: ink and paper, ringed in the era's colour. */
