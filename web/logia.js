@@ -986,7 +986,7 @@
       ev.preventDefault();
       var m = input.value.trim().match(/(\d+)\s*[:.\s]\s*(\d+)$/) || input.value.trim().match(/^(\d+)$/);
       var ch = m && +m[1], v = m && m[2] ? +m[2] : 1;
-      if (!m || !verses[ch] || v < 1 || v > verses[ch]) { note.textContent = form.getAttribute("data-none"); return; }
+      if (!m || !verses[ch] || v < 1 || v > verses[ch]) { note.textContent = form.getAttribute("data-none"); note.classList.add("lg-said"); return; }
       location.href = form.getAttribute("data-book") + ch + "/#v" + v;
     });
   });
@@ -1705,6 +1705,22 @@
   // Under an excerpt printed whole (verse and work pages): copy it with its
   // citation, or share a link to it (excerpt_actions in scripts/build_site.py).
   // Where the clipboard is refused, the text is shown to copy by hand.
+  // A citation of an excerpt in a common style. The work is cited as a book
+  // (its author, title, edition and year), the verse as where in it, and
+  // Logia's address as where it was read.
+  function citeAs(style, p) {
+    var names = String(p.author).split(" "), last = names.length > 1 ? names[names.length - 1] : p.author;
+    var first = names.length > 1 ? names.slice(0, -1).join(" ") : "";
+    var year = p.year ? String(p.year) : "n.d.";
+    if (style === "mla") return (first ? last + ", " + first : last) + ". \u201cOn " + p.ref + ".\u201d " + p.title + ", " + p.edition + ", " + year + ". Logia, " + p.url + ".";
+    if (style === "sbl") return p.author + ", " + p.title + " (" + p.edition + "; " + year + "), on " + p.ref + ", " + p.url + ".";
+    if (style === "bibtex") {
+      var key = String(p.key).replace(/[^A-Za-z0-9]+/g, "-");
+      return "@book{" + key + ",\n  author = {" + p.author + "},\n  title = {" + p.title + "},\n  note = {" + p.edition + "; on " + p.ref + "},\n  year = {" + year +
+        "},\n  url = {" + p.url + "}\n}";
+    }
+    return p.author + ", " + p.title + " (" + p.edition + ", " + year + "), on " + p.ref + ", " + p.url + ".";
+  }
   document.querySelectorAll(".lg-xact").forEach(function (box) {
     var note = box.querySelector(".lg-xact-note");
     function show(text, copy) {
@@ -1719,6 +1735,18 @@
     function copy(text, done) {
       if (!navigator.clipboard) return show(box.dataset.byHand, text);
       navigator.clipboard.writeText(text).then(function () { show(done); }, function () { show(box.dataset.byHand, text); });
+    }
+    // Cite as Chicago, SBL, MLA or BibTeX, from the excerpt's parts.
+    var parts = null;
+    try { parts = JSON.parse(box.dataset.citeParts || "null"); } catch (e) { parts = null; }
+    var citeRow = box.querySelector(".lg-xact-cite");
+    if (parts && citeRow) {
+      citeRow.hidden = false;
+      citeRow.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-cite-as]");
+        if (!b) return;
+        copy(citeAs(b.getAttribute("data-cite-as"), parts), fmt(box.dataset.citeDone, { style: b.textContent }));
+      });
     }
     box.querySelectorAll("[data-xact]").forEach(function (b) {
       b.hidden = false;
@@ -1735,13 +1763,49 @@
       });
     });
   });
+  // A verse page's strip of verses: one row around this verse, or every
+  // verse of the chapter in rows ("All 48").
+  document.querySelectorAll(".lg-vs-all").forEach(function (b) {
+    var row = b.parentNode.querySelector(".lg-near");
+    if (!row || row.children.length <= 12) return;
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      var on = !row.classList.contains("lg-near-wrap");
+      row.classList.toggle("lg-near-wrap", on);
+      b.setAttribute("aria-pressed", on);
+      b.textContent = on ? b.getAttribute("data-fewer") : b.getAttribute("data-all");
+      if (!on) { var cur = row.querySelector('[aria-current="page"]'); if (cur) row.scrollLeft = cur.offsetLeft - row.clientWidth / 2; }
+    });
+  });
+  // "New study sheet": every voice's excerpts on this verse, in page order,
+  // as a new sheet (web/sheets.js keeps sheets in localStorage "logia.sheets").
+  document.querySelectorAll("[data-verse-sheet]").forEach(function (b) {
+    var keys = [];
+    document.querySelectorAll("#voices article.lg-excerpt[id]").forEach(function (a) {
+      var k = a.id.split(".").slice(0, 4).join(".");
+      if (/^[a-z0-9-]+\.[1-3]?[A-Z]{2,3}\.\d+\.\d+$/.test(k) && keys.indexOf(k) < 0) keys.push(k);
+    });
+    if (!keys.length) return;
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      var x;
+      try { x = JSON.parse(localStorage.getItem("logia.sheets") || "null"); } catch (e) { x = null; }
+      if (!x || !x.sheets) x = { sheets: [], current: null };
+      var sheet = { id: Date.now().toString(36), title: b.getAttribute("data-verse-sheet"), items: keys.map(function (k) { return { k: k }; }) };
+      x.sheets.unshift(sheet); x.current = sheet.id;
+      try { localStorage.setItem("logia.sheets", JSON.stringify(x)); location.href = "/sheets/"; } catch (e) { /* storage blocked */ }
+    });
+  });
   // Verse and passage pages: compare two voices side by side (compare_dialog
   // in scripts/build_site.py). The names are chips, two of them chosen; each
   // column holds that voice's section as the page prints it, unfolded.
   var cmp = document.querySelector("dialog.lg-cmp"), cmpOpen = document.querySelector(".lg-cmp-open");
   var voicesHere = [].slice.call(document.querySelectorAll("section.lg-voice"));
   if (cmp && cmpOpen && cmp.showModal && voicesHere.length > 1) {
-    var picked = [voicesHere[0].id, voicesHere[voicesHere.length - 1].id];
+    // Two voices as far apart as the page has: the earliest, then the latest
+    // from another family of churches (and so most often another era too).
+    var other = voicesHere.slice(1).reverse().filter(function (sec) { return sec.getAttribute("data-kind") !== voicesHere[0].getAttribute("data-kind"); })[0];
+    var picked = [voicesHere[0].id, (other || voicesHere[voicesHere.length - 1]).id];
     var picks = cmp.querySelector(".lg-cmp-picks"), cols = cmp.querySelector(".lg-cmp-cols");
     var nameOf = function (sec) { var h = sec.querySelector("h3"); return h ? h.textContent.trim() : sec.id; };
     voicesHere.forEach(function (sec) {
@@ -3046,5 +3110,29 @@
     [].forEach.call(metas, function (m) { m.removeAttribute("media"); m.setAttribute("content", c); });
   }
   barColour();
+
+  // A page starts loading when the pointer rests on a link to it, or the
+  // finger goes down, so a verse's voices are there when it opens. Only
+  // this site's pages, once each, and not on a metered connection.
+  var fetched = {};
+  var thrifty = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ""));
+  function warm(e) {
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (thrifty || !a || a.target || a.hasAttribute("download") || a.origin !== location.origin) return;
+    var url = a.pathname + a.search;
+    if (fetched[url] || a.pathname === location.pathname || /\.(ics|json|xml|pdf|epub|zip)$/.test(a.pathname) || /^\/(signed-in|saved)\//.test(a.pathname)) return;
+    fetched[url] = true;
+    var l = document.createElement("link");
+    l.rel = "prefetch"; l.href = url;
+    document.head.appendChild(l);
+  }
+  var hold = null;
+  document.addEventListener("pointerover", function (e) {
+    if (e.pointerType !== "mouse") return;
+    clearTimeout(hold);
+    hold = setTimeout(function () { warm(e); }, 80);
+  });
+  document.addEventListener("pointerout", function () { clearTimeout(hold); });
+  document.addEventListener("pointerdown", warm, { passive: true });
   if ("MutationObserver" in window) new MutationObserver(barColour).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
 })();

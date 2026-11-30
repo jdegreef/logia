@@ -190,7 +190,9 @@ html { --lg-gold-ink: color-mix(in srgb, var(--gold) 64%, var(--text)); }
    one thing that stands out on a card. */
 .cx-who .cx-tag { border: 0; padding: 0; border-radius: 0; font-size: 12.5px; margin-left: -4px; }
 /* The dot between dates and tradition ends the dates, so a wrapped tradition never starts its line with it. */
-.cx-who .cx-d:has(+ .cx-tag)::after { content: "\00A0\00B7"; }
+/* The dot belongs to the tradition, so when the row wraps it goes down with it
+   and never ends the line above (round seven, idea 3). */
+.cx-who .cx-d + .cx-tag::before { content: "\00B7\00A0"; }
 /* A voice opens as two lines of its excerpt (web/reader.js); the chevron or
    the lines open it. */
 .cx-toggle { margin-left: auto; align-self: center; border: 0; background: none; padding: 4px; border-radius: 6px; color: var(--muted);
@@ -413,7 +415,7 @@ a.cx-cite:hover, a.lg-cite:hover { color: var(--accent); }
 .lg-vv-who a { color: var(--text); text-decoration: none; }
 .lg-vv-who a:hover b { color: var(--accent); }
 .lg-vv-who b { font-family: var(--display); font-weight: 600; font-size: 16px; }
-.lg-vv-who span { font-size: 12.5px; color: var(--muted); }
+.lg-vv-who span { font-size: 12.5px; color: var(--muted); flex-basis: 100%; }
 .lg-vv-text { margin: 0; font-family: var(--serif); font-size: 15.5px; line-height: 1.55; color: var(--muted); }
 .lg-vv-all { margin: 16px 0 0; font-size: 15px; }
 
@@ -1685,6 +1687,11 @@ html {
 .lg-verse-go input { width: 7em; max-width: 100%; padding: 7px 12px; border: 1px solid var(--line-strong); border-radius: 999px;
   background: var(--surface); color: var(--text); font: inherit; font-size: 15px; }
 .lg-verse-go .lg-quiet { font-size: 13px; flex-basis: 100%; }
+/* One line: the example is the box's placeholder, so the help line only
+   shows when it has something to say (round seven, idea 43). */
+.lg-verse-go { flex-wrap: nowrap; }
+.lg-verse-go .lg-quiet:not(.lg-said) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.lg-verse-go:has(.lg-said) { flex-wrap: wrap; }
 .lg-read-count { margin: 10px 0 0; font-size: 14px; }
 .lg-book-bar { position: sticky; top: var(--header-h); z-index: 20; display: flex; align-items: center; gap: 12px; margin: 0 0 8px;
   padding: 10px 0; background: var(--bg); border-bottom: 1px solid var(--line); }
@@ -3713,7 +3720,7 @@ a[href*="archive.org"][title] { background-image: repeating-linear-gradient(0deg
 /* The reader's tip folded to one line after the first chapter read. */
 .cx-tip-open { font-size: 13.5px; margin: 2px 0 12px; }
 /* The reader's timeline: a dot stepped aside where three voices share a decade, with a hairline back to its year. */
-.cx-dot.cx-nudged::after { content: ""; position: absolute; top: 50%; right: 100%; width: var(--dx); border-top: 1px solid var(--line-strong); }
+.cx-dot.cx-nudged::after { content: ""; position: absolute; top: 50%; left: auto; right: 100%; width: var(--dx); height: 0; background: none; border-top: 1px solid var(--line-strong); }
 /* Lifelines drawn like a plate in a historical atlas: a fine line with ticks at
    birth and death, thicker where the works Logia holds were published. */
 @media (min-width: 601px) {
@@ -3921,3 +3928,117 @@ main > .lg-hero ~ .lg-block { margin-top: 64px; }
 .lg-preface .lg-dateline { text-align: right; font-style: italic; }
 .lg-preface .lg-signed { text-align: right; font-variant: small-caps; letter-spacing: .06em; margin-top: 1em; }
 .lg-preface .lg-section h2 { margin-top: 2rem; }
+
+/* ---- Round seven ---------------------------------------------------- */
+
+/* Reading-plan progress (web/plans.js). */
+.lg-pp-bar { display: block; height: 6px; margin: 8px 0 4px; border-radius: 999px; background: color-mix(in srgb, var(--line) 70%, transparent); overflow: hidden; }
+.lg-pp-bar i { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+.lg-pp-book { max-width: 260px; margin-top: 6px; }
+.lg-pp-kick { margin: 0 0 2px; font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.lg-pp-day { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; }
+.lg-pp-day a { color: var(--text); text-decoration: none; }
+.lg-pp-day a:hover b { color: var(--accent); }
+.lg-pp-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 12px 0 0; }
+.lg-pp-small { margin: 14px 0 0; font-size: 13.5px; }
+.lg-pp-group { margin: 0 0 4px; font-weight: 600; }
+.lg-pp-date { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); }
+.lg-pp-date input { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 8px; padding: 6px 8px; }
+.lg-plan-tools { margin: 18px 0 24px; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+.lg-plan-tools[hidden], .lg-plan-end[hidden] { display: none; }
+.lg-plan-tools > p:first-child { margin-top: 0; }
+.lg-pp-head { padding-bottom: 4px; }
+.lg-pp-behind { margin: 14px 0 0; padding: 12px 14px; border-radius: var(--radius-sm); background: color-mix(in srgb, var(--gold, #b27a12) 10%, var(--surface)); }
+.lg-pp-behind p { margin: 0; }
+.lg-pp-behind p + p { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 8px; }
+.lg-pp-finished { margin: 4px 0 0; }
+.lg-pp-finished p { margin: 6px 0 0; }
+/* A day's tick on the plan's own list. */
+.lg-plan-days li:has(> .lg-pp-tick) { display: grid; grid-template-columns: 34px minmax(0, 1fr); column-gap: 10px; align-items: start; }
+.lg-plan-days li:has(> .lg-pp-tick) > :not(.lg-pp-tick) { grid-column: 2; }
+.lg-pp-tick { grid-row: 1 / span 3; width: 28px; height: 28px; margin-top: 1px; border: 2px solid var(--line-strong); border-radius: 50%; background: var(--bg);
+  color: #fff; font-size: 15px; font-weight: 700; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+.lg-pp-tick:hover { border-color: var(--accent); }
+.lg-pp-done .lg-pp-tick { background: var(--accent); border-color: var(--accent); }
+.lg-pp-done a { color: var(--muted); }
+.lg-pp-today { background: color-mix(in srgb, var(--accent) 6%, transparent); box-shadow: inset 3px 0 0 var(--accent); padding-left: 8px !important; }
+/* The cards on /plans/ and the home page. */
+.lg-pp-mine { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)) !important; }
+.lg-pp-card { margin: 8px 0 10px; }
+.lg-pp-home { margin: 0 0 22px; padding: 14px 18px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); border-radius: var(--radius-sm); background: var(--surface); }
+.lg-pp-home p { margin: 0; }
+.lg-pp-home p.lg-quiet { margin-top: 4px; font-size: 13.5px; }
+.lg-pp-list { list-style: none; margin: 0; padding: 0; }
+.lg-pp-list li { padding: 12px 0; border-bottom: 1px solid var(--line); }
+/* The card at the end of a day's reading. */
+.lg-plan-end { margin: 28px 0 8px; }
+.lg-pp-endcard { padding: 14px 18px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+.lg-pp-endcard .lg-pp-row:first-child { margin-top: 0; }
+.lg-pp-endcard p.lg-quiet { margin: 6px 0 0; font-size: 13.5px; }
+.lg-pp-ok { display: inline-flex; width: 22px; height: 22px; border-radius: 50%; align-items: center; justify-content: center; background: var(--accent); color: #fff; font-size: 13px; font-weight: 700; }
+
+/* Chapter reader: presets, era jumps, the who-wrote grid, focus. */
+.cx-presets { padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.cx-era-jumps { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 0 10px; padding: 2px 0 4px; }
+.cx-era-jumps::-webkit-scrollbar { display: none; }
+.cx-era-jumps button { flex: none; display: inline-flex; align-items: center; gap: 5px; font: inherit; font-size: 12.5px; font-weight: 600; color: var(--text);
+  background: var(--bg); border: 1px solid var(--line); border-left: 3px solid var(--era, var(--line)); border-radius: 6px; padding: 3px 9px; cursor: pointer; }
+.cx-era-jumps button:hover { border-color: var(--era, var(--accent)); }
+.cx-time-read { white-space: nowrap; }
+.cx-focus-btn { font: inherit; font-size: 13.5px; font-weight: 600; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; min-height: 32px; cursor: pointer; }
+.cx-focus-btn:hover, .cx-focus-btn[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.cx-focus-btn[hidden] { display: none; }
+body.cx-focus .cx-layout { grid-template-columns: minmax(0, 1fr); max-width: 720px; margin-left: auto; margin-right: auto; }
+body.cx-focus .cx-panel, body.cx-focus .cx-gutter, body.cx-focus .cx-sub, body.cx-focus .cx-who-grid, body.cx-focus .lg-hot { display: none !important; }
+body.cx-focus .cx-text { font-size: 1.06em; }
+.cx-who-grid { margin: 0 0 18px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+.cx-who-grid > summary { cursor: pointer; padding: 8px 14px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+.cx-who-grid > summary:hover { color: var(--accent); }
+.cx-who-grid[open] > summary { border-bottom: 1px solid var(--line); }
+.cx-wg { padding: 8px 14px 12px; overflow-x: auto; }
+.cx-wg-head, .cx-wg-row { display: grid; grid-template-columns: 112px minmax(0, 1fr) 26px; gap: 8px; align-items: center; min-width: 360px; }
+.cx-wg-row { padding: 2px 0; }
+.cx-wg-name { font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cx-wg-n { font-size: 11.5px; color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+.cx-wg-cells { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 1px; }
+.cx-wg-cells > * { display: block; height: 12px; border-radius: 2px; }
+.cx-wg-cells > i { background: color-mix(in srgb, var(--line) 45%, transparent); }
+.cx-wg-head .cx-wg-cells > i { background: none; height: auto; font-style: normal; font-size: 10px; color: var(--muted); text-align: left; overflow: visible; white-space: nowrap; }
+.cx-wg-cells > a { background: var(--era, var(--accent)); }
+.cx-wg-cells > a:hover, .cx-wg-cells > a:focus-visible { outline: 2px solid var(--text); outline-offset: 0; }
+.cx-wg-cur { box-shadow: 0 0 0 2px var(--bg), 0 0 0 3px var(--text); }
+
+/* Book page: what the shades mean. */
+.lg-book-key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 6px 0 14px; font-size: 12.5px; color: var(--muted); }
+.lg-book-key .chap { display: inline-block; width: 16px; height: 16px; min-width: 0; padding: 0; border-radius: 4px; vertical-align: middle; }
+
+/* Verse page: the tools row, citation formats, the strip's "All". */
+.lg-vtools { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; margin: 16px 0; }
+.lg-vtools .lg-vprint, .lg-vtools > p { margin: 0; }
+.lg-vsheet[hidden] { display: none; }
+.lg-vs-all { flex: none; align-self: center; font: inherit; font-size: 12.5px; font-weight: 600; color: var(--muted); background: none; border: 1px solid var(--line); border-radius: 8px; padding: 4px 9px; cursor: pointer; }
+.lg-vs-all:hover, .lg-vs-all[aria-pressed="true"] { color: var(--accent); border-color: var(--accent); }
+.lg-near.lg-near-wrap { flex-wrap: wrap; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+.lg-xact-cite { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; margin: 2px 0 0; font-size: 13px; }
+.lg-xact-cite[hidden] { display: none; }
+.lg-xact-cite > span { color: var(--muted); }
+.lg-xact .lg-xact-cite button { padding: 2px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; }
+.lg-parallels { margin: 6px 0 0; font-size: 14px; display: flex; flex-wrap: wrap; gap: 4px 10px; }
+
+/* Readings: the same story in the other Gospels. */
+.lg-sunday-par { margin: 10px 0 0; font-size: 13.5px; }
+.lg-sunday-par p { margin: 0 0 4px; color: var(--muted); }
+.lg-sunday-par ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+
+/* Your Logia (/saved/). */
+.lg-saved-tabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 6px 0 26px; padding: 2px 0 6px; border-bottom: 1px solid var(--line); }
+.lg-saved-tabs::-webkit-scrollbar { display: none; }
+.lg-saved-tabs a { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; min-height: 36px; border-radius: 999px; border: 1px solid var(--line);
+  color: var(--text); text-decoration: none; font-size: 14px; font-weight: 600; background: var(--surface); }
+.lg-saved-tabs a:hover { border-color: var(--accent); color: var(--accent); }
+.lg-saved-n:empty { display: none; }
+.lg-saved-n { font-size: 12px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+.lg-saved-eg { margin: 0 0 6px; font-size: 11px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+.lg-saved-kept button { margin-left: 6px; }
+.cx-filters .cx-presets .cx-chip[aria-pressed="false"] { text-decoration: none; background: var(--bg); border-color: var(--line); color: var(--text); }
+.lg-vtools .button { min-height: 34px; padding: 5px 14px; font-size: 13.5px; }
