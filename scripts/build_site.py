@@ -122,7 +122,44 @@ def default_wording(text):
         i = defaults.get(m[1], 0)
         return options[i] if i < len(options) else options[0]
 
-    return LINE.sub(" ", SPAN.sub(choose, text or ""))
+    return typeset(LINE.sub(" ", SPAN.sub(choose, text or "")))
+
+
+# The Open Word Bible's text is typed with typewriter marks ("Blessed..., it's,
+# three full stops). On the page they are set as a printer would: curly
+# quotation marks and apostrophes, and one ellipsis. Only how the marks look
+# changes; the imported text is left as it is. Keep in step with typeset() in
+# web/reader.js.
+TYPESET = ((re.compile(r"\.(?: ?\.){2}"), "\u2026"),
+           (re.compile(r'"(?=[\w\u2018\'(\[\u2014\u2013{])'), "\u201c"), (re.compile(r'"'), "\u201d"),
+           (re.compile(r"(?<=\w)'"), "\u2019"), (re.compile(r"'(?=\w)"), "\u2018"), (re.compile(r"'"), "\u2019"))
+
+
+def typeset(text):
+    for pattern, mark in TYPESET:
+        text = pattern.sub(mark, text)
+    return text
+
+
+# "The LORD" and "Lord GOD", for the divine name, in capitals and small
+# capitals as English Bibles set them: the first letter full size, the rest
+# smaller. The letters stay capitals, so copied text still reads "LORD".
+DIVINE_CAPS = re.compile(r"\b(L)(ORD)\b|\b(G)(OD)\b")
+SKIP_TEXT = re.compile(r"(<(script|style|title|textarea)\b.*?</\2>|<[^>]*>)", re.S)
+
+
+def divine_caps(html):
+    """Every LORD and GOD in a page's text (not in its tags, scripts or title)
+    in capitals and small capitals."""
+    def caps(m):
+        return f'{m[1] or m[3]}<span class="lg-sc">{m[2] or m[4]}</span>'
+    out, pos = [], 0
+    for m in SKIP_TEXT.finditer(html):
+        out.append(DIVINE_CAPS.sub(caps, html[pos:m.start()]))
+        out.append(m.group(0))
+        pos = m.end()
+    out.append(DIVINE_CAPS.sub(caps, html[pos:]))
+    return "".join(out)
 LEADING_GAPS = {"compact": 5, "normal": 7, "spacious": 9}
 
 # Applies saved settings before the first paint, so a page never flashes the
@@ -347,9 +384,13 @@ def plural(word):
 
 
 def locus_label(work, locus):
-    """'4.1' in Chrysostom -> 'Homily 4, section 1'."""
+    """'4.1' in Chrysostom -> 'Homily 4 §1': a section with the section sign,
+    as scholarly editions cite it ('Tractate 12 §3')."""
     names = [n if i == 0 else n.lower() for i, n in enumerate(work["divisions"])]
-    return ", ".join(f"{name} {n}" for name, n in zip(names, locus.split(".")))
+    out = ""
+    for name, n in zip(names, locus.split(".")):
+        out += f" §{n}" if out and name == "section" else (", " if out else "") + f"{name} {n}"
+    return out
 
 
 # --- The library --------------------------------------------------------------
@@ -1987,6 +2028,21 @@ def home_ribbon(lib):
 HOME_RIBBON_NAMES = ("augustine", "aquinas", "calvin", "spurgeon")
 
 
+def motto_greek(lib):
+    """The motto's verse in the Greek, as the Open Word Bible's source text has
+    it ("τὰ λόγια τοῦ θεοῦ", the oracles of God, the site's name), set large
+    and faint behind the home page's headline, like the under-writing of a
+    palimpsest. Decoration: hidden from screen readers."""
+    b, c, v = ref_parts(HOME_MOTTO)
+    try:
+        recs = lib.bible(b, c)["records"]
+    except (OSError, KeyError):
+        return ""
+    # A verse of two sentences is in two records; the motto is its last.
+    greek = next((r["source"] for r in reversed(recs) if v in r["verses"] and r.get("source")), "")
+    return f'<p class="lg-palimpsest" lang="grc" aria-hidden="true">{e(greek)}</p>' if greek else ""
+
+
 def home_hero(lib, cov, example=""):
     """The first screen: the motto, the headline, Continue for a returning
     reader, an example (the verse of the day with its voices), the search,
@@ -2039,7 +2095,7 @@ def home_hero(lib, cov, example=""):
     # the eras run under both.
     return f"""
 <section class="hero lg-hero">
-<div class="lg-hero-lead">
+{motto_greek(lib)}<div class="lg-hero-lead">
 <p class="eyebrow lg-motto">{motto}</p>
 <h1>{e(t("home.title"))}</h1>
 <p class="hero-sub">{e(t("home.lead"))}</p>
@@ -2454,8 +2510,13 @@ def read_page(lib, today=None):
     if coming:
         coming = (f'<section class="lg-block lg-coming" aria-labelledby="h-coming"><h2 id="h-coming">{e(t("read.coming"))}</h2>'
                   f'<p class="lg-quiet">{e(t("read.coming_note"))}</p><div class="testaments">{coming}</div></section>')
+    # On a wide screen the shelf stands as spines, each as tall as the
+    # commentary on its book (by the square root, so Psalms doesn't dwarf the rest).
+    per_book = Counter(ref_parts(c["start"])[0] for c in lib.comments)
+    most = max(per_book.values(), default=1)
     shelf = "".join(
-        f'<li><a class="lg-shelf-card" href="/{c.lower()}/"><b>{e(lib.books[c]["en"])}{new_badge(c)}</b>'
+        f'<li><a class="lg-shelf-card {"lg-ot" if c in codes[:OT_BOOKS] else "lg-nt"}" href="/{c.lower()}/" style="--h:{(per_book[c] / most) ** .5:.2f}">'
+        f'<b>{e(lib.books[c]["en"])}{new_badge(c)}</b><span class="lg-spine-n">{e(t("work.excerpts", n=f"{per_book[c]:,}"))}</span>'
         f'<span>{e(t("read.voices", n=len(authors_of(c))))}'
         + '</span>'
         + (f'<span>{e(t("read.part", n=sum(1 for (bk, _c) in cov if bk == c), total=lib.books[c]["chapters"]))}</span>'
@@ -3767,11 +3828,25 @@ def compare_dialog(ref, side=None):
     earliest and the latest to begin with. The texts are those on the page.
     side, the chapter's side-by-side page, adds a link to the two chosen there."""
     side_attrs = f' data-side="{side}" data-side-label="{e(t("reader.compare_side"))}"' if side else ""
-    return (f'<p class="lg-cmp-row"><button type="button" class="button ghost lg-cmp-open" hidden>{icon("list", 16)} {e(t("verse.compare"))}</button></p>'
+    return (f'<p class="lg-cmp-row"><button type="button" class="button ghost lg-cmp-open" hidden>{icon("list", 16)} {e(t("verse.compare"))}</button>'
+            f' <button type="button" class="button ghost lg-gloss-open" hidden><span aria-hidden="true">❦</span> {e(t("beauty.gloss"))}</button></p>'
             f'<dialog class="lg-cmp" aria-labelledby="cmp-h"{side_attrs}><div class="lg-cmp-head"><h2 id="cmp-h">{e(t("verse.compare_title", ref=ref))}</h2>'
             f'<button type="button" class="lg-cmp-close" aria-label="{e(t("reader.close"))}">{icon("close", 20)}</button></div>'
             f'<div class="lg-cmp-picks" role="group" aria-label="{e(t("verse.compare_pick"))}"><span class="lg-quiet">{e(t("verse.compare_pick"))}</span></div>'
-            f'<div class="lg-cmp-cols"></div></dialog>')
+            f'<div class="lg-cmp-cols"></div></dialog>' + gloss_dialog(ref))
+
+
+def gloss_dialog(ref):
+    """A verse as a glossed page (web/logia.js): the verse in the middle with
+    its Greek or Hebrew, a voice on either side, as medieval Bibles set the
+    Glossa Ordinaria; arrows turn either side to another voice on the page."""
+    side = (f'<div class="lg-gloss-side"><p class="lg-gloss-nav"><button type="button" data-d="-1" aria-label="{e(t("beauty.gloss_prev"))}">‹</button>'
+            f'<b class="lg-gloss-name"></b><button type="button" data-d="1" aria-label="{e(t("beauty.gloss_next"))}">›</button></p>'
+            f'<div class="lg-gloss-body"></div><a class="lg-gloss-full" href="#"></a></div>')
+    return (f'<dialog class="lg-gloss" aria-labelledby="gloss-h" data-full="{e(t("beauty.gloss_full"))}"><div class="lg-cmp-head"><h2 id="gloss-h">{e(t("beauty.gloss_title", ref=ref))}</h2>'
+            f'<button type="button" class="lg-cmp-close" aria-label="{e(t("reader.close"))}">{icon("close", 20)}</button></div>'
+            f'<div class="lg-gloss-page">{side}<div class="lg-gloss-core"><p class="lg-gloss-ref">{e(ref)}</p><blockquote class="lg-gloss-verse"></blockquote>'
+            f'<p class="lg-gloss-orig"></p><span class="lg-fleuron" aria-hidden="true">❦</span></div>{side}</div></dialog>')
 
 
 def listen_button():
@@ -3854,9 +3929,12 @@ def verse_page(lib, book, chapter, verse, bible, pages_here, cited_by):
             rail.append(f'<li class="lg-vrail-era lg-era-{ERAS.index(a["era"])}" aria-hidden="true">{e(t("eras." + a["era"]))}</li>')
         rail_era.append(a["era"])
         rail_words.append(words)
-        rail.append(f'<li class="lg-era-{ERAS.index(a["era"])}"><a href="#{wid}"><b>{e(short_name(a))}</b>'
-                    f'<span>{e(t("verse.rail_excerpts", k=len(cs), n=words) if len(cs) > 1 else t("verse.rail_words", n=words))}</span>'
-                    f'<i class="lg-vrail-bar-w" style="--w:{{W{len(rail_words) - 1}}}"></i></a></li>')
+        # Set like a book's contents: the name, a dotted leader (the bar, on a
+        # wide screen), the words; how many excerpts shows on hover.
+        many = f' title="{e(t("verse.rail_excerpts", k=len(cs), n=words))}"' if len(cs) > 1 else ""
+        rail.append(f'<li class="lg-era-{ERAS.index(a["era"])}"><a href="#{wid}"{many}><b>{e(short_name(a))}</b>'
+                    f'<i class="lg-vrail-bar-w" style="--w:{{W{len(rail_words) - 1}}}"></i>'
+                    f'<span>{e(t("verse.rail_words", n=words))}</span></a></li>')
     cited = cited_by.get(str(verse), [])
     cited_html = ""
     if cited:
@@ -9830,6 +9908,8 @@ def write(rel, text):
     path = os.path.join(SITE, rel.strip("/"), "index.html") if not rel.endswith((".svg", ".xml", ".txt", ".html", ".js", ".json", ".csv")) \
         else os.path.join(SITE, rel.strip("/"))
     os.makedirs(os.path.dirname(path), exist_ok=True)
+    if path.endswith(".html"):
+        text = divine_caps(text)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
 

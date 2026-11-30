@@ -3277,6 +3277,11 @@
     "stop": "Stop"
   },
   "beauty": {
+    "gloss": "Read as a glossed page",
+    "gloss_title": "{ref}, glossed",
+    "gloss_prev": "Another voice before",
+    "gloss_next": "Another voice after",
+    "gloss_full": "Read all of {name}",
     "finis": "End of {name}",
     "finis_next": "Next: {name}, on {ref}",
     "last_line": "logia.faith · free, and copied word for word",
