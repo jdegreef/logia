@@ -645,6 +645,69 @@ class Site(unittest.TestCase):
             self.assertIn(f'href="/{part}?v=', page, path)
             self.assertIn("{", self.read(part))
 
+    def test_pages_load_their_own_scripts(self):
+        # The parts of web/logia.js one kind of page uses are published apart
+        # (JS_PARTS); a page that needs one names it, and one that doesn't,
+        # doesn't.
+        days = sorted(d for d in os.listdir(os.path.join(build_site.SITE, "readings"))
+                      if re.match(r"\d{4}-\d\d-\d\d$", d))
+        sunday = f"readings/{days[0]}/index.html"
+        for part, path in (("logia-read.js", "read/index.html"), ("logia-share.js", "index.html"),
+                           ("logia-share.js", "topics/baptism/index.html"),
+                           ("logia-side.js", "jhn/side-by-side/index.html"),
+                           ("logia-side.js", "jhn/3/side-by-side/index.html"),
+                           ("logia-days.js", "readings/index.html"), ("logia-days.js", sunday),
+                           ("logia-share.js", sunday),
+                           ("logia-creeds.js", "creeds/compare/index.html"),
+                           ("logia-discussed.js", "jhn/most-discussed/index.html"),
+                           ("logia-home.js", "index.html"), ("logia-people.js", "commentators/index.html"),
+                           ("logia-people.js", "commentators/calvin/index.html")):
+            self.assertIn(f'src="/{part}?v=', self.read(path), (part, path))
+        verse = self.read("jhn/3/16/index.html")
+        for part in build_site.JS_PARTS:
+            self.assertNotIn(f'src="/{part}?v=', verse, part)
+            self.assertIn("(function () {", self.read(part))
+
+    def test_verse_and_passage_pages_name_the_days_they_are_read_on(self):
+        # Luke 1:26-38 is the Gospel for the Fourth Sunday of Advent in Year B.
+        text = self.read("luk/1/30/index.html")
+        self.assertIn("Read on these days", text)
+        self.assertIn('href="/readings/2026-12-20/">Fourth Sunday of Advent, Year B</a>', text)
+
+    def test_a_sunday_page_names_its_topics_and_can_be_shared(self):
+        lib = build_site.Library()
+        day = next(d for d in build_site.lectionary_days() if d["date"] == "2027-01-10")   # Baptism of the Lord
+        tids = build_site.topics_in_readings(lib, day)
+        self.assertIn("creation", tids)                                                     # Genesis 1:1-5
+        text = self.read("readings/2027-01-10/index.html")
+        self.assertIn("Topics in these readings", text)
+        for x in tids:
+            self.assertIn(f'href="/topics/{x}/"', text)
+        self.assertIn("data-sunday-image=", text)
+        self.assertIn("Year B", self.read("readings/index.html"))
+        self.assertIn("(Year B)", self.read("readings.ics").replace("\r\n ", ""))
+
+    def test_the_seasons_plans_follow_the_sunday_readings(self):
+        for season in ("advent", "lent"):
+            text = self.read(f"readings/{season}/index.html")
+            self.assertIn('id="plan-data"', text)
+            self.assertIn('href="/readings/', text)
+            self.assertIn(f'href="/readings/{season}/"', self.read("plans/index.html"))
+            self.assertTrue(os.path.isfile(os.path.join(build_site.SITE, "readings", f"{season}.ics")))
+
+    def test_a_commentators_works_can_be_compared_with_another(self):
+        text = self.read("commentators/calvin/index.html")
+        self.assertIn('<form class="lg-cw" action="/jhn/side-by-side/" method="get">'
+                      '<input type="hidden" name="a" value="calvin"', text)
+
+    def test_this_sunday_can_be_kept_offline(self):
+        text = self.read("index.html")
+        self.assertIn("data-keep-day", text)
+        urls = json.loads(html.unescape(re.search(r'data-keep-urls="([^"]+)"', text)[1]))
+        self.assertTrue(urls[0].startswith("/readings/"))
+        for u in urls:
+            self.assertTrue(os.path.isfile(os.path.join(build_site.SITE, u.strip("/"), "index.html")), u)
+
     def test_readings_hold_the_sundays_and_the_great_days(self):
         text = self.read("readings/index.html")
         self.assertIn('id="sundays"', text)
@@ -1584,6 +1647,23 @@ class StudyToolsTest(unittest.TestCase):
             book, start, end = build_more.span_of(ref)
             self.assertLessEqual(start, end, ref)
             self.assertIn(end[1], build_site.chapter_verses(book, end[0]), ref)
+
+    def test_a_seasons_plan_reads_each_sundays_readings_before_it(self):
+        lib = build_site.Library()
+        days = build_more.rcl_plan_days(lib, "advent", today="2026-11-01")
+        dates = [d[0] for d in days]
+        self.assertEqual(dates, sorted(set(dates)))
+        sundays = [d for d in days if d[1] == "day"]
+        self.assertEqual([d[2]["name"] for d in sundays][0], "First Sunday of Advent")
+        for date, kind, day, readings in days:
+            self.assertTrue(readings, date)
+            if kind == "before":
+                self.assertLess(date.isoformat(), day["date"])
+                self.assertTrue(set(readings) <= set(build_site.day_readings(day)))
+        # Every reading of each Sunday is read on a day before it.
+        for _date, _k, day, readings in sundays:
+            before = [x for d in days if d[1] == "before" and d[2] is day for x in d[3]]
+            self.assertEqual(before, readings)
 
     def test_a_book_plan_keeps_every_chapter_whole_and_in_order(self):
         lib = mock.Mock(books={"PSA": {"chapters": 150}})

@@ -306,6 +306,8 @@
     "known_in": "Well known",
     "this_sunday": "This Sunday",
     "this_sunday_go": "The readings and what the church said on them",
+    "keep_sunday": "Keep this Sunday for offline",
+    "keep_sunday_done": "This Sunday's readings are saved on this device. They open with no connection.",
     "share_image": "Share this as a picture",
     "share_done": "Picture saved",
     "continue_in": "Continue in {book}",
@@ -849,6 +851,8 @@
     "keep": "Keep {name} for offline",
     "keep_note": "Saves {n} pages on this device: every chapter here, the commentary in order, and the whole texts, for reading with no signal.",
     "keep_saving": "Saving page {done} of {total}…",
+    "compare_with": "Compare on {book} with",
+    "compare_go": "Compare",
     "keep_done": "{name} is saved on this device. It opens with no connection.",
     "keep_failed": "Some pages didn't save. Try again with a better connection.",
     "load_failed": "This chapter could not be loaded. Check the connection and open it again.",
@@ -2408,8 +2412,14 @@
   },
   "sundays": {
     "same_words": "More on the same words",
+    "on_verse": "Read on these days",
+    "on_day": "{name}, Year {y}",
+    "on_more": "and {n} more",
+    "and_others": "{n} others",
+    "topics": "Topics in these readings",
     "notes_label": "Your notes on this reading",
     "notes_hint": "Kept on this device, and printed with the handout.",
+    "notes_day": "{name}, {date}",
     "year": "Year {y}",
     "other_years": "The same day in the lectionary's other years:",
     "seasons": {
@@ -2935,7 +2945,16 @@
     "calendar_short": "Calendar",
     "calendar_note": "An .ics file for Google, Apple or Outlook Calendar: each day links back here.",
     "ics_day": "{plan}, day {n}: {ref}",
-    "ics_sunday": "Also read: {others}"
+    "ics_sunday": "Also read: {others}",
+    "kicker_rcl": "Sunday readings · {n} days",
+    "rcl_advent_heading": "Advent with the Sunday readings",
+    "rcl_lent_heading": "Lent with the Sunday readings",
+    "rcl_title": "{heading}: a Year {y} reading plan",
+    "rcl_dek": "Each Sunday's readings in the Revised Common Lectionary (Year {y}), one or two a day in the days before it, each with what Logia's commentators say on it; on the Sunday or holy day itself, its own page. {n} days, {start} to {end}.",
+    "rcl_description": "{heading}: a {n}-day reading plan through the Revised Common Lectionary's Year {y} readings, each passage beside two thousand years of commentary.",
+    "rcl_row": "{start} to {end} · Year {y}",
+    "rcl_for": "For {name}",
+    "rcl_all": "All {n} readings, with their voices"
   },
   "feeds": {
     "heading": "Follow a book or a commentator",
@@ -3184,6 +3203,8 @@
       "recent_clear": "Clear",
       "notes_heading": "Your notes",
       "notes_none": "Notes you write under an excerpt appear here, on this device only.",
+      "sunday_notes_heading": "Your notes on Sunday readings",
+      "notes_download": "Download notes as text",
       "random_go": "Opening {ref}…"
     }
   },
