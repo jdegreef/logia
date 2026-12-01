@@ -217,6 +217,151 @@ def lent_first(lib, book):
     return B.passage_ref(lib, book, first[0][1], first[-1][2])
 
 
+# --- Seasonal plans from the lectionary (/readings/advent/, /readings/lent/) ------
+#
+# A season's Sundays and holy days in the Revised Common Lectionary, each
+# Sunday's readings one a day in the days before it and the Sunday itself
+# on its own page: a way to come to Sunday having read what will be read.
+
+RCL_SEASONS = ("advent", "lent")
+
+
+def rcl_season_days(season, today=None):
+    """The lectionary days of the season now running or coming next (the
+    first whose last day is today or later), oldest first, one to a date
+    (B.lectionary_days)."""
+    today = today or datetime.date.today().isoformat()
+    runs, inside = [], False
+    for d in sorted(B.lectionary_days(), key=lambda d: d["date"]):
+        if B.church_season(datetime.date.fromisoformat(d["date"])) != season:
+            inside = False
+            continue
+        if not inside:
+            runs.append([])
+            inside = True
+        runs[-1].append(d)
+    now = [r for r in runs if r[-1]["date"] >= today]
+    return now[0] if now else (runs[-1] if runs else [])
+
+
+def reading_href(lib, text):
+    """Where a reading is read with its voices: its passage's page where it
+    has one, else its first verse's, else the chapter at its first verse."""
+    got = B.parse_reading(text)
+    return passage_href(lib, *got) if got else None
+
+
+def reading_count(lib, text):
+    """How many excerpts are on a reading, over all its parts."""
+    seen = set()
+    for book, start, end in B.parse_reading_parts(text):
+        if (book, start[0]) in lib.coverage():
+            seen.update(c["id"] for _w, cs in B.in_passage(lib, book, start, end) for c in cs)
+    return len(seen)
+
+
+def rcl_plan_days(lib, season, today=None):
+    """[(date, kind, lectionary day, [readings])], kind "before" (a day
+    before a Sunday, reading some of its readings) or "day" (the Sunday or
+    holy day itself), in date order."""
+    days = rcl_season_days(season, today)
+    taken = {d["date"] for d in days}
+    out = []
+    for d in days:
+        date = datetime.date.fromisoformat(d["date"])
+        readings = [x for x in B.day_readings(d) if B.parse_reading(x)]
+        if date.weekday() == 6:
+            # The free days before it, up to six, latest last.
+            slots = []
+            for back in range(1, 7):
+                x = date - datetime.timedelta(days=back)
+                if x.isoformat() in taken or any(o[0] == x for o in out):
+                    break
+                slots.insert(0, x)
+            if slots and readings:
+                slots = slots[-len(readings):]
+                per, extra = divmod(len(readings), len(slots))
+                i = 0
+                for j, x in enumerate(slots):
+                    k = per + (1 if j < extra else 0)
+                    out.append((x, "before", d, readings[i:i + k]))
+                    i += k
+        out.append((date, "day", d, readings))
+    return sorted(out, key=lambda o: o[0])
+
+
+def rcl_plan_url(season):
+    return f"/readings/{season}/"
+
+
+def rcl_plan_heading(season):
+    return t(f"plans.rcl_{season}_heading")
+
+
+def rcl_plan_page(lib, season):
+    days = rcl_plan_days(lib, season)
+    if not days:
+        return None
+    year = B.lectionary_year(days[-1][0])
+    first, last = days[0][0], days[-1][0]
+    rows, data = [], []
+    for i, (date, kind, d, readings) in enumerate(days, 1):
+        name = B.sunday_name(d)
+        page_href = f'/readings/{d["date"]}/'
+        if kind == "day":
+            links = (f'<a href="{page_href}"><b>{e(name)}</b></a> <span class="lg-quiet">{e(t("plans.rcl_all", n=len(readings)))}</span>')
+            badge = f' <span class="lg-badge">{e(name)}</span>'
+            data.append({"label": name, "href": page_href, "date": date.isoformat(), "paths": [page_href]})
+        else:
+            links = " · ".join(f'<a href="{e(reading_href(lib, x))}">{e(x)}</a>' + (f' <span class="lg-quiet">{e(t("passage.n_excerpts", n=n))}</span>' if n else "")
+                               for x in readings for n in (reading_count(lib, x),))
+            links += f'<br><span class="lg-quiet">{e(t("plans.rcl_for", name=name))}</span>'
+            badge = ""
+            hrefs = [reading_href(lib, x) for x in readings]
+            data.append({"label": " · ".join(readings), "href": hrefs[0], "date": date.isoformat(),
+                         "paths": list(dict.fromkeys(h.split("#")[0] for h in hrefs))})
+        rows.append(f'<li><p class="lg-plan-day"><b>{e(t("plan.day", n=i))}</b> <span class="lg-quiet">{e(date_label(date))}</span>{badge}</p>'
+                    f'<p>{links}</p></li>')
+    heading = rcl_plan_heading(season)
+    url = rcl_plan_url(season)
+    body = f"""
+<article class="lg-verse lg-plan">
+<header class="page-head"><p class="eyebrow"><a href="/plans/">{e(t("plans.eyebrow"))}</a> · <a href="/readings/">{e(t("occasions.eyebrow"))}</a></p>
+<h1>{e(heading)}</h1><p class="dek">{e(t("plans.rcl_dek", y=year, start=date_label(first), end=date_label(last), n=len(days)))}</p>
+{calendar_link(url.rstrip("/") + ".ics")}</header>
+{B.plan_tools()}
+<ol class="lg-plan-days">{"".join(rows)}</ol>
+<p class="lg-quiet lg-sunday-rights">{e(t("sundays.rights"))}</p>
+{B.plan_data(f"rcl-{season}-{first.isoformat()}", heading, url, data, dated=True)}
+</article>"""
+    return B.page(lib, heading, body, url, current="/read/",
+                  head_title=t("plans.rcl_title", heading=heading, y=year) + " · Logia",
+                  description=t("plans.rcl_description", heading=heading, y=year, n=len(days)),
+                  ld=(B.breadcrumbs((t("plans.eyebrow"), "/plans/"), (heading, url)),))
+
+
+def rcl_plan_ics(lib, season):
+    events = []
+    for i, (date, kind, d, readings) in enumerate(rcl_plan_days(lib, season), 1):
+        what = B.sunday_name(d) if kind == "day" else "; ".join(readings)
+        href = f'/readings/{d["date"]}/' if kind == "day" else reading_href(lib, readings[0])
+        events.append((date, f"rcl-{season}-{date:%Y%m%d}", t("plans.ics_day", plan=rcl_plan_heading(season), n=i, ref=what),
+                       B.SITE_URL + href, t("plans.rcl_for", name=B.sunday_name(d))))
+    return ics(rcl_plan_heading(season), events)
+
+
+def rcl_plan_card(lib, season):
+    days = rcl_plan_days(lib, season)
+    if not days:
+        return ""
+    first, last = days[0][0], days[-1][0]
+    year = B.lectionary_year(last)
+    return plan_card(t("plans.kicker_rcl", n=len(days)), rcl_plan_heading(season),
+                     t("plans.rcl_row", start=date_label(first), end=date_label(last), y=year), rcl_plan_url(season),
+                     t("plans.day_one", ref=days[0][3][0] if days[0][1] == "before" else B.sunday_name(days[0][2])),
+                     rcl_plan_url(season).rstrip("/") + ".ics", f"rcl-{season}-{first.isoformat()}")
+
+
 def plans_page(lib):
     days = advent_days(lib)
     _d, ab, a_start, a_end, _n = days[0]
@@ -225,6 +370,7 @@ def plans_page(lib):
     cards += [plan_card(t("plans.kicker_lent"), t("plan.heading", book=lib.books[b]["en"], n=40), t("plans.lent_row", year=B.LENT_YEAR),
                         f"/{b.lower()}/lent/", t("plans.day_one", ref=lent_first(lib, b)), f"/{b.lower()}/lent.ics", f"lent-{b.lower()}-{B.LENT_YEAR}")
               for b in LENT_PLANS if b in lent_books(lib)]
+    cards += [rcl_plan_card(lib, x) for x in RCL_SEASONS]
     books = []
     for b, n in book_plans(lib):
         plan = book_plan_days(lib, b, n)
@@ -310,7 +456,7 @@ def sundays_ics(lib):
         if got and (got[0], got[1][0]) in lib.coverage():
             url = B.SITE_URL + passage_href(lib, *got)
         others = "; ".join(dict.fromkeys(d["readings"]["epistle"] + d["readings"]["first_and_psalm"]))
-        events.append((datetime.date.fromisoformat(d["date"]), f"rcl-{d['date']}", f'{d["name"]}: {" · ".join(gospel) or "–"}', url,
+        events.append((datetime.date.fromisoformat(d["date"]), f"rcl-{d['date']}", f'{d["name"]} ({t("sundays.year", y=B.lectionary_year(datetime.date.fromisoformat(d["date"])))}): {" · ".join(gospel) or "–"}', url,
                        t("plans.ics_sunday", others=others)))
     return ics(t("sundays.heading"), events)
 
@@ -869,6 +1015,11 @@ def build(lib, write, pages):
         file_at(f"/{b.lower()}/lent.ics", lent_ics(lib, b))
     for b, n in book_plans(lib):
         page_at(plan_url(b), book_plan_page(lib, b, n))
+    for season in RCL_SEASONS:
+        got = rcl_plan_page(lib, season)
+        if got:
+            page_at(rcl_plan_url(season), got)
+            file_at(rcl_plan_url(season).rstrip("/") + ".ics", rcl_plan_ics(lib, season))
     sun = sundays_ics(lib)
     if sun:
         file_at("/readings/sundays.ics", sun)

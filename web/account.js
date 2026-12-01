@@ -277,7 +277,16 @@
       return visible().filter(function (it) { return it.w; }).map(function (it) {
         var cite = T.citation.replace("{name}", it.w.author).replace("{title}", it.w.title).replace("{ref}", it.ref).replace("{url}", location.origin + it.href);
         return "\u201c" + it.text.trim() + "\u201d\n" + cite;
-      }).join("\n\n---\n\n");
+      }).concat(shownCollection ? [] : sundayNotes()).join("\n\n---\n\n");
+    }
+    // A preacher's notes on Sunday readings (web/logia-days.js), one block a day.
+    function sundayNotes() {
+      var sn = {}, sl = {}, days = {};
+      try { sn = JSON.parse(localStorage.getItem("logia-sunday-notes") || "{}"); sl = JSON.parse(localStorage.getItem("logia-sunday-labels") || "{}"); } catch (e) { return []; }
+      Object.keys(sn).forEach(function (k) { var p = k.split("#")[0]; (days[p] = days[p] || []).push(k); });
+      return Object.keys(days).sort().reverse().map(function (p) {
+        return (sl[p] || p) + "\n" + location.origin + p + "\n\n" + days[p].map(function (k) { return (sl[k] || k.split("#")[1]) + ":\n" + sn[k]; }).join("\n\n");
+      });
     }
     if (picks) picks.addEventListener("click", function (e) {
       var b = e.target.closest("[data-coll]"); if (!b) return;

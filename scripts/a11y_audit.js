@@ -27,7 +27,9 @@ const PAGES = ["/", "/read/", "/jhn/", "/jhn/3/", "/jhn/8/", "/rom/8/", "/gen/1/
   "/creeds/", "/creeds/apostles/", "/creeds/compare/", "/glossary/", "/readings/", "/saved/", "/works/chrysostom/24/",
   "/most-discussed/", "/jhn/most-discussed/", "/differ/", "/plans/", "/quiz/", "/new/", "/explore/", "/search/?q=grace",
   // Two commentators across a book, and a Sunday's page (built for every day the lectionary data holds).
-  "/jhn/side-by-side/", "/readings/2026-12-20/"];
+  "/jhn/side-by-side/", "/readings/2026-12-20/",
+  // A season's plan from the Sunday readings.
+  "/readings/advent/"];
 const THEMES = ["light", "sepia", "dark", "night"];
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json",
   ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2", ".xml": "application/xml", ".txt": "text/plain" };

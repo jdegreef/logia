@@ -337,317 +337,11 @@
     });
   })();
 
-  // Home: the church year's banner. Each [data-season] lists the spans
-  // ("YYYY-MM-DD:YYYY-MM-DD", the last date the day itself) it shows in; of
-  // those that hold today, the one whose day comes soonest is shown.
-  (function () {
-    var now = new Date(), best = null, bestDay = "";
-    var today = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
-    document.querySelectorAll("[data-season]").forEach(function (el) {
-      el.hidden = true;
-      el.getAttribute("data-season").split(",").forEach(function (span) {
-        var ab = span.split(":");
-        if (today >= ab[0] && today <= ab[1] && (!best || ab[1] < bestDay)) { best = el; bestDay = ab[1]; }
-      });
-    });
-    if (best) best.hidden = false;
-    // Before Christmas, the Advent candles: one for each Sunday that has come.
-    var wreath = best && best.querySelector("[data-advent]");
-    if (wreath) {
-      var xmas = bestDay.split("-"), d = new Date(+xmas[0], +xmas[1] - 1, +xmas[2]);
-      d.setDate(d.getDate() - (d.getDay() || 7) - 21);
-      var lit = 0, html = "";
-      for (var k = 0; k < 4; k++) {
-        var s = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 7 * k);
-        var on = s <= now;
-        if (on) lit = k + 1;
-        html += '<i class="' + (k === 2 ? "lg-rose " : "") + (on ? "lg-lit" : "") + '"></i>';
-      }
-      if (lit) {
-        wreath.innerHTML = '<span class="lg-candles" aria-hidden="true">' + html + '</span>' +
-          '<span class="lg-advent-week">' + wreath.getAttribute("data-advent").replace("{n}", lit) + '</span>';
-        wreath.hidden = false;
-      }
-    }
-  })();
-
-  // The verse of the day as a picture to share (1200 x 630): the verse, the
-  // first words of its three voices with their names, and logia.faith,
-  // drawn from the card as it stands; shared where the device can, else saved.
-  document.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-votd-image]");
-    if (!b) return;
-    var panel = b.closest(".lg-votd-panel"), c = document.createElement("canvas");
-    c.width = 1200; c.height = 630;
-    var x = c.getContext("2d"), serif = getComputedStyle(document.documentElement).getPropertyValue("--serif").trim() || "Georgia, serif";
-    var lines = function (text, width, max) {
-      var out = [], line = "";
-      text.split(/\s+/).forEach(function (w) {
-        var t = line ? line + " " + w : w;
-        if (x.measureText(t).width > width && line) { out.push(line); line = w; } else line = t;
-      });
-      if (line) out.push(line);
-      if (out.length > max) { out = out.slice(0, max); out[max - 1] = out[max - 1].replace(/\s*\S*$/, "") + " …"; }
-      return out;
-    };
-    x.fillStyle = "#f9f4ea"; x.fillRect(0, 0, 1200, 630);
-    x.fillStyle = "#9c6f1e"; x.fillRect(0, 0, 1200, 10);
-    x.fillStyle = "#2b2318"; x.font = "34px " + serif;
-    var verse = lines(panel.querySelector(".votd-text").textContent.trim(), 1040, 3);
-    verse.forEach(function (l, i) { x.fillText(l, 80, 90 + i * 46); });
-    var y = 90 + verse.length * 46 + 4;
-    x.font = "600 24px system-ui, sans-serif"; x.fillStyle = "#9c6f1e";
-    x.fillText(panel.querySelector(".votd-ref").textContent.trim(), 80, y);
-    [].slice.call(panel.querySelectorAll(".lg-vv > li")).slice(0, 3).forEach(function (li, i) {
-      var left = 80 + i * 360, top = y + 64;
-      var who = li.querySelector(".lg-vv-who b").textContent.trim();
-      // Each voice under a small seal of their initials, as on the site.
-      var ini = who.split(/\s+/).filter(function (w) { return /^[A-Z]/.test(w); }).slice(0, 2).map(function (w) { return w[0]; }).join("");
-      x.beginPath(); x.arc(left + 18, top - 8, 20, 0, 2 * Math.PI); x.fillStyle = "#9c6f1e"; x.fill();
-      x.beginPath(); x.arc(left + 18, top - 8, 16, 0, 2 * Math.PI); x.strokeStyle = "#f9f4ea"; x.lineWidth = 1.5; x.stroke();
-      x.fillStyle = "#f9f4ea"; x.font = "600 15px " + serif; x.textAlign = "center"; x.fillText(ini, left + 18, top - 3); x.textAlign = "left";
-      x.fillStyle = "#2b2318"; x.font = "600 24px " + serif;
-      x.fillText(who, left + 48, top);
-      x.font = "21px " + serif; x.fillStyle = "#4a4034";
-      lines(li.querySelector(".lg-vv-text").textContent.trim(), 320, 7).forEach(function (l, j) { x.fillText(l, left, top + 38 + j * 30); });
-    });
-    x.font = "24px system-ui, sans-serif"; x.fillStyle = "#6f6350";
-    x.fillText("logia.faith", 1120 - x.measureText("logia.faith").width, 600);
-    x.font = "28px " + serif; x.fillStyle = "#9c6f1e";
-    x.fillText("\u2767", 1120 - x.measureText("logia.faith").width - 40, 601);
-    var ref = panel.querySelector(".votd-ref");
-    c.toBlob(function (blob) {
-      if (!blob) return;
-      var name = "logia-" + ref.textContent.trim().replace(/[^A-Za-z0-9]+/g, "-").toLowerCase() + ".png";
-      var file = window.File ? new File([blob], name, { type: "image/png" }) : null;
-      if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
-        navigator.share({ files: [file], url: ref.href }).catch(function () {});
-        return;
-      }
-      var a = document.createElement("a");
-      a.href = URL.createObjectURL(blob); a.download = name;
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
-      say(b.getAttribute("data-votd-image"));
-    }, "image/png");
-  });
-
-  // A topic as a picture to share (1200 x 630): its title, its passages
-  // with their references, and the voices heard on them, from the page.
-  document.addEventListener("click", function (e) {
-    var b = e.target.closest("[data-topic-image]");
-    if (!b) return;
-    var c = document.createElement("canvas"); c.width = 1200; c.height = 630;
-    var x = c.getContext("2d"), serif = getComputedStyle(document.documentElement).getPropertyValue("--serif").trim() || "Georgia, serif";
-    var fit = function (text, width) {
-      while (x.measureText(text).width > width && text.length > 4) text = text.replace(/\s*\S+$/, "") + "…";
-      return text;
-    };
-    x.fillStyle = "#f9f4ea"; x.fillRect(0, 0, 1200, 630);
-    x.fillStyle = "#9c6f1e"; x.fillRect(0, 0, 1200, 10);
-    x.fillStyle = "#2b2318"; x.font = "600 52px " + serif;
-    var title = document.querySelector("h1").textContent.trim();
-    x.fillText(fit(title, 1040), 80, 110);
-    var items = [].slice.call(document.querySelectorAll("#items section.lg-voice")).slice(0, 6);
-    items.forEach(function (sec, i) {
-      var y = 180 + i * 52, h3 = sec.querySelector("h3"), ref = sec.querySelector(".lg-vmeta");
-      x.font = "600 22px system-ui, sans-serif"; x.fillStyle = "#9c6f1e";
-      x.fillText(String(i + 1), 80, y);
-      x.font = "28px " + serif; x.fillStyle = "#2b2318";
-      var label = h3 ? h3.textContent.replace(/^\s*\d+\s*/, "").trim() : "";
-      x.fillText(fit(label, 640), 116, y);
-      x.font = "22px system-ui, sans-serif"; x.fillStyle = "#6f6350";
-      if (ref) x.fillText(fit(ref.textContent.trim(), 330), 790, y);
-    });
-    x.font = "21px " + serif; x.fillStyle = "#4a4034";
-    var heard = fmt(b.getAttribute("data-heard"), { names: b.getAttribute("data-names") }), line = "", lines = [];
-    heard.split(/\s+/).forEach(function (w) {
-      var t = line ? line + " " + w : w;
-      if (x.measureText(t).width > 860 && line) { lines.push(line); line = w; } else line = t;
-    });
-    if (line) lines.push(line);
-    lines.slice(0, 2).forEach(function (l, i) { x.fillText(l, 80, 530 + i * 30); });
-    x.font = "24px system-ui, sans-serif"; x.fillStyle = "#6f6350";
-    x.fillText("logia.faith", 1120 - x.measureText("logia.faith").width, 600);
-    c.toBlob(function (blob) {
-      if (!blob) return;
-      var name = "logia-" + location.pathname.replace(/^\/|\/$/g, "").replace(/[^a-z0-9]+/gi, "-") + ".png";
-      var file = window.File ? new File([blob], name, { type: "image/png" }) : null;
-      if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
-        navigator.share({ files: [file], url: location.href }).catch(function () {});
-        return;
-      }
-      var a = document.createElement("a");
-      a.href = URL.createObjectURL(blob); a.download = name;
-      document.body.appendChild(a); a.click(); a.remove();
-      setTimeout(function () { URL.revokeObjectURL(a.href); }, 4000);
-      say(b.getAttribute("data-topic-image"));
-    }, "image/png");
-  });
-
-  // Two commentators across a book (book_side_page): for the two chosen,
-  // each chapter's verses that only one comments on and that both do, with
-  // a bar, and a link to read the chapter with the two side by side.
-  (function () {
-    var holder = document.getElementById("sbk-data");
-    if (!holder) return;
-    var D = JSON.parse(holder.textContent), U = D.ui;
-    var pickA = document.getElementById("sbk-a"), pickB = document.getElementById("sbk-b");
-    var body = document.querySelector(".lg-sbk-table tbody"), sum = document.querySelector(".lg-sbk-sum");
-    var q = new URLSearchParams(location.search);
-    if (q.get("a") && D.works[q.get("a")]) pickA.value = q.get("a");
-    if (q.get("b") && D.works[q.get("b")]) pickB.value = q.get("b");
-    var draw = function () {
-      var a = pickA.value, b = pickB.value, na = D.names[a], nb = D.names[b], all = [0, 0, 0];
-      document.querySelector(".lg-sbk-table th.lg-sbk-a").textContent = fmt(U.book_only, { name: na });
-      document.querySelector(".lg-sbk-table th.lg-sbk-b").textContent = fmt(U.book_only, { name: nb });
-      body.innerHTML = D.chapters.map(function (ch) {
-        var x = D.works[a][ch] || "", y = D.works[b][ch] || "", n = [0, 0, 0];
-        for (var i = 0; i < Math.max(x.length, y.length); i++) {
-          var p = x[i] === "1", r = y[i] === "1";
-          if (p && r) n[1]++; else if (p) n[0]++; else if (r) n[2]++;
-        }
-        all[0] += n[0]; all[1] += n[1]; all[2] += n[2];
-        var len = Math.max(x.length, 1);
-        var bar = '<span class="lg-sbk-bar" aria-hidden="true"><i class="lg-sbk-ia" style="width:' + (100 * n[0] / len) + '%"></i>' +
-          '<i class="lg-sbk-ib2" style="width:' + (100 * n[1] / len) + '%"></i><i class="lg-sbk-ib" style="width:' + (100 * n[2] / len) + '%"></i></span>';
-        return "<tr><th scope=\"row\">" + ch + "</th><td>" + n[0] + "</td><td>" + n[1] + bar + "</td><td>" + n[2] + "</td><td>" +
-          ((n[0] || n[1] || n[2]) && a !== b ? '<a href="' + esc(D.side[ch]) + "?a=" + encodeURIComponent(a) + "&b=" + encodeURIComponent(b) + '">' + esc(U.open) + "</a>" : "") + "</td></tr>";
-      }).join("");
-      sum.textContent = fmt(U.book_sum, { both: all[1], a: na, only_a: all[0], b: nb, only_b: all[2] });
-      try { history.replaceState(null, "", "?a=" + encodeURIComponent(a) + "&b=" + encodeURIComponent(b)); } catch (e) { /* file: */ }
-    };
-    pickA.addEventListener("change", draw);
-    pickB.addEventListener("change", draw);
-    draw();
-  })();
-
-  // A Sunday's page: a box for the preacher's own notes under each reading,
-  // kept on this device (logia-sunday-notes: {"<page>#<reading>": text}) and
-  // printed in its place with the handout.
-  (function () {
-    var page = document.querySelector(".lg-sunday-page[data-notes]");
-    if (!page) return;
-    var all = {};
-    try { all = JSON.parse(localStorage.getItem("logia-sunday-notes") || "{}"); } catch (e) { return; }
-    page.querySelectorAll("section.lg-voice[id]").forEach(function (sec) {
-      var key = location.pathname + "#" + sec.id, id = "note-" + sec.id;
-      var box = document.createElement("div");
-      box.className = "lg-sn";
-      box.innerHTML = '<label for="' + id + '">' + esc(page.getAttribute("data-notes")) + '</label><textarea id="' + id + '" rows="3"></textarea>' +
-        '<p class="lg-quiet">' + esc(page.getAttribute("data-notes-hint")) + '</p><div class="lg-sn-print"></div>';
-      var area = box.querySelector("textarea"), print = box.querySelector(".lg-sn-print");
-      area.value = all[key] || ""; print.textContent = area.value;
-      box.classList.toggle("lg-sn-has", !!area.value.trim());
-      area.addEventListener("input", function () {
-        var now = {};
-        try { now = JSON.parse(localStorage.getItem("logia-sunday-notes") || "{}"); } catch (e) { /* storage blocked */ }
-        if (area.value.trim()) now[key] = area.value; else delete now[key];
-        try { localStorage.setItem("logia-sunday-notes", JSON.stringify(now)); } catch (e) { /* storage blocked */ }
-        print.textContent = area.value;
-        box.classList.toggle("lg-sn-has", !!area.value.trim());
-      });
-      var h2 = sec.querySelector("h2");
-      var after = sec.querySelector(".lg-reading-text, .lg-reading-fold") || h2;
-      after.insertAdjacentElement("afterend", box);
-    });
-  })();
-
   // "Print as a handout": the page's print layout (web/logia.css, @media print).
   document.querySelectorAll("[data-print]").forEach(function (b) {
     b.hidden = !window.print;
     b.addEventListener("click", function () { window.print(); });
   });
-
-  // Home: on each book's card, the chapters read on this device
-  // (logia-read) ticked on its line, and a link on to the last one read.
-  (function () {
-    var cards = document.querySelectorAll(".lg-bookcard[data-book]");
-    if (!cards.length) return;
-    var read = [];
-    try { read = JSON.parse(localStorage.getItem("logia-read") || "[]"); } catch (e) { /* storage blocked */ }
-    var holder = document.querySelector("[data-continue-in]");
-    cards.forEach(function (card) {
-      var pre = card.getAttribute("data-book"), cells = card.querySelectorAll(".lg-bookcard-heat i"), last = null;
-      read.forEach(function (h) {
-        var m = h.indexOf(pre) === 0 && h.slice(pre.length).match(/^(\d+)\/$/);
-        if (!m) return;
-        last = h;
-        if (cells[+m[1] - 1]) cells[+m[1] - 1].classList.add("lg-was-read");
-      });
-      if (last && holder) {
-        var go = card.querySelector(".lg-bookcard-go"), a = document.createElement("a");
-        a.className = "lg-bookcard-cont"; a.href = last;
-        a.textContent = fmt(holder.getAttribute("data-continue-in"), { book: card.getAttribute("data-name") });
-        go.insertBefore(a, go.firstChild);
-      }
-    });
-  })();
-
-  // Home: Continue reading. The last verse read (logia-last, kept by
-  // web/reader.js), then up to four other chapters read lately (logia-read).
-  var cont = document.querySelector(".lg-continue");
-  if (cont) {
-    var lastAt = null, readList = [];
-    try {
-      lastAt = JSON.parse(localStorage.getItem("logia-last") || "null");
-      readList = JSON.parse(localStorage.getItem("logia-read") || "[]");
-    } catch (e) { /* storage blocked */ }
-    if (lastAt && lastAt.href && lastAt.href.charAt(0) === "/") {
-      // A returning reader: Continue leads, and the three ways in for
-      // newcomers step back behind the books.
-      var doors = document.querySelector(".lg-doors"), books = document.getElementById("h-read");
-      if (doors && books) books.closest("section").after(doors);
-      var names = JSON.parse(cont.getAttribute("data-books"));
-      var main = cont.querySelector(".lg-continue-main");
-      main.href = lastAt.href;
-      main.querySelector("b").textContent = lastAt.voice ? fmt(cont.getAttribute("data-with"), { ref: lastAt.ref, name: lastAt.voice }) : lastAt.ref;
-      var here = lastAt.href.split("#")[0], seen = {}, items = [];
-      readList.slice().reverse().forEach(function (h) {
-        var m = h.match(/^\/([a-z0-9]{3})\/(\d+)\/$/);
-        if (!m || h === here || seen[h] || !names[m[1]] || items.length >= 4) return;
-        seen[h] = true;
-        items.push('<li><a href="' + esc(h) + '">' + esc(fmt(cont.getAttribute("data-chapter"), { book: names[m[1]], chapter: m[2] })) + "</a></li>");
-      });
-      if (items.length) {
-        var recent = cont.querySelector(".lg-continue-recent");
-        recent.querySelector("ul").innerHTML = items.join("");
-        recent.hidden = false;
-      }
-      cont.hidden = false;
-    }
-  }
-
-  // Home: the verse of the day. The page holds the day it was built on; the
-  // reader's own day is fetched from /votd/<n>.html when it differs.
-  var votd = document.querySelector("[data-votd]");
-  if (votd) {
-    var now = new Date(), epoch = votd.getAttribute("data-votd-epoch").split("-");
-    var days = Math.floor((Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) - Date.UTC(+epoch[0], +epoch[1] - 1, +epoch[2])) / 864e5);
-    var n = +votd.getAttribute("data-votd-n"), want = ((days % n) + n) % n;
-    var dateLabel = votd.querySelector(".lg-votd-date");
-    try {
-      dateLabel.textContent = "· " + now.toLocaleDateString(document.documentElement.lang || undefined, { weekday: "long", day: "numeric", month: "long" });
-      dateLabel.hidden = false;
-    } catch (e) { /* no date formatting */ }
-    if (want !== +votd.getAttribute("data-votd")) {
-      // Hold the card's place and fade the reader's day in, so the page
-      // below does not jump and the built day's verse does not flash.
-      votd.style.minHeight = votd.offsetHeight + "px";
-      votd.classList.add("lg-votd-wait");
-      var done = function () { votd.classList.remove("lg-votd-wait"); };
-      var late = setTimeout(done, 1500);
-      fetch("/votd/" + want + ".html").then(function (r) { return r.ok ? r.text() : null; }).then(function (html) {
-        clearTimeout(late);
-        if (html) {
-          var panel = votd.querySelector(".lg-votd-panel");
-          if (panel) panel.outerHTML = html;
-          votd.setAttribute("data-votd", want);
-        }
-        requestAnimationFrame(done);
-      }).catch(done);
-    }
-  }
 
   // The book page's chapter bar: say which end has more chapters out of
   // view, so the CSS can fade that edge.
@@ -682,265 +376,6 @@
       p.hidden = false;
     });
   }
-
-  // The Read page (read_page in scripts/build_site.py): Continue reading,
-  // what has been read in each book, a label on each chapter cell, a book's
-  // preview, the phone's grid of chapters, the filter, the search that
-  // narrows the list, the order, this Sunday's readings, the part of the
-  // Bible in view, and typing a book's name to jump to it.
-  var rbar = document.querySelector(".lg-read-bar");
-  if (rbar) (function () {
-    var ui = JSON.parse(rbar.getAttribute("data-ui"));
-    var index = document.querySelector(".lg-cov-index"), flat = document.querySelector(".lg-cov-flat");
-    var rows = [].slice.call(index.querySelectorAll(".lg-cov-row"));
-    var phone = window.matchMedia("(max-width: 600px)");
-    var mouse = window.matchMedia("(hover: hover) and (pointer: fine)");
-    var norm = function (s) { return s.toLowerCase().replace(/[^a-z0-9]/g, ""); };
-    var keep = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { /* storage blocked */ } return null; };
-    rows.forEach(function (r) { r.lgHome = r.parentNode; });
-
-    // Continue reading: the last verse read (logia-last), how much of its
-    // book has been read, and the next chapter.
-    var cont = document.querySelector(".lg-read-cont"), last = null;
-    try { last = JSON.parse(localStorage.getItem("logia-last") || "null"); } catch (e) { /* storage blocked */ }
-    var lm = last && last.href && String(last.href).match(/^\/([a-z0-9]{3})\/(\d+)\//);
-    if (cont && lm) {
-      var names = JSON.parse(cont.getAttribute("data-books")), totals = JSON.parse(cont.getAttribute("data-totals"));
-      var bk = lm[1], ch = +lm[2], total = totals[bk];
-      if (names[bk]) {
-        var ref = last.ref || names[bk] + " " + ch;
-        var done = read.filter(function (h) { return /^\/[a-z0-9]{3}\/\d+\/$/.test(h) && h.indexOf("/" + bk + "/") === 0; }).length;
-        cont.querySelector(".lg-read-cont-ref").textContent = ref;
-        cont.querySelector(".lg-read-cont-meta").textContent = done ? fmt(done === 1 ? ui.of_book_one : ui.of_book, { n: done, total: total, book: names[bk] }) : "";
-        var go = cont.querySelector(".lg-read-cont-go");
-        go.href = last.href;
-        go.textContent = fmt(ui.open, { ref: ref });
-        if (ch < total) {
-          var nx = cont.querySelector(".lg-read-cont-next");
-          nx.href = "/" + bk + "/" + (ch + 1) + "/";
-          nx.textContent = fmt(ui.next, { ref: names[bk] + " " + (ch + 1) });
-          nx.hidden = false;
-        }
-        cont.hidden = false;
-      }
-    }
-
-    // How much of each book has been read, and a tick once all of it is.
-    rows.forEach(function (r) {
-      var cells = r.querySelectorAll(".lg-cov-bar .chap"), k = 0;
-      cells.forEach(function (c) { if (c.classList.contains("lg-read")) k++; });
-      if (!k) return;
-      var s = document.createElement("span");
-      s.className = "lg-cov-read";
-      s.textContent = k === cells.length ? ui.all_read : fmt(ui.read, { n: k });
-      r.querySelector(".lg-cov-n").appendChild(s);
-      if (k === cells.length) r.classList.add("lg-cov-done");
-    });
-
-    // A label over the chapter under the pointer or the keyboard's focus.
-    var tip = document.querySelector(".lg-cell-tip");
-    document.body.appendChild(tip);
-    var showTip = function (a) {
-      var parts = a.getAttribute("data-tip").split(" · ");
-      tip.innerHTML = "<b>" + esc(parts[0]) + "</b>" + (parts[1] ? " · " + esc(parts[1]) : "") + (parts.length > 2 ? "<br>" + esc(parts.slice(2).join(" · ")) : "");
-      tip.hidden = false;
-      var b = a.getBoundingClientRect(), w = tip.offsetWidth, room = document.documentElement.clientWidth;
-      var x = Math.max(8, Math.min(b.left + b.width / 2 - w / 2, room - w - 8));
-      tip.style.left = x + window.scrollX + "px";
-      tip.style.top = b.top + window.scrollY - tip.offsetHeight - 8 + "px";
-    };
-    var cellOf = function (el) { return el && el.closest ? el.closest(".lg-cov-bar .chap") : null; };
-    document.addEventListener("mouseover", function (e) {
-      var a = cellOf(e.target);
-      if (a) showTip(a); else if (!cellOf(document.activeElement)) tip.hidden = true;
-    });
-    document.addEventListener("focusin", function (e) { var a = cellOf(e.target); if (a) showTip(a); else tip.hidden = true; });
-    window.addEventListener("scroll", function () { if (!cellOf(document.activeElement)) tip.hidden = true; }, { passive: true });
-
-    // A wide screen: a book's commentators and its most discussed verse,
-    // after a moment on its name.
-    rows.forEach(function (r) {
-      var pk = r.querySelector(".lg-peek"), name = r.querySelector(".lg-cov-name"), timer;
-      if (!pk) return;
-      var show = function (now) { clearTimeout(timer); timer = setTimeout(function () { pk.hidden = false; }, now ? 0 : 450); };
-      var hide = function () { clearTimeout(timer); timer = setTimeout(function () { pk.hidden = true; }, 200); };
-      name.addEventListener("mouseenter", function () { if (mouse.matches) show(); });
-      name.addEventListener("mouseleave", hide);
-      pk.addEventListener("mouseenter", function () { clearTimeout(timer); });
-      pk.addEventListener("mouseleave", hide);
-      name.addEventListener("focus", function () { if (!phone.matches) show(true); });
-      r.addEventListener("focusout", function (e) { if (!r.contains(e.relatedTarget)) { clearTimeout(timer); pk.hidden = true; } });
-      r.addEventListener("keydown", function (e) { if (e.key === "Escape" && !pk.hidden) { pk.hidden = true; name.focus(); } });
-    });
-
-    // A phone: the row opens a grid of numbered chapters big enough to tap.
-    var toggle = function (r) {
-      var btn = r.querySelector(".lg-cov-open"), g = r.querySelector(".lg-cov-grid");
-      if (!g) {
-        g = document.createElement("div");
-        g.className = "lg-cov-grid";
-        var html = "";
-        r.querySelectorAll(".lg-cov-bar .chap").forEach(function (c) {
-          html += '<a href="' + esc(c.getAttribute("href")) + '" class="' + (c.classList.contains("lg-has") ? "lg-has " : "") + (c.classList.contains("lg-read") ? "lg-read" : "") +
-            '" aria-label="' + esc(c.getAttribute("aria-label")) + '">' + esc(c.textContent) + "</a>";
-        });
-        var name = r.querySelector(".lg-cov-name");
-        g.innerHTML = html + '<a class="lg-cov-grid-all" href="' + esc(name.getAttribute("href")) + '">' + esc(name.textContent) + " →</a>";
-        g.hidden = true;
-        r.appendChild(g);
-      }
-      var open = btn.getAttribute("aria-expanded") !== "true";
-      btn.setAttribute("aria-expanded", open);
-      g.hidden = !open;
-    };
-    rows.forEach(function (r) {
-      r.querySelector(".lg-cov-open").addEventListener("click", function () { toggle(r); });
-      r.addEventListener("click", function (e) {
-        if (phone.matches && !e.target.closest("a, button, .lg-cov-grid")) toggle(r);
-      });
-    });
-
-    // A phone: the parts of the Bible with no commentary start folded.
-    var parts = [].slice.call(index.querySelectorAll(".lg-canon-part"));
-    if (phone.matches) parts.forEach(function (p) { if (p.classList.contains("lg-part-text")) p.open = false; });
-    var reveal = function (id) {
-      var el = id && document.getElementById(id);
-      if (!el || !el.classList.contains("lg-cov-row")) return;
-      if (el.hidden && only.getAttribute("aria-pressed") === "true") setOnly(false);
-      var d = el.closest("details");
-      if (d) d.open = true;
-    };
-    window.addEventListener("hashchange", function () { reveal(location.hash.slice(1)); });
-
-    // With commentary only, the search box narrowing the list, and the order.
-    var only = rbar.querySelector(".lg-read-only"), sortSel = rbar.querySelector(".lg-read-sort select");
-    var input = document.getElementById("read-q"), none = document.querySelector(".lg-read-none");
-    var apply = function () {
-      var on = only.getAttribute("aria-pressed") === "true";
-      var q = norm(input ? input.value : "").replace(/(\D)\d+$/, "$1"), shown = 0, first = null;
-      rows.forEach(function (r) {
-        var nm = norm(r.getAttribute("data-name"));
-        var hit = !q || nm.indexOf(q) === 0 || (q.length > 2 && nm.indexOf(q) > 0);
-        var vis = hit && (!on || r.classList.contains("lg-cov-has"));
-        r.hidden = !vis;
-        r.classList.remove("lg-jumped");
-        if (vis) { shown++; if (!first) first = r; }
-      });
-      if (q && first) first.classList.add("lg-jumped");
-      parts.forEach(function (p) { p.hidden = !p.querySelector(".lg-cov-row:not([hidden])"); if (q) p.open = true; });
-      index.querySelectorAll(".lg-testament").forEach(function (tst) { tst.hidden = !tst.querySelector(".lg-cov-row:not([hidden])"); });
-      none.hidden = shown > 0;
-      if (!shown) none.textContent = fmt(ui.none, { q: input.value.trim() });
-    };
-    var setOnly = function (on) { only.setAttribute("aria-pressed", on); keep("logia-read-only", on ? "1" : "0"); apply(); };
-    only.addEventListener("click", function () { setOnly(only.getAttribute("aria-pressed") !== "true"); });
-    if (input) input.addEventListener("input", apply);
-    var byBible = function (a, b) { return a.getAttribute("data-i") - b.getAttribute("data-i"); };
-    var order = function (mode) {
-      keep("logia-read-sort", mode);
-      sortSel.value = mode;
-      if (mode === "az" || mode === "most") {
-        rows.slice().sort(mode === "az" ? function (a, b) { return a.getAttribute("data-name").localeCompare(b.getAttribute("data-name")); }
-          : function (a, b) { return (b.getAttribute("data-x") - a.getAttribute("data-x")) || byBible(a, b); })
-          .forEach(function (r) { flat.appendChild(r); });
-        index.hidden = true;
-        flat.hidden = false;
-        rbar.classList.add("lg-read-flat");
-      } else {
-        rows.slice().sort(byBible).forEach(function (r) { r.lgHome.appendChild(r); });
-        index.hidden = false;
-        flat.hidden = true;
-        rbar.classList.remove("lg-read-flat");
-      }
-    };
-    sortSel.addEventListener("change", function () { order(sortSel.value); });
-    rbar.querySelectorAll("nav a").forEach(function (a) { a.addEventListener("click", function () { if (!index.hidden) return; order("bible"); }); });
-    document.querySelectorAll(".lg-bs").forEach(function (a) { a.addEventListener("click", function () { if (index.hidden) order("bible"); reveal(a.getAttribute("href").slice(1)); }); });
-    if (keep("logia-read-only") === "1") only.setAttribute("aria-pressed", "true");
-    var saved = keep("logia-read-sort");
-    if (saved === "az" || saved === "most") order(saved);
-    apply();
-    reveal(location.hash.slice(1));
-
-    // This Sunday's readings: a dot over their chapters.
-    var suns = JSON.parse(index.getAttribute("data-sundays") || "[]"), now = new Date();
-    var iso = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
-    var next = suns.filter(function (d) { return d[0] >= iso; })[0];
-    if (next && next[1].length) {
-      next[1].forEach(function (c) {
-        document.querySelectorAll('a.chap[href="/' + c + '/"]').forEach(function (a) { a.classList.add("lg-sun"); });
-      });
-      var key = document.querySelector(".lg-sun-key"), day = next[0];
-      try { day = new Date(next[0] + "T12:00:00").toLocaleDateString(document.documentElement.lang || undefined, { day: "numeric", month: "long" }); } catch (e) { /* keep the date */ }
-      key.lastElementChild.textContent = fmt(ui.sunday, { day: day });
-      key.hidden = false;
-    }
-
-    // The part of the Bible in view, in the bar (and the margin on a wide
-    // screen); the bar's edge once it sticks.
-    var links = {};
-    rbar.querySelectorAll(".lg-read-parts a").forEach(function (a) { links[a.getAttribute("href").slice(1)] = a; });
-    var tLinks = rbar.querySelectorAll(".lg-jump a"), partsNav = rbar.querySelector(".lg-read-parts");
-    var mark = function () {
-      if (index.hidden) return;
-      // Side by side, each testament has its own part in view; one above the
-      // other, the last part to pass the middle of the screen is the one.
-      var mid = window.innerHeight * 0.4, at = {}, both = getComputedStyle(index).gridTemplateColumns.split(" ").length > 1;
-      parts.forEach(function (p) {
-        var tst = both ? p.closest(".lg-testament").id : "all";
-        if (!p.hidden && p.getBoundingClientRect().top < mid) at[tst] = p;
-      });
-      // Side by side, the part that passed the line last is the one lit, so
-      // the bar never shows two at once.
-      var keys = Object.keys(at).sort(function (a, b) { return at[b].getBoundingClientRect().top - at[a].getBoundingClientRect().top; });
-      var ids = keys.length ? [at[keys[0]].id] : [];
-      Object.keys(links).forEach(function (k) { if (ids.indexOf(k) >= 0) links[k].setAttribute("aria-current", "true"); else links[k].removeAttribute("aria-current"); });
-      var tst = !both && at.all ? at.all.closest(".lg-testament").id : "";
-      tLinks.forEach(function (a) { if (a.getAttribute("href") === "#" + tst) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
-    };
-    var tick = false;
-    var onScroll = function () {
-      if (tick) return;
-      tick = true;
-      requestAnimationFrame(function () {
-        tick = false;
-        var top = parseFloat(getComputedStyle(rbar).top) || 0;
-        rbar.classList.toggle("lg-stuck", rbar.getBoundingClientRect().top <= top + 1);
-        partsNav.classList.toggle("lg-before", index.getBoundingClientRect().top > window.innerHeight * 0.6);
-        mark();
-      });
-    };
-    window.addEventListener("scroll", onScroll, { passive: true });
-    onScroll();
-
-    // Type a book's name (with nothing focused) to jump to it; Enter opens it.
-    var typed = "", jumped = null, idle, hint = document.querySelector(".lg-read-keys"), hintText = hint ? hint.textContent : "";
-    var clear = function () { typed = ""; if (hint) hint.textContent = hintText; };
-    document.addEventListener("keydown", function (e) {
-      if (e.defaultPrevented || e.ctrlKey || e.metaKey || e.altKey) return;
-      var t = e.target;
-      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT|BUTTON)$/.test(t.tagName))) return;
-      if (document.querySelector("dialog[open]")) return;
-      if (e.key === "Enter" && jumped && (t === document.body || t === jumped)) { location.href = jumped.querySelector(".lg-cov-name").href; e.preventDefault(); return; }
-      if (e.key === "Escape") { if (jumped) jumped.classList.remove("lg-jumped"); jumped = null; clear(); return; }
-      if (t !== document.body || !/^[a-z0-9 ]$/i.test(e.key) || (e.key === " " && !typed)) return;
-      typed += e.key.toLowerCase();
-      clearTimeout(idle);
-      idle = setTimeout(clear, 1200);
-      var q = norm(typed), hit = null;
-      rows.forEach(function (r) { if (!hit && !r.hidden && norm(r.getAttribute("data-name")).indexOf(q) === 0) hit = r; });
-      if (hint) hint.innerHTML = esc(fmt(ui.typed, { q: "" })) + "<b>" + esc(typed) + "</b>";
-      if (!hit) return;
-      e.preventDefault();
-      if (jumped) jumped.classList.remove("lg-jumped");
-      jumped = hit;
-      hit.classList.add("lg-jumped");
-      var d = hit.closest("details");
-      if (d) d.open = true;
-      hit.scrollIntoView({ block: "center" });
-    });
-    document.addEventListener("click", function () { if (jumped) { jumped.classList.remove("lg-jumped"); jumped = null; } });
-  })();
 
   // A book page's "Go to a verse" box: "5:3", "5 3" or "5.3" opens the
   // chapter at that verse.
@@ -1125,182 +560,6 @@
     var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
   }
 
-  // A commentator's page: "By verse" and "By homily" as tabs (both show,
-  // one after the other, without script), and a box that goes to a verse
-  // ("3:16", "Romans 5:8"): it opens the chapter and marks the row.
-  document.querySelectorAll(".lg-tabs").forEach(function (bar) {
-    var tabs = [].slice.call(bar.querySelectorAll("[role=tab]"));
-    var show = function (tab) {
-      tabs.forEach(function (x) {
-        var on = x === tab;
-        x.setAttribute("aria-selected", on ? "true" : "false");
-        x.tabIndex = on ? 0 : -1;
-        document.getElementById(x.getAttribute("aria-controls")).hidden = !on;
-      });
-    };
-    tabs.forEach(function (tab, i) {
-      tab.addEventListener("click", function () { show(tab); });
-      tab.addEventListener("keydown", function (ev) {
-        var d = ev.key === "ArrowRight" ? 1 : ev.key === "ArrowLeft" ? -1 : 0;
-        if (!d) return;
-        var next = tabs[(i + d + tabs.length) % tabs.length];
-        show(next); next.focus();
-      });
-    });
-    bar.hidden = false;
-    bar.parentNode.classList.add("lg-tabbed");
-    show(tabs.filter(function (x) { return x.getAttribute("aria-selected") === "true"; })[0] || tabs[0]);
-  });
-  // The commentators page: book chips, era buttons (in the bar over the
-  // cards and on the timeline's bands) and a name box that narrow the cards
-  // together, dim the other lives on the timeline, and put the chosen book
-  // first on each card, with a quotation from that book.
-  document.querySelectorAll(".lg-cmtcards").forEach(function (section) {
-    var pick = document.querySelector(".lg-pick"), bar = section.querySelector(".lg-findbar");
-    var cards = [].slice.call(section.querySelectorAll("li.lg-cmt"));
-    var rows = [].slice.call(document.querySelectorAll(".lg-tl-row[data-author]"));
-    var chips = pick ? [].slice.call(pick.querySelectorAll("button[data-book]")) : [];
-    var eraButtons = [].slice.call(document.querySelectorAll(".lg-findbar-eras button, .lg-tl-era[data-era]"));
-    var input = bar && bar.querySelector("input"), select = bar && bar.querySelector("select");
-    var count = bar && bar.querySelector(".lg-findbar-count"), reset = bar && bar.querySelector(".lg-findbar-reset");
-    var none = section.querySelector(".lg-findnone");
-    var state = { book: "", era: "", q: "" };
-    var fold = function (s) { return s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
-    // Each card's coverage rows in their first order, to put back.
-    cards.forEach(function (li) {
-      li._covs = [].slice.call(li.querySelectorAll(".lg-cov")).map(function (c) { return [c, c.parentNode, c.nextSibling]; });
-    });
-    var bookFirst = function (li) {
-      li._covs.slice().reverse().forEach(function (x) { x[1].insertBefore(x[0], x[2] && x[2].parentNode === x[1] ? x[2] : null); });
-      li._covs.forEach(function (x) { x[0].classList.remove("lg-cov-on"); });
-      var lead = li.querySelector('.lg-pq[data-book="' + state.book + '"]');
-      [].forEach.call(li.querySelectorAll(".lg-pq"), function (q) {
-        q.hidden = state.book && lead ? q !== lead : q.getAttribute("data-book") !== "";
-      });
-      if (!state.book) return;
-      var row = li.querySelector('.lg-cov[data-book="' + state.book + '"]'), list = li.querySelector(".lg-covs");
-      if (row && list) { list.insertBefore(row, list.firstChild); row.classList.add("lg-cov-on"); }
-    };
-    var apply = function () {
-      var shown = {}, n = 0, q = fold(state.q.trim());
-      cards.forEach(function (li) {
-        var on = (!state.book || li.getAttribute("data-books").split(" ").indexOf(state.book) >= 0) &&
-          (state.era === "" || li.getAttribute("data-era") === state.era) &&
-          (!q || fold(li.getAttribute("data-names")).indexOf(q) >= 0);
-        li.hidden = !on;
-        if (on) { shown[li.getAttribute("data-author")] = true; n++; }
-        bookFirst(li);
-      });
-      rows.forEach(function (row) { row.classList.toggle("lg-tl-dim", !shown[row.getAttribute("data-author")]); });
-      chips.forEach(function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-book") === state.book)); });
-      eraButtons.forEach(function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-era") === state.era)); });
-      if (select) select.value = state.book;
-      var any = state.book || state.era !== "" || q;
-      if (count) count.textContent = any ? count.getAttribute("data-of").replace("{n}", n).replace("{total}", cards.length) : "";
-      if (reset) reset.hidden = !any;
-      if (none) none.hidden = n > 0;
-    };
-    chips.forEach(function (chip) {
-      chip.addEventListener("click", function () { state.book = chip.getAttribute("data-book"); apply(); });
-    });
-    eraButtons.forEach(function (b) {
-      if (b.tagName === "A") b.setAttribute("role", "button");
-      b.addEventListener("click", function (ev) {
-        ev.preventDefault();
-        var era = b.getAttribute("data-era");
-        state.era = state.era === era ? "" : era;
-        apply();
-        if (b.tagName === "A" && state.era !== "") section.scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-    });
-    if (input) input.addEventListener("input", function () { state.q = input.value; apply(); });
-    if (select) select.addEventListener("change", function () { state.book = select.value; apply(); });
-    if (reset) reset.addEventListener("click", function () {
-      state = { book: "", era: "", q: "" }; if (input) input.value = ""; apply();
-    });
-    if (pick) pick.hidden = false;
-    if (bar) bar.hidden = false;
-    // On a phone each card shows its name and a line; a tap opens the rest.
-    section.classList.add("lg-compact");
-    cards.forEach(function (li) {
-      var more = li.querySelector(".lg-card-more");
-      if (!more) return;
-      more.hidden = false;
-      more.addEventListener("click", function () {
-        var open = li.classList.toggle("lg-open");
-        more.setAttribute("aria-expanded", String(open));
-      });
-    });
-    // A link to an era's first card opens it and shows it.
-    var openFromHash = function () {
-      var li = location.hash && document.getElementById(location.hash.slice(1));
-      if (li && li.classList.contains("lg-cmt")) {
-        li.classList.add("lg-open");
-        var m = li.querySelector(".lg-card-more"); if (m) m.setAttribute("aria-expanded", "true");
-      }
-    };
-    window.addEventListener("hashchange", openFromHash); openFromHash();
-  });
-
-  // The timeline: on a page with an era strip, the chart waits behind a
-  // button on a phone; and pointing at a life shows who else was alive then.
-  document.querySelectorAll(".lg-tl").forEach(function (fig) {
-    var toggle = fig.querySelector(".lg-tl-toggle");
-    if (toggle) {
-      var showText = toggle.textContent, hideText = fig.getAttribute("data-hide") || showText;
-      fig.classList.add("lg-tl-folded");
-      toggle.hidden = false;
-      toggle.addEventListener("click", function () {
-        var folded = fig.classList.toggle("lg-tl-folded");
-        toggle.setAttribute("aria-expanded", String(!folded));
-        toggle.textContent = folded ? showText : hideText;
-      });
-    }
-    var rows = [].slice.call(fig.querySelectorAll(".lg-tl-row[data-born]"));
-    var span = fig.querySelector(".lg-tl-span"), say = fig.querySelector(".lg-tl-alive");
-    var wide = window.matchMedia("(min-width: 601px)");
-    if (!span || !say || !rows.length) return;
-    var clear = function () {
-      span.hidden = true; say.textContent = "";
-      rows.forEach(function (r) { r.classList.remove("lg-tl-far"); });
-    };
-    var point = function (row) {
-      if (!wide.matches) return;
-      var b = +row.getAttribute("data-born"), d = +row.getAttribute("data-died"), names = [];
-      var life = row.querySelector(".lg-tl-life");
-      rows.forEach(function (r) {
-        var on = r === row || (+r.getAttribute("data-born") < d && +r.getAttribute("data-died") > b);
-        r.classList.toggle("lg-tl-far", !on);
-        if (on && r !== row) names.push(r.querySelector(".lg-tl-name b").textContent);
-      });
-      span.style.setProperty("--l", life.style.getPropertyValue("--l"));
-      span.style.setProperty("--w", life.style.getPropertyValue("--w"));
-      span.hidden = false;
-      var name = row.querySelector(".lg-tl-name b").textContent;
-      say.textContent = names.length
-        ? fig.getAttribute("data-alive").replace("{name}", name).replace("{names}", names.join(", "))
-        : fig.getAttribute("data-alive-none").replace("{name}", name);
-    };
-    rows.forEach(function (row) {
-      var life = row.querySelector(".lg-tl-life");
-      life.addEventListener("mouseenter", function () { point(row); });
-      life.addEventListener("focus", function () { point(row); });
-      life.addEventListener("mouseleave", clear);
-      life.addEventListener("blur", clear);
-    });
-  });
-  // A long verse-by-verse list keeps each closed chapter's rows in a file
-  // of its own (excerpt_list in scripts/build_site.py, data-src): fetched
-  // the first time the chapter opens, however it is opened.
-  // Home: a book card's chapter cell names itself when pointed at.
-  document.addEventListener("mouseover", function (e) {
-    var cell = e.target.closest && e.target.closest(".lg-bookcard-heat i");
-    if (!cell || cell.title) return;
-    var card = cell.closest(".lg-bookcard");
-    var ch = [].indexOf.call(cell.parentNode.children, cell) + 1;
-    cell.title = fmt(card.getAttribute("data-heat-label"), { ch: ch, n: Number(cell.getAttribute("data-n")).toLocaleString("en") });
-  });
-
   // The shape of a work: each row's squares from its string (coverage_map),
   // and, when a book's list of verses with no comment is opened, those
   // verses as linked runs ("1:5, 2:3–4").
@@ -1425,39 +684,6 @@
     }
   });
 
-  // A commentator's chapters: a switch that opens or closes them all, the map
-  // of chapters marking those open, and "next chapter" closing the one left.
-  document.querySelectorAll(".lg-ch-all").forEach(function (btn) {
-    var root = btn.closest("[role=tabpanel]") || btn.closest(".lg-block") || document;
-    var chs = [].slice.call(root.querySelectorAll("details.lg-ch"));
-    var cells = {};
-    [].forEach.call(root.querySelectorAll(".lg-chnav-cells a"), function (a) { cells[a.getAttribute("href").slice(1)] = a; });
-    var sync = function () {
-      var open = 0;
-      chs.forEach(function (d) { if (d.open) open++; if (cells[d.id]) cells[d.id].classList.toggle("lg-on", d.open); });
-      var all = open === chs.length;
-      btn.textContent = btn.getAttribute(all ? "data-close" : "data-open");
-      btn.setAttribute("aria-pressed", String(all));
-    };
-    chs.forEach(function (d) { d.addEventListener("toggle", sync); });
-    btn.addEventListener("click", function () {
-      var all = chs.every(function (d) { return d.open; });
-      if (!all) chs.forEach(unfold);
-      chs.forEach(function (d) { d.open = !all; });
-    });
-    // The steps to the chapters either side close this one and open that,
-    // those fetched with a chapter as well as those in the page.
-    root.addEventListener("click", function (e) {
-      var a = e.target.closest(".lg-ch-steps a");
-      if (!a) return;
-      var d = a.closest("details"), next = document.getElementById(a.getAttribute("href").split("#")[1]);
-      if (d) d.open = false;
-      if (next) next.open = true;
-    });
-    btn.hidden = false;
-    sync();
-  });
-
   // A work's page: go to the verse in the work's chapter page, to the
   // excerpt whose verses hold it (data-ranges: "from-to,..." a chapter).
   document.querySelectorAll(".lg-goto-work").forEach(function (form) {
@@ -1557,62 +783,6 @@
     });
   });
 
-  // Two creeds side by side (/creeds/compare/): each is printed whole in a
-  // hidden template; the two pickers copy the chosen ones into the columns.
-  // ?a=<id> picks the left one (a creed page's "Compare" button).
-  var cc = document.querySelector(".lg-cc");
-  if (cc) {
-    var ccShow = function () {
-      ["a", "b"].forEach(function (k) {
-        var id = document.getElementById("cc-" + k).value;
-        var src = cc.querySelector('.lg-cc-doc[data-doc="' + id + '"]');
-        var slot = cc.querySelector('[data-slot="' + k + '"]');
-        slot.innerHTML = src ? src.innerHTML : "";
-      });
-    };
-    var ccA = new URLSearchParams(location.search).get("a");
-    var pickA = document.getElementById("cc-a"), pickB = document.getElementById("cc-b");
-    if (ccA && pickA.querySelector('option[value="' + ccA + '"]')) {
-      pickA.value = ccA;
-      if (pickB.value === ccA) pickB.selectedIndex = pickB.selectedIndex ? 0 : 1;
-    }
-    pickA.addEventListener("change", ccShow);
-    pickB.addEventListener("change", ccShow);
-    ccShow();
-  }
-
-  // A short creed's "Recite": its articles one at a time, in large type
-  // (a dialog; the arrow keys and the buttons move through them).
-  var recite = document.querySelector("[data-recite]");
-  var rd = document.querySelector(".lg-recite");
-  if (recite && rd && rd.showModal) {
-    var arts = Array.prototype.slice.call(document.querySelectorAll(".lg-creed-body .lg-creed-sec"));
-    var at = 0;
-    var rText = rd.querySelector(".lg-recite-text"), rN = rd.querySelector(".lg-recite-n");
-    var rPrev = rd.querySelector("[data-recite-prev]"), rNext = rd.querySelector("[data-recite-next]");
-    var rShow = function () {
-      var sec = arts[at];
-      var label = sec.querySelector(".lg-creed-label");
-      rText.innerHTML = (label ? "<p class=\"lg-recite-label\">" + label.textContent + "</p>" : "") +
-        sec.querySelector(".lg-text").innerHTML;
-      rN.textContent = (at + 1) + " / " + arts.length;
-      rPrev.disabled = at === 0;
-      rNext.disabled = at === arts.length - 1;
-    };
-    var rGo = function (d) { at = Math.max(0, Math.min(arts.length - 1, at + d)); rShow(); };
-    if (arts.length) {
-      recite.hidden = false;
-      recite.addEventListener("click", function () { at = 0; rShow(); rd.showModal(); });
-      rPrev.addEventListener("click", function () { rGo(-1); });
-      rNext.addEventListener("click", function () { rGo(1); });
-      rd.querySelector("[data-recite-close]").addEventListener("click", function () { rd.close(); });
-      rd.addEventListener("keydown", function (ev) {
-        if (ev.key === "ArrowRight") { rGo(1); ev.preventDefault(); }
-        if (ev.key === "ArrowLeft") { rGo(-1); ev.preventDefault(); }
-      });
-    }
-  }
-
   // A link to #id inside a closed <details> opens it.
   function openTarget() {
     var id = decodeURIComponent(location.hash.slice(1));
@@ -1655,28 +825,62 @@
     }).then(function (hits) { if (hits[0] && hits[1]) keepDone(); }).catch(function () { /* ignore */ });
     keepBtn.addEventListener("click", function () {
       keepBtn.disabled = true;
-      var failed = 0;
-      caches.open("logia-kept").then(function (cache) {
-        var one = function (i) {
-          if (i >= keepUrls.length) return Promise.resolve();
-          keepSay.textContent = fmt(keepBox.getAttribute("data-saving"), { done: i + 1, total: keepUrls.length });
-          return fetch(keepUrls[i]).then(function (res) {
-            if (!res.ok) throw new Error(res.status);
-            return res.clone().text().then(function (html) {
-              var m = html.match(/<script type="application\/json" id="chapter-data">([\s\S]*?)<\/script>/);
-              var data = m ? JSON.parse(m[1]) : {};
-              var files = [data.panel, data.comm].filter(Boolean);
-              return Promise.all(files.map(function (u) { return cache.add(u); })).then(function () { return cache.put(keepUrls[i], res); });
-            });
-          }).catch(function () { failed++; }).then(function () { return one(i + 1); });
-        };
-        return one(0);
-      }).then(function () {
+      keepPages(keepUrls, function (i) {
+        keepSay.textContent = fmt(keepBox.getAttribute("data-saving"), { done: i + 1, total: keepUrls.length });
+      }).then(function (failed) {
         keepBtn.disabled = false;
         if (failed) keepSay.textContent = keepBox.getAttribute("data-failed");
         else keepDone();
       });
     });
+  }
+  // Pages into the kept cache one by one, with a chapter's own files (its
+  // panel and commentary, named in its #chapter-data): how many failed.
+  function keepPages(urls, step) {
+    var failed = 0;
+    return caches.open("logia-kept").then(function (cache) {
+      var one = function (i) {
+        if (i >= urls.length) return Promise.resolve();
+        step(i);
+        return fetch(urls[i]).then(function (res) {
+          if (!res.ok) throw new Error(res.status);
+          return res.clone().text().then(function (html) {
+            var m = html.match(/<script type="application\/json" id="chapter-data">([\s\S]*?)<\/script>/);
+            var data = m ? JSON.parse(m[1]) : {};
+            var files = [data.panel, data.comm].filter(Boolean);
+            return Promise.all(files.map(function (u) { return cache.add(u); })).then(function () { return cache.put(urls[i], res); });
+          });
+        }).catch(function () { failed++; }).then(function () { return one(i + 1); });
+      };
+      return one(0);
+    }).then(function () { return failed; });
+  }
+
+  // Home: "Keep this Sunday for offline", for the first "This Sunday" card
+  // shown (its data-keep-urls: the day's page, its readings' pages and
+  // chapters).
+  var dayKeep = document.querySelector("[data-keep-day]");
+  if (dayKeep && canKeep) {
+    var dayCard = document.querySelector(".lg-thisday[data-keep-urls]:not([hidden])");
+    var dayUrls = dayCard ? JSON.parse(dayCard.getAttribute("data-keep-urls")) : [];
+    var dayBtn = dayKeep.querySelector("button"), daySay = dayKeep.querySelector("[role=status]");
+    var dayDone = function () { dayBtn.hidden = true; daySay.textContent = dayKeep.getAttribute("data-done"); };
+    if (dayUrls.length) {
+      dayKeep.hidden = false;
+      caches.open("logia-kept").then(function (c) {
+        return Promise.all([c.match(dayUrls[0]), c.match(dayUrls[dayUrls.length - 1])]);
+      }).then(function (hits) { if (hits[0] && hits[1]) dayDone(); }).catch(function () { /* ignore */ });
+      dayBtn.addEventListener("click", function () {
+        dayBtn.disabled = true;
+        keepPages(dayUrls, function (i) {
+          daySay.textContent = fmt(dayKeep.getAttribute("data-saving"), { done: i + 1, total: dayUrls.length });
+        }).then(function (failed) {
+          dayBtn.disabled = false;
+          if (failed) daySay.textContent = dayKeep.getAttribute("data-failed");
+          else dayDone();
+        });
+      });
+    }
   }
 
   var offlineList = document.getElementById("lg-offline-list");
@@ -1748,6 +952,15 @@
         copy(citeAs(b.getAttribute("data-cite-as"), parts), fmt(box.dataset.citeDone, { style: b.textContent }));
       });
     }
+    // Report a mistake: the new issue's body, filled in as the link is pressed.
+    var report = box.querySelector("a[data-report-src]");
+    if (report && parts) report.addEventListener("click", function () {
+      var K = {};
+      try { K = JSON.parse(document.getElementById("keys-text").textContent); } catch (e) { return; }
+      if (!K.report || /[?&]body=/.test(report.href)) return;
+      report.href += "&body=" + encodeURIComponent(fmt(K.report, { ids: parts.key, title: parts.title, edition: parts.edition, ref: parts.ref,
+        sources: report.getAttribute("data-report-src"), url: parts.url }));
+    });
     box.querySelectorAll("[data-xact]").forEach(function (b) {
       b.hidden = false;
       b.addEventListener("click", function () {
@@ -1949,188 +1162,6 @@
       more.parentNode.remove();
     });
   });
-
-  // The most-discussed verses (/<book>/most-discussed/): rank by excerpts,
-  // words or citations and count only some commentators (from the book's
-  // data.json, loaded when first asked for), open a row's first lines
-  // (copied from its verse page as printed there), and tick the verses whose
-  // page or chapter has been read.
-  var md = document.querySelector("[data-md]");
-  if (md) {
-    var MU = JSON.parse(md.getAttribute("data-ui"));
-    var mdBody = md.querySelector("table.lg-md-table").tBodies[0];
-    var mdControls = md.querySelector(".lg-md-controls");
-    var mdStatus = md.querySelector(".lg-md-status");
-    var mdBook = md.getAttribute("data-book");
-    var mdLang = document.documentElement.lang || "en";
-    var mdData = null, mdWaiting = null, metric = "excerpts";
-    var num = function (n) { return Number(n).toLocaleString(mdLang); };
-    var mdTicks = function () {
-      if (!read.length) return;
-      [].forEach.call(mdBody.rows, function (r) {
-        var href = r.getAttribute("data-href");
-        if (href && (read.indexOf(href) >= 0 || read.indexOf(href.replace(/\d+\/$/, "")) >= 0)) {
-          r.classList.add("lg-read");
-          r.cells[0].title = MU.read;
-        }
-      });
-    };
-    mdTicks();
-    var mdLoad = function (then) {
-      if (mdData) return then();
-      if (!mdWaiting) {
-        mdStatus.textContent = MU.loading;
-        mdWaiting = fetch(md.getAttribute("data-md")).then(function (r) { return r.json(); })
-          .then(function (d) { mdData = d; }, function () { mdWaiting = null; mdStatus.textContent = MU.failed; });
-      }
-      mdWaiting.then(function () { if (mdData) then(); });
-    };
-    var mdDraw = function () {
-      var works = mdData.works;
-      var on = works.map(function (w) {
-        var b = mdControls.querySelector('[data-work="' + w.id + '"]');
-        return !b || b.getAttribute("aria-pressed") === "true";
-      });
-      if (on.indexOf(true) < 0) { mdStatus.textContent = MU.none; return; }
-      var key = metric === "excerpts" ? "n" : metric;
-      var rows = mdData.rows.map(function (r) {
-        var x = { r: r, n: 0, words: 0, all: 0, who: 0, cited: r[5] };
-        r[3].forEach(function (k, i) {
-          x.all += k;
-          if (k) x.who += 1;
-          if (on[i]) { x.n += k; x.words += r[4][i]; }
-        });
-        return x;
-      }).filter(function (x) { return x[key] > 0; });
-      rows.sort(function (a, b) { return b[key] - a[key] || a.r[0] - b.r[0] || a.r[1] - b.r[1]; });
-      var first = {}, same = {};
-      rows.forEach(function (x, i) {
-        if (!(x[key] in first)) first[x[key]] = i + 1;
-        same[x[key]] = (same[x[key]] || 0) + 1;
-      });
-      rows = rows.slice(0, 100);
-      var peak = rows.length ? rows[0][key] : 0;
-      var more = md.querySelector("[data-show-rows]");
-      var cell = function (val, kind) {
-        return '<td class="lg-num" data-sort="' + val + '">' + (kind === metric && peak
-          ? '<span class="lg-rank-bar" aria-hidden="true"><span style="width:' + Math.round(val / peak * 100) + '%"></span></span>' : "") + num(val) + "</td>";
-      };
-      mdBody.innerHTML = rows.map(function (x, i) {
-        var r = x.r, url = "/" + mdBook + "/" + r[0] + "/" + r[1] + "/", has = x.all > 0;
-        var rank = first[x[key]], label = same[x[key]] > 1 ? fmt(MU.rank_tied, { n: rank }) : String(rank);
-        var topics = r[7].map(function (id) { return '<a class="lg-md-topic" href="/topics/' + id + '/">' + esc(mdData.topics[id]) + "</a>"; }).join("");
-        var dots = works.map(function (w, j) { return '<i class="lg-era-' + w.era + (r[3][j] ? " on" : "") + '" title="' + esc(w.name) + '">' + esc(w.ini) + "</i>"; }).join("");
-        return '<tr' + (more && i >= 25 ? " hidden" : "") + (has ? ' data-href="' + url + '"' : "") + ' data-n="' + x.all + '">' +
-          '<td class="lg-quiet lg-md-rank" data-sort="' + rank + '">' + esc(label) + "</td>" +
-          '<td class="lg-md-ref" data-sort="' + (r[0] * 1000 + r[1]) + '"><a href="' + (has ? url : "/" + mdBook + "/" + r[0] + "/#v" + r[1]) + '"><b>' + esc(r[2]) + "</b></a>" + topics +
-          (has ? '<button type="button" class="lg-md-peek" aria-expanded="false">' + esc(MU.peek) + "</button>" : "") + "</td>" +
-          cell(x.n, "excerpts") + cell(x.words, "words") +
-          '<td class="lg-num" data-sort="' + x.cited + '">' + (x.cited ? (has ? '<a href="' + url + '#cited">' + num(x.cited) + "</a>" : num(x.cited)) : "–") + "</td>" +
-          '<td class="lg-md-who" data-sort="' + x.who + '"><span class="lg-dots" aria-hidden="true">' + dots + '</span><span class="sr-only">' +
-          esc(fmt(MU.of, { n: x.who, total: works.length })) + "</span></td>" +
-          '<td class="lg-rank-text"><span class="lg-clamp">' + esc(r[6] || MU.left_out) + "</span></td></tr>";
-      }).join("");
-      md.querySelectorAll("th[aria-sort]").forEach(function (th) { th.removeAttribute("aria-sort"); });
-      if (more) {
-        more.textContent = fmt(MU.show_all, { n: rows.length });
-        more.parentNode.hidden = rows.length <= 25;
-      }
-      mdTicks();
-      var names = works.filter(function (w, i) { return on[i]; }).map(function (w) { return w.short; });
-      mdStatus.textContent = fmt(names.length === works.length ? MU.status_all : MU.status_some,
-        { metric: MU["status_" + metric], names: names.join(", ") });
-    };
-    if (mdControls) {
-      mdControls.hidden = false;
-      mdControls.addEventListener("click", function (ev) {
-        var b = ev.target.closest("button");
-        if (!b) return;
-        if (b.hasAttribute("data-metric")) {
-          metric = b.getAttribute("data-metric");
-          mdControls.querySelectorAll("[data-metric]").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
-        } else {
-          b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") === "true" ? "false" : "true");
-        }
-        mdLoad(mdDraw);
-      });
-    }
-    mdBody.addEventListener("click", function (ev) {
-      var clamp = ev.target.closest(".lg-clamp");
-      if (clamp) { clamp.classList.toggle("lg-open"); return; }
-      var btn = ev.target.closest(".lg-md-peek");
-      if (!btn) return;
-      var tr = btn.closest("tr"), next = tr.nextElementSibling;
-      if (next && next.classList.contains("lg-md-peekrow")) {
-        next.remove();
-        btn.setAttribute("aria-expanded", "false");
-        return;
-      }
-      var href = tr.getAttribute("data-href");
-      var box = document.createElement("td");
-      box.colSpan = tr.cells.length;
-      box.textContent = MU.peek_loading;
-      var pr = document.createElement("tr");
-      pr.className = "lg-md-peekrow";
-      pr.appendChild(box);
-      tr.parentNode.insertBefore(pr, tr.nextSibling);
-      btn.setAttribute("aria-expanded", "true");
-      fetch(href).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (text) {
-        var doc = new DOMParser().parseFromString(text, "text/html");
-        var lines = [];
-        doc.querySelectorAll("section.lg-voice").forEach(function (s) {
-          var h = s.querySelector("h3"), p = s.querySelector(".lg-text p");
-          if (!h || !p) return;
-          var words = p.textContent.trim().split(/\s+/);
-          var line = words.slice(0, 40).join(" ") + (words.length > 40 ? " …" : "");
-          lines.push('<li><a href="' + href + "#" + esc(s.id) + '"><b>' + esc(h.textContent.trim()) + "</b></a> " +
-            '<span class="lg-md-line">' + esc(line) + "</span></li>");
-        });
-        var ref = tr.querySelector(".lg-md-ref b").textContent;
-        box.innerHTML = '<ul class="lg-md-lines">' + lines.join("") + '</ul><p><a class="lg-more" href="' + href + '">' +
-          esc(fmt(MU.peek_more, { n: num(tr.getAttribute("data-n")), ref: ref })) + "</a></p>";
-      }).catch(function () { box.textContent = MU.peek_failed; });
-    });
-  }
-
-  // /readings/: each day's next date, the next of them named first, and a
-  // calendar to show only its readings (kept as logia-calendar). A day the
-  // chosen calendar gives no reading for is faded.
-  var readings = document.querySelectorAll(".lg-reading[data-dates]");
-  if (readings.length) {
-    var today = new Date(); today.setHours(0, 0, 0, 0);
-    var lang = document.documentElement.lang || undefined, soonest = null;
-    readings.forEach(function (li) {
-      var next = li.getAttribute("data-dates").split(" ").map(function (d) { var p = d.split("-"); return new Date(+p[0], +p[1] - 1, +p[2]); })
-        .filter(function (d) { return d >= today; })[0];
-      if (!next) return;
-      var label = li.querySelector(".lg-reading-date");
-      try { label.textContent = next.toLocaleDateString(lang, { weekday: "long", day: "numeric", month: "long", year: "numeric" }); label.hidden = false; }
-      catch (e) { /* no date formatting */ }
-      if (!soonest || next < soonest.date) soonest = { li: li, date: next, text: label.textContent };
-    });
-    var nextBox = document.querySelector(".lg-reading-next");
-    if (soonest && nextBox) {
-      var a = soonest.li.querySelector("a");
-      nextBox.innerHTML = fmt(esc(nextBox.getAttribute("data-next")), { name: '<a href="' + esc(a.getAttribute("href")) + '">' + esc(a.querySelector("b").textContent) + "</a>", date: esc(soonest.text) });
-      nextBox.hidden = false;
-      soonest.li.classList.add("lg-reading-soon");
-    }
-    var calPick = document.querySelector(".lg-cal-pick");
-    var setCal = function (cal) {
-      calPick.querySelectorAll("[data-cal]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-cal") === cal); });
-      readings.forEach(function (li) {
-        var has = !cal || li.getAttribute("data-cals").split(" ").indexOf(cal) >= 0;
-        li.classList.toggle("lg-reading-off", !has);
-        li.querySelectorAll("[data-cal]").forEach(function (x) { x.hidden = !!cal && x.getAttribute("data-cal") !== cal; });
-      });
-      try { localStorage.setItem("logia-calendar", cal); } catch (e) { /* storage blocked */ }
-    };
-    if (calPick) {
-      calPick.addEventListener("click", function (e) { var b = e.target.closest("[data-cal]"); if (b) setCal(b.getAttribute("data-cal")); });
-      var savedCal = ""; try { savedCal = localStorage.getItem("logia-calendar") || ""; } catch (e) { /* storage blocked */ }
-      if (savedCal && calPick.querySelector('[data-cal="' + savedCal + '"]')) setCal(savedCal);
-    }
-  }
 
   // Glossary words in the excerpts (verse, work and whole-text pages, and the
   // first words on topic and Sunday pages): the first use on the page of
@@ -2350,103 +1381,6 @@
       bar.querySelector("[data-no]").addEventListener("click", function () {
         try { localStorage.setItem("logia-install-no", "1"); } catch (e) { /* storage blocked */ }
         close();
-      });
-    });
-  })();
-
-  // Two commentators across a chapter (/<book>/<chapter>/side-by-side/):
-  // the chapter's commentary file, the reader's own, drawn as rows of
-  // verses with the two chosen side by side. ?a=<work>&b=<work> picks them.
-  var sideData = document.getElementById("side-data");
-  if (sideData) (function () {
-    var D = JSON.parse(sideData.textContent), U = D.ui, rowsBox = document.querySelector(".lg-side-rows");
-    var pickA = document.getElementById("side-a"), pickB = document.getElementById("side-b");
-    var q = new URLSearchParams(location.search);
-    [[pickA, q.get("a")], [pickB, q.get("b")]].forEach(function (p) {
-      if (p[1] && p[0].querySelector('option[value="' + p[1] + '"]')) p[0].value = p[1];
-    });
-    var byWork = {};
-    var paras = function (text) {
-      return text.trim().split(/\n\s*\n/).map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("");
-    };
-    var cell = function (wid, v) {
-      var es = (byWork[wid] || []).filter(function (x) { return +x.start === v; });
-      if (!es.length) return "";
-      return es.map(function (x) {
-        var span = +x.end !== +x.start ? '<p class="lg-quiet">' + esc(fmt(U.verses, { v: x.start + "–" + x.end })) + "</p>" : "";
-        return '<div class="lg-side-x">' + span + (x.heading ? '<p class="lg-side-head">' + esc(x.heading) + "</p>" : "") + paras(x.excerpt) + "</div>";
-      }).join("");
-    };
-    var draw = function () {
-      var a = pickA.value, b = pickB.value, out = [], gap = [];
-      var flush = function () {
-        if (gap.length) out.push('<p class="lg-quiet lg-side-gap">' + esc(gap.length === 1 ? fmt(U.gap_verse, { v: gap[0] }) : fmt(U.both_none, { a: gap[0], b: gap[gap.length - 1] })) + "</p>");
-        gap = [];
-      };
-      Object.keys(D.verses).map(Number).sort(function (x, y) { return x - y; }).forEach(function (v) {
-        var l = cell(a, v), r = cell(b, v);
-        if (!l && !r) { gap.push(v); return; }
-        flush();
-        out.push('<section class="lg-side-row" id="v' + v + '"><h2 class="lg-side-v"><a href="' + esc(D.reader) + "#v" + v + '">' +
-          esc(fmt(U.verse, { v: v })) + "</a></h2><blockquote class=\"lg-side-verse\">" + esc(D.verses[v]) + "</blockquote>" +
-          '<div class="lg-side-cols"><div>' + (l || '<p class="lg-quiet">' + esc(U.none) + "</p>") + "</div><div>" +
-          (r || '<p class="lg-quiet">' + esc(U.none) + "</p>") + "</div></div></section>");
-      });
-      flush();
-      var nameOf = function (pick) { return pick.options[pick.selectedIndex].textContent; };
-      // The chapter's verses as a strip: which each of the two comments on
-      // (an excerpt counts on every verse it covers); a verse links to its row.
-      var covers = function (wid, v) { return (byWork[wid] || []).some(function (x) { return +x.start <= v && v <= +x.end; }); };
-      var shown = {};
-      out.forEach(function (h) { var m = /id="v(\d+)"/.exec(h); if (m) shown[m[1]] = true; });
-      var strip = Object.keys(D.verses).map(Number).sort(function (x, y) { return x - y; }).map(function (v) {
-        var l = covers(a, v), r = covers(b, v), cls = l && r ? "both" : l ? "left" : r ? "right" : "none";
-        var row = v;
-        while (row > 0 && !shown[row]) row--;
-        var label = fmt(U.verse, { v: v }) + ": " + U["strip_" + cls];
-        return '<a class="lg-strip-' + cls + '" href="#v' + (row || v) + '" title="' + esc(label) + '" aria-label="' + esc(label) + '">' + v + "</a>";
-      }).join("");
-      out.unshift('<nav class="lg-side-strip" aria-label="' + esc(U.strip_label) + '">' + strip + "</nav>" +
-        '<p class="lg-side-key"><span class="lg-strip-left">' + esc(fmt(U.key_only, { name: nameOf(pickA).split(":")[0] })) + '</span> <span class="lg-strip-right">' +
-        esc(fmt(U.key_only, { name: nameOf(pickB).split(":")[0] })) + '</span> <span class="lg-strip-both">' + esc(U.key_both) + "</span></p>");
-      out.unshift('<div class="lg-side-cols lg-side-names"><p><b>' + esc(nameOf(pickA)) + "</b></p><p><b>" + esc(nameOf(pickB)) + "</b></p></div>");
-      // On a phone the two columns would stack, one whole chapter after the
-      // other; instead a switch shows one voice at a time, verse by verse,
-      // and a sideways swipe on a row changes voice.
-      var show = rowsBox.getAttribute("data-show") || "a";
-      out.unshift('<div class="lg-side-switch" role="group" aria-label="' + esc(U.show_label) + '">' +
-        '<button type="button" data-show="a" aria-pressed="' + (show === "a") + '">' + esc(nameOf(pickA).split(":")[0]) + "</button>" +
-        '<button type="button" data-show="b" aria-pressed="' + (show === "b") + '">' + esc(nameOf(pickB).split(":")[0]) + "</button></div>");
-      rowsBox.setAttribute("data-show", show);
-      rowsBox.innerHTML = out.join("");
-      history.replaceState(null, "", location.pathname + "?a=" + encodeURIComponent(a) + "&b=" + encodeURIComponent(b) + location.hash);
-      // The chapters before and after keep the same two.
-      document.querySelectorAll("[data-side-turn]").forEach(function (link) {
-        link.href = link.getAttribute("href").split("?")[0] + "?a=" + encodeURIComponent(a) + "&b=" + encodeURIComponent(b);
-      });
-    };
-    fetch(D.comm).then(function (r) { return r.json(); }).then(function (c) {
-      c.commentaries.forEach(function (w) { byWork[w.work_id] = w.entries; });
-      draw();
-      pickA.addEventListener("change", draw);
-      pickB.addEventListener("change", draw);
-      var setShow = function (which) {
-        rowsBox.setAttribute("data-show", which);
-        rowsBox.querySelectorAll(".lg-side-switch button").forEach(function (x) { x.setAttribute("aria-pressed", x.dataset.show === which); });
-      };
-      rowsBox.addEventListener("click", function (ev) {
-        var bt = ev.target.closest(".lg-side-switch button");
-        if (bt) setShow(bt.dataset.show);
-      });
-      var sx = null, sy = 0;
-      rowsBox.addEventListener("touchstart", function (ev) {
-        sx = ev.target.closest(".lg-side-cols") ? ev.touches[0].clientX : null; sy = ev.touches[0].clientY;
-      }, { passive: true });
-      rowsBox.addEventListener("touchend", function (ev) {
-        if (sx === null) return;
-        var dx = ev.changedTouches[0].clientX - sx, dy = ev.changedTouches[0].clientY - sy;
-        sx = null;
-        if (Math.abs(dx) > 60 && Math.abs(dx) > 2 * Math.abs(dy)) setShow(dx < 0 ? "b" : "a");
       });
     });
   })();

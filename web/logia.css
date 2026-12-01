@@ -4202,3 +4202,13 @@ a.lg-speaker:hover { color: var(--wj); }
 /* Portraits (scripts/fetch_portraits.py) as one matched set of engravings: ink and paper, ringed in the era's colour. */
 .lg-portrait { filter: grayscale(1) sepia(.4) contrast(1.06); }
 :root:is([data-theme="dark"], [data-theme="night"]) .lg-portrait { filter: grayscale(1) sepia(.4) brightness(.85); }
+
+/* "Compare with…" on a commentator's work card (compare_with). */
+.lg-cw { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .5rem; margin-top: .6rem; font-size: .88rem; }
+.lg-cw select { max-width: 14rem; font: inherit; padding: .2rem .35rem; }
+.lg-cw .button { padding: .2rem .7rem; font-size: .85rem; }
+/* The lectionary year beside a day on /readings/, and "Keep this Sunday". */
+.lg-sunday-year { color: var(--muted, #6f6350); font-size: .85em; white-space: nowrap; }
+.lg-thisday-keep { margin: .5rem 0 0; font-size: .9rem; }
+/* A preacher's notes on the Saved page, by day. */
+.lg-mynote-day { margin: 1rem 0 .25rem; }

@@ -419,7 +419,7 @@
   }
   function counts() {
     var n = {
-      plans: active().length, notes: Object.keys(stored("logia-notes", {})).length,
+      plans: active().length, notes: Object.keys(stored("logia-notes", {})).length + Object.keys(stored("logia-sunday-notes", {})).length,
       highlights: Object.keys(stored("logia-highlights", {})).length, sheets: (stored("logia.sheets", { sheets: [] }).sheets || []).length,
       recent: stored("logia-recent", []).length, searches: stored("logia-searches", []).length, offline: keptCount
     };

@@ -373,6 +373,34 @@
       return '<li><p><a href="' + esc(n.h) + '"><b>' + esc(n.w || id) + '</b></a> <span class="lg-quiet">' + esc(n.at || "") + "</span></p>" +
         '<p class="lg-mynote-text">' + esc(n.t) + "</p></li>";
     }).join("") + "</ul>" : '<p class="lg-quiet">' + esc(T.notes_none) + "</p>");
+    // A preacher's notes on a Sunday's readings (web/logia-days.js), by day,
+    // the latest day first, each linking back to its reading.
+    var sn = get("logia-sunday-notes", {}), sl = get("logia-sunday-labels", {}), days = {};
+    Object.keys(sn).forEach(function (k) { var p = k.split("#")[0]; (days[p] = days[p] || []).push(k); });
+    var dayKeys = Object.keys(days).sort().reverse();
+    if (dayKeys.length) {
+      noteList.innerHTML += "<h3>" + esc(T.sunday_notes_heading) + "</h3>" + dayKeys.map(function (p) {
+        return '<p class="lg-mynote-day"><a href="' + esc(p) + '"><b>' + esc(sl[p] || p.replace(/^\/readings\/|\/$/g, "")) + "</b></a></p>" +
+          '<ul class="lg-mynotes">' + days[p].map(function (k) {
+            return '<li><p><a href="' + esc(k) + '">' + esc(sl[k] || k.split("#")[1]) + '</a></p><p class="lg-mynote-text">' + esc(sn[k]) + "</p></li>";
+          }).join("") + "</ul>";
+      }).join("");
+    }
+    // All the notes as a text file.
+    if (ids.length || dayKeys.length) {
+      noteList.insertAdjacentHTML("beforeend", '<p><button type="button" class="button ghost" data-notes-download>' + esc(T.notes_download) + "</button></p>");
+      noteList.querySelector("[data-notes-download]").addEventListener("click", function () {
+        var text = ids.map(function (id) { var n = all[id]; return (n.w || id) + "\n" + location.origin + n.h + "\n\n" + n.t; })
+          .concat(dayKeys.map(function (p) {
+            return (sl[p] || p) + "\n" + location.origin + p + "\n\n" + days[p].map(function (k) { return (sl[k] || k.split("#")[1]) + ":\n" + sn[k]; }).join("\n\n");
+          })).join("\n\n---\n\n");
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob([text + "\n"], { type: "text/plain;charset=utf-8" }));
+        a.download = "logia-notes.txt";
+        document.body.appendChild(a); a.click(); a.remove();
+        setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+      });
+    }
   }
   var recentList = document.querySelector('[data-study="recent"]');
   if (recentList) {
