@@ -251,7 +251,9 @@
   // as a link.
   (function () {
     var guess = document.getElementById("nf-guess");
-    if (!guess || !D) return;
+    if (!guess) return;
+    // The names come from /search.json (the page no longer carries them).
+    withData(function () {
     var path = decodeURIComponent(location.pathname).replace(/\.html?$/, "").replace(/^\/+|\/+$/g, "");
     var words = path.replace(/[\/_+-]+/g, " ").replace(/([a-z])(\d)/gi, "$1 $2").trim();
     var r = parseRef(words) || parseRef(words.replace(/ (\d+) (\d+)$/, " $1:$2"));
@@ -284,6 +286,7 @@
     if (r && (parts.length === 1 || (parts.length <= 3 && bookOf(parts[0])))) { location.replace(href); return; }
     guess.innerHTML = fmt(esc(guess.getAttribute("data-text")), { link: '<a href="' + esc(href) + '">' + esc(label) + "</a>" });
     guess.hidden = false;
+    });
   })();
 
   // Continue reading: the last verse read (web/reader.js keeps it), and in
@@ -1836,8 +1839,14 @@
     box.classList.add("lg-folded");
     btn.hidden = !!btn.dataset.grouped;   // a voice's one "Read all" stands in for it
     btn.addEventListener("click", function () {
+      // Open in place: keep the page where it is and move focus to the text,
+      // so removing the button neither jumps the page nor loses focus.
+      var y = window.scrollY;
       box.classList.remove("lg-folded");
+      if (!box.hasAttribute("tabindex")) box.setAttribute("tabindex", "-1");
+      box.focus({ preventScroll: true });
       btn.remove();
+      window.scrollTo(window.scrollX, y);
     });
   });
   // The footer (scripts/build_site.py, build_footer).
@@ -2144,4 +2153,43 @@
   document.addEventListener("pointerout", function () { clearTimeout(hold); });
   document.addEventListener("pointerdown", warm, { passive: true });
   if ("MutationObserver" in window) new MutationObserver(barColour).observe(root, { attributes: true, attributeFilter: ["data-theme"] });
+})();
+
+/* A verse page's voices by tradition (review item 52): a row of chips over
+   the voices, one per tradition present, that shows that tradition's voices
+   only (and their names in the contents). "All" shows them all again. */
+(function () {
+  var box = document.querySelector("#voices[data-filters]");
+  if (!box) return;
+  var data;
+  try { data = JSON.parse(box.getAttribute("data-filters")); } catch (e) { return; }
+  var row = document.createElement("div");
+  row.className = "lg-vfilter";
+  row.setAttribute("role", "group");
+  row.setAttribute("aria-label", data.label);
+  var make = function (kind, label) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "lg-vfilter-chip" + (kind ? " lg-kind-" + kind : "");
+    b.setAttribute("data-kind", kind);
+    b.setAttribute("aria-pressed", kind ? "false" : "true");
+    b.textContent = label;
+    row.appendChild(b);
+  };
+  make("", data.all);
+  Object.keys(data.kinds).forEach(function (k) { make(k, data.kinds[k]); });
+  var head = box.querySelector("h2");
+  head.parentNode.insertBefore(row, head.nextSibling);
+  row.addEventListener("click", function (ev) {
+    var b = ev.target.closest("button");
+    if (!b) return;
+    var kind = b.getAttribute("data-kind");
+    row.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+    box.querySelectorAll(".lg-voice[data-kind]").forEach(function (sec) {
+      var show = !kind || sec.getAttribute("data-kind") === kind;
+      sec.hidden = !show;
+      var link = document.querySelector('.lg-chbar a[href="#' + sec.id + '"]');
+      if (link) link.hidden = !show;
+    });
+  });
 })();

@@ -372,7 +372,7 @@
       var n = all[id];
       return '<li><p><a href="' + esc(n.h) + '"><b>' + esc(n.w || id) + '</b></a> <span class="lg-quiet">' + esc(n.at || "") + "</span></p>" +
         '<p class="lg-mynote-text">' + esc(n.t) + "</p></li>";
-    }).join("") + "</ul>" : '<p class="lg-quiet">' + esc(T.notes_none) + "</p>");
+    }).join("") + "</ul>" : '<div class="lg-saved-empty"><p>' + esc(T.notes_none) + '</p><p class="actions"><a class="button ghost" href="/jhn/3/16/">' + esc(T.notes_try) + "</a></p></div>");
     // A preacher's notes on a Sunday's readings (web/logia-days.js), by day,
     // the latest day first, each linking back to its reading.
     var sn = get("logia-sunday-notes", {}), sl = get("logia-sunday-labels", {}), days = {};

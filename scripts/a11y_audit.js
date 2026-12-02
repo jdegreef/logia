@@ -29,7 +29,7 @@ const PAGES = ["/", "/read/", "/jhn/", "/jhn/3/", "/jhn/8/", "/rom/8/", "/gen/1/
   // Two commentators across a book, and a Sunday's page (built for every day the lectionary data holds).
   "/jhn/side-by-side/", "/readings/2026-12-20/",
   // A season's plan from the Sunday readings.
-  "/readings/advent/"];
+  "/readings/advent/", "/works/"];
 const THEMES = ["light", "sepia", "dark", "night"];
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json",
   ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2", ".xml": "application/xml", ".txt": "text/plain" };
@@ -53,7 +53,9 @@ function serve() {
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = await chromium.launch();
   let failed = 0;
-  const RUNS = THEMES.map((theme) => ({ theme, width: 1280 }));
+  // Every theme at desktop width, then the light theme at a phone's width,
+  // where the header and the reader change shape.
+  const RUNS = THEMES.map((theme) => ({ theme, width: 1280 })).concat([{ theme: "light", width: 360 }]);
   for (const { theme, width } of RUNS) {
     const page = await browser.newPage({ viewport: { width, height: width < 600 ? 740 : 720 } });
     // The theme the settings menu would keep (web/site.js); the API is offline here.

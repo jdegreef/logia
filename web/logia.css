@@ -4212,3 +4212,63 @@ dialog.lg-gloss .lg-cmp-head h2 { margin: 0; font-family: var(--display); font-w
 .lg-thisday-keep { margin: .5rem 0 0; font-size: .9rem; }
 /* A preacher's notes on the Saved page, by day. */
 .lg-mynote-day { margin: 1rem 0 .25rem; }
+
+/* Phone widths: nothing scrolls sideways (review item 9). Grids whose one
+   column took its content's width, the Sunday head's bleed, and the creeds'
+   timeline labels, which wrap and clip on a narrow screen. */
+.lg-fts, .lg-not-found .auth-card { grid-template-columns: minmax(0, 1fr); }
+.lg-not-found .auth-card > * { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .lg-sunday-page > .page-head { margin: 0 -12px; padding: 18px 12px 10px; }
+  .lg-ct-rows li { height: auto; min-height: 24px; }
+  .lg-ct-rows a, .lg-ct-rows li.lg-ct-flip a { position: static; display: block; padding: 2px 0 2px 18px; white-space: normal; }
+  .lg-ct-rows li::before { left: 4px; }
+}
+
+/* The question above each voice ("What does Chrysostom say about John
+   3:16?") is for search engines and screen readers; sighted readers see the
+   name (review item 47). */
+.lg-vh .lg-vq { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+/* Phones: the first voice of a verse page sooner (review items 49 and 50).
+   The verse and its Greek a step smaller, the level switch and Listen on
+   one row, and the lead over the voices kept to three lines. */
+@media (max-width: 600px) {
+  .lg-verse-main .lg-vtext p { font-size: calc(21px * var(--read-scale)); line-height: 1.45; }
+  .lg-verse-main .lg-vorig { font-size: 16px; margin: 4px 0 8px; }
+  .lg-verse-main .lg-vorig[lang="hbo"] { font-size: 19px; }
+  .lg-vlevels { margin-bottom: 10px; }
+  .lg-vtext + .lg-vlevels + .lg-listen, .lg-vtext + .lg-listen { margin: 0 0 10px 6px; display: inline-flex; vertical-align: top; }
+  .lg-listen .button { padding: 6px 12px; min-height: 36px; font-size: 13.5px; }
+  .lg-vlead { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; margin-bottom: 10px; }
+}
+
+/* Touch targets of at least 24 px (WCAG 2.2, review item 51): the squares
+   of the coverage maps, a book's "more" folds and the small list links. */
+@media (pointer: coarse), (max-width: 600px) {
+  .lg-map td a, .lg-map td.lg-map-none { width: 24px; height: 24px; }
+  .lg-toc-more summary { min-height: 24px; display: flex; align-items: center; }
+  .lg-toc-more li a { display: inline-block; min-height: 24px; line-height: 24px; }
+}
+
+/* The tradition chips over a verse page's voices (web/logia.js). */
+.lg-vfilter { display: flex; flex-wrap: wrap; gap: 6px; margin: 4px 0 14px; }
+.lg-vfilter-chip { border: 1px solid var(--line); background: var(--surface); color: var(--text); border-radius: 999px; padding: 4px 12px; min-height: 30px;
+  font: 600 13px var(--sans); cursor: pointer; }
+.lg-vfilter-chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.lg-vfilter-chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.lg-voice[hidden], .lg-chbar a[hidden] { display: none; }
+@media print { .lg-vfilter { display: none; } }
+
+/* What's new since the last visit, in the home Continue card (review 58). */
+.lg-since { display: flex; align-items: center; gap: 6px; margin: 10px 0 0; font: 600 14px var(--sans); color: var(--accent); }
+.lg-since a { color: inherit; }
+
+/* The book side-by-side page on phones: a long commentator's name in a
+   picker no longer widens the page, and the table fits (review item 9). */
+.lg-sbk-picks label { min-width: 0; max-width: 100%; grid-template-columns: minmax(0, 1fr); }
+.lg-sbk-picks select { width: 100%; text-overflow: ellipsis; }
+@media (max-width: 600px) {
+  .lg-sbk-table th, .lg-sbk-table td { padding: 6px 5px; }
+  .lg-sbk-bar { width: 72px; }
+}

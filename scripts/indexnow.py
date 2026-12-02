@@ -70,6 +70,29 @@ def submit(urls):
             print(f"IndexNow: sent {len(urls[i:i + BATCH])} URLs, HTTP {r.status}")
 
 
+# A page of each kind that must answer once a deploy is live.
+SMOKE = ("/", "/jhn/3/", "/jhn/3/16/", "/search/", "/readings/", "/commentators/", "/works/", "/favicon.ico")
+
+
+def smoke():
+    """After a deploy: each page in SMOKE answers 200, and the home page
+    names the build it came from."""
+    bad = []
+    for p in SMOKE:
+        req = urllib.request.Request(f"{SITE_URL}{p}?t={int(time.time())}", headers={"User-Agent": "logia-indexnow"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                if r.status != 200:
+                    bad.append(f"{p} {r.status}")
+                elif p == "/" and b'name="logia-build"' not in r.read():
+                    bad.append("/ has no logia-build tag")
+        except Exception as err:
+            bad.append(f"{p} {err}")
+    if bad:
+        sys.exit("The live site is up but these pages fail: " + "; ".join(bad))
+    print(f"Live site checked: {len(SMOKE)} pages answer")
+
+
 def main():
     cmd, path = sys.argv[1], sys.argv[2]
     if cmd == "snapshot":
@@ -84,14 +107,23 @@ def main():
     with open(path, encoding="utf-8") as f:
         old = json.load(f)
     want = os.environ.get("GITHUB_SHA", "")
+    new, seen = {}, "nothing (no /indexnow.json)"
     for _ in range(60):                         # Render deploys once CI passes: wait up to 40 minutes
-        new = fetch(f"{SITE_URL}/indexnow.json?t={int(time.time())}")
+        try:
+            new = fetch(f"{SITE_URL}/indexnow.json?t={int(time.time())}")
+            seen = new.get("commit") or "a build with no commit"
+        except Exception as err:                # a build from before the manifest, or the site down
+            new, seen = {}, f"nothing ({err})"
         # This push's build, or a later one if pushes came close together.
-        if not want or new.get("commit") == want or (old.get("commit") and new.get("commit") != old["commit"]):
+        moved = old.get("commit") and new.get("commit") != old["commit"] if new else False
+        if new and (not want or new.get("commit") == want or moved):
             break
         time.sleep(40)
     else:
-        sys.exit(f"the live site never reached {want}; nothing sent")
+        # The alarm for a stalled deploy: CI passed, but the live site never changed.
+        sys.exit(f"logia.faith is behind main: after 40 minutes it still serves {seen}, not {want}. "
+                 "CI passed, so look at the deploy log of the logia service on Render. Nothing was sent to IndexNow.")
+    smoke()
     urls = [SITE_URL + p for p in changed(old, new)]
     if not urls:
         print("IndexNow: no page changed")

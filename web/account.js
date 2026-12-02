@@ -84,6 +84,10 @@
     return marks;
   }
   function setMark(kind, key, on) {
+    if (kind !== "saved") {
+      try { Object.keys(sessionStorage).forEach(function (k) { if (k.indexOf("logia-likes-") === 0) sessionStorage.removeItem(k); }); }
+      catch (e) { /* blocked */ }
+    }
     var path = "/api/logia/" + (kind === "saved" ? "saved/" : "likes/") + encodeURIComponent(key);
     return api(path, { method: on ? "PUT" : "DELETE" }).then(function () {
       return loadMarks().then(function (m) {
@@ -93,9 +97,17 @@
       });
     });
   }
+  // A chapter's like counts, kept for the visit (sessionStorage) so moving
+  // between chapters asks once each, and not asked at all with no network.
   function likeCounts(chapter) {
+    var key = "logia-likes-" + chapter;
+    try { var kept = sessionStorage.getItem(key); if (kept) return Promise.resolve(JSON.parse(kept)); } catch (e) { /* blocked */ }
+    if (navigator.onLine === false) return Promise.resolve({});
     return api("/api/logia/likes?chapter=" + encodeURIComponent(chapter), { anonymous: true })
-      .then(function (d) { return d.counts; }, function () { return {}; });
+      .then(function (d) {
+        try { sessionStorage.setItem(key, JSON.stringify(d.counts || {})); } catch (e) { /* blocked */ }
+        return d.counts;
+      }, function () { return {}; });
   }
 
   // Comments saved on this device by a reader who isn't signed in

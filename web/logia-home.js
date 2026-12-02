@@ -100,6 +100,24 @@
       }
       cont.hidden = false;
     }
+    // What's new since the last visit (scripts/build_site.py, home_since):
+    // works added after the day of the visit before this one.
+    var since = cont.querySelector(".lg-since"), today = new Date().toISOString().slice(0, 10), prev = null;
+    try {
+      prev = localStorage.getItem("logia-visit");
+      if (prev !== today) {
+        localStorage.setItem("logia-visit-prev", prev || "");
+        localStorage.setItem("logia-visit", today);
+      } else prev = localStorage.getItem("logia-visit-prev");
+    } catch (e) { /* storage blocked */ }
+    if (since && prev && !cont.hidden) {
+      var n = 0;
+      JSON.parse(since.getAttribute("data-added")).forEach(function (d) { if (d[0] > prev) n += d[1]; });
+      if (n) {
+        since.querySelector("a").textContent = n === 1 ? since.getAttribute("data-one") : fmt(since.getAttribute("data-many"), { n: n });
+        since.hidden = false;
+      }
+    }
   }
 
   // Home: the verse of the day. The page holds the day it was built on; the

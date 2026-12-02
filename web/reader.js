@@ -1027,7 +1027,9 @@
     try { localStorage.setItem("logia-last", JSON.stringify({ href: location.pathname + "#v" + state.verse, ref: REF(state.verse) })); }
     catch (err) { /* storage blocked */ }
     var cur = location.hash.match(/^#v(\d+)/);
-    if (!cur || +cur[1] !== state.verse) history.replaceState(null, "", "#v" + state.verse);
+    // The address names a verse only once the reader has picked one: a
+    // chapter opened without one keeps its plain address (for links and Back).
+    if ((cur || !opts.initial) && (!cur || +cur[1] !== state.verse)) history.replaceState(null, "", "#v" + state.verse);
     // Moving to another verse while listening reads from there.
     if (listen && listen.on && !listen.moving) listenFrom(state.verse);
   }
@@ -1421,7 +1423,7 @@
     localStorage.setItem("logia-read", JSON.stringify(read.slice(-2000)));
   } catch (err) { /* storage blocked */ }
   loadComm();
-  renderText(); go(state.verse);
+  renderText(); go(state.verse, { initial: true });
   if (m0 && m0[2]) { sheet("half"); showCard(m0[2]); }
   else if (openPinned) showCard(openPinned);
   // A verse asked for in the address (#v14, from "Continue reading" or a
