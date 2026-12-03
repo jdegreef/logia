@@ -53,9 +53,14 @@ Item 5 has a first version: Chrysostom's Homilies 2–15 and Augustine's
 Tractates 1–3, the ones that hold Logia's excerpts, can be read straight
 through at /works/. A gold rule marks each passage Logia sets beside a
 verse, and notes link to it and to the Catena where it is quoted. Each
-excerpt links to its place in the whole text. Still to do for item 5: the
-works arranged by verse (Calvin, Henry and the scanned editions), and the
-rest of each work beyond John 1.
+excerpt links to its place in the whole text. Calvin and Henry, arranged
+by verse, read straight through on each work's chapter pages: what lies
+between their excerpts (Henry's openings to chapters and sections, lead-ins,
+sentences left out of an excerpt) is copied from the same CCEL pages into
+library/rest/ (scripts/extract_rest.py) and set in its place. Still to do
+for item 5: the scanned editions, Calvin's Harmony of the Gospels (one page
+shared by the Matthew, Mark and Luke works), and the rest of each patristic
+work beyond John 1.
 
 Item 6 has a first version: the whole texts can be read by homily or
 tractate and by verse (docs/references.md, "Two structures"). The verse

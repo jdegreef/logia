@@ -13,6 +13,8 @@ compares the two.
   checked piece by piece.
 - A whole homily or tractate (library/texts/, from scripts/extract_texts.py)
   is checked like a digital excerpt, paragraph by paragraph.
+- What lies between a commentary's excerpts (library/rest/, from
+  scripts/extract_rest.py) is checked like a digital excerpt, item by item.
 - A section of a creed or confession (library/creeds/, from
   scripts/extract_creeds.py) is checked like a digital excerpt against one
   column of its page: Schaff prints the English beside the Latin or German
@@ -387,6 +389,31 @@ def main(argv):
                 print(f"{os.path.relpath(path, ROOT)}: {para['id']}: {problem}")
     if paras:
         print(f"{paras - bad} of {paras} paragraphs of whole texts found in their sources")
+    # What lies between the excerpts (library/rest/, from scripts/extract_rest.py).
+    rest = 0
+    for path in sorted(glob.glob(os.path.join(ROOT, "library", "rest", "*.json"))):
+        r = json.load(open(path, encoding="utf-8"))
+        if only and r["work"] not in only:
+            continue
+        read = {}
+        for item in r["items"]:
+            rest += 1
+            meta = files.get(r["work"], {}).get(item["source"])
+            if not meta:
+                bad += 1
+                print(f"{os.path.relpath(path, ROOT)}: {item['id']}: source {item['source']} "
+                      "is not in sources/manifest.json")
+                continue
+            if item["source"] not in read:
+                read[item["source"]] = (source_letters(os.path.join(ROOT, meta["path"])),
+                                        source_original(os.path.join(ROOT, meta["path"])))
+            src, raw = read[item["source"]]
+            problem = check_digital(item["text"], src) or check_original(item["text"], raw)
+            if problem:
+                bad += 1
+                print(f"{os.path.relpath(path, ROOT)}: {item['id']}: {problem}")
+    if rest:
+        print(f"{rest} items between excerpts checked against their sources")
     lines, orig_bad = check_originals(only, files)
     if lines:
         print(f"{lines - orig_bad} of {lines} paragraphs of originals found in their sources")
