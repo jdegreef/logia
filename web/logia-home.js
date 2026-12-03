@@ -9,13 +9,13 @@
   };
   var fmt = function (s, vals) { return s.replace(/\{(\w+)\}/g, function (_, k) { return vals[k] !== undefined ? vals[k] : ""; }); };
 
-  // Home: the church year's banner. Each [data-season] lists the spans
+  // Home: the church year's banner. Each .lg-season-banner[data-season] (never <html data-season>, the season logia.js sets) lists the spans
   // ("YYYY-MM-DD:YYYY-MM-DD", the last date the day itself) it shows in; of
   // those that hold today, the one whose day comes soonest is shown.
   (function () {
     var now = new Date(), best = null, bestDay = "";
     var today = now.getFullYear() + "-" + ("0" + (now.getMonth() + 1)).slice(-2) + "-" + ("0" + now.getDate()).slice(-2);
-    document.querySelectorAll("[data-season]").forEach(function (el) {
+    document.querySelectorAll(".lg-season-banner[data-season]").forEach(function (el) {
       el.hidden = true;
       el.getAttribute("data-season").split(",").forEach(function (span) {
         var ab = span.split(":");

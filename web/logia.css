@@ -4140,13 +4140,13 @@ a.lg-speaker:hover { color: var(--wj); }
   .lg-cmp-col > h3 .lg-vq { display: none; }
 }
 /* A verse as a glossed page (gloss_dialog). */
-.lg-gloss { width: min(1240px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 1px solid var(--line); border-radius: var(--radius);
+dialog.lg-gloss { width: min(1240px, calc(100vw - 32px)); max-height: calc(100vh - 48px); padding: 0; border: 1px solid var(--line); border-radius: var(--radius);
   background: var(--bg); color: var(--text); box-shadow: var(--shadow-pop); }
-.lg-gloss::backdrop { background: rgb(0 0 0 / .5); }
-.lg-gloss[open] { margin: auto; }
-.lg-gloss .lg-cmp-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+dialog.lg-gloss::backdrop { background: rgb(0 0 0 / .5); }
+dialog.lg-gloss[open] { margin: auto; }
+dialog.lg-gloss .lg-cmp-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px;
   padding: 14px 20px; border-bottom: 1px solid var(--line); background: var(--bg); }
-.lg-gloss .lg-cmp-head h2 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 22px; }
+dialog.lg-gloss .lg-cmp-head h2 { margin: 0; font-family: var(--display); font-weight: 600; font-size: 22px; }
 .lg-gloss-page { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr) minmax(0, 1fr); gap: 0; padding: 20px 22px 28px; align-items: start; }
 .lg-gloss-core { text-align: center; padding: 8px 26px; border-inline: 1px solid var(--line-strong); position: sticky; top: 70px; }
 .lg-gloss-ref { margin: 0; font: 600 12px var(--display); letter-spacing: .16em; text-transform: uppercase; color: var(--lg-gold-text); }

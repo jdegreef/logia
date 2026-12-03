@@ -53,8 +53,9 @@ function serve() {
   const base = `http://127.0.0.1:${server.address().port}`;
   const browser = await chromium.launch();
   let failed = 0;
-  for (const theme of THEMES) {
-    const page = await browser.newPage();
+  const RUNS = THEMES.map((theme) => ({ theme, width: 1280 }));
+  for (const { theme, width } of RUNS) {
+    const page = await browser.newPage({ viewport: { width, height: width < 600 ? 740 : 720 } });
     // The theme the settings menu would keep (web/site.js); the API is offline here.
     await page.addInitScript((t) => { try { localStorage.setItem("logia-theme", t); } catch (e) { /* blocked */ } }, theme);
     await page.route(/^https?:\/\/(?!127\.0\.0\.1)/, (route) => route.abort());
@@ -62,13 +63,28 @@ function serve() {
       if (!fs.existsSync(path.join(SITE, p.split("?")[0], "index.html"))) continue;
       await page.goto(base + p, { waitUntil: "load" });
       await page.waitForTimeout(p.includes("?") ? 2500 : 400);   // a search's results arrive after the page
+      // A page whose script hid it passes axe with nothing to check: the page
+      // must show its <main>, and at a phone's width must not scroll sideways.
+      const shape = await page.evaluate(() => {
+        const m = document.querySelector("main"), de = document.documentElement;
+        return { main: m ? m.getBoundingClientRect().height : 0, hidden: de.hidden || document.body.hidden,
+          over: de.scrollWidth - de.clientWidth };
+      });
+      if (shape.hidden || shape.main < 120) {
+        failed++;
+        console.log(`FAIL ${theme} ${width}px ${p} blank: <main> is ${Math.round(shape.main)} px tall${shape.hidden ? ", the page is hidden" : ""}`);
+      }
+      if (shape.over > 1) {
+        failed++;
+        console.log(`FAIL ${theme} ${width}px ${p} scrolls sideways by ${shape.over} px`);
+      }
       await page.addScriptTag({ content: AXE });
       const found = await page.evaluate(async () => (await window.axe.run(document, { resultTypes: ["violations"] })).violations
         .map((v) => ({ id: v.id, impact: v.impact, help: v.help, nodes: v.nodes.map((n) => n.target.join(" ")) })));
       for (const v of found) {
         const serious = v.impact === "serious" || v.impact === "critical";
         if (serious) failed++;
-        console.log(`${serious ? "FAIL" : "note"} ${theme} ${p} ${v.id} (${v.impact}): ${v.help}`);
+        console.log(`${serious ? "FAIL" : "note"} ${theme} ${width}px ${p} ${v.id} (${v.impact}): ${v.help}`);
         v.nodes.slice(0, 3).forEach((n) => console.log(`       ${n}`));
       }
     }
