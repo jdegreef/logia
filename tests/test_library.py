@@ -1010,6 +1010,16 @@ class Site(unittest.TestCase):
         self.assertIn('"issues":"https://github.com/jdegreef/logia/issues/new"', text)
         self.assertIn('"report":"Report a mistake"', text)
 
+    def test_a_work_chapter_prints_its_excerpt_actions_once(self):
+        # Psalm 119 has 300 excerpts: the menu under each comes from one template.
+        text = self.read("works/spurgeon-psalms/psa/119/index.html")
+        self.assertEqual(text.count('<template id="lg-xact-t">'), 1)
+        self.assertIn('data-url="https://logia.faith/works/spurgeon-psalms/psa/119/#{id}"', text)
+        self.assertIn('<div class="lg-xact" data-ref="Psalm 119:1"><a href="https://github.com/jdegreef/logia/issues/new?title=',
+                      text)
+        self.assertLess(text.count("data-cite-parts"), 2)
+        self.assertLess(len(text), 900_000)
+
     def test_a_commentator_page_opens_ways_into_the_work(self):
         text = self.read("commentators/chrysostom/index.html")
         # A passage to start with in each of his books, the verse beside each row, where each

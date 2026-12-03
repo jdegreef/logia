@@ -928,6 +928,22 @@
     }
     return p.author + ", " + p.title + " (" + p.edition + ", " + year + "), on " + p.ref + ", " + p.url + ".";
   }
+  // A work's chapter page prints only each excerpt's own reference and
+  // report link (build_site.py excerpt_actions, lean); the rest of its
+  // actions come from the page's one template, filled in here.
+  var xactT = document.getElementById("lg-xact-t");
+  if (xactT) document.querySelectorAll(".lg-xact[data-ref]").forEach(function (lean) {
+    var art = lean.closest("article[id]");
+    if (!art) return;
+    var safe = function (s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); };
+    var ref = safe(lean.getAttribute("data-ref")), id = safe(art.id);
+    var tmp = document.createElement("div");
+    tmp.innerHTML = xactT.innerHTML.split("{ref}").join(ref).split("{id}").join(id);
+    var full = tmp.firstElementChild, mine = lean.querySelector("a"), theirs = full.querySelector("a[data-report-src]");
+    theirs.href = mine.href;
+    if (lean.hasAttribute("data-report-src")) theirs.setAttribute("data-report-src", lean.getAttribute("data-report-src"));
+    lean.replaceWith(full);
+  });
   document.querySelectorAll(".lg-xact").forEach(function (box) {
     var note = box.querySelector(".lg-xact-note");
     function show(text, copy) {

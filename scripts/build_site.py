@@ -3558,25 +3558,44 @@ def scan_link(scan):
     return f'<a href="{e(scan["url"])}" rel="noopener" title="{e(t("verse.printed_title"))}">{e(label)} ↗</a>'
 
 
-def excerpt_actions(lib, c, path, extra=()):
+def excerpt_actions(lib, c, path, extra=(), lean=False, page_src=""):
     """Copy with citation, then More: Share, Report a mistake and any extra
     links (Read in the reader), under an excerpt printed whole on a page (path,
     with the excerpt's id as its anchor). web/study.js adds Note beside Copy
     and Share as image to the menu. Copy and Share need web/logia.js, so they
     start hidden; the report is a link to a new GitHub issue and always works.
     Five actions under every excerpt read as noise on a page of twenty; two
-    and a menu do not."""
+    and a menu do not.
+
+    lean: a work's chapter page, where every excerpt shares a work and a page,
+    prints only what is the excerpt's own (its reference, its report link and
+    a source that differs from the page's); web/logia.js fills in the rest
+    from the page's one xact_template(). Psalm 119 has 300 excerpts, and the
+    full block under each was most of a 1.6 MB page."""
     w, a = lib.works[c["work"]], lib.author_of(c["work"])
-    url = f'{SITE_URL}{path}#{c["id"]}'
     ref = scripture.label(c["start"], c["end"])
+    report = f"{GITHUB_URL}/issues/new?title={quote(t('reader.report_title', name=a['name'], ref=ref), safe='')}"
+    if lean:
+        src = c.get("source_url", "")
+        return (f'<div class="lg-xact" data-ref="{e(ref)}"' + (f' data-report-src="{e(src)}"' if src != page_src else "")
+                + f'><a href="{e(report)}" target="_blank" rel="noopener">{e(t("reader.report"))}</a></div>')
+    return xact_html(a, w, ref, f'{SITE_URL}{path}#{c["id"]}', c["id"], report, c.get("source_url", ""), extra)
+
+
+def xact_template(lib, wid, path, src):
+    """The actions under every excerpt of a work's chapter page, once, with
+    {ref} and {id} for web/logia.js to fill in (excerpt_actions, lean)."""
+    a = lib.author_of(wid)
+    return f'<template id="lg-xact-t">{xact_html(a, lib.works[wid], "{ref}", f"{SITE_URL}{path}#{{id}}", "{id}", "", src)}</template>'
+
+
+def xact_html(a, w, ref, url, key, report, src, extra=()):
     cite = t("reader.citation", name=a["name"], title=w["title"], edition=short_edition(w["edition"]), ref=ref, url=url)
-    title = t("reader.report_title", name=a["name"], ref=ref)
     # The issue's title only: web/logia.js adds its body (reader.report_body,
     # from the excerpt's data-cite-parts) when the link is pressed, which
     # keeps a long, unique address out of every excerpt on the page.
-    report = f"{GITHUB_URL}/issues/new?title={quote(title, safe='')}"
     parts = json.dumps({"author": a["name"], "title": w["title"], "edition": w["edition"], "year": w.get("published", ""),
-                        "ref": ref, "url": url, "key": c["id"]}, ensure_ascii=False, separators=(",", ":"))
+                        "ref": ref, "url": url, "key": key}, ensure_ascii=False, separators=(",", ":"))
     formats = "".join(f'<button type="button" data-cite-as="{k}">{e(t("cite." + k))}</button>' for k in ("chicago", "sbl", "mla", "bibtex"))
     return (f'<div class="lg-xact" data-url="{e(url)}" data-cite="{e(cite)}" data-cite-parts="{e(parts)}" data-cite-done="{e(t("cite.copied"))}" data-title="{e(t("reader.share_title", name=a["name"], ref=ref))}" '
             f'data-done="{e(t("reader.copied_cite"))}" data-linked="{e(t("reader.copied"))}" data-by-hand="{e(t("reader.copy_this"))}">'
@@ -3585,7 +3604,7 @@ def excerpt_actions(lib, c, path, extra=()):
             f'<button type="button" data-xact="share" hidden>{icon("share", 16)}{e(t("reader.share"))}</button>'
             + "".join(extra)
             + f'<p class="lg-xact-cite" hidden><span>{e(t("cite.heading"))}</span>{formats}</p>'
-            + f'<a href="{e(report)}" data-report-src="{e(c.get("source_url", ""))}" target="_blank" rel="noopener">{icon("flag", 16)}{e(t("reader.report"))}</a></div></details>'
+            + f'<a href="{e(report)}" data-report-src="{e(src)}" target="_blank" rel="noopener">{icon("flag", 16)}{e(t("reader.report"))}</a></div></details>'
             f'<p class="lg-xact-note" role="status" hidden></p></div>')
 
 
@@ -6251,6 +6270,7 @@ def work_chapter_page(lib, wid, book, chapter, comments):
     full = []
     text = lib.plain(book, chapter)
     shown, anchored = None, set()
+    src = Counter(c.get("source_url", "") for c in here).most_common(1)[0][0]
     for c in here:
         b, ch, v = ref_parts(c["start"])
         _, ech, ev = ref_parts(c["end"])
@@ -6275,7 +6295,7 @@ def work_chapter_page(lib, wid, book, chapter, comments):
             home = home if not home.startswith("/works/") else f"{chapter_url(b, ch)}#v{v}"
             label = (f'<p class="lg-ref"{anchor}><a href="{home}" '
                      f'title="{e(t("work.open_verse", ref=ref))}">{e(ref)}</a></p>')
-        actions = excerpt_actions(lib, c, work_chapter_url(wid, book, chapter))
+        actions = excerpt_actions(lib, c, work_chapter_url(wid, book, chapter), lean=True, page_src=src)
         full.append(f'<article class="lg-excerpt lg-excerpt-side" id="{e(c["id"])}">{label}{heading}<div class="lg-text">{paras}</div>{side}{actions}</article>')
     i = chapters.index((book, chapter))
     turns = [f'<a rel="prev" href="{work_chapter_url(wid, *chapters[i - 1])}">&larr; {e(cname(lib, chapters[i - 1][0]))} {chapters[i - 1][1]}</a>'
@@ -6289,7 +6309,7 @@ def work_chapter_page(lib, wid, book, chapter, comments):
 <article class="lg-work-main">
 <header class="page-head"><p class="eyebrow"><a href="/commentators/{a["id"]}/">{e(a["name"])}</a> · <a href="/works/{wid}/">{e(w["title"])}</a></p>
 <h1>{e(name)}</h1><p class="dek">{e(t("work.chapter_dek", n=len(here), name=name))}</p></header>
-<div class="lg-book lg-book-side">{"".join(full)}</div>
+<div class="lg-book lg-book-side">{"".join(full)}</div>{xact_template(lib, wid, work_chapter_url(wid, book, chapter), src)}
 <nav class="lg-turns" aria-label="{e(w["title"])}">{"".join(turns)}</nav>
 {last_line()}
 </article></div>"""

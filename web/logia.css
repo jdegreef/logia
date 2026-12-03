@@ -4272,3 +4272,13 @@ dialog.lg-gloss .lg-cmp-head h2 { margin: 0; font-family: var(--display); font-w
   .lg-sbk-table th, .lg-sbk-table td { padding: 6px 5px; }
   .lg-sbk-bar { width: 72px; }
 }
+/* ---- The footer's book grid, calmer ------------------------------------
+   No boxes: a book without commentary is a quiet grey abbreviation, one with
+   commentary gold with a soft underline. The rows keep their height, so the
+   tap targets on phones stay as they were. */
+footer.site .lg-canon-b { background: none; border-color: transparent; border-radius: 4px; }
+footer.site .lg-canon-b.on { background: none; border-color: transparent; color: var(--lg-gold-text); font-weight: 700; }
+footer.site .lg-canon-b.on abbr { text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--gold) 55%, transparent);
+  text-decoration-thickness: 2px; text-underline-offset: 3px; }
+footer.site .lg-canon-b:hover, footer.site .lg-canon-b:focus-visible { background: var(--mark); border-color: transparent; color: var(--accent); }
+footer.site .lg-canon-key .lg-canon-b { height: 0; width: 18px; border: 0; border-bottom: 2px solid var(--gold); border-radius: 0; }
