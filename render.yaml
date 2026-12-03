@@ -28,6 +28,22 @@ services:
       - path: /*
         name: Referrer-Policy
         value: strict-origin-when-cross-origin
+      # HTTPS always, no framing by other sites, no plugins, and no access
+      # to the camera, microphone or location (the site uses none of them).
+      # The scripts stay as they are: no content policy for them, since the
+      # pages carry small inline scripts.
+      - path: /*
+        name: Strict-Transport-Security
+        value: max-age=31536000
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /*
+        name: Content-Security-Policy
+        value: "frame-ancestors 'self'; object-src 'none'; base-uri 'self'"
+      - path: /*
+        name: Permissions-Policy
+        value: camera=(), microphone=(), geolocation=(), payment=(), usb=(), browsing-topics=()
       # Files whose address carries their digest (?v=..., asset() and
       # digest_url() in scripts/build_site.py) never change at that address,
       # so browsers may keep them a year. The fonts keep their names when
@@ -621,4 +637,25 @@ services:
       - type: redirect
         source: /gen/18/1-50.26/
         destination: /gen/18/
+      - type: redirect
+        source: /pro/10/1-22.21/
+        destination: /pro/10/
+      - type: redirect
+        source: /pro/22/22-24.22/
+        destination: /pro/22/
+      - type: redirect
+        source: /pro/25/1-27.22/
+        destination: /pro/25/
+      - type: redirect
+        source: /pro/27/23-29.27/
+        destination: /pro/27/
+      - type: redirect
+        source: /psa/119/1-176/
+        destination: /psa/119/
+      - type: redirect
+        source: /api/
+        destination: /open-data/
+      - type: redirect
+        source: /api/v1/
+        destination: /open-data/
     # END book redirects

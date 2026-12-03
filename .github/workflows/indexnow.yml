@@ -22,5 +22,7 @@ jobs:
           python-version: "3.12"
       - name: The live manifest, before the deploy
         run: python3 scripts/indexnow.py snapshot old.json
-      - name: Wait for the deploy and send the pages that changed
+      # Fails, saying so, when the live site never takes up this push: the
+      # alarm for a stalled Render deploy (CI passed, nothing went live).
+      - name: Wait for the deploy, check the live site, send the pages that changed
         run: python3 scripts/indexnow.py submit old.json

@@ -611,7 +611,7 @@ def corrections_page(lib, wid, used):
 <header class="page-head"><p class="eyebrow"><a href="/commentators/{a["id"]}/">{e(a["name"])}</a> · <a href="/works/{wid}/">{e(w["title"])}</a></p>
 <h1>{e(t("corrections.heading"))}</h1><p class="dek">{e(t("corrections.dek", n=len(rows), title=w["title"]))}</p>
 <p class="lg-quiet">{e(t("corrections.note"))} <a href="{B.GITHUB_URL}/blob/main/library/corrections/{wid}.json" rel="noopener">{e(t("corrections.file"))} ↗</a></p></header>
-<div class="lg-table-wrap"><table class="lg-corrections"><thead><tr><th>{e(t("corrections.scan"))}</th><th></th><th>{e(t("corrections.page"))}</th>
+<div class="lg-table-wrap" tabindex="0"><table class="lg-corrections"><thead><tr><th>{e(t("corrections.scan"))}</th><th></th><th>{e(t("corrections.page"))}</th>
 <th>{e(t("corrections.excerpts"))}</th><th>{e(t("corrections.where"))}</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>"""
     # A list of scan fixes is for checking the text, not for search engines.
     return B.page(lib, f'{t("corrections.heading")}: {w["title"]}', body, path, current="/commentators/", noindex=True,
@@ -710,7 +710,7 @@ def help_page(lib):
         ("cite", cites.get("detected", 0), "/review/citations/"),
         ("quote", quotes.get("detected", 0), B.GITHUB_URL + "/blob/main/docs/references.md"),
         ("name", names.get("detected", 0), B.GITHUB_URL + "/blob/main/docs/references.md"),
-        ("work", drafts, "/about/rules/"),
+        ("work", drafts, B.GITHUB_URL + "/issues/new?template=review.yml"),
         ("misreading", sum(len(v) for v in lib.fixes.values()), B.GITHUB_URL + "/issues/new?template=misreading.yml"),
         ("edition", len(lib.works), B.GITHUB_URL + "/issues/new?template=commentary.yml"),
         ("translate", 0, B.GITHUB_URL + "/issues/new?template=translation.yml"),
@@ -719,7 +719,8 @@ def help_page(lib):
                    f'<span>{e(t("help.tasks." + k + ".text", n=f"{n:,}"))}</span></a></li>' for k, n, href in tasks)
     body = f"""
 <header class="page-head"><p class="eyebrow"><a href="/about/">{e(t("about.title"))}</a></p>
-<h1>{e(t("help.heading"))}</h1><p class="dek">{e(t("help.dek"))}</p></header>
+<h1>{e(t("help.heading"))}</h1><p class="dek">{e(t("help.dek"))}</p>
+<p class="lg-help-progress">{e(t("help.progress", works=len(lib.works) - drafts, total=len(lib.works), cites=f"{sum(cites.values()) - cites.get('detected', 0):,}", all_cites=f"{sum(cites.values()):,}"))}</p></header>
 <ul class="lg-ab-tiles lg-ab-help lg-help-tasks">{rows}</ul>
 <p class="lg-quiet">{e(t("help.note"))}</p>"""
     return B.page(lib, t("help.heading"), body, "/about/help/", current="/about/", description=t("help.description"),
@@ -933,7 +934,7 @@ def verse_grid(lib, voices, book, chapter, verse):
                    + "".join(f'<td><ul>{"".join(cells[(k, x)])}</ul></td>' if (k, x) in cells else '<td class="lg-grid-empty">–</td>' for x in eras)
                    + "</tr>" for k in kinds)
     return (f'<details class="lg-block lg-vgrid" id="grid"><summary>{e(t("grid.summary", n=len(voices)))}</summary>'
-            f'<p class="lg-quiet">{e(t("grid.note"))}</p><div class="lg-table-wrap"><table><thead><tr><td></td>{head}</tr></thead>'
+            f'<p class="lg-quiet">{e(t("grid.note"))}</p><div class="lg-table-wrap" tabindex="0"><table><thead><tr><td></td>{head}</tr></thead>'
             f'<tbody>{rows}</tbody></table></div></details>')
 
 

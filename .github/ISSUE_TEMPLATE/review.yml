@@ -1,0 +1,23 @@
+name: Offer to review a work
+description: Read a sample of one commentary against its scan, so it can be marked reviewed under your name.
+title: "Review: "
+labels: ["review"]
+body:
+  - type: input
+    id: work
+    attributes:
+      label: Which work?
+      description: Its address on Logia, such as https://logia.faith/works/calvin-john/
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Your name, as it should appear on the work
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: About you
+      description: Your tradition, and whether you read the work's original language. A reviewer of any tradition is welcome.

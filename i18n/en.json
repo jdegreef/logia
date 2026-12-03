@@ -331,6 +331,8 @@
     "continue_go": "Pick up where you left off",
     "continue_recent": "Also read lately:",
     "continue_chapter": "{book} {chapter}",
+    "since_one": "One work added since your last visit",
+    "since_many": "{n} works added since your last visit",
     "verse": "“Unto them were committed the oracles of God.” Romans 3:2",
     "title": "The Word, and what the church has said about it",
     "lead": "Read a verse and hear the church beside it, from the early church to the 1800s, copied word for word from public-domain editions.",
@@ -1431,6 +1433,7 @@
     "lead_one": "{name} ({dates}) comments on {ref} in Logia.",
     "contents": "On this page",
     "voices": "What does {ref} mean? What the church has said",
+    "filter_all": "All {n}",
     "hubs": "Also in:",
     "question": "What does {name} say about {ref}?",
     "on_range": "On {ref}",
@@ -2435,6 +2438,7 @@
     "gospel_label": "Gospel",
     "reading_label": "Also read",
     "page_dek": "Each of the day's readings, with what Logia's commentators say on it, from the early church to the 1800s.",
+    "head_title": "{name}, {date} · Logia",
     "page_description": "The readings for {name} ({date}) beside what the church's commentators have said on each.",
     "n_one": "{n} excerpts from 1 commentator",
     "ics_others": "Also read: {others}",
@@ -3048,6 +3052,7 @@
     "dek": "Nothing in Logia is marked checked until a person has checked it. These are the jobs waiting, counted from the library when this page was built.",
     "description": "Ways to help Logia: check Scripture references, report a misreading, suggest a public-domain commentary, review a translation.",
     "note": "Everything you send is public on GitHub, with your name if you give it, so the checking stays open.",
+    "progress": "Reviewed so far: {works} of {total} works, and {cites} of {all_cites} Scripture references.",
     "tasks": {
       "cite": {
         "title": "Check Scripture references",
@@ -3202,7 +3207,8 @@
       "recent_none": "Pages you read appear here, on this device only.",
       "recent_clear": "Clear",
       "notes_heading": "Your notes",
-      "notes_none": "Notes you write under an excerpt appear here, on this device only.",
+      "notes_none": "Notes you write under an excerpt appear here. Press Note under any excerpt on a verse page to write one. Notes stay in this browser and don\u2019t sync to your account yet, so download them now and then to keep a copy.",
+      "notes_try": "Write a note on John 3:16",
       "sunday_notes_heading": "Your notes on Sunday readings",
       "notes_download": "Download notes as text",
       "random_go": "Opening {ref}…"
@@ -3345,5 +3351,10 @@
     "note": "Copied from {edition}, word for word as the scan reads, with its misreadings. The notes were matched to these verses by a script, which a person has yet to check.",
     "scan": "The scan",
     "languages": {"la": "Latin", "grc": "Greek", "de": "German"}
+  },
+  "works_index": {
+    "title": "Every work in the library",
+    "dek": "All {n} works by {people} commentators, each under the commentator who wrote it, from the early church to the 1800s.",
+    "excerpts": "{n} excerpts"
   }
 }

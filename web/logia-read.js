@@ -69,7 +69,7 @@
     var tip = document.querySelector(".lg-cell-tip");
     document.body.appendChild(tip);
     var showTip = function (a) {
-      var parts = a.getAttribute("data-tip").split(" · ");
+      var parts = a.getAttribute("aria-label").split(" · ");
       tip.innerHTML = "<b>" + esc(parts[0]) + "</b>" + (parts[1] ? " · " + esc(parts[1]) : "") + (parts.length > 2 ? "<br>" + esc(parts.slice(2).join(" · ")) : "");
       tip.hidden = false;
       var b = a.getBoundingClientRect(), w = tip.offsetWidth, room = document.documentElement.clientWidth;
