@@ -1088,6 +1088,7 @@
     "rights_us_note": "In the US it is in the public domain: this edition was printed in {year}, before 1931.",
     "rights_world_note": "Elsewhere, still to confirm: {what}.",
     "front_to_back": "Front to back",
+    "rest_note": "Read straight through: between the excerpts, in plainer type, is the rest of what {name} wrote on this chapter, copied from the same pages.",
     "front_to_back_note": "Every excerpt Logia holds from this work, a chapter to a page. Each chapter shows its heading in the Open Word Bible, the reading time at 230 words a minute, and a bar for how much the work says on it.",
     "contents": "Contents",
     "map": "Every verse {name} comments on",
@@ -2420,6 +2421,18 @@
     "on_more": "and {n} more",
     "and_others": "{n} others",
     "topics": "Topics in these readings",
+    "sheet_heading": "A preacher's sheet: {name}",
+    "sheet_dek": "The day's readings, and on each a sentence from the church's commentators, one from each tradition on the Gospel: one page to print and take to the study.",
+    "sheet_print": "Print the sheet",
+    "sheet_back": "All the commentary on these readings",
+    "sheet_link": "Preacher's sheet",
+    "feed_title": "Logia: this Sunday's readings",
+    "feed_desc": "Each Sunday of the Revised Common Lectionary, posted the Monday before: its readings, how many of the church's commentators speak on each, and a link to them all.",
+    "feed_entry": "{name}, Year {y}",
+    "feed_voices": "{n} commentators",
+    "feed_voices_one": "1 commentator",
+    "feed_open": "The readings beside what the commentators said",
+    "feed_link": "Sunday feed",
     "notes_label": "Your notes on this reading",
     "notes_hint": "Kept on this device, and printed with the handout.",
     "notes_day": "{name}, {date}",
@@ -2850,6 +2863,59 @@
         "cana": "The wedding at Cana",
         "worthy-woman": "A worthy woman",
         "strong-as-death": "Love is strong as death"
+      }
+    },
+    "the-trinity": {
+      "heading": "The Trinity",
+      "dek": "The Father, the Son and the Spirit in the Gospels and Paul: the Word who was with God, the voice and the dove at the Jordan, the Advocate the Father sends, and baptism in the one name.",
+      "note": "Where the Spirit proceeds from (John 15:26) is read differently by the Eastern and Western churches.",
+      "items": {
+        "name": "Baptizing them in the name of the Father, the Son and the Holy Spirit",
+        "word": "The Word was with God, and the Word was God",
+        "voice": "The Spirit descends and the Father speaks",
+        "one": "I and the Father are one",
+        "comforter": "Another Advocate",
+        "proceeds": "The Spirit who proceeds from the Father",
+        "abba": "The Spirit of his Son, crying Abba, Father"
+      }
+    },
+    "christs-return": {
+      "heading": "Christ's return",
+      "dek": "The Son of Man coming on the clouds, the judgment of the nations, a place prepared in the Father's house, and seeing him as he is.",
+      "note": "",
+      "items": {
+        "clouds": "The Son of Man coming on the clouds",
+        "throne": "When the Son of Man comes in his glory",
+        "redemption": "Your redemption draws near",
+        "place": "I go to prepare a place for you",
+        "second-time": "He will appear a second time",
+        "like-him": "We shall be like him"
+      }
+    },
+    "adoption": {
+      "heading": "Children of God",
+      "dek": "Adoption in John, Paul, Hebrews and 1 John: the right to become God's children, the Spirit of adoption, the Son sent in the fullness of time, and the discipline of a father.",
+      "note": "",
+      "items": {
+        "children": "The right to become children of God",
+        "spirit-of-adoption": "The Spirit of adoption",
+        "fulness": "When the fullness of time had come",
+        "what-love": "See what love the Father has given us",
+        "sons": "God deals with you as with children"
+      }
+    },
+    "forgiveness": {
+      "heading": "Forgiveness",
+      "dek": "God's forgiveness and ours: the blessing of the forgiven in the Psalms, sins like scarlet made white, the Lord's Prayer, seventy times seven, the prodigal's father, the prayer from the cross, and confession.",
+      "note": "",
+      "items": {
+        "blessed": "Blessed is the one whose sin is forgiven",
+        "scarlet": "Though your sins are like scarlet",
+        "debts": "Forgive us our debts",
+        "seventy": "Seventy times seven",
+        "prodigal": "His father saw him and ran",
+        "father-forgive": "Father, forgive them",
+        "confess": "If we confess our sins"
       }
     }
   },

@@ -29,8 +29,9 @@ procedure for a new commentary.
   ns" → "Let us"); leave anything uncertain alone.
 - **Loci and citations are read from the sources.** `scripts/find_refs.py`
   writes each excerpt's `locus`, `library/citations/` and
-  `library/quotations/`, and `scripts/extract_texts.py` writes the whole
-  texts in `library/texts/`; never type them. Only a person sets a citation's or
+  `library/quotations/`, `scripts/extract_texts.py` writes the whole
+  texts in `library/texts/` and `scripts/extract_rest.py` what lies between
+  Calvin's and Henry's excerpts in `library/rest/`; never type them. Only a person sets a citation's or
   quotation's status to `reviewed` or `rejected`
   (docs/references.md).
 - **Nothing is marked reviewed by Claude.** Works and translations stay
@@ -68,6 +69,7 @@ is weak), ships as `ai_draft`, and is approved by a native-speaking reviewer.
 
     python3 scripts/find_refs.py --check
     python3 scripts/extract_texts.py --check
+    python3 scripts/extract_rest.py --check
     python3 scripts/score_refs.py --check
     python3 scripts/extract_creeds.py --check
     python3 scripts/find_pages.py --check

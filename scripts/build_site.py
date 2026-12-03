@@ -478,6 +478,13 @@ class Library:
         for p in glob.glob(os.path.join(ROOT, "library", "texts", "*", "*.json")):
             x = load(p)
             self.texts.setdefault(x["work"], []).append(x)
+        # What lies between a work's excerpts (library/rest/, scripts/extract_rest.py):
+        # {(work, "JHN.1", the excerpt it follows or None): [items]}.
+        self.rest = {}
+        for p in glob.glob(os.path.join(ROOT, "library", "rest", "*.json")):
+            x = load(p)
+            for item in x["items"]:
+                self.rest.setdefault((x["work"], item["chapter"], item["after"]), []).append(item)
         self.in_full = {}
         for wid, ts in self.texts.items():
             ts.sort(key=lambda x: int(x["locus"]))
@@ -1475,6 +1482,39 @@ CSS_PARTS = {
     # The chapter reader's who-wrote grid, era jumps, presets and focus.
     "logia-reader.css": re.compile(r"\.cx-(?:wg|wg-[\w-]+|who-grid|era-jumps|focus|focus-btn|presets)(?![\w-])"),
 }
+# The families of classes (a class and those named after it: lg-tl,
+# lg-tl-row) that few pages draw: the home page's, the commentators' and
+# works' pages', the Sundays', Differ's and the other pages of their own.
+# Their styles are logia-pages.css, which a page loads when it names one of
+# them or loads a script that does (page(), uses_page_css). None is drawn
+# by a script every page loads or in a fragment of a page another fetches
+# (tests: PageStylesTest). Chosen from a build: a family with 250 bytes of
+# styles or more on 600 pages or fewer.
+PAGE_FAMILIES = (
+    "about", "also", "az", "bar", "bars", "bk", "bookcard", "bookcards", "books", "bp", "bstrip", "card", "catq",
+    "cell", "chips", "colophon", "continue", "corrections", "covgrid", "creed", "ct", "data", "differ", "div",
+    "door", "dots", "ds", "dstrip", "erastrip", "facts", "findbar", "finis", "fix", "gap", "guide", "hero", "hm",
+    "hot", "jump", "kbd", "legend", "longest", "map", "mono", "most", "names", "nbrs", "new", "nf", "not", "ov",
+    "pair", "palimpsest", "pbars", "peek", "person", "pick", "pill", "plate", "portrait", "pq", "psheet", "rank",
+    "rb", "reading", "recite", "related", "review", "sbk", "season", "see", "sheet", "shelf", "sn", "start", "stat",
+    "stats", "steps", "strip", "sunday", "tabs", "tile", "tiles", "titlepage", "tl", "tp", "trad", "trust", "try",
+    "vlist", "ways", "when", "wholes", "within", "wk", "xbars",
+)
+CSS_PARTS["logia-pages.css"] = re.compile(r"\.lg-(?:" + "|".join(PAGE_FAMILIES) + r")(?:-[\w-]+)?(?![\w-])")
+PAGE_FAMILY = re.compile(r"(?<![\w-])lg-(?:" + "|".join(PAGE_FAMILIES) + r")(?![\w])")
+
+
+@functools.lru_cache(maxsize=None)
+def draws_page_family(script):
+    """True if a web/ script names one of PAGE_FAMILIES."""
+    with open(os.path.join(WEB, script), encoding="utf-8") as f:
+        return bool(PAGE_FAMILY.search(f.read()))
+
+
+def uses_page_css(body, scripts):
+    return bool(PAGE_FAMILY.search(body)) or any(draws_page_family(x) for x in scripts)
+
+
 # Where web/plans.js has something to do (see page()).
 PLAN_MARKS = ('id="plan-tools"', 'data-plan="', 'id="plan-end"', 'data-read-count', 'data-study="plans"', "data-votd=")
 # A page that holds one of these gets that part without asking for it.
@@ -1641,7 +1681,10 @@ def page(lib, title, body, path, current="", description="", scripts=(), styles=
     # A plan's day is a chapter, a passage or a verse: /jhn/3/, /mrk/1/12-13/, /jhn/3/16/.
     plans = ("plans.js",) if re.match(r"/[a-z0-9]{3}/\d+/", path) or any(m in body for m in PLAN_MARKS) else ()
     parts = tuple(name for name, marks in JS_PARTS.items() if any(m in body for m in marks))
-    js = "".join(f'\n<script src="{asset(s)}" defer></script>' for s in ("site.js", "account.js", "logia.js", "study.js", *plans, *parts) + tuple(scripts))
+    loaded = ("site.js", "account.js", "logia.js", "study.js", *plans, *parts) + tuple(scripts)
+    js = "".join(f'\n<script src="{asset(s)}" defer></script>' for s in loaded)
+    if "logia-pages.css" not in styles and uses_page_css(body, loaded):
+        styles += ("logia-pages.css",)
     # Citation tags (Highwire), for Zotero and other reference managers: (name, content) pairs.
     tags = "".join(f'\n<meta name="{e(k)}" content="{e(v)}">' for k, v in meta)
     account_text = json.dumps(CATALOG["account"]["ui"], ensure_ascii=False).replace("</", "<\\/")
@@ -2138,6 +2181,18 @@ def home_hero(lib, cov, example=""):
         banners.append(f'<p class="lg-season-banner" data-season="{spans}" hidden><a href="{e(t(f"occasions.{oid}.path"))}">'
                        + (f'<span class="lg-advent" data-advent="{e(t("home.advent_week"))}" hidden></span>' if oid == "christmas" else "")
                        + f'<span aria-hidden="true">✦</span> {e(t("home.season", name=t(f"occasions.{oid}.name"), ref=passage_ref(lib, book, st, en)))}</a></p>')
+    # In Advent and Lent, the coming Sunday leads (from the Monday before it):
+    # its Gospel, linked to its page, ahead of the feast the season is for.
+    for d in lectionary_days():
+        day = datetime.date.fromisoformat(d["date"])
+        if church_season(day) not in ("advent", "lent") or day.weekday() != 6 or not d["readings"]["gospel"]:
+            continue
+        xmas = datetime.date(day.year, 12, 25)
+        wreath = (f'<span class="lg-advent" data-advent="{e(t("home.advent_week"))}" data-xmas="{xmas.isoformat()}" hidden></span>'
+                  if church_season(day) == "advent" else "")
+        banners.append(f'<p class="lg-season-banner" data-season="{(day - datetime.timedelta(days=6)).isoformat()}:{day.isoformat()}" hidden>'
+                       f'<a href="/readings/{day.isoformat()}/">{wreath}<span aria-hidden="true">✦</span> '
+                       f'{e(t("home.season", name=sunday_name(d), ref=d["readings"]["gospel"][0]))}</a></p>')
     season = "".join(banners)
     chips = []
     b, c, v = ref_parts(HOME_TRY[0])
@@ -3247,6 +3302,14 @@ def short_title(w):
     return f"{head}, {vol[1]}" if vol else head
 
 
+def first_voice_html(c, peek, loading):
+    """The panel's first voice while the commentary loads: who, and the
+    opening words of what they say (the same markup web/reader.js draws)."""
+    return (f'<section class="cx-card cx-first"><div class="cx-who"><span class="cx-disc lg-era-{ERAS.index(c["era"])}" aria-hidden="true">'
+            f'{e((c["short_name"] or c["author"])[:2])}</span><b>{e(c["author"])}</b></div><p class="cx-peek">{e(peek)}…</p></section>'
+            f'<p class="cx-empty" role="status">{e(loading)}</p>')
+
+
 def chapter_page(lib, book, chapter, all_chapters):
     """The reader page, and the texts of its panel and commentary files."""
     bible = lib.bible(book, chapter)
@@ -3296,6 +3359,17 @@ def chapter_page(lib, book, chapter, all_chapters):
             "books": {k: v["en"] for k, v in lib.books.items()}}
     gaps = verse_gaps(lib, book, chapter, bible["verses"], commentaries)
     data["gaps"] = gaps
+    # The first voice on the first verse anyone comments on, in the page
+    # itself: the panel shows it while the commentary file downloads, in
+    # place of "Loading…" (web/reader.js, firstVoice).
+    first = next(((v, c, x) for v in bible["verses"] for c in commentaries for x in c["entries"]
+                  if x["start"] <= v <= x["end"]), None)
+    first_html = ""
+    if first:
+        v0, c0, x0 = first
+        peek = " ".join(re.split(r"\n\s*\n", x0["excerpt"].strip())[0].split()[:48])
+        data["first"] = {"v": v0, "work_id": c0["work_id"], "peek": peek}
+        first_html = first_voice_html(c0, peek, ui["loading"])
     heading = lib.chapter_title(book, chapter) or f"{one(name)} {chapter}"
     # The text as plain Balanced verses, for search engines and readers
     # without JavaScript; web/reader.js replaces it.
@@ -3381,7 +3455,7 @@ def chapter_page(lib, book, chapter, all_chapters):
 <div class="cx-rail" id="rail" role="group" aria-label="{e(t("chapter.rail_label"))}"></div>
 <div class="cx-tabs" role="tablist">{tabs}</div>
 </div>
-<div class="cx-pb" id="pb"></div>
+<div class="cx-pb" id="pb">{first_html}</div>
 </aside>
 </div>
 <dialog class="cx-compare" id="compare" aria-labelledby="compare-ref">
@@ -6261,6 +6335,18 @@ def work_contents(lib, wid, comments, current=None):
         for (b, ch), cs in work_chapters(comments).items())
 
 
+def rest_html(lib, wid, book, chapter, after):
+    """What the work says between its excerpts, after one (None: at the
+    chapter's top), copied from the same page (library/rest/): read
+    straight through, the chapter is the whole of the work on it."""
+    items = lib.rest.get((wid, f"{book}.{chapter}", after))
+    if not items:
+        return ""
+    inner = "".join(f'<h3 class="lg-rest-h">{e(x["text"])}</h3>' if x["kind"] == "heading" else f"<p>{e(x['text'])}</p>"
+                    for x in items)
+    return f'<div class="lg-rest">{inner}</div>'
+
+
 def work_chapter_page(lib, wid, book, chapter, comments):
     """One chapter of a work: its excerpts in order, beside the work's contents."""
     w, a = lib.works[wid], lib.author_of(wid)
@@ -6297,6 +6383,10 @@ def work_chapter_page(lib, wid, book, chapter, comments):
                      f'title="{e(t("work.open_verse", ref=ref))}">{e(ref)}</a></p>')
         actions = excerpt_actions(lib, c, work_chapter_url(wid, book, chapter), lean=True, page_src=src)
         full.append(f'<article class="lg-excerpt lg-excerpt-side" id="{e(c["id"])}">{label}{heading}<div class="lg-text">{paras}</div>{side}{actions}</article>')
+        full.append(rest_html(lib, wid, book, chapter, c["id"]))
+    top = rest_html(lib, wid, book, chapter, None)
+    rest_note = (f'<p class="lg-rest-note">{e(t("work.rest_note", name=short_name(a)))}</p>'
+                 if top or any(lib.rest.get((wid, f"{book}.{chapter}", c["id"])) for c in here) else "")
     i = chapters.index((book, chapter))
     turns = [f'<a rel="prev" href="{work_chapter_url(wid, *chapters[i - 1])}">&larr; {e(cname(lib, chapters[i - 1][0]))} {chapters[i - 1][1]}</a>'
              if i else "<span></span>",
@@ -6309,7 +6399,7 @@ def work_chapter_page(lib, wid, book, chapter, comments):
 <article class="lg-work-main">
 <header class="page-head"><p class="eyebrow"><a href="/commentators/{a["id"]}/">{e(a["name"])}</a> · <a href="/works/{wid}/">{e(w["title"])}</a></p>
 <h1>{e(name)}</h1><p class="dek">{e(t("work.chapter_dek", n=len(here), name=name))}</p></header>
-<div class="lg-book lg-book-side">{"".join(full)}</div>{xact_template(lib, wid, work_chapter_url(wid, book, chapter), src)}
+{rest_note}<div class="lg-book lg-book-side">{top}{"".join(full)}</div>{xact_template(lib, wid, work_chapter_url(wid, book, chapter), src)}
 <nav class="lg-turns" aria-label="{e(w["title"])}">{"".join(turns)}</nav>
 {last_line()}
 </article></div>"""
@@ -9543,6 +9633,7 @@ def sunday_page(lib, d, prev=None, nxt=None, days=()):
 <header class="page-head"><p class="eyebrow"><a href="/readings/">{e(t("occasions.eyebrow"))}</a> · {e(day_label(d["date"]))} · {e(t("sundays.year", y=year))}</p>
 <h1>{e(name)}</h1><p class="dek">{e(t("sundays.page_dek"))}</p>{others_years}{topics_line}
 <p class="lg-print-row"><button type="button" class="lg-linkish" data-print hidden>{e(t("topic.print_handout"))}</button>
+<a class="lg-linkish" href="/readings/{d["date"]}/sheet/">{e(t("sundays.sheet_link"))}</a>
 <button type="button" class="lg-linkish" data-sunday-image="{e(t("home.share_done"))}" data-names="{e(name_list(heard_names))}" data-heard="{e(t("topic.heard"))}"
  data-when="{e(day_label(d["date"]) + " · " + t("sundays.year", y=year))}">{e(t("home.share_image"))}</button></p>
 <nav class="lg-chbar" aria-label="{e(t("verse.contents"))}">{"".join(toc)}</nav></header>
@@ -9558,6 +9649,64 @@ def sunday_page(lib, d, prev=None, nxt=None, days=()):
     return page(lib, name, body, f'/readings/{d["date"]}/', current="/read/", ld=ld,
                 head_title=t("sundays.head_title", name=name, date=day_label(d["date"])),
                 description=t("sundays.page_description", name=name, date=day_label(d["date"])))
+
+
+def sheet_quote(lib, cs):
+    """An excerpt for a preacher's sheet: a sentence that stands alone, else
+    its first words; with the excerpt it comes from."""
+    for c in cs:
+        q = quote_of(c)
+        if q:
+            return q, c
+    return opening_words(cs[0], 45), cs[0]
+
+
+def sunday_sheet(lib, d):
+    """/readings/<date>/sheet/: a preacher's sheet, one printed page: the
+    day's readings, and on the Gospel one voice from each tradition (the
+    early church, Catholic, Orthodox, Protestant), on each other reading one
+    voice, each a sentence copied as it reads, with who said it and where."""
+    name = sunday_name(d)
+    year = lectionary_year(datetime.date.fromisoformat(d["date"]))
+    r = d["readings"]
+    blocks = []
+    for kind, texts in (("gospel", r["gospel"]), ("others", list(dict.fromkeys(r["first_and_psalm"] + r["epistle"])))):
+        for x in texts:
+            merged = {}
+            for part in parse_reading_parts(x):
+                if (part[0], part[1][0]) in lib.coverage():
+                    for wid, cs in in_passage(lib, *part):
+                        merged.setdefault(wid, []).extend(c for c in cs if c not in merged.get(wid, []))
+            voices = sorted(merged.items(), key=lambda p: born(lib.author_of(p[0])))
+            if kind == "gospel":
+                picks = []
+                for k in KINDS:
+                    got = next(((w, cs) for w, cs in voices if tradition_kind(lib.author_of(w)) == k), None)
+                    if got:
+                        picks.append((k, got))
+            else:
+                picks = [(tradition_kind(lib.author_of(voices[0][0])), voices[0])] if voices else []
+            quotes = []
+            for k, (wid, cs) in picks:
+                q, c = sheet_quote(lib, cs)
+                a = lib.author_of(wid)
+                quotes.append(f'<li><blockquote><p>{in_quotes(q)}</p></blockquote><p class="lg-psheet-who"><b>{e(a["name"])}</b> '
+                              f'<span class="lg-quiet">{e(a["dates"])} · {e(t("kinds." + k))} · <i>{e(lib.works[wid]["title"])}</i>, '
+                              f'{e(t("commentators.on", ref=scripture.label(c["start"], c["end"])))}</span></p></li>')
+            label = t("sundays.gospel_label" if kind == "gospel" else "sundays.reading_label")
+            body = f'<ul class="lg-psheet-quotes">{"".join(quotes)}</ul>' if quotes else f'<p class="lg-quiet">{e(t("sundays.none_yet"))}</p>'
+            blocks.append(f'<section class="lg-psheet-reading"><h2><span class="label">{e(label)}</span> {e(x)}</h2>{body}</section>')
+    body = f"""
+<article class="lg-psheet">
+<header class="page-head"><p class="eyebrow"><a href="/readings/{d["date"]}/">{e(name)}</a> · {e(day_label(d["date"]))} · {e(t("sundays.year", y=year))}</p>
+<h1>{e(t("sundays.sheet_heading", name=name))}</h1><p class="dek">{e(t("sundays.sheet_dek"))}</p>
+<p class="lg-print-row"><button type="button" class="button" data-print hidden>{e(t("sundays.sheet_print"))}</button>
+<a href="/readings/{d["date"]}/">{e(t("sundays.sheet_back"))}</a></p></header>
+{"".join(blocks)}
+<p class="lg-quiet lg-psheet-foot">logia.faith/readings/{d["date"]}/ · {e(t("sundays.rights"))}</p>
+</article>"""
+    return page(lib, t("sundays.sheet_heading", name=name), body, f'/readings/{d["date"]}/sheet/', current="/read/", noindex=True,
+                description=t("sundays.sheet_dek"))
 
 
 def advent_start(year):
@@ -9641,7 +9790,8 @@ def sundays_block(lib, today=None):
               "var all=document.getElementById('sundays-all');if(all)all.addEventListener('click',function(){"
               "document.querySelectorAll('.lg-sunday').forEach(function(li){li.hidden=false;});heads();all.remove();});})();</script>")
     return (f'<section class="lg-block" id="sundays"><div class="lg-sundays-head"><h2>{e(t("sundays.heading"))}</h2>'
-            f'<a class="button ghost" href="/readings.ics" download>{icon("list", 16)} {e(t("occasions.ics_link"))}</a></div>'
+            f'<a class="button ghost" href="/readings.ics" download>{icon("list", 16)} {e(t("occasions.ics_link"))}</a>'
+            f' <a class="button ghost" href="/readings/sunday.xml">{e(t("sundays.feed_link"))}</a></div>'
             f'<p class="lg-quiet">{e(t("sundays.dek"))}</p>'
             f'<ol class="lg-sundays">{"".join(r for _s, r in rows)}</ol><p><button type="button" class="button ghost" id="sundays-all">{e(t("sundays.all", n=len(data["days"])))}</button></p>'
             f'<p class="lg-quiet lg-sunday-rights">{e(t("sundays.rights"))}</p>{script}</section>')
@@ -9747,6 +9897,46 @@ def readings_feed(lib, today=None):
 <link href="{SITE_URL}/readings.xml" rel="self"/><link href="{SITE_URL}/readings/"/><id>{SITE_URL}/readings.xml</id>
 <updated>{updated.isoformat()}T00:00:00Z</updated><author><name>Logia</name></author>
 {entries}</feed>
+"""
+
+
+def sunday_feed(lib, today=None):
+    """/readings/sunday.xml: an Atom feed for whoever preaches, one entry a
+    Sunday from three weeks ago to three weeks ahead, posted on the Monday
+    before (never later than the build). Each holds the day's readings with
+    how many commentators speak on each, its topics, and a link to its page."""
+    today = today or datetime.date.today()
+    rows = []
+    for d in lectionary_days():
+        day = datetime.date.fromisoformat(d["date"])
+        if day.weekday() != 6 or not today - datetime.timedelta(days=21) <= day <= today + datetime.timedelta(days=21):
+            continue
+        posted = min(day - datetime.timedelta(days=6), today)
+        year = lectionary_year(day)
+        items = []
+        for x in day_readings(d):
+            works = set()
+            for part in parse_reading_parts(x):
+                if (part[0], part[1][0]) in lib.coverage():
+                    works.update(w for w, _cs in in_passage(lib, *part))
+            items.append(f'<li>{e(x)}{" · " + e(t("sundays.feed_voices" if len(works) != 1 else "sundays.feed_voices_one", n=len(works))) if works else ""}</li>')
+        tids = topics_in_readings(lib, d, 4)
+        topics = (f'<p>{e(t("sundays.topics"))}: ' + ", ".join(e(t("topics." + x + ".heading")) for x in tids) + "</p>") if tids else ""
+        url = f'{SITE_URL}/readings/{d["date"]}/'
+        content = (f'<p>{e(day_label(d["date"]))} · {e(t("sundays.year", y=year))}</p><ul>{"".join(items)}</ul>{topics}'
+                   f'<p><a href="{url}">{e(t("sundays.feed_open"))}</a></p>')
+        rows.append((posted, f"""<entry><title>{e(t("sundays.feed_entry", name=sunday_name(d), y=year))}</title>
+<link href="{url}"/><id>tag:logia.faith,{day.year}:sunday-{d["date"]}</id><updated>{posted.isoformat()}T00:00:00Z</updated>
+<content type="html">{e(content)}</content></entry>
+"""))
+    rows.sort(key=lambda r: r[0], reverse=True)
+    updated = rows[0][0] if rows else today
+    return f"""<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{LANG}">
+<title>{e(t("sundays.feed_title"))}</title><subtitle>{e(t("sundays.feed_desc"))}</subtitle>
+<link href="{SITE_URL}/readings/sunday.xml" rel="self"/><link href="{SITE_URL}/readings/"/><id>{SITE_URL}/readings/sunday.xml</id>
+<updated>{updated.isoformat()}T00:00:00Z</updated><author><name>Logia</name></author>
+{"".join(r for _p, r in rows)}</feed>
 """
 
 
@@ -10308,9 +10498,12 @@ def build():
     for i, d in enumerate(days):
         write(f'/readings/{d["date"]}/', sunday_page(lib, d, days[i - 1] if i else None, days[i + 1] if i + 1 < len(days) else None, days))
         pages.append(f'/readings/{d["date"]}/')
+    for d in lectionary_days():
+        write(f'/readings/{d["date"]}/sheet/', sunday_sheet(lib, d))
     with open(os.path.join(SITE, "readings.ics"), "w", encoding="utf-8", newline="") as f:
         f.write(readings_ics(lib))
     write("/readings.xml", readings_feed(lib))
+    write("/readings/sunday.xml", sunday_feed(lib))
     write("/opensearch.xml", opensearch_xml())
     write("/search-words.txt", search_words(lib))
     pages.append("/readings/")

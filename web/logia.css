@@ -4272,6 +4272,38 @@ dialog.lg-gloss .lg-cmp-head h2 { margin: 0; font-family: var(--display); font-w
   .lg-sbk-table th, .lg-sbk-table td { padding: 6px 5px; }
   .lg-sbk-bar { width: 72px; }
 }
+
+/* A preacher's sheet (/readings/<date>/sheet/, sunday_sheet): one page. */
+.lg-psheet { max-width: 46rem; }
+.lg-psheet-reading { margin: 1.4rem 0 0; }
+.lg-psheet-reading h2 { font-size: 1.15rem; margin: 0 0 .4rem; }
+.lg-psheet-reading h2 .label { display: block; margin-bottom: .1rem; }
+.lg-psheet-quotes { list-style: none; margin: 0; padding: 0; }
+.lg-psheet-quotes li { margin: 0 0 .7rem; padding-left: .9rem; border-left: 2px solid var(--line); }
+.lg-psheet-quotes blockquote { margin: 0; }
+.lg-psheet-quotes blockquote p { margin: 0; font-size: 1rem; line-height: 1.5; }
+.lg-psheet-who { margin: .2rem 0 0; font-size: 13.5px; }
+.lg-psheet-foot { margin-top: 1.5rem; }
+@media print {
+  .lg-psheet .lg-print-row { display: none; }
+  .lg-psheet-reading { margin-top: .6rem; break-inside: avoid; }
+  .lg-psheet-quotes blockquote p { font-size: 10.5pt; line-height: 1.35; }
+  .lg-psheet-who { font-size: 8.5pt; }
+  .lg-psheet h1 { font-size: 16pt; margin: 0; }
+  .lg-psheet .dek { display: none; }
+}
+
+/* The first voice, shown from the page while the commentary loads (first_voice_html). */
+.cx-first .cx-peek { -webkit-line-clamp: 4; cursor: auto; }
+.cx-first + .cx-empty { margin-top: 10px; }
+
+/* A work's chapter page, read straight through: what the work says between
+   the excerpts (rest_html), quieter than the excerpts themselves. */
+.lg-rest-note { max-width: 66ch; margin: 0 0 8px; font-size: 14px; color: var(--muted); }
+.lg-rest { max-width: 66ch; padding: 14px 0 4px; border-bottom: 1px solid var(--line); color: var(--muted);
+  font-family: var(--read-font, var(--serif)); font-size: 16px; line-height: 1.6; }
+.lg-rest p { margin: 0 0 10px; }
+.lg-rest-h { margin: 6px 0 10px; font-family: var(--display); font-size: 18px; font-weight: 600; color: var(--text); }
 /* ---- The footer's book grid, calmer ------------------------------------
    No boxes: a book without commentary is a quiet grey abbreviation, one with
    commentary gold with a soft underline. The rows keep their height, so the
