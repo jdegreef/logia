@@ -1,10 +1,10 @@
 {
   "about": "Topics: the passages of Scripture where readers look for what the church has said on a subject, across the books in Logia, each a page at /topics/<id>/. A topic chooses passages, never excerpts: every commentator Logia holds on each passage is shown. The words are in i18n/<lang>.json under topics.<id>. The families group the topics on /topics/, their names under topic.family_<id>; every topic is in one.",
   "families": [
-    {"id": "god", "topics": ["creation", "incarnation", "holy-spirit", "the-cross", "resurrection", "shepherd"]},
-    {"id": "salvation", "topics": ["the-fall", "new-birth", "repentance", "justification", "grace-and-law", "election"]},
+    {"id": "god", "topics": ["creation", "incarnation", "holy-spirit", "the-cross", "resurrection", "shepherd", "the-trinity"]},
+    {"id": "salvation", "topics": ["the-fall", "new-birth", "repentance", "justification", "grace-and-law", "election", "christs-return", "adoption"]},
     {"id": "church", "topics": ["baptism", "lords-supper", "peter"]},
-    {"id": "life", "topics": ["prayer", "love", "faith", "suffering", "wisdom", "marriage"]}
+    {"id": "life", "topics": ["prayer", "love", "faith", "suffering", "wisdom", "marriage", "forgiveness"]}
   ],
   "topics": [
     {"id": "creation", "items": [
@@ -156,6 +156,39 @@
       {"key": "cana", "start": "JHN.2.1", "end": "JHN.2.11"},
       {"key": "worthy-woman", "start": "PRO.31.10", "end": "PRO.31.31"},
       {"key": "strong-as-death", "start": "SNG.8.6", "end": "SNG.8.7"}
+    ]},
+    {"id": "the-trinity", "items": [
+      {"key": "name", "start": "MAT.28.19", "end": "MAT.28.19"},
+      {"key": "word", "start": "JHN.1.1", "end": "JHN.1.2"},
+      {"key": "voice", "start": "MAT.3.16", "end": "MAT.3.17"},
+      {"key": "one", "start": "JHN.10.30", "end": "JHN.10.30"},
+      {"key": "comforter", "start": "JHN.14.16", "end": "JHN.14.17"},
+      {"key": "proceeds", "start": "JHN.15.26", "end": "JHN.15.26"},
+      {"key": "abba", "start": "GAL.4.6", "end": "GAL.4.6"}
+    ]},
+    {"id": "christs-return", "items": [
+      {"key": "clouds", "start": "MAT.24.30", "end": "MAT.24.31"},
+      {"key": "throne", "start": "MAT.25.31", "end": "MAT.25.33"},
+      {"key": "redemption", "start": "LUK.21.25", "end": "LUK.21.28"},
+      {"key": "place", "start": "JHN.14.2", "end": "JHN.14.3"},
+      {"key": "second-time", "start": "HEB.9.27", "end": "HEB.9.28"},
+      {"key": "like-him", "start": "1JN.3.2", "end": "1JN.3.3"}
+    ]},
+    {"id": "adoption", "items": [
+      {"key": "children", "start": "JHN.1.12", "end": "JHN.1.13"},
+      {"key": "spirit-of-adoption", "start": "ROM.8.14", "end": "ROM.8.17"},
+      {"key": "fulness", "start": "GAL.4.4", "end": "GAL.4.5"},
+      {"key": "what-love", "start": "1JN.3.1", "end": "1JN.3.1"},
+      {"key": "sons", "start": "HEB.12.5", "end": "HEB.12.8"}
+    ]},
+    {"id": "forgiveness", "items": [
+      {"key": "blessed", "start": "PSA.32.1", "end": "PSA.32.2"},
+      {"key": "scarlet", "start": "ISA.1.18", "end": "ISA.1.18"},
+      {"key": "debts", "start": "MAT.6.12", "end": "MAT.6.15"},
+      {"key": "seventy", "start": "MAT.18.21", "end": "MAT.18.22"},
+      {"key": "prodigal", "start": "LUK.15.20", "end": "LUK.15.24"},
+      {"key": "father-forgive", "start": "LUK.23.34", "end": "LUK.23.34"},
+      {"key": "confess", "start": "1JN.1.9", "end": "1JN.1.9"}
     ]}
   ]
 }

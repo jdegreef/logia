@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
 
+# Two jobs side by side: the library's own checks (a few minutes), and the
+# site, built once and then checked by the tests, the link checker and the
+# browser checks all at once (scripts/ci_parallel.py).
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -21,6 +24,8 @@ jobs:
         run: python3 scripts/find_refs.py --check
       - name: Check whole texts are up to date
         run: python3 scripts/extract_texts.py --check
+      - name: Check what lies between Calvin's and Henry's excerpts is up to date
+        run: python3 scripts/extract_rest.py --check
       - name: Check the reference finders' scores are recorded
         run: python3 scripts/score_refs.py --check
       - name: Check creeds and confessions are up to date
@@ -41,28 +46,32 @@ jobs:
         run: python3 scripts/validate.py
       - name: Check every excerpt against its source
         run: python3 scripts/verify_sources.py
-      - name: Install Pagefind, which indexes the words for /search/
-        run: python3 -m pip install --quiet 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2'
-      - name: Build the site
-        run: python3 scripts/build_site.py
-      - name: Tests
-        run: python3 -m unittest discover -s tests -t .
-        env:
-          LOGIA_SITE_BUILT: "1"
-      - name: Check every link and #fragment inside the site
-        run: python3 scripts/check_links.py
+
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Install the accessibility checker
+      - name: Install Pagefind, which indexes the words for /search/
+        run: python3 -m pip install --quiet 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2'
+      - name: Install the browser checks
         run: |
           npm install --no-save --no-package-lock playwright@1.49.1 axe-core@4.10.2
           npx playwright install --with-deps chromium
-      - name: Accessibility audit (axe, every colour theme)
-        run: node scripts/a11y_audit.js
-      - name: Footer height budget
-        run: node scripts/footer_budget.js
-      - name: Header budget
-        run: node scripts/header_budget.js
-      - name: Page weight budget
-        run: python3 scripts/page_weight.py
+      - name: Build the site
+        run: python3 scripts/build_site.py
+      - name: Tests, links, accessibility (axe, every colour theme) and budgets, side by side
+        run: >-
+          python3 scripts/ci_parallel.py
+          "Tests=python3 -m unittest discover -s tests -t ."
+          "Every link and #fragment inside the site=python3 scripts/check_links.py"
+          "Accessibility audit=node scripts/a11y_audit.js"
+          "Footer and header budgets=node scripts/footer_budget.js && node scripts/header_budget.js"
+          "Page weight budget=python3 scripts/page_weight.py"
+        env:
+          LOGIA_SITE_BUILT: "1"

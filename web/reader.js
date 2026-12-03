@@ -391,7 +391,7 @@
     document.querySelectorAll(".cx-tabs button").forEach(function (b) { b.setAttribute("aria-selected", b.dataset.tab === state.tab); });
     renderRail();
     var keep = $("#pb").scrollTop;
-    $("#pb").innerHTML = state.tab === "comm" && !ready(state.verse) ? waiting(commFailed, "comm")
+    $("#pb").innerHTML = state.tab === "comm" && !ready(state.verse) ? firstVoice() || waiting(commFailed, "comm")
       : needsPanel() && !PANEL ? panelWaiting()
       : ({ comm: commTab, words: wordsTab, notes: notesTab, xref: xrefTab })[state.tab]();
     $("#pb").scrollTop = state.keepScroll ? keep : 0;
@@ -420,6 +420,18 @@
         esc(U.try_again) + "</button></p>";
     }
     return '<p class="cx-empty" role="status">' + esc(U.loading) + "</p>";
+  }
+  // While the commentary loads, the first voice on the first verse anyone
+  // comments on, from the page itself (DATA.first, chapter_page in
+  // scripts/build_site.py, which draws the same before this script runs).
+  function firstVoice() {
+    var f = DATA.first;
+    if (!f || commFailed || f.v !== state.verse) return "";
+    var w = works.filter(function (x) { return x.work_id === f.work_id; })[0];
+    if (!w || !shownBy(w)) return "";
+    return '<section class="cx-card cx-first"><div class="cx-who"><span class="cx-disc lg-era-' + ERAS.indexOf(w.era) + '" aria-hidden="true">' +
+      esc((w.short_name || w.author).slice(0, 2)) + "</span><b>" + esc(w.author) + "</b></div>" +
+      '<p class="cx-peek">' + esc(f.peek) + "…</p></section>" + waiting(false, "comm");
   }
   function panelWaiting() {
     if (!panelFailed) loadPanel();

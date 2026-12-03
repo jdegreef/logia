@@ -15,7 +15,9 @@ citations keep the commentator's own numbering (`docs/references.md`).
 **`library/authors/<author>.json`**: one commentator. `id`, `name`,
 `dates` (as printed: "c. 347–407"), `died` (a year), `era` (Early church,
 Middle Ages, Reformation, Puritans and the 1700s, The 1800s), `tradition`,
-`bio`, `bio_status` (`ai_draft` or `reviewed`), `portrait`.
+`bio`, `bio_status` (`ai_draft` or `reviewed`), `portrait`, and, once a
+person has reviewed the biography, `bio_reviewer` (their name; only they set
+`reviewed`).
 
 **`library/works/<work>.json`**: one commentary. `id`, `author`, `title`,
 `divisions` (`"verse"`, or the names of the work's own divisions:

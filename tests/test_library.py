@@ -24,6 +24,7 @@ import export_data  # noqa: E402
 import differ  # noqa: E402
 import extract_creeds  # noqa: E402
 import extract_originals  # noqa: E402
+import extract_rest  # noqa: E402
 import extract_texts  # noqa: E402
 import fetch_wikidata  # noqa: E402
 import find_pages  # noqa: E402
@@ -57,6 +58,92 @@ class Library(unittest.TestCase):
     def test_whole_texts_are_up_to_date(self):
         code, out = quiet(extract_texts.main, ["--check"])
         self.assertEqual(code, 0, out)
+
+    def test_what_lies_between_excerpts_is_up_to_date(self):
+        code, out = quiet(extract_rest.main, ["--check"])
+        self.assertEqual(code, 0, out)
+
+    def test_a_reviewed_biography_names_its_reviewer(self):
+        real = validate.load
+
+        def reviewed(path):
+            a = real(path)
+            return {**a, "bio_status": "reviewed"} if path.endswith(os.path.join("authors", "calvin.json")) else a
+        with mock.patch.object(validate, "load", reviewed):
+            code, out = quiet(validate.main)
+        self.assertEqual(code, 1)
+        self.assertIn("calvin.json: a reviewed biography names its reviewer", out)
+
+
+class RestBetweenExcerpts(unittest.TestCase):
+    """What Henry and Calvin say between Logia's excerpts (scripts/extract_rest.py)."""
+
+    def test_henrys_opening_to_john_1_is_copied_and_held_nowhere_else(self):
+        with open(os.path.join(ROOT, "library", "rest", "henry.json"), encoding="utf-8") as f:
+            items = json.load(f)["items"]
+        top = [x for x in items if x["chapter"] == "JHN.1" and x["after"] is None]
+        self.assertTrue(any(x["text"].startswith("The scope and design of this chapter") for x in top))
+        self.assertIn("The Divinity of Christ.", [x["text"] for x in items if x["kind"] == "heading"])
+        with open(os.path.join(ROOT, "library", "comments", "henry", "JHN.json"), encoding="utf-8") as f:
+            held = verify_sources.letters(" ".join(e["text"] for e in json.load(f)["entries"]))
+        for x in items:
+            if x["kind"] == "text" and len(x["text"].split()) >= 25:     # a lead-in ("Observe,") recurs
+                self.assertNotIn(verify_sources.letters(x["text"]), held, x["id"])
+
+    def test_the_bible_text_and_the_harmony_are_left_out(self):
+        with open(os.path.join(ROOT, "library", "rest", "henry.json"), encoding="utf-8") as f:
+            items = json.load(f)["items"]
+        self.assertFalse(any(x["text"].startswith("1 In the beginning was the Word") for x in items))
+        shared = extract_rest.shared_sources()
+        for path in glob.glob(os.path.join(ROOT, "library", "rest", "*.json")):
+            with open(path, encoding="utf-8") as f:
+                self.assertFalse({x["source"] for x in json.load(f)["items"]} & shared, path)
+
+
+class PageStyles(unittest.TestCase):
+    """logia-pages.css holds the styles of PAGE_FAMILIES, and only those."""
+
+    def test_the_families_leave_logia_css(self):
+        main, pages = build_site.published("logia.css"), build_site.published("logia-pages.css")
+        self.assertIn(".lg-differ", pages)
+        self.assertNotIn(".lg-differ", main)
+        self.assertIn(".lg-rest", main)
+
+    def test_no_script_every_page_loads_draws_one(self):
+        for name in ("site.js", "account.js", "logia.js", "study.js", "sw.js"):
+            self.assertFalse(build_site.draws_page_family(name), name)
+
+    def test_a_page_loads_them_where_it_names_a_family(self):
+        self.assertTrue(build_site.uses_page_css('<div class="lg-tl-row">', ()))
+        self.assertTrue(build_site.uses_page_css("", ("logia-people.js",)))
+        self.assertFalse(build_site.uses_page_css('<div class="lg-tiled lg-trail">', ("logia.js",)))
+
+
+class SundaySheetAndFeed(unittest.TestCase):
+    def test_the_feed_holds_the_sundays_near_today(self):
+        import datetime
+        import xml.dom.minidom
+        lib = build_site.Library()
+        today = datetime.date(2026, 12, 3)
+        doc = xml.dom.minidom.parseString(build_site.sunday_feed(lib, today).encode())
+        ids = [x.getElementsByTagName("id")[0].firstChild.data for x in doc.getElementsByTagName("entry")]
+        self.assertIn("tag:logia.faith,2026:sunday-2026-12-06", ids)            # the Second Sunday of Advent
+        for x in ids:
+            day = datetime.date.fromisoformat(x.rsplit("sunday-", 1)[1])
+            self.assertEqual(day.weekday(), 6)
+            self.assertLessEqual(abs((day - today).days), 21)
+        for u in doc.getElementsByTagName("updated"):
+            self.assertLessEqual(u.firstChild.data[:10], today.isoformat())
+
+    def test_the_sheet_quotes_one_voice_a_tradition_on_the_gospel(self):
+        lib = build_site.Library()
+        day = next(d for d in build_site.lectionary_days() if d["date"] == "2026-12-24")   # Christmas Eve: John 1
+        text = build_site.sunday_sheet(lib, day)
+        gospel = text.split('<section class="lg-psheet-reading">')[1]
+        kinds = re.findall(r"· (Early church|Catholic|Orthodox|Protestant) ·", gospel)
+        self.assertGreaterEqual(len(kinds), 2)
+        self.assertEqual(len(kinds), len(set(kinds)))
+        self.assertIn('name="robots" content="noindex"', text)
 
 
 class FindRefs(unittest.TestCase):
@@ -1589,6 +1676,39 @@ class Site(unittest.TestCase):
         ryle = " ".join(c["text"] for c in lib.comments if c["work"] == "ryle")
         self.assertNotIn("Let ns", ryle)
         self.assertIn("Let us", ryle)
+
+
+    def test_the_chapter_page_shows_its_first_voice_before_the_commentary_loads(self):
+        page = self.read("jhn/1/index.html")
+        pb = page.split('<div class="cx-pb" id="pb">', 1)[1].split("</div>\n</aside>", 1)[0]
+        self.assertIn('class="cx-card cx-first"', pb)
+        data = json.loads(re.search(r'id="chapter-data">(.*?)</script>', page, re.S)[1])
+        self.assertEqual(data["first"]["v"], 1)
+        self.assertIn(html.escape(data["first"]["peek"], quote=False)[:40], pb)
+
+    def test_a_works_chapter_reads_straight_through(self):
+        page = self.read("works/henry/jhn/1/index.html")
+        self.assertIn('class="lg-rest-note"', page)
+        self.assertLess(page.index("The scope and design of this chapter"), page.index('id="henry.JHN.1.1.1"'))
+
+    def test_every_page_that_draws_a_family_loads_its_styles(self):
+        site = build_site.SITE
+        pages = glob.glob(os.path.join(site, "*", "index.html")) + glob.glob(os.path.join(site, "*", "*", "index.html"))
+        pages += [os.path.join(build_site.SITE, "index.html")]
+        for path in pages:
+            text = open(path, encoding="utf-8").read()
+            if "<html" not in text[:200]:
+                continue
+            classes = " ".join(re.findall(r'class="([^"]*)"', text))
+            if build_site.PAGE_FAMILY.search(classes):
+                self.assertIn("/logia-pages.css", text, os.path.relpath(path, build_site.SITE))
+
+    def test_the_home_page_suggests_the_coming_sunday_in_advent(self):
+        page = self.read("index.html")
+        self.assertRegex(page, r'class="lg-season-banner" data-season="\d{4}-\d\d-\d\d:\d{4}-\d\d-\d\d" hidden>'
+                               r'<a href="/readings/')
+        self.assertIn("/readings/sunday.xml", self.read("readings/index.html"))
+        self.assertIn('href="/readings/2026-12-06/sheet/"', self.read("readings/2026-12-06/index.html"))
 
 
 class Wikidata(unittest.TestCase):

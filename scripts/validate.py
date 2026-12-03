@@ -64,13 +64,17 @@ def main():
         name = os.path.relpath(p, ROOT)
         if os.path.basename(p) != f"{a.get('id')}.json":
             say(f"{name}: file name does not match id {a.get('id')!r}")
-        if set(a) != AUTHOR_FIELDS:
+        # A reviewed biography names its reviewer (bio_reviewer), as a
+        # reviewed work does; a draft has none.
+        if set(a) - {"bio_reviewer"} != AUTHOR_FIELDS:
             say(f"{name}: fields differ from the schema: missing {sorted(AUTHOR_FIELDS - set(a))}, "
                 f"extra {sorted(set(a) - AUTHOR_FIELDS)}")
         if a.get("era") not in ERAS:
             say(f"{name}: era {a.get('era')!r} is not one of {sorted(ERAS)}")
         if a.get("bio_status") not in STATUSES:
             say(f"{name}: bio_status {a.get('bio_status')!r}")
+        if (a.get("bio_status") == "reviewed") != bool(a.get("bio_reviewer")):
+            say(f"{name}: a reviewed biography names its reviewer (bio_reviewer), and only a reviewed one does")
         if not isinstance(a.get("died"), int):
             say(f"{name}: died must be a year")
         authors[a.get("id")] = a

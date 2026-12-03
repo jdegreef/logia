@@ -19,6 +19,7 @@ Christian commentaries.
 | `library/quotations/<work>/<BOOK>.json` | The Catena's quotations of the Fathers, traced to the passages of their works in the library |
 | `library/mentions/<work>/<BOOK>.json` | Where an excerpt names another commentator in the library ("as Augustine explains"), found by `scripts/find_refs.py` |
 | `library/texts/<work>/<n>.json` | Whole homilies and tractates, copied paragraph by paragraph from their CCEL pages by `scripts/extract_texts.py` |
+| `library/rest/<work>.json` | What lies between Calvin's and Henry's excerpts (chapter openings, section headings, lead-ins), copied from the same CCEL pages by `scripts/extract_rest.py`, so a work's chapter page reads straight through |
 | `library/creeds/<id>.json` | Creeds, conciliar decrees and confessions, each whole, section by section, with the Scripture each section cites, copied from their CCEL pages by `scripts/extract_creeds.py` (see `docs/references.md`) |
 | `library/corrections/<work>.json` | Scan misreadings fixed at build time (scanned sources only) |
 | `library/guides/<lang>/<guide>.json` | Logia's own guides (where the traditions differ, the glossary, how to study a book): short framing notes, never commentary, each `ai_draft` until a named person reviews it; the commentators' words on its pages come from the excerpts |

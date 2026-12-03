@@ -26,7 +26,8 @@
     // Before Christmas, the Advent candles: one for each Sunday that has come.
     var wreath = best && best.querySelector("[data-advent]");
     if (wreath) {
-      var xmas = bestDay.split("-"), d = new Date(+xmas[0], +xmas[1] - 1, +xmas[2]);
+      // The Christmas banner's day is Christmas; a Sunday's names it.
+      var xmas = (wreath.getAttribute("data-xmas") || bestDay).split("-"), d = new Date(+xmas[0], +xmas[1] - 1, +xmas[2]);
       d.setDate(d.getDate() - (d.getDay() || 7) - 21);
       var lit = 0, html = "";
       for (var k = 0; k < 4; k++) {
