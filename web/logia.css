@@ -4314,3 +4314,35 @@ footer.site .lg-canon-b.on abbr { text-decoration: underline; text-decoration-co
   text-decoration-thickness: 2px; text-underline-offset: 3px; }
 footer.site .lg-canon-b:hover, footer.site .lg-canon-b:focus-visible { background: var(--mark); border-color: transparent; color: var(--accent); }
 footer.site .lg-canon-key .lg-canon-b { height: 0; width: 18px; border: 0; border-bottom: 2px solid var(--gold); border-radius: 0; }
+/* Home, second round of polish. */
+/* The motto as an epigraph: the serif's italic in sentence case, not tracked capitals. */
+.lg-hero .lg-motto { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 17px; line-height: 1.45; letter-spacing: 0; text-transform: none; }
+@media (max-width: 640px) { .lg-hero .lg-motto { font-size: 15.5px; } }
+/* The heat key as one ramp, from little to much. */
+.lg-heat-key .lg-heat-ramp { gap: 6px; }
+.lg-heat-key .lg-heat-ramp i { width: 14px; height: 10px; margin: 0 -2px 0 0; border-radius: 0; }
+.lg-heat-key .lg-heat-ramp i:first-of-type { border-radius: 2px 0 0 2px; }
+.lg-heat-key .lg-heat-ramp i:last-of-type { border-radius: 0 2px 2px 0; margin-right: 0; }
+/* A book card's "Most discussed" (its most-discussed page) and the verse, two links on one line. */
+.lg-bookcard-go > span { display: block; min-height: 24px; line-height: 24px; }
+.lg-bookcard-go > span a { display: inline; min-height: 0; }
+/* Who speaks on a Sunday's Gospel. */
+.lg-thisday-wrap .lg-thisday { align-content: start; }
+.lg-thisday-count { display: grid; gap: 5px; margin-top: 3px; }
+.lg-thisday-faces .lg-face { width: 24px; height: 24px; font-size: 9.5px; }
+.lg-thisday-faces .lg-face-count { font-style: normal; font-family: inherit; }
+.lg-doors .lg-thisday-keep { margin: -4px 0 16px; }
+/* What Logia promises, as three headlines. */
+.lg-cols h3 { font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: -.005em; margin-bottom: 8px; text-wrap: balance; }
+/* One hover for every card on the home page: the edge warms to gold, the
+   card lifts and its arrow slides. */
+.lg-thisday:hover, .lg-door:hover, .lg-bookcard:hover { border-color: var(--gold); }
+:root[data-season] .lg-thisday:not(.lg-thisday-next):hover { border-left-color: var(--season, var(--gold)); }
+.lg-thisday.lg-thisday-next:hover { border-left-color: var(--gold); }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .lg-thisday, .lg-door, .lg-bookcard { transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease, background-color .12s ease; }
+  .lg-thisday:hover, .lg-door:hover, .lg-bookcard:hover { transform: translateY(-2px); box-shadow: 0 6px 16px -10px color-mix(in srgb, var(--text) 55%, transparent); }
+  .lg-thisday-go svg, .lg-door-go svg { transition: transform .15s ease; }
+  .lg-thisday:hover .lg-thisday-go svg, .lg-door:hover .lg-door-go svg { transform: translateX(3px); }
+}
+:root[data-motion="reduce"] .lg-thisday, :root[data-motion="reduce"] .lg-door, :root[data-motion="reduce"] .lg-bookcard { transform: none !important; }

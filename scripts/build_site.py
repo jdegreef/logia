@@ -2035,10 +2035,18 @@ def home_sunday(lib):
         voices = in_passage(lib, *got) if got and (got[0], got[1][0]) in lib.coverage() else []
         n = sum(len(cs) for _w, cs in voices)
         count = t("sundays.n" if len(voices) != 1 else "sundays.n_one", n=f"{n:,}", k=len(voices)) if n else t("sundays.none_yet")
+        # Who speaks on the Gospel, as monograms in their era colours (the
+        # card is one link, so these are not links; the count says it in words).
+        who = list(dict.fromkeys(lib.author_of(w)["id"] for w, _cs in voices))
+        faces = "".join(f'<span class="lg-face lg-era-{ERAS.index(lib.authors[x]["era"])}" title="{e(lib.authors[x]["name"])}">'
+                        f'{e(name_initials(lib.authors[x]))}</span>' for x in who[:8])
+        if len(who) > 8:
+            faces += f'<span class="lg-face lg-face-count">+{len(who) - 8}</span>'
+        faces = f'<span class="lg-faces lg-thisday-faces" aria-hidden="true">{faces}</span>' if faces else ""
         cards.append(f'<a class="lg-thisday" href="/readings/{d["date"]}/" data-date="{d["date"]}" data-keep-urls="{e(json.dumps(sunday_keep_urls(lib, d)))}" hidden>'
                      f'<span class="label"><span class="lg-thisday-this">{e(t("home.this_sunday"))} · </span>{e(day_label(d["date"]))}</span>'
                      f'<b>{e(d["name"])}</b><span>{e(t("sundays.gospel"))} {e(gospel)}</span>'
-                     f'<span class="lg-quiet">{e(count)}</span><span class="lg-thisday-go">{e(t("home.this_sunday_go"))} {icon("arrow", 14)}</span></a>')
+                     f'<span class="lg-thisday-count">{faces}<span class="lg-quiet">{e(count)}</span></span><span class="lg-thisday-go">{e(t("home.this_sunday_go"))} {icon("arrow", 14)}</span></a>')
     keep = (f'<p class="lg-thisday-keep" data-keep-day data-saving="{e(t("commentators.keep_saving"))}" data-done="{e(t("home.keep_sunday_done"))}"'
             f' data-failed="{e(t("commentators.keep_failed"))}" hidden><button type="button" class="lg-linkish">{e(t("home.keep_sunday"))}</button>'
             f' <span class="lg-quiet" role="status"></span></p>')
@@ -2288,6 +2296,11 @@ def home_page(lib):
         top, n = Counter(c["start"] for c in mine).most_common(1)[0]
         tb, tc, tv = ref_parts(top)
         first = min(ch for b, ch in cov if b == book)
+        # "Most discussed: Genesis 3:1" is two links: the words to the book's
+        # most-discussed page, the verse to the verse (that page had a line
+        # of links of its own under the cards).
+        most_head, most_tail = t("home.most_at", ref="\0").split("\0")
+        most_label, most_sep = re.match(r"(.*?)(\W*)$", most_head, re.S).groups()
         # The book's well-known passages, by their titles, inside its card
         # (they were a separate list after the cards).
         known = [(c, lib.chapter_title(b, c)) for b, c in HOME_PASSAGES if b == book and (b, c) in cov]
@@ -2299,14 +2312,13 @@ def home_page(lib):
                       f'<span>{e(t("home.n_voices", n=voices))} · {e(t("home.n_chapters", n=lib.books[book]["chapters"]))}</span></a>'
                       f'<span class="lg-bookcard-heat{" lg-dense" if lib.books[book]["chapters"] > 60 else ""}" aria-hidden="true">{heat}</span>'
                       f'<span class="lg-bookcard-go"><a href="{chapter_url(book, first)}">{e(t("home.start_at", ref=f"{cname(lib, book)} {first}"))}</a>'
-                      f'<a href="{verse_url(tb, tc, tv)}">{e(t("home.most_at", ref=scripture.label(top, top)))}</a></span>{known_html}</li>')
-    # One list of the books: each card carries its most-discussed verse and its
-    # well-known passages, and one quiet line links every book's
-    # most-discussed page (these were three lists of the same books).
-    books_here = list(dict.fromkeys(b for b, _c in sorted(cov, key=lambda bc: lib.chapters.index(bc))))
-    most_links = " · ".join(f'<a href="/{b.lower()}/most-discussed/">{e(lib.books[b]["en"])}</a>' for b in books_here)
-    cards = (f'<ul class="lg-bookcards" data-continue-in="{e(t("home.continue_in"))}">{"".join(cards_)}</ul>'
-             f'<p class="lg-quiet lg-top-more">{e(t("home.top_more"))} {most_links}</p>')
+                      f'<span><a class="lg-bookcard-top" href="/{book.lower()}/most-discussed/" title="{e(t("nav.most", book=lib.books[book]["en"]))}">{e(most_label)}</a>'
+                      f'{e(most_sep)}<a href="{verse_url(tb, tc, tv)}">{e(scripture.label(top, top))}</a>{e(most_tail)}</span></span>{known_html}</li>')
+    # One list of the books: each card carries its most-discussed verse, a
+    # link to the rest of its most-discussed verses and its well-known
+    # passages (these were three lists of the same books, then a line of
+    # links under the cards).
+    cards = f'<ul class="lg-bookcards" data-continue-in="{e(t("home.continue_in"))}">{"".join(cards_)}</ul>'
     voices = ""
     for era in ERAS:
         # By birth, as the dates read ("1812-1900" first among those dying later).
@@ -2320,7 +2332,7 @@ def home_page(lib):
     body = f"""{home_hero(lib, cov, home_verse(lib))}
 {home_doors(lib)}
 <section class="lg-block" aria-labelledby="h-read"><h2 id="h-read">{e(t("home.read_heading"))}</h2>
-<p class="lg-quiet lg-heat-key">{e(t("home.heat_note"))} <span aria-hidden="true"><i style="opacity:.25"></i>{e(t("home.heat_little"))} <i style="opacity:.6"></i>{e(t("home.heat_some"))} <i></i>{e(t("home.heat_much"))}</span></p>{cards}</section>
+<p class="lg-quiet lg-heat-key">{e(t("home.heat_note"))} <span class="lg-heat-ramp" aria-hidden="true">{e(t("home.heat_little"))} <i style="opacity:.15"></i><i style="opacity:.36"></i><i style="opacity:.58"></i><i style="opacity:.79"></i><i></i> {e(t("home.heat_much"))}</span></p>{cards}</section>
 <section class="lg-block" aria-labelledby="h-voices"><h2 id="h-voices">{e(t("home.voices_heading"))}</h2>
 <div class="lg-era-rows">{voices}</div>
 <p><a class="lg-more" href="/commentators/">{e(t("home.all_commentators"))} {icon("arrow", 15)}</a></p></section>
