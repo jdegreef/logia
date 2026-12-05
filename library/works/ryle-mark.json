@@ -1,0 +1,18 @@
+{
+ "id": "ryle-mark",
+ "author": "ryle",
+ "title": "Expository Thoughts on the Gospels: St. Mark",
+ "divisions": "verse",
+ "edition": "Expository Thoughts on the Gospels, for Family and Private Use, with the Text Complete. St. Mark. New York: Robert Carter & Brothers, 1879 (American printing of the work first published at Ipswich and London, 1857-59); archive.org scan \"expositorythough00ryleuoft\" (University of Toronto), djvu OCR text",
+ "original_language": "English",
+ "translation": null,
+ "published": 1879,
+ "full_text_url": "https://archive.org/details/expositorythough00ryleuoft",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain: J. C. Ryle died in 1900 and no translator or editor is named; still to confirm that the 1879 Carter printing follows the London text without American changes"
+ },
+ "source_kind": "scan",
+ "notes": "Not on CCEL (CCEL has only Ryle on Matthew). Mark 1-16 are Ryle's 76 sections, each printing the KJV text of its verses and then the exposition. The exposition is kept whole, paragraph by paragraph in the order printed, in entries of up to about 350 words on the section's verses, like ryle-matthew; a paragraph cut between entries is marked with ' ...'. The KJV text, running heads, page numbers, Ryle's footnotes (quotations from Stier, Petter and others, and his notes on hard passages) and their marks are left out, and one line the OCR turned to noise (on 2:13-22) is dropped. This scan's OCR lost the hyphens of words broken at a line end; the two pieces are joined where the joined word occurs elsewhere in this scan or in the 1859 Ipswich printing (archive.org expositorythough00ryleiala, used only as a word list) at least as often as the two pieces stand side by side. Other OCR errors are kept as they read (e.g. 'iP. GREAT' for 'A GREAT', 'G-ospels', stray '^' and '•'). The section headings are not repeated in the entries. The script is scripts/extract/mark/build_ryle.py.",
+ "status": "ai_draft"
+}

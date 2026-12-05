@@ -1,0 +1,422 @@
+{
+ "work": "lapide-mark",
+ "about": "Scan misreadings in the source text, corrected at build time to match the printed page. Entries keep the scan's text; each pair is applied in order to every entry of this work.",
+ "corrections": [
+  {
+   "from": "7vas",
+   "to": "was"
+  },
+  {
+   "from": "7vere",
+   "to": "were"
+  },
+  {
+   "from": "7vith",
+   "to": "with"
+  },
+  {
+   "from": "7vhen",
+   "to": "when"
+  },
+  {
+   "from": "do7vn",
+   "to": "down"
+  },
+  {
+   "from": "aivay",
+   "to": "away"
+  },
+  {
+   "from": "7C'as",
+   "to": "was"
+  },
+  {
+   "from": "7C'ere",
+   "to": "were"
+  },
+  {
+   "from": "7chen",
+   "to": "when"
+  },
+  {
+   "from": "7iiith",
+   "to": "with"
+  },
+  {
+   "from": "7nati",
+   "to": "man"
+  },
+  {
+   "from": "7valking",
+   "to": "walking"
+  },
+  {
+   "from": " 7ve ",
+   "to": " we "
+  },
+  {
+   "from": "A7id",
+   "to": "And"
+  },
+  {
+   "from": "A?id",
+   "to": "And"
+  },
+  {
+   "from": "A^id",
+   "to": "And"
+  },
+  {
+   "from": "a7id ",
+   "to": "and "
+  },
+  {
+   "from": " atid ",
+   "to": " and "
+  },
+  {
+   "from": "Afid ",
+   "to": "And "
+  },
+  {
+   "from": "Atid ",
+   "to": "And "
+  },
+  {
+   "from": "Ajid ",
+   "to": "And "
+  },
+  {
+   "from": "begaii",
+   "to": "began"
+  },
+  {
+   "from": "beginni?ig",
+   "to": "beginning"
+  },
+  {
+   "from": "begititiitig",
+   "to": "beginning"
+  },
+  {
+   "from": "leginning",
+   "to": "beginning"
+  },
+  {
+   "from": "brouglit",
+   "to": "brought"
+  },
+  {
+   "from": "cojtld",
+   "to": "could"
+  },
+  {
+   "from": "condeimied",
+   "to": "condemned"
+  },
+  {
+   "from": "covieth",
+   "to": "cometh"
+  },
+  {
+   "from": "dieih",
+   "to": "dieth"
+  },
+  {
+   "from": "difierent",
+   "to": "different"
+  },
+  {
+   "from": "foUoived",
+   "to": "followed"
+  },
+  {
+   "from": "follotved",
+   "to": "followed"
+  },
+  {
+   "from": "followcth",
+   "to": "followeth"
+  },
+  {
+   "from": "frotn",
+   "to": "from"
+  },
+  {
+   "from": "frovi",
+   "to": "from"
+  },
+  {
+   "from": "gofie",
+   "to": "gone"
+  },
+  {
+   "from": "hifn",
+   "to": "him"
+  },
+  {
+   "from": "iiealed",
+   "to": "healed"
+  },
+  {
+   "from": "iiothing",
+   "to": "nothing"
+  },
+  {
+   "from": "imtyiediately",
+   "to": "immediately"
+  },
+  {
+   "from": "ivalked",
+   "to": "walked"
+  },
+  {
+   "from": "ivhole",
+   "to": "whole"
+  },
+  {
+   "from": "ivord",
+   "to": "word"
+  },
+  {
+   "from": "ivorld",
+   "to": "world"
+  },
+  {
+   "from": "kingdotn",
+   "to": "kingdom"
+  },
+  {
+   "from": "knoiv",
+   "to": "know"
+  },
+  {
+   "from": "knotveth",
+   "to": "knoweth"
+  },
+  {
+   "from": "luhom",
+   "to": "whom"
+  },
+  {
+   "from": "luith",
+   "to": "with"
+  },
+  {
+   "from": "niany",
+   "to": "many"
+  },
+  {
+   "from": "oivn",
+   "to": "own"
+  },
+  {
+   "from": "ofTendeth",
+   "to": "offendeth"
+  },
+  {
+   "from": "shoiild",
+   "to": "should"
+  },
+  {
+   "from": "shotild",
+   "to": "should"
+  },
+  {
+   "from": "sufTcrest",
+   "to": "sufferest"
+  },
+  {
+   "from": "tJie",
+   "to": "the"
+  },
+  {
+   "from": "tJwu",
+   "to": "thou"
+  },
+  {
+   "from": "tiie",
+   "to": "the"
+  },
+  {
+   "from": "tliat",
+   "to": "that"
+  },
+  {
+   "from": "tlie",
+   "to": "the"
+  },
+  {
+   "from": "tliis",
+   "to": "this"
+  },
+  {
+   "from": "tliose",
+   "to": "those"
+  },
+  {
+   "from": "to7iched",
+   "to": "touched"
+  },
+  {
+   "from": "tvas",
+   "to": "was"
+  },
+  {
+   "from": "tvorld",
+   "to": "world"
+  },
+  {
+   "from": "uficlean",
+   "to": "unclean"
+  },
+  {
+   "from": "witli",
+   "to": "with"
+  },
+  {
+   "from": "wlio",
+   "to": "who"
+  },
+  {
+   "from": "woinan",
+   "to": "woman"
+  },
+  {
+   "from": "womaa",
+   "to": "woman"
+  },
+  {
+   "from": "worid",
+   "to": "world"
+  },
+  {
+   "from": "zvhich",
+   "to": "which"
+  },
+  {
+   "from": "zvicked",
+   "to": "wicked"
+  },
+  {
+   "from": "trevibling",
+   "to": "trembling"
+  },
+  {
+   "from": "washittg",
+   "to": "washing"
+  },
+  {
+   "from": "sendhig",
+   "to": "sending"
+  },
+  {
+   "from": "viatiy",
+   "to": "many"
+  },
+  {
+   "from": "altiiough",
+   "to": "although"
+  },
+  {
+   "from": "thougii",
+   "to": "though"
+  },
+  {
+   "from": "wiio",
+   "to": "who"
+  },
+  {
+   "from": "ujion",
+   "to": "upon"
+  },
+  {
+   "from": "iiave",
+   "to": "have"
+  },
+  {
+   "from": "pejiance",
+   "to": "penance"
+  },
+  {
+   "from": "ojjen",
+   "to": "open"
+  },
+  {
+   "from": "infiniie",
+   "to": "infinite"
+  },
+  {
+   "from": "long-sufiering",
+   "to": "long-suffering"
+  },
+  {
+   "from": "healinsr",
+   "to": "healing"
+  },
+  {
+   "from": "aftenvards",
+   "to": "afterwards"
+  },
+  {
+   "from": "alofie",
+   "to": "alone"
+  },
+  {
+   "from": "belotig",
+   "to": "belong"
+  },
+  {
+   "from": "Co7ne",
+   "to": "Come"
+  },
+  {
+   "from": "set'en",
+   "to": "seven"
+  },
+  {
+   "from": "spri?ig",
+   "to": "spring"
+  },
+  {
+   "from": "to?nb",
+   "to": "tomb"
+  },
+  {
+   "from": "conwion",
+   "to": "common"
+  },
+  {
+   "from": "a?>wng",
+   "to": "among"
+  },
+  {
+   "from": "Ix)rd",
+   "to": "Lord"
+  },
+  {
+   "from": "I.uke",
+   "to": "Luke"
+  },
+  {
+   "from": "Bec.iuse",
+   "to": "Because"
+  },
+  {
+   "from": "T.uthcrans",
+   "to": "Lutherans"
+  },
+  {
+   "from": "direct.ons",
+   "to": "directions"
+  },
+  {
+   "from": "thetnselves",
+   "to": "themselves"
+  },
+  {
+   "from": "wisiied",
+   "to": "wished"
+  }
+ ]
+}
