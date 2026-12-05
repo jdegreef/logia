@@ -32199,6 +32199,24 @@
    "kind": "scan",
    "download_sha256": "08f7fbe6f7da6fd979ba1f032a92cfc29d5ecf4e446022eb3326e979735b43f8",
    "extract": "Characters 0-34147 of the scan's full text (the pages quoted, with a margin)."
+  },
+  {
+   "path": "sources/ryle-mark/expositorythough00ryleuoft.txt",
+   "work": "ryle-mark",
+   "url": "https://archive.org/stream/expositorythough00ryleuoft/expositorythough00ryleuoft_djvu.txt",
+   "retrieved": "2026-12-05",
+   "kind": "scan",
+   "download_sha256": "5fe37ded7c8147d7dc5701cd259e18f816e0d58b7f7d84ae19fecf0112101532",
+   "extract": "Characters 17263-831175 of the scan's full text (the pages quoted, with a margin)."
+  },
+  {
+   "path": "sources/lapide-mark/greatcommentaryo03lapi.txt",
+   "work": "lapide-mark",
+   "url": "https://archive.org/stream/greatcommentaryo03lapi/greatcommentaryo03lapi_djvu.txt",
+   "retrieved": "2026-12-05",
+   "kind": "scan",
+   "download_sha256": "f81da915d74d77c2e1b95fa90e961e1f28d41088d2d41f4edb0e3bafd8cd66df",
+   "extract": "Characters 908864-1114056 of the scan's full text (the pages quoted, with a margin)."
   }
  ]
 }

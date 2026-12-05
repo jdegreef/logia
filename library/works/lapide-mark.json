@@ -1,0 +1,18 @@
+{
+ "id": "lapide-mark",
+ "author": "lapide",
+ "title": "The Great Commentary: S. Mark's Gospel",
+ "divisions": "verse",
+ "edition": "The Great Commentary of Cornelius à Lapide, translated by Thomas W. Mossman, assisted by various scholars, Vol. III (S. Matthew's Gospel, chaps. XXII to XXVIII; S. Mark's Gospel, complete). London: John Hodges, 1891 (title page; a later edition of the volume first published in 1876); archive.org scan \"greatcommentaryo03lapi\" (University of California Libraries), djvu OCR text",
+ "original_language": "Latin",
+ "translation": "English translation by Thomas W. Mossman and others (first published 1876-1887); the title page names Mossman, 'assisted by various scholars', without saying who translated Mark.",
+ "published": 1891,
+ "full_text_url": "https://archive.org/details/greatcommentaryo03lapi",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: Mossman died in 1885; the scholars who assisted him are not named in this volume (life + 70 years)"
+ },
+ "source_kind": "scan",
+ "notes": "Lapide on Mark is brief: he refers the reader to his notes on Matthew, and Mossman's translation prints only the lemmas of the Douay text, not the whole of Mark. Each note opens with a verse mark ('Ver. 25.', 'Vers. 2, 3.') or only with its lemma; a paragraph is taken for a new note when it opens with the Douay words of a later verse of the chapter (the Douay text of Project Gutenberg ebook 1581 is used only for this matching), and otherwise it stays with the note before it. Marks the OCR garbled ('Ver. ;^2^.', 'Ver. -^-T^.') are placed by their lemma, and three marks that do not name the verse of their lemma are placed by the lemma ('Ver. 34. In this adulterous generation' on 8:38; in chapter 9, 'Ver. 12. And be despised' and 'Ver. 15. And presently all the people' on the Douay verses 11 and 14). Lapide numbers Mark 9 as the Douay does, one less than the KJV, with Douay 8:39 for the KJV 9:1; those notes are moved to the KJV numbers the Open Word Bible uses. Every paragraph of a note is kept, in entries of up to about 350 words cut at sentence ends. Running heads, page numbers, the translator's footnotes and their marks are left out. The OCR turns Lapide's Greek and Hebrew into noise: each garbled word or phrase is left out and marked ' ... ', and one sentence of Greek and Latin word pairs on 3:17 is left out whole. Misreadings of italics ('7vith', 'tiie', 'A7id', 'knoiv') are corrected in library/corrections/lapide-mark.json; other OCR slips are left as they read (e.g. '/(?a<r^ /' on 9:50, '&c;'). Headings are empty. The script is scripts/extract/mark/build_lapide.py.",
+ "status": "ai_draft"
+}

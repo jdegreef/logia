@@ -1,0 +1,753 @@
+{
+ "work": "lapide-mark",
+ "book": "MRK",
+ "citations": [
+  {
+   "in": "lapide-mark.MRK.1.2-3.1",
+   "at": 303,
+   "text": "Isa. xl. 3",
+   "start": "ISA.40.3",
+   "end": "ISA.40.3",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.2-3.2",
+   "at": 1198,
+   "text": "Ps. cxviii. 22",
+   "start": "PSA.118.22",
+   "end": "PSA.118.22",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.2-3.2",
+   "at": 1217,
+   "text": "Isa. viii. 14",
+   "start": "ISA.8.14",
+   "end": "ISA.8.14",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.2-3.2",
+   "at": 1266,
+   "text": "Isa. xxv. 8",
+   "start": "ISA.25.8",
+   "end": "ISA.25.8",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.2-3.2",
+   "at": 1282,
+   "text": "Hos. xiii. 14",
+   "start": "HOS.13.14",
+   "end": "HOS.13.14",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.4.1",
+   "at": 545,
+   "text": "Matt. iii. 11",
+   "start": "MAT.3.11",
+   "end": "MAT.3.11",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.13.1",
+   "at": 469,
+   "text": "Matt. iv. 2",
+   "start": "MAT.4.2",
+   "end": "MAT.4.2",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.13.1",
+   "at": 1204,
+   "text": "Matt. iv. 11",
+   "start": "MAT.4.11",
+   "end": "MAT.4.11",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.14.1",
+   "at": 456,
+   "text": "Matt. iv. 12",
+   "start": "MAT.4.12",
+   "end": "MAT.4.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.14.1",
+   "at": 470,
+   "text": "Luke iv. 14",
+   "start": "LUK.4.14",
+   "end": "LUK.4.14",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.14.1",
+   "at": 487,
+   "text": "John iv. 3",
+   "start": "JHN.4.3",
+   "end": "JHN.4.3",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.23.1",
+   "at": 710,
+   "text": "ver. 21",
+   "start": "MRK.1.21",
+   "end": "MRK.1.21",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.23.1",
+   "at": 888,
+   "text": "Luke iv. 33",
+   "start": "LUK.4.33",
+   "end": "LUK.4.33",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.23.1",
+   "at": 955,
+   "text": "Luke iv. 34",
+   "start": "LUK.4.34",
+   "end": "LUK.4.34",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.24.1",
+   "at": 545,
+   "text": "Matt. ix. 25",
+   "start": "MAT.9.25",
+   "end": "MAT.9.25",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.24.1",
+   "at": 1628,
+   "text": "Dan. ix. 24",
+   "start": "DAN.9.24",
+   "end": "DAN.9.24",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.25.1",
+   "at": 1595,
+   "text": "Acts xvi. 1",
+   "start": "ACT.16.1",
+   "end": "ACT.16.1",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.33.1",
+   "at": 57,
+   "text": "ver. 21",
+   "start": "MRK.1.21",
+   "end": "MRK.1.21",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.33.1",
+   "at": 187,
+   "text": "ver. 29",
+   "start": "MRK.1.29",
+   "end": "MRK.1.29",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.44.1",
+   "at": 192,
+   "text": "Lev. xiii. 2",
+   "start": "LEV.13.2",
+   "end": "LEV.13.2",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.1.44.1",
+   "at": 667,
+   "text": "I Chron. xxiv. 3",
+   "start": "1CH.24.3",
+   "end": "1CH.24.3",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.2.26.1",
+   "at": 57,
+   "text": "I Sam. xxi. 6",
+   "start": "1SA.21.7",
+   "end": "1SA.21.7",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.2.26.1",
+   "at": 1162,
+   "text": "2 Sam. viii. 17",
+   "start": "2SA.8.17",
+   "end": "2SA.8.17",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.3.11.1",
+   "at": 421,
+   "text": "Matthew viii. 29",
+   "start": "MAT.8.29",
+   "end": "MAT.8.29",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.3.11.1",
+   "at": 451,
+   "text": "Luke iv. 41",
+   "start": "LUK.4.41",
+   "end": "LUK.4.41",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.3.17.2",
+   "at": 1426,
+   "text": "Ezek. i. 14",
+   "start": "EZK.1.14",
+   "end": "EZK.1.14",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.3.21.1",
+   "at": 61,
+   "text": "Matt. xii. 46",
+   "start": "MAT.12.46",
+   "end": "MAT.12.46",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.4.21.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "MRK.4.2",
+   "end": "MRK.4.2",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.4.22.1",
+   "at": 436,
+   "text": "Matt. X. 27",
+   "start": "MAT.10.27",
+   "end": "MAT.10.27",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.4.24.1",
+   "at": 1308,
+   "text": "2 Cor. ix. 6",
+   "start": "2CO.9.6",
+   "end": "2CO.9.6",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.5.9.1",
+   "at": 162,
+   "text": "Matt. xxvi. 53",
+   "start": "MAT.26.53",
+   "end": "MAT.26.53",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.5.9.1",
+   "at": 738,
+   "text": "2 Kings vi. 17",
+   "start": "2KI.6.17",
+   "end": "2KI.6.17",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.6.5.1",
+   "at": 271,
+   "text": "John vii. 7",
+   "start": "JHN.7.7",
+   "end": "JHN.7.7",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.6.6.1",
+   "at": 91,
+   "text": "Luke iv. 22",
+   "start": "LUK.4.22",
+   "end": "LUK.4.22",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.6.13.1",
+   "at": 172,
+   "text": "v. 14",
+   "start": "MRK.6.14",
+   "end": "MRK.6.14",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.6.27.2",
+   "at": 369,
+   "text": "John vi. 4",
+   "start": "JHN.6.4",
+   "end": "JHN.6.4",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.7.33.1",
+   "at": 828,
+   "text": "Ps. li. 17",
+   "start": "PSA.51.19",
+   "end": "PSA.51.19",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.7.33.1",
+   "at": 1257,
+   "text": "Exod. viii. 19",
+   "start": "EXO.8.15",
+   "end": "EXO.8.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.8.15.1",
+   "at": 363,
+   "text": "Matt. xvi. 1-12",
+   "start": "MAT.16.1",
+   "end": "MAT.16.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.8.23.1",
+   "at": 122,
+   "text": "ver. 22",
+   "start": "MRK.8.22",
+   "end": "MRK.8.22",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.8.23.1",
+   "at": 1518,
+   "text": "ver. 24",
+   "start": "MRK.8.24",
+   "end": "MRK.8.24",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.8.38.1",
+   "at": 0,
+   "text": "Ver. 34",
+   "start": "MRK.8.34",
+   "end": "MRK.8.34",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.8.38.1",
+   "at": 497,
+   "text": "Matt. x. 33",
+   "start": "MAT.10.33",
+   "end": "MAT.10.33",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.1.1",
+   "at": 0,
+   "text": "Ver. 39",
+   "start": "MRK.9.39",
+   "end": "MRK.9.39",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.20.1",
+   "at": 0,
+   "text": "Ver. 19",
+   "start": "MRK.9.19",
+   "end": "MRK.9.19",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.30.1",
+   "at": 0,
+   "text": "Ver. 29",
+   "start": "MRK.9.29",
+   "end": "MRK.9.29",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.32.1",
+   "at": 0,
+   "text": "Ver. 31",
+   "start": "MRK.9.31",
+   "end": "MRK.9.31",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.32.1",
+   "at": 321,
+   "text": "Matt. xvii. 23",
+   "start": "MAT.17.23",
+   "end": "MAT.17.23",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.38.1",
+   "at": 0,
+   "text": "Ver. 37",
+   "start": "MRK.9.37",
+   "end": "MRK.9.37",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.38.2",
+   "at": 212,
+   "text": "iii. 15",
+   "start": "MRK.3.15",
+   "end": "MRK.3.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.38.2",
+   "at": 895,
+   "text": "Num. xi. 29",
+   "start": "NUM.11.29",
+   "end": "NUM.11.29",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.39.1",
+   "at": 0,
+   "text": "Ver. 38",
+   "start": "MRK.9.38",
+   "end": "MRK.9.38",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.40.1",
+   "at": 0,
+   "text": "Ver. 39",
+   "start": "MRK.9.39",
+   "end": "MRK.9.39",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.41.1",
+   "at": 1,
+   "text": "Ver. 40",
+   "start": "MRK.9.40",
+   "end": "MRK.9.40",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.42.1",
+   "at": 0,
+   "text": "Ver. 41",
+   "start": "MRK.9.41",
+   "end": "MRK.9.41",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.43.1",
+   "at": 0,
+   "text": "Ver. 42",
+   "start": "MRK.9.42",
+   "end": "MRK.9.42",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.44.1",
+   "at": 0,
+   "text": "Ver. 43",
+   "start": "MRK.9.43",
+   "end": "MRK.9.43",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.44.1",
+   "at": 47,
+   "text": "Isa. Ixvi. 24",
+   "start": "ISA.66.24",
+   "end": "ISA.66.24",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.49.1",
+   "at": 0,
+   "text": "Ver. 48",
+   "start": "MRK.9.48",
+   "end": "MRK.9.48",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.49.1",
+   "at": 878,
+   "text": "Lev. ii. 13",
+   "start": "LEV.2.13",
+   "end": "LEV.2.13",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.49.1",
+   "at": 1277,
+   "text": "Ezek. xxxix. 17",
+   "start": "EZK.39.17",
+   "end": "EZK.39.17",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.49.2",
+   "at": 862,
+   "text": "Lev. ii. 13",
+   "start": "LEV.2.13",
+   "end": "LEV.2.13",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.50.1",
+   "at": 528,
+   "text": "Lev. ii. 13",
+   "start": "LEV.2.13",
+   "end": "LEV.2.13",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.9.50.1",
+   "at": 1332,
+   "text": "ver. 33",
+   "start": "MRK.9.33",
+   "end": "MRK.9.33",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.10.24.1",
+   "at": 813,
+   "text": "Ps. xiv. 6",
+   "start": "PSA.14.6",
+   "end": "PSA.14.6",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.10.30.1",
+   "at": 251,
+   "text": "Matt. xix. 29",
+   "start": "MAT.19.29",
+   "end": "MAT.19.29",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.10.30.1",
+   "at": 1364,
+   "text": "Phil. ii. 19",
+   "start": "PHP.2.19",
+   "end": "PHP.2.19",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.10.32.1",
+   "at": 359,
+   "text": "John xi. 52",
+   "start": "JHN.11.52",
+   "end": "JHN.11.52",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.11.16.1",
+   "at": 1021,
+   "text": "Ezek. 1. 3",
+   "start": "EZK.1.3",
+   "end": "EZK.1.3",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.12.33.1",
+   "at": 302,
+   "text": "Hosea vi. 6",
+   "start": "HOS.6.6",
+   "end": "HOS.6.6",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.12.33.1",
+   "at": 612,
+   "text": "Matt. xv. 6",
+   "start": "MAT.15.6",
+   "end": "MAT.15.6",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.12.41.1",
+   "at": 589,
+   "text": "John viii. 20",
+   "start": "JHN.8.20",
+   "end": "JHN.8.20",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.12.42.1",
+   "at": 145,
+   "text": "Matt. v. 26",
+   "start": "MAT.5.26",
+   "end": "MAT.5.26",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.12.43.1",
+   "at": 1008,
+   "text": "Luke xxi. 3",
+   "start": "LUK.21.3",
+   "end": "LUK.21.3",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.12.43.1",
+   "at": 1189,
+   "text": "2 Cor. viii. 12",
+   "start": "2CO.8.12",
+   "end": "2CO.8.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.14.36.1",
+   "at": 585,
+   "text": "Rom. viii. 15",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.14.51.1",
+   "at": 903,
+   "text": "ver. 50",
+   "start": "MRK.14.50",
+   "end": "MRK.14.50",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.14.72.1",
+   "at": 403,
+   "text": "Matt. xxvi. 75",
+   "start": "MAT.26.75",
+   "end": "MAT.26.75",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.15.28.1",
+   "at": 120,
+   "text": "Isa. liii. 12",
+   "start": "ISA.53.12",
+   "end": "ISA.53.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.16.9.1",
+   "at": 647,
+   "text": "Luke viii. 2",
+   "start": "LUK.8.2",
+   "end": "LUK.8.2",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.16.16.1",
+   "at": 1497,
+   "text": "John iii. 5",
+   "start": "JHN.3.5",
+   "end": "JHN.3.5",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.16.16.2",
+   "at": 879,
+   "text": "John iii. 5",
+   "start": "JHN.3.5",
+   "end": "JHN.3.5",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide-mark.MRK.16.18.1",
+   "at": 876,
+   "text": "Acts x. 47",
+   "start": "ACT.10.47",
+   "end": "ACT.10.47",
+   "found": "pattern",
+   "status": "detected"
+  }
+ ]
+}
