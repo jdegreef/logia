@@ -1,0 +1,18 @@
+{
+ "id": "wesley-acts",
+ "author": "wesley",
+ "title": "Explanatory Notes upon the New Testament: The Acts of the Apostles",
+ "divisions": "verse",
+ "edition": "John Wesley, Explanatory Notes upon the New Testament (London, 1755), CCEL edition (\"Wesley's Notes on the Bible\"; CCEL does not name the printing it follows)",
+ "original_language": "English",
+ "translation": null,
+ "published": 1755,
+ "full_text_url": "https://www.ccel.org/ccel/wesley/notes.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: Wesley died in 1791; the printing CCEL transcribed (and any editor of it) is still to identify"
+ },
+ "source_kind": "digital",
+ "notes": "Chapters 1–28 are CCEL notes.i.vi.ii to notes.i.vi.xxix; Wesley's introduction to the book (notes.i.vi.i) is not included. One excerpt per verse note, whole: each note is taken as it stands, with its verse number and lemmas. A note that runs into numbered points (on 7:45, 15:29, 28:23) keeps them as further paragraphs. CCEL prints the note on 26:1 ('And Paul stretching forth his hand') without its number; it is on 26:1. Headings are the note's lemma. The script is scripts/extract/acts/build_wesley.py.",
+ "status": "ai_draft"
+}

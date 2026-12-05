@@ -1607,7 +1607,7 @@ class Site(unittest.TestCase):
         with open(os.path.join(build_site.SITE, "api", "v1", "coverage.json"), encoding="utf-8") as f:
             data = json.load(f)
         self.assertEqual(data["JHN.3"]["verses"]["16"]["url"], "https://logia.faith/jhn/3/16/")
-        self.assertNotIn("ACT.1", data)
+        self.assertNotIn("1CO.1", data)
 
     def test_robots_welcomes_the_answer_engines_in_one_group(self):
         text = self.read("robots.txt")

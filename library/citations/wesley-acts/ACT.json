@@ -1,0 +1,474 @@
+{
+ "work": "wesley-acts",
+ "book": "ACT",
+ "citations": [
+  {
+   "in": "wesley-acts.ACT.1.13.1",
+   "at": 299,
+   "text": "Matt. x, 2",
+   "start": "MAT.10.2",
+   "end": "MAT.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.1.13.1",
+   "at": 311,
+   "text": "Mark iii, 14",
+   "start": "MRK.3.14",
+   "end": "MRK.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.2.27.1",
+   "at": 207,
+   "text": "Luke xxiii, 43",
+   "start": "LUK.23.43",
+   "end": "LUK.23.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.2.30.1",
+   "at": 4,
+   "text": "Psalm lxxxix, 4",
+   "start": "PSA.89.5",
+   "end": "PSA.89.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.2.34.1",
+   "at": 251,
+   "text": "1 Kings ii, 19",
+   "start": "1KI.2.19",
+   "end": "1KI.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.4.10.1",
+   "at": 280,
+   "text": "Matt. xxviii, 12, 15",
+   "start": "MAT.28.12",
+   "end": "MAT.28.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.4.10.1",
+   "at": 280,
+   "text": "Matt. xxviii, 12, 15",
+   "start": "MAT.28.15",
+   "end": "MAT.28.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.16.1",
+   "at": 498,
+   "text": "Gen. xxiii, 1-20",
+   "start": "GEN.23.1",
+   "end": "GEN.23.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.35.1",
+   "at": 603,
+   "text": "Psalm lxxxiii, 18",
+   "start": "PSA.83.19",
+   "end": "PSA.83.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.35.1",
+   "at": 622,
+   "text": "Psalm lxxxiii, 18",
+   "start": "PSA.83.19",
+   "end": "PSA.83.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.38.1",
+   "at": 372,
+   "text": "Heb. iv, 12",
+   "start": "HEB.4.12",
+   "end": "HEB.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.42.1",
+   "at": 425,
+   "text": "Amos v, 25",
+   "start": "AMO.5.25",
+   "end": "AMO.5.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.48.1",
+   "at": 121,
+   "text": "1 Kings viii, 27",
+   "start": "1KI.8.27",
+   "end": "1KI.8.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.51.1",
+   "at": 122,
+   "text": "Act vii, 54",
+   "start": "ACT.7.54",
+   "end": "ACT.7.54",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.51.1",
+   "at": 170,
+   "text": "Act vii, 57",
+   "start": "ACT.7.57",
+   "end": "ACT.7.57",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.53.1",
+   "at": 149,
+   "text": "Gal. iii, 19",
+   "start": "GAL.3.19",
+   "end": "GAL.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.8.21.1",
+   "at": 610,
+   "text": "Phil. ii, 25-27",
+   "start": "PHP.2.25",
+   "end": "PHP.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.8.33.1",
+   "at": 270,
+   "text": "Isaiah liii, 10",
+   "start": "ISA.53.10",
+   "end": "ISA.53.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.9.1.1",
+   "at": 3,
+   "text": "Acts xxii, 3",
+   "start": "ACT.22.3",
+   "end": "ACT.22.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.9.1.1",
+   "at": 22,
+   "text": "Acts xxvi, 9",
+   "start": "ACT.26.9",
+   "end": "ACT.26.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.9.26.1",
+   "at": 49,
+   "text": "Gal. i, 18",
+   "start": "GAL.1.18",
+   "end": "GAL.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.9.27.1",
+   "at": 39,
+   "text": "Gal. i, 18, 19",
+   "start": "GAL.1.18",
+   "end": "GAL.1.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.9.27.1",
+   "at": 55,
+   "text": "Gal. i, 18",
+   "start": "GAL.1.18",
+   "end": "GAL.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.10.26.1",
+   "at": 76,
+   "text": "Matt. iv, 10",
+   "start": "MAT.4.10",
+   "end": "MAT.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.13.17.1",
+   "at": 564,
+   "text": "Ezek. xx, 5",
+   "start": "EZK.20.5",
+   "end": "EZK.20.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.13.19.1",
+   "at": 31,
+   "text": "Deut. vii, 1",
+   "start": "DEU.7.1",
+   "end": "DEU.7.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.13.33.1",
+   "at": 272,
+   "text": "Rom. i, 4",
+   "start": "ROM.1.4",
+   "end": "ROM.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.15.2.1",
+   "at": 171,
+   "text": "Gal. ii, 1, 2",
+   "start": "GAL.2.1",
+   "end": "GAL.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.15.35.1",
+   "at": 193,
+   "text": "Gal. ii, 11",
+   "start": "GAL.2.11",
+   "end": "GAL.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.15.40.1",
+   "at": 501,
+   "text": "1 Cor. ix, 6",
+   "start": "1CO.9.6",
+   "end": "1CO.9.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.15.40.1",
+   "at": 515,
+   "text": "Gal. ii, 9",
+   "start": "GAL.2.9",
+   "end": "GAL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.15.40.1",
+   "at": 608,
+   "text": "Colossians iv, 10",
+   "start": "COL.4.10",
+   "end": "COL.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.15.40.1",
+   "at": 627,
+   "text": "Phil. i, 24",
+   "start": "PHP.1.24",
+   "end": "PHP.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.16.10.1",
+   "at": 356,
+   "text": "Colossians iv, 14",
+   "start": "COL.4.14",
+   "end": "COL.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.16.10.1",
+   "at": 375,
+   "text": "2 Tim. iv, 11",
+   "start": "2TI.4.11",
+   "end": "2TI.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.16.10.1",
+   "at": 476,
+   "text": "2 Cor. viii, 18",
+   "start": "2CO.8.18",
+   "end": "2CO.8.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.16.14.1",
+   "at": 191,
+   "text": "Eph. i, 18",
+   "start": "EPH.1.18",
+   "end": "EPH.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.18.5.1",
+   "at": 250,
+   "text": "1 Thess. iii, 1-5",
+   "start": "1TH.3.1",
+   "end": "1TH.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.18.18.1",
+   "at": 162,
+   "text": "Num. vi, 18",
+   "start": "NUM.6.18",
+   "end": "NUM.6.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.19.21.1",
+   "at": 258,
+   "text": "Rom. xv, 28",
+   "start": "ROM.15.28",
+   "end": "ROM.15.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.20.19.1",
+   "at": 298,
+   "text": "Eph. iv, 2",
+   "start": "EPH.4.2",
+   "end": "EPH.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.20.19.1",
+   "at": 359,
+   "text": "2 Cor. ii, 4",
+   "start": "2CO.2.4",
+   "end": "2CO.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.20.19.1",
+   "at": 373,
+   "text": "Phil. iii, 18",
+   "start": "PHP.3.18",
+   "end": "PHP.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.20.30.1",
+   "at": 101,
+   "text": "Rev. ii, 6",
+   "start": "REV.2.6",
+   "end": "REV.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.20.33.1",
+   "at": 106,
+   "text": "1 Sam. xii, 3",
+   "start": "1SA.12.3",
+   "end": "1SA.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.21.3.1",
+   "at": 75,
+   "text": "Psalm lxxxvii, 4",
+   "start": "PSA.87.4",
+   "end": "PSA.87.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.26.7.1",
+   "at": 129,
+   "text": "James i, 1",
+   "start": "JAS.1.1",
+   "end": "JAS.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.26.7.1",
+   "at": 141,
+   "text": "1 Pet. i, 1",
+   "start": "1PE.1.1",
+   "end": "1PE.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.26.19.1",
+   "at": 107,
+   "text": "Gal. i, 16",
+   "start": "GAL.1.16",
+   "end": "GAL.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.28.26.1",
+   "at": 262,
+   "text": "Isaiah vi, 9",
+   "start": "ISA.6.9",
+   "end": "ISA.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.28.26.1",
+   "at": 281,
+   "text": "Matt. xiii, 14",
+   "start": "MAT.13.14",
+   "end": "MAT.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.28.30.1",
+   "at": 206,
+   "text": "2 Tim. iv, 11",
+   "start": "2TI.4.11",
+   "end": "2TI.4.11",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}
