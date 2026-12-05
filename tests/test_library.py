@@ -636,7 +636,7 @@ class DataRelease(unittest.TestCase):
     def test_release_holds_the_library_and_its_docs(self):
         names = export_data.files()
         self.assertIn("sources/manifest.json", names)
-        for doc in ("docs/data.md", "docs/api.md", "docs/references.md", "LICENSE"):
+        for doc in ("docs/data.md", "docs/references.md", "LICENSE"):
             self.assertIn(doc, names)
         self.assertTrue(any(n.startswith("library/comments/") for n in names))
         # The Bible text is the Open Word Bible's to release.

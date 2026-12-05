@@ -4,7 +4,7 @@ Everything in Logia is data in this repository, CC0 (the commentary texts
 are in the public domain). This page describes the files, so a program can
 use the library without the site's code. `scripts/validate.py` checks them
 on every change; `docs/references.md` explains the reference scheme they
-share, and `docs/api.md` the same data as the site's JSON API.
+share.
 
 A reference is `BOOK.chapter.verse` with a USFM book code (`JHN.1.14`).
 Excerpts, topics and readings use the Open Word Bible's verse numbers;
@@ -83,7 +83,7 @@ Logia's data releases leave it out.
 
 A release of the data is a zip, `logia-data-<version>.zip`, attached to a
 GitHub release tagged `data-v<version>`. It holds `library/`,
-`sources/manifest.json`, this page, `docs/references.md`, `docs/api.md`, the
+`sources/manifest.json`, this page, `docs/references.md`, the
 licences, and `logia-data.json` (the version, the format and counts).
 `scripts/export_data.py <version>` builds it, byte for byte the same from
 the same data, and `.github/workflows/release.yml` builds and attaches it

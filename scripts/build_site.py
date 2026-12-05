@@ -24,7 +24,6 @@ static site:
     /linker/, /linker.js     the script other sites embed to link Bible
                              references to Logia (web/linker.js)
     /about/rules/            the editorial rules, and every work's rights basis
-    /api/v1/                 the public read-only API (scripts/api.py, docs/api.md)
 
 The look, the header, footer and settings menu follow openwordbible.org:
 web/style.css and the fonts are the Open Word Bible's own, and web/site.js
@@ -50,7 +49,6 @@ import types
 import unicodedata
 from urllib.parse import quote
 
-import api
 import build_more
 import differ
 import indexnow
@@ -992,7 +990,6 @@ def nav_menus(lib):
         row("/linker/", t("nav.linker"), t("nav.linker_note"), "code"),
         row("/widget/", t("nav.widget"), t("nav.widget_note"), "code"),
         row("/about/help/", t("help.heading"), t("nav.help_note"), "users"),
-        row("/api/v1/index.json", t("nav.api"), t("nav.api_note"), "data"),
         row(OWB_SITE + "/", t("nav.owb"), t("nav.owb_note"), "book", ext=True),
         row(GITHUB_URL, t("nav.source"), t("nav.source_note"), "code", ext=True)))
     return (("read", t("nav.read"), "book", "/read/", read, "dd-read"),
@@ -1307,7 +1304,7 @@ def build_footer(lib):
     explore = [(g["path"], g["title"]) for g in guides()][:5] + [("/new/", t("nav.new"))]
     people = [(era_url(era), t("eras." + era)) for era in ERAS if any(a["era"] == era for a in lib.authors.values())]
     data = [(f"/downloads/logia-{LANG}.{x}", t("footer.download", kind=x.upper())) for x in ("json", "csv")] + [
-        ("/api/v1/index.json", t("nav.api")), (GITHUB_URL + "/releases", t("footer.releases")), (GITHUB_URL, t("nav.source"))]
+        (GITHUB_URL + "/releases", t("footer.releases")), (GITHUB_URL, t("nav.source"))]
     about = [("/about/#checked", t("nav.checked")), ("/about/rules/", t("nav.rules")), ("/ai/", t("nav.ai")),
              ("/linker/", t("nav.linker")), (OWB_SITE + "/", t("nav.owb")), ("/new.xml", t("footer.feed"))]
 
@@ -8858,26 +8855,15 @@ for x in data["excerpts"]:
         print(work["title"], "|", x["text"][:80])
 """
 
-OPEN_DATA_JS = """const url = "https://logia.faith/api/v1/chapters/JHN.3.json";
-const chapter = await (await fetch(url)).json();
-const verse = chapter.verses.find(v => v.verse === 16);
-for (const id of verse.excerpts) {
-  const x = chapter.excerpts[id];
-  console.log(x.author_name, "|", x.text.slice(0, 80));
-}
-"""
-
 
 def open_data_code():
-    """The schema of the download, and the same few lines in Python and
-    JavaScript to read the file and the API."""
+    """The schema of the download, and a few lines of Python to read it."""
     return (f'<section class="lg-block" id="code"><h2>{e(t("open_data.code_title"))}</h2><p>{e(t("open_data.code_note"))}</p>'
             f'<ul class="lg-people lg-wide"><li><a href="/downloads/logia-en.schema.json"><b>logia-en.schema.json</b> '
             f'<span>{e(t("open_data.schema_link"))}</span></a></li></ul>'
             + "".join(f'<h3>{e(label)}</h3><p class="lg-quiet">{e(note)}</p><div class="lg-code"><pre class="lg-data-sample"><code>{e(code)}</code></pre>'
                       f'<button type="button" class="button ghost lg-copy" data-copy="{e(code)}" data-done="{e(t("open_data.code_copied"))}">{e(t("open_data.code_copy"))}</button></div>'
-                      for label, note, code in ((t("open_data.code_py"), t("open_data.code_py_note"), OPEN_DATA_PY),
-                                                (t("open_data.code_js"), t("open_data.code_js_note"), OPEN_DATA_JS)))
+                      for label, note, code in ((t("open_data.code_py"), t("open_data.code_py_note"), OPEN_DATA_PY),))
             + "</section>")
 
 
@@ -8907,9 +8893,6 @@ def open_data_page(lib, files, parts=None):
 <section class="lg-block"><h2>{e(t("open_data.download"))}</h2><p class="lg-quiet">{e(t("open_data.download_note"))}</p>
 <ul class="lg-people lg-wide">{dl}</ul>{open_data_parts(lib, parts or {})}{open_data_sample(lib)}</section>
 {open_data_code()}
-<section class="lg-block" id="api"><h2>{e(t("open_data.api_title"))}</h2><p>{e(t("open_data.api_note"))}</p>
-<ul class="lg-people lg-wide"><li><a href="/api/v1/index.json"><b>/api/v1/</b> <span>{e(t("open_data.api_index"))}</span></a></li>
-<li><a href="{GITHUB_URL}/blob/main/docs/api.md" rel="noopener"><b>docs/api.md</b> <span>{e(t("open_data.api_docs"))}</span></a></li></ul></section>
 <section class="lg-block" id="releases"><h2>{e(t("open_data.releases_title"))}</h2><p>{e(t("open_data.releases_note"))}</p>
 <ul class="lg-people lg-wide"><li><a href="{GITHUB_URL}/releases" rel="noopener"><b>{e(t("footer.releases"))}</b> <span>{e(t("open_data.releases_link"))}</span></a></li>
 <li><a href="{GITHUB_URL}/blob/main/docs/data.md" rel="noopener"><b>docs/data.md</b> <span>{e(t("open_data.releases_docs"))}</span></a></li></ul></section>
@@ -10584,9 +10567,6 @@ def build():
     for book, chapter in sorted(lib.coverage()):
         with open(os.path.join(SITE, "data", f"{book}.{chapter}.json"), "w", encoding="utf-8") as f:
             json.dump(chapter_file(lib, book, chapter), f, ensure_ascii=False, separators=(",", ":"))
-    api.write(lib, SITE, SITE_URL, types.SimpleNamespace(
-        ref_parts=ref_parts, chapter_url=chapter_url, verse_url=verse_url, chapter_plain=chapter_plain,
-        locus_label=locus_label, topics=topics, topic_span=topic_span, t=t))
     build_more.build(lib, write, pages)
     for name, text in sitemap_files(lib, pages).items():
         write("/" + name, text)

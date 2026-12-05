@@ -36,9 +36,9 @@ MOVED = {"/gen/18/1-50.26/": "/gen/18/",
          # passage_too_long): their first chapter.
          "/pro/10/1-22.21/": "/pro/10/", "/pro/22/22-24.22/": "/pro/22/", "/pro/25/1-27.22/": "/pro/25/",
          "/pro/27/23-29.27/": "/pro/27/", "/psa/119/1-176/": "/psa/119/",
-         # The API has files, not pages: its addresses lead to how to use it
-         # (review item 80).
-         "/api/": "/open-data/", "/api/v1/": "/open-data/"}
+         # The public API was taken down (2026-12): its old addresses, and
+         # every file that was under them, lead to the downloads instead.
+         "/api/": "/open-data/", "/api/v1/": "/open-data/", "/api/*": "/open-data/"}
 
 
 def slugs(name):

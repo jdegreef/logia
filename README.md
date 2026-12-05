@@ -37,7 +37,7 @@ Christian commentaries.
 | `i18n/en.json` | Every word of the interface, so a language can be added by adding a catalog |
 | `web/` | The stylesheets, scripts and fonts the pages use (see "The site" below) |
 | `scripts/` | Import, validate, verify and build |
-| `docs/` | How to add a work, the editorial rules, the reference scheme (`references.md`), every data file and how data releases are numbered (`data.md`), the API (`api.md`), the roadmap (`roadmap.md`), and how the site is deployed |
+| `docs/` | How to add a work, the editorial rules, the reference scheme (`references.md`), every data file and how data releases are numbered (`data.md`), the roadmap (`roadmap.md`), and how the site is deployed |
 
 The library today: the whole Bible in the Open Word Bible text (all 66 books,
 1,189 chapters, with its Greek and Hebrew words and translation notes), and
@@ -93,7 +93,6 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
 | `/about/` | What Logia is and how excerpts are checked |
 | `/readings/` | The coming Sundays and holy days (Revised Common Lectionary), then the great days from John (`library/occasions.json`), each reading linked to its commentary |
 | `/about/rules/` | The editorial rules in plain words, and every work's edition, source, rights basis and review |
-| `/api/v1/` | The public read-only API: every chapter with its text and excerpts, the works, commentators, topics and whole texts as static JSON (`scripts/api.py`, `docs/api.md`) |
 | `/ai/` | How Logia uses AI, and the two marks on anything drafted with it: a filled star for a draft, an outlined star with the reviewer's name |
 | `/new/`, `/new.xml` | Works as they are added, newest first, with an Atom feed, and the library in numbers |
 | `/explore/` | Who the Catena quotes, which chapters the commentators cite, how much each century wrote |

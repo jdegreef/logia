@@ -109,14 +109,6 @@ services:
       - path: /linker/*
         name: Cache-Control
         value: public, max-age=86400
-      # The API (scripts/api.py, docs/api.md) is for other sites and
-      # programs, so any origin may read it; it changes with each build.
-      - path: /api/*
-        name: Access-Control-Allow-Origin
-        value: "*"
-      - path: /api/*
-        name: Cache-Control
-        value: public, max-age=3600
       # The parish widget (web/widget.js, /widget/) runs on church sites, so
       # it and its Sundays may be read from any origin; they change weekly.
       - path: /widget.js
@@ -657,5 +649,8 @@ services:
         destination: /open-data/
       - type: redirect
         source: /api/v1/
+        destination: /open-data/
+      - type: redirect
+        source: /api/*
         destination: /open-data/
     # END book redirects

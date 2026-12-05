@@ -7,7 +7,7 @@ repository's code: library/ (authors, works, excerpts, corrections,
 citations, quotations, mentions, whole texts, scan pages, creeds, topics,
 readings, guides, translations), sources/manifest.json (where every text was
 copied from), the docs that describe the data (docs/data.md,
-docs/references.md, docs/api.md), the licences, and logia-data.json: the
+docs/references.md), the licences, and logia-data.json: the
 release's version, the data format version (FORMAT below), and counts.
 
 The zip is reproducible: the same data gives the same bytes, so a release
@@ -26,7 +26,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # The shape of the library's files (docs/data.md). Raise it, and the release's
 # major version, when a file loses or renames a field or changes its meaning.
 FORMAT = 1
-DOCS = ("docs/data.md", "docs/references.md", "docs/api.md", "LICENSE", "LICENSE-CODE", "README.md")
+DOCS = ("docs/data.md", "docs/references.md", "LICENSE", "LICENSE-CODE", "README.md")
 STAMP = (2026, 1, 1, 0, 0, 0)          # every file's time in the zip, so builds match byte for byte
 
 
