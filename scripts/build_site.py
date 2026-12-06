@@ -2379,7 +2379,7 @@ def canon_section(lib, code):
 
 # The books whose commentary is being prepared next: the Read page marks
 # them "In preparation" until they have some. Take a book off once it does.
-NEXT_BOOKS = ("ACT", "1JN")
+NEXT_BOOKS = ("1JN",)
 # The Psalter's own five books, where the Read page breaks the Psalms' bar.
 PSALM_BOOKS = (41, 72, 89, 106, 150)
 # How long the latest works added count as new on the Read page.
