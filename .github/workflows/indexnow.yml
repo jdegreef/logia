@@ -1,28 +1,65 @@
 name: IndexNow
 
-# After a push to main, Render deploys once CI passes. This waits for the
-# live site to serve the new build, then tells IndexNow (Bing, Yandex,
-# Seznam, Naver) which pages changed (scripts/indexnow.py).
+# When Render reports a deploy of main live, tell IndexNow (Bing, Yandex,
+# Seznam, Naver) which pages changed since the last run (scripts/indexnow.py).
+#
+# This must not run on the push: Render deploys main only once every check on
+# the commit has passed (autoDeployTrigger: checksPass in render.yaml), so a
+# check that waits for the deploy holds the deploy back until it gives up and
+# fails. A deployment_status run comes after the deploy and blocks nothing.
 on:
-  push:
-    branches: [main]
+  deployment_status:
 
 concurrency:
   group: indexnow
   cancel-in-progress: false
 
+permissions:
+  actions: read
+  contents: read
+
 jobs:
   ping:
+    if: >-
+      github.event.deployment.environment == 'main - logia' &&
+      github.event.deployment_status.state == 'success'
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: The live manifest, before the deploy
-        run: python3 scripts/indexnow.py snapshot old.json
-      # Fails, saying so, when the live site never takes up this push: the
-      # alarm for a stalled Render deploy (CI passed, nothing went live).
-      - name: Wait for the deploy, check the live site, send the pages that changed
-        run: python3 scripts/indexnow.py submit old.json
+      # The manifest the last run sent, kept 90 days as an artifact. With
+      # none (the first run, or none in 90 days), every page is sent.
+      - name: The manifest last sent
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          id=$(gh api "repos/$REPO/actions/artifacts?name=indexnow-manifest&per_page=20" \
+            --jq '[.artifacts[] | select(.expired | not)][0].id // empty')
+          if [ -n "$id" ]; then
+            gh api "repos/$REPO/actions/artifacts/$id/zip" > manifest.zip && unzip -o -q manifest.zip
+          fi
+      - name: Check the live site, send the pages that changed
+        env:
+          DEPLOY_SHA: ${{ github.event.deployment.sha }}
+        run: python3 scripts/indexnow.py submit sent.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-manifest
+          path: sent.json
+          retention-days: 90
+
+  # The alarm for a deploy that failed on Render: a failed run here is listed
+  # by the weekly "Failed runs" issue (failed-runs.yml).
+  deploy-failed:
+    if: >-
+      github.event.deployment.environment == 'main - logia' &&
+      contains(fromJSON('["failure", "error"]'), github.event.deployment_status.state)
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Render's deploy of ${{ github.event.deployment.sha }} to logia.faith failed: see the deploy log of the logia service on Render."
+          exit 1
