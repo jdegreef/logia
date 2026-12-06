@@ -1,7 +1,7 @@
 # How the Mark commentaries were cut from their sources
 
 The scripts that made `library/comments/<work>/MRK.json` for henry-mark,
-wesley-mark, jfb-mark, haydock-mark and calvin-mark, kept as a record, like `../matthew/`. They are the
+wesley-mark, jfb-mark, haydock-mark, calvin-mark, ryle-mark and lapide-mark, kept as a record, like `../matthew/`. They are the
 Matthew and Romans scripts with the book changed, use the helpers in
 `../romans/` (`fetch_ccel.py` saved the CCEL pages, `ccelparas.py` reads them,
 `chunk.py` packs entries) and are run from the repository root. They are not
@@ -21,3 +21,11 @@ describes in words what its script does.
 - `build_calvin.py`: Calvin's Harmony from the section pages already saved
   for calvin-matthew and calvin-luke; the pages it uses are copied to
   `sources/calvin-mark/`.
+- `build_ryle.py`: Ryle's Expository Thoughts on St. Mark (Carter, 1879) from the
+  archive.org OCR, each of his 76 sections whole on its verses, like ryle-matthew;
+  pieces of a word the OCR split at a line end (it lost the hyphens) are joined only
+  where the joined word occurs elsewhere in the scan.
+- `build_lapide.py`: Lapide's notes on Mark (Mossman, Vol. III) from the archive.org
+  OCR; unmarked notes are placed by matching their lemma against the Douay text, and
+  chapter 9 is moved from the Douay numbers to the KJV's. The garbled Greek and Hebrew
+  it leaves out are listed in `GREEK`.

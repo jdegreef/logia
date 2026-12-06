@@ -1,0 +1,41 @@
+{
+ "work": "ryle-mark",
+ "book": "MRK",
+ "mentions": [
+  {
+   "in": "ryle-mark.MRK.1.21-34.2",
+   "at": 566,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.3.31-35.4",
+   "at": 1503,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.9.14-29.3",
+   "at": 269,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.9-13.3",
+   "at": 518,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.16.9-14.4",
+   "at": 1176,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  }
+ ]
+}

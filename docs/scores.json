@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 56687,
-   "marked": 52324,
-   "right": 49942,
-   "caught": 50870,
-   "precision": 0.881,
-   "recall": 0.972
+   "found": 62659,
+   "marked": 57874,
+   "right": 55298,
+   "caught": 56291,
+   "precision": 0.883,
+   "recall": 0.973
   },
   "works": {
    "augustine": {
@@ -32,6 +32,14 @@
     "right": 529,
     "caught": 529,
     "precision": 0.84,
+    "recall": 0.998
+   },
+   "calvin-acts": {
+    "found": 665,
+    "marked": 594,
+    "right": 594,
+    "caught": 593,
+    "precision": 0.893,
     "recall": 0.998
    },
    "calvin-galatians": {
@@ -130,6 +138,14 @@
     "precision": 0.927,
     "recall": 0.804
    },
+   "chrysostom-acts": {
+    "found": 1551,
+    "marked": 1518,
+    "right": 1432,
+    "caught": 1432,
+    "precision": 0.923,
+    "recall": 0.943
+   },
    "chrysostom-galatians": {
     "found": 138,
     "marked": 291,
@@ -169,6 +185,14 @@
     "caught": 336,
     "precision": 0.934,
     "recall": 0.977
+   },
+   "henry-acts": {
+    "found": 2499,
+    "marked": 2380,
+    "right": 2345,
+    "caught": 2347,
+    "precision": 0.938,
+    "recall": 0.986
    },
    "henry-ecclesiastes": {
     "found": 557,
@@ -257,6 +281,14 @@
     "caught": 433,
     "precision": 0.924,
     "recall": 0.982
+   },
+   "jfb-acts": {
+    "found": 1098,
+    "marked": 1006,
+    "right": 932,
+    "caught": 997,
+    "precision": 0.849,
+    "recall": 0.991
    },
    "jfb-ecclesiastes": {
     "found": 953,
@@ -353,6 +385,14 @@
     "caught": 36,
     "precision": 0.925,
     "recall": 0.973
+   },
+   "wesley-acts": {
+    "found": 159,
+    "marked": 52,
+    "right": 53,
+    "caught": 52,
+    "precision": 0.333,
+    "recall": 1.0
    },
    "wesley-mark": {
     "found": 265,

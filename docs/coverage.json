@@ -632,6 +632,13 @@
    "no_voice_at": [],
    "one_voice_at": []
   },
+  "ACT": {
+   "verses": 1002,
+   "no_voice": 0,
+   "one_voice": 0,
+   "no_voice_at": [],
+   "one_voice_at": []
+  },
   "ROM": {
    "verses": 433,
    "no_voice": 0,
@@ -667,13 +674,9 @@
  },
  "lectionary": {
   "readings": 1124,
-  "in_logia": 764,
-  "share": 0.68,
+  "in_logia": 800,
+  "share": 0.712,
   "books_to_add": [
-   {
-    "book": "Acts",
-    "readings": 36
-   },
    {
     "book": "1 Corinthians",
     "readings": 31

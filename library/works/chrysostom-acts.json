@@ -1,0 +1,20 @@
+{
+ "id": "chrysostom-acts",
+ "author": "chrysostom",
+ "title": "Homilies on the Acts of the Apostles",
+ "divisions": [
+  "Homily"
+ ],
+ "edition": "The Oxford Translation (Library of the Fathers), revised with notes by George B. Stevens; Nicene and Post-Nicene Fathers, Series 1, Vol. 11 (1889)",
+ "original_language": "Greek",
+ "translation": "Translated by J. Walker, J. Sheppard and H. Browne for the Library of the Fathers, revised by George B. Stevens; Nicene and Post-Nicene Fathers, Series 1, Vol. 11 (1889)",
+ "published": 1889,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/npnf111.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years); George B. Stevens died in 1906, and the dates of J. Walker, J. Sheppard and H. Browne are still to find"
+ },
+ "source_kind": "digital",
+ "notes": "The fifty-five homilies are CCEL npnf111 sections vi.i–vi.lv; the prefaces of the Oxford edition (iv, v) are not included. This translation prints no section numbers, so a locus names the homily only. Each homily opens on the verses of its heading ('Acts III. 1') and runs to the verse before the next homily's heading. The homilies print no verse marks: Chrysostom goes through his passage and then over it again in a recapitulation. A sentence that names another verse of the passage (earlier ones too, since the recapitulation goes back to the start), as the translator marks Chrysostom's quotations ('(v. 37.)', '(ch. xx. 33.)'), opens an entry on that verse, starting at the sentence where the quotation opens; a paragraph that opens with a quotation of a verse of the passage, matched against the King James text Henry prints, does the same. The cut inside a paragraph is marked ' ... '. An entry runs to the verse before the next one further on (within its chapter), or covers its own verse alone when the next entry goes back. Every paragraph of the exposition is kept, in entries of up to about 350 words. Each homily's closing exhortation is left out, from the first sentence after the last placed quotation, past the first two fifths of the homily, that exhorts the hearers ('Let us then imitate...'; not 'let us see' and the like); in Homily VII no such sentence was found and the whole homily is kept. The whole homilies are in library/texts/. The translator's footnotes are left out. The script is scripts/extract/acts/build_chrys.py.",
+ "status": "ai_draft"
+}

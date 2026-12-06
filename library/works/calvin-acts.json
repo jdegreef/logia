@@ -1,0 +1,18 @@
+{
+ "id": "calvin-acts",
+ "author": "calvin",
+ "title": "Commentary upon the Acts of the Apostles",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, edited by Henry Beveridge from the English translation of Christopher Fetherstone (London, 1585), 2 vols., Edinburgh, 1844",
+ "original_language": "Latin",
+ "translation": "Translated by Christopher Fetherstone (London, 1585), edited by Henry Beveridge for the Calvin Translation Society (1844)",
+ "published": 1844,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom36.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years); Henry Beveridge, the editor, died in 1863"
+ },
+ "source_kind": "digital",
+ "notes": "Acts 1–13 are CCEL calcom36 sections viii–xx (one page per printed section) and Acts 14–28 are calcom37 sections ii–xvi; the editor's preface, dedication and Calvin's argument are not included. Every comment paragraph is kept, in the order printed: each of Calvin's lemmas (the verse number or the italic words he comments on) opens an entry, with the paragraphs after it; a lemma's comment longer than about 350 words goes on in the next entry. The verse text CCEL prints in a table at the head of each section is left out. Headings are Calvin's lemmas. The script is scripts/extract/acts/build_calvin.py, the Romans script with the book changed.",
+ "status": "ai_draft"
+}

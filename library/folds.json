@@ -25,6 +25,123 @@
    "into": "catena-matthew.MAT.27.42.3",
    "kind": "speaker"
   },
+  "jfb-acts.ACT.1.1-11.1": {
+   "heading": "Ac 1:1-11. Introduction—Last Days of Our Lord upon Earth—His Ascension.",
+   "into": "jfb-acts.ACT.1.1-2.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.1.12-26.1": {
+   "heading": "Ac 1:12-26. Return of the Eleven to Jerusalem—Proceedings in the Upper Room till Pentecost.",
+   "into": "jfb-acts.ACT.1.12-14.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.14.26.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.13.3.1"
+   ]
+  },
+  "jfb-acts.ACT.17.16-34.1": {
+   "heading": "Ac 17:16-34. Paul at Athens.",
+   "into": "jfb-acts.ACT.17.16-17.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.19.1-40.1": {
+   "heading": "Ac 19:1-41. Signal Success of Paul at Ephesus.",
+   "into": "jfb-acts.ACT.19.1-3.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.2.14-36.1": {
+   "heading": "Ac 2:14-36. Peter for the First Time, Publicly Preaches Christ.",
+   "into": "jfb-acts.ACT.2.14-21.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.2.44.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.4.35.1",
+    "jfb-acts.ACT.4.36.1"
+   ]
+  },
+  "jfb-acts.ACT.21.29.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.20.4-5.1"
+   ]
+  },
+  "jfb-acts.ACT.21.33.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.12.6.1"
+   ]
+  },
+  "jfb-acts.ACT.21.39.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.16.37.1"
+   ]
+  },
+  "jfb-acts.ACT.22.9-11.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.9.7.1"
+   ]
+  },
+  "jfb-acts.ACT.26.9-15.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.9.1-25.1",
+    "jfb-acts.ACT.9.1.1",
+    "jfb-acts.ACT.22.4.1"
+   ]
+  },
+  "jfb-acts.ACT.27.1-44.1": {
+   "heading": "Ac 27:1-44. The Voyage to Italy—The Shipwreck and Safe Landing at Malta.",
+   "into": "jfb-acts.ACT.27.1.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.3.1-26.1": {
+   "heading": "Ac 3:1-26. Peter Heals a Lame Man at the Temple Gate—Hs Address to the Wondering Multitude.",
+   "into": "jfb-acts.ACT.3.1-11.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.4.1-13.1": {
+   "heading": "Ac 4:1-13. Peter and John before the Sanhedrin.",
+   "into": "jfb-acts.ACT.4.1-12.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.4.8.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.13.11.1",
+    "jfb-luke.LUK.21.5-38.1"
+   ]
+  },
+  "jfb-acts.ACT.6.1-7.1": {
+   "heading": "Ac 6:1-7. First Election of Deacons.",
+   "into": "jfb-acts.ACT.6.1.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.6.8-15.1": {
+   "heading": "Ac 6:8-15. Stephen Arraigned before the Sanhedrin.",
+   "into": "jfb-acts.ACT.6.8.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.8.5-25.1": {
+   "heading": "Ac 8:5-25. Success of Philip's Preaching in Samaria—Case of Simon Magus.",
+   "into": "jfb-acts.ACT.8.5.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.9.1-25.1": {
+   "heading": "Ac 9:1-25. Conversion of Saul, and Beginnings of His Ministry.",
+   "into": "jfb-acts.ACT.9.1.1",
+   "kind": "heading"
+  },
+  "jfb-acts.ACT.9.26-31.1": {
+   "heading": "Ac 9:26-31. Saul's First Visit to Jerusalem after His Conversion.",
+   "into": "jfb-acts.ACT.9.26.1",
+   "kind": "heading"
+  },
   "jfb-ecclesiastes.ECC.1.1-18.1": {
    "heading": "Ec 1:1-18. Introduction.",
    "into": "jfb-ecclesiastes.ECC.1.1.1",
@@ -1499,6 +1616,100 @@
    "kind": "see",
    "notes": [
     "jfb-psalms.PSA.3.2.1"
+   ]
+  },
+  "wesley-acts.ACT.1.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.41.9",
+     "PSA.41.9"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.13.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.1.31",
+     "DEU.1.31"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.2.25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.16.8",
+     "PSA.16.8"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.2.30.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.89.4",
+     "PSA.89.4"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.26.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ACT.9.2",
+     "ACT.9.2"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.4.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.118.22",
+     "PSA.118.22"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.4.25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.2.1",
+     "PSA.2.1"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.7.17.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EXO.1.7",
+     "EXO.1.7"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.7.6.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "GEN.15.13",
+     "GEN.15.13"
+    ]
+   ]
+  },
+  "wesley-acts.ACT.9.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ACT.22.3",
+     "ACT.22.3"
+    ],
+    [
+     "ACT.26.9",
+     "ACT.26.9"
+    ]
    ]
   },
   "wesley-mark.MRK.1.14.1": {
