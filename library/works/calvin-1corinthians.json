@@ -1,0 +1,18 @@
+{
+ "id": "calvin-1corinthians",
+ "author": "calvin",
+ "title": "Commentary on the Epistles of Paul the Apostle to the Corinthians: First Corinthians",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, translated from the original Latin and collated with the author's French version by John Pringle (his preface is dated Elgin, October 1848), 2 vols., Edinburgh, 1848-1849; CCEL edition",
+ "original_language": "Latin",
+ "translation": "Translated by the Rev. John Pringle for the Calvin Translation Society (1848-1849)",
+ "published": 1848,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom39.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), John Pringle's (the translator, of Elgin) among them"
+ },
+ "source_kind": "digital",
+ "notes": "1 Corinthians 1–14 are CCEL calcom39 sections viii–xxi and 1 Corinthians 15–16 are calcom40 sections i–ii (one page per printed section); the translator's preface, the dedication and Calvin's argument are not included, nor is Second Corinthians, which follows in calcom40. Every comment paragraph is kept, in the order printed: each of Calvin's lemmas (the verse number or the italic words he comments on) opens an entry, with the paragraphs after it; a lemma's comment longer than about 350 words goes on in the next entry. The verse text CCEL prints in a table at the head of each section is left out. Headings are Calvin's lemmas. The script is scripts/extract/1corinthians/build_calvin.py.",
+ "status": "ai_draft"
+}

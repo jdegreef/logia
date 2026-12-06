@@ -54,6 +54,10 @@ SKIP = {"Note", "NoteRef", "mnote", "Footnote", "footer_note", "pb", "page"}
 VOID = {"br", "img", "hr", "meta", "link", "input", "wbr", "col", "area", "base", "source"}
 GOBIBLE = re.compile(r"goBible\('[a-z]+','(\w+)','(\d+)','(\d+)','(\d+)','(\d+)'\)")
 STATUSES = ("detected", "reviewed", "rejected")
+# Pages whose CCEL marks name the wrong book: on Henry's (Browne's) 1 Corinthians 11 and 12, every
+# reference CCEL marks is marked as Romans ("v. 6" as Rom 12:6), and nothing as 1 Corinthians. A mark
+# that prints its book ("Rom. xii. 18") is read as printed anyway; this corrects the bare ones.
+MISMARKED = {"mhc6.iCor.xii.html": {"Rom": "iCor"}, "mhc6.iCor.xiii.html": {"Rom": "iCor"}}
 
 
 def load(path):
@@ -121,6 +125,8 @@ def read_page(path, part=None):
     with open(path, encoding="utf-8") as f:
         p.feed(f.read())
     text = "".join(p.text)
+    swap = MISMARKED.get(os.path.basename(path), {})
+    refs = [(a, b, (swap.get(r[0], r[0]),) + tuple(r[1:]) if r else r) for a, b, r in p.refs]
     # Letters only, with where each sits in the text: the excerpt and its
     # source differ in spacing, quotes and footnote markers, not in words.
     letters, at = [], []
@@ -128,7 +134,7 @@ def read_page(path, part=None):
         if "a" <= ch <= "z":
             letters.append(ch)
             at.append(i)
-    return {"text": text, "paras": p.paras, "para_ids": p.para_ids, "refs": p.refs,
+    return {"text": text, "paras": p.paras, "para_ids": p.para_ids, "refs": refs,
             "letters": "".join(letters), "at": at, "part": part}
 
 

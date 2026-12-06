@@ -646,6 +646,13 @@
    "no_voice_at": [],
    "one_voice_at": []
   },
+  "1CO": {
+   "verses": 437,
+   "no_voice": 0,
+   "one_voice": 0,
+   "no_voice_at": [],
+   "one_voice_at": []
+  },
   "GAL": {
    "verses": 149,
    "no_voice": 1,
@@ -674,13 +681,9 @@
  },
  "lectionary": {
   "readings": 1124,
-  "in_logia": 800,
-  "share": 0.712,
+  "in_logia": 831,
+  "share": 0.739,
   "books_to_add": [
-   {
-    "book": "1 Corinthians",
-    "readings": 31
-   },
    {
     "book": "Jeremiah",
     "readings": 26

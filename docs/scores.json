@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 62659,
-   "marked": 57874,
-   "right": 55298,
-   "caught": 56291,
-   "precision": 0.883,
-   "recall": 0.973
+   "found": 66268,
+   "marked": 61680,
+   "right": 58588,
+   "caught": 59730,
+   "precision": 0.884,
+   "recall": 0.968
   },
   "works": {
    "augustine": {
@@ -33,6 +33,14 @@
     "caught": 529,
     "precision": 0.84,
     "recall": 0.998
+   },
+   "calvin-1corinthians": {
+    "found": 445,
+    "marked": 414,
+    "right": 407,
+    "caught": 408,
+    "precision": 0.915,
+    "recall": 0.986
    },
    "calvin-acts": {
     "found": 665,
@@ -138,6 +146,14 @@
     "precision": 0.927,
     "recall": 0.804
    },
+   "chrysostom-1corinthians": {
+    "found": 484,
+    "marked": 796,
+    "right": 460,
+    "caught": 461,
+    "precision": 0.95,
+    "recall": 0.579
+   },
    "chrysostom-acts": {
     "found": 1551,
     "marked": 1518,
@@ -177,6 +193,14 @@
     "caught": 2968,
     "precision": 0.93,
     "recall": 0.992
+   },
+   "henry-1corinthians": {
+    "found": 605,
+    "marked": 603,
+    "right": 590,
+    "caught": 589,
+    "precision": 0.975,
+    "recall": 0.977
    },
    "henry-1john": {
     "found": 361,
@@ -273,6 +297,14 @@
     "caught": 1390,
     "precision": 0.94,
     "recall": 0.974
+   },
+   "jfb-1corinthians": {
+    "found": 1982,
+    "marked": 1966,
+    "right": 1806,
+    "caught": 1954,
+    "precision": 0.911,
+    "recall": 0.994
    },
    "jfb-1john": {
     "found": 437,
@@ -377,6 +409,14 @@
     "caught": 72,
     "precision": 0.425,
     "recall": 0.973
+   },
+   "wesley-1corinthians": {
+    "found": 93,
+    "marked": 27,
+    "right": 27,
+    "caught": 27,
+    "precision": 0.29,
+    "recall": 1.0
    },
    "wesley-1john": {
     "found": 40,
