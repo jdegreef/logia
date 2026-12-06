@@ -636,7 +636,7 @@ class DataRelease(unittest.TestCase):
     def test_release_holds_the_library_and_its_docs(self):
         names = export_data.files()
         self.assertIn("sources/manifest.json", names)
-        for doc in ("docs/data.md", "docs/api.md", "docs/references.md", "LICENSE"):
+        for doc in ("docs/data.md", "docs/references.md", "LICENSE"):
             self.assertIn(doc, names)
         self.assertTrue(any(n.startswith("library/comments/") for n in names))
         # The Bible text is the Open Word Bible's to release.
@@ -812,22 +812,10 @@ class Site(unittest.TestCase):
         text = self.read(build_site.verse_url(*build_site.ref_parts(scanned["start"])).strip("/") + "/index.html")
         self.assertIn(scanned["scan"]["url"], text)
 
-    def test_api_chapters_hold_verses_and_excerpts(self):
-        api_dir = os.path.join(build_site.SITE, "api", "v1")
-        with open(os.path.join(api_dir, "index.json"), encoding="utf-8") as f:
-            index = json.load(f)
-        self.assertEqual(index["api_version"], 1)
-        with open(os.path.join(api_dir, "chapters", "JHN.1.json"), encoding="utf-8") as f:
-            ch = json.load(f)
-        v14 = next(v for v in ch["verses"] if v["verse"] == 14)
-        self.assertTrue(v14["text"] and v14["excerpts"])
-        first = v14["excerpts"][0]
-        self.assertEqual(ch["excerpts"][first]["text"], build_site.Library().by_id[first]["text"])
-        # Every chapter, with or without commentary.
-        self.assertTrue(os.path.isfile(os.path.join(api_dir, "chapters", "OBA.1.json")))
-        with open(os.path.join(api_dir, "works.json"), encoding="utf-8") as f:
-            works = json.load(f)
-        self.assertTrue(all(w["rights"]["basis"] and w["status"] in ("ai_draft", "reviewed") for w in works))
+    def test_there_is_no_public_api(self):
+        # The public API was taken down (2026-12); its addresses lead to /open-data/.
+        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "api")))
+        self.assertNotIn("/api/v1/", self.read("open-data/index.html"))
 
     def test_rules_page_lists_every_work_and_its_rights(self):
         text = self.read("about/rules/index.html")
@@ -1602,12 +1590,6 @@ class Site(unittest.TestCase):
         verse = graph("rom/8/28/index.html")["WebPage"]
         self.assertEqual(verse["isPartOf"]["url"], "https://logia.faith/rom/8/")
         self.assertIn("What does Romans 8:28 mean?", self.read("rom/8/28/index.html"))
-
-    def test_the_api_lists_the_verses_with_commentary(self):
-        with open(os.path.join(build_site.SITE, "api", "v1", "coverage.json"), encoding="utf-8") as f:
-            data = json.load(f)
-        self.assertEqual(data["JHN.3"]["verses"]["16"]["url"], "https://logia.faith/jhn/3/16/")
-        self.assertNotIn("1CO.1", data)
 
     def test_robots_welcomes_the_answer_engines_in_one_group(self):
         text = self.read("robots.txt")
