@@ -1,0 +1,18 @@
+{
+ "id": "jfb-1corinthians",
+ "author": "fausset",
+ "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: 1 Corinthians",
+ "divisions": "verse",
+ "edition": "Robert Jamieson, A. R. Fausset and David Brown, Commentary Critical and Explanatory on the Whole Bible (1871); 1 Corinthians is Fausset's; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1871,
+ "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author and editor named (life + 70 years); A. R. Fausset died in 1910"
+ },
+ "source_kind": "digital",
+ "notes": "1 Corinthians 1-16 are CCEL jfb xi.vii ii-xvii, a page a chapter; the introduction (xi.vii.i) is not included. Every note on 1 Corinthians is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '39-41.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a chapter ('1Co 1:1-31. The Inscription...') is on its verses. A cross-reference in a note ('(1Co 12:2)') does not move it. The script is scripts/extract/1corinthians/build_jfb.py.",
+ "status": "ai_draft"
+}

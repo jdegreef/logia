@@ -1,0 +1,21 @@
+{
+ "id": "chrysostom-1corinthians",
+ "author": "chrysostom",
+ "title": "Homilies on the First Epistle of St. Paul the Apostle to the Corinthians",
+ "divisions": [
+  "Homily",
+  "Section"
+ ],
+ "edition": "The Oxford Translation (Library of the Fathers), revised with additional notes by Talbot W. Chambers; Nicene and Post-Nicene Fathers, Series 1, Vol. 12 (1889)",
+ "original_language": "Greek",
+ "translation": "Translated by H. K. Cornish and J. Medley for the Library of the Fathers (Oxford), revised by Talbot W. Chambers; Nicene and Post-Nicene Fathers, Series 1, Vol. 12 (1889)",
+ "published": 1889,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/npnf112.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), Hubert Kestell Cornish's, John Medley's and Talbot W. Chambers's among them"
+ },
+ "source_kind": "digital",
+ "notes": "Homilies I-XLIV are CCEL npnf112 sections iv.ii-iv.xlv; the prefaces and the Argument (iv.i) before them are not included. Each homily opens on the verses of its heading ('1 Cor. i. 1-3') and runs to the verse before the next homily's heading. A paragraph that opens with a verse mark ('Ver. 5.', 'Chap. x. ver. 1.'), after its section number, opens an entry on that verse; a mark may reach the verse the next homily opens on. Homily XVI prints 'Ver. 3.' and 'Ver. 5.' over 6:3 and 6:5 with no 'Chap.' mark; they are on chapter 6. A paragraph that opens with a quotation of a later verse of the homily's passage, matched against the King James text Henry prints, also opens an entry on that verse; any other paragraph stays on the verse before it. An entry runs to the verse before the next one further on, or covers its own verse alone when the next entry goes back. Every paragraph of a homily's exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each homily's closing exhortation is left out, from the first sentence that exhorts the hearers ('Let us then...'; not 'let us see', 'let us suppose' and the like) after the last placed paragraph and past the first two fifths of the homily; in Homily IX no such sentence was found and the whole homily is kept. The whole homilies are in library/texts/. The translator's footnotes are left out. The script is scripts/extract/1corinthians/build_chrys.py.",
+ "status": "ai_draft"
+}
