@@ -5,13 +5,18 @@ by design, and the build serves it at /<key>.txt to prove the site is ours.
 
 The build writes /indexnow.json: the commit it was built from, and for each
 page in the sitemaps a short digest of its title, description and <main>
-(not the header and footer, which change with every asset). After a push to
-main, .github/workflows/indexnow.yml runs
+(not the header and footer, which change with every asset). When Render
+reports a deploy of main live, .github/workflows/indexnow.yml runs
 
-    python3 scripts/indexnow.py snapshot old.json    # the live manifest, before the deploy
-    python3 scripts/indexnow.py submit old.json      # waits for the deploy, sends what changed
+    python3 scripts/indexnow.py submit sent.json
 
-and only the pages whose digest changed (or are new) are sent.
+which sends the pages whose digest differs from sent.json (the manifest the
+last run sent, kept as a workflow artifact; every page when there is none),
+then writes the live manifest to sent.json for the next run.
+
+The job runs on Render's deployment status, not on the push: Render deploys
+main only once every check on the commit has passed, so a check that waited
+for the deploy would hold the deploy back for good.
 """
 
 import hashlib
@@ -95,40 +100,38 @@ def smoke():
 
 def main():
     cmd, path = sys.argv[1], sys.argv[2]
-    if cmd == "snapshot":
-        try:
-            old = fetch(SITE_URL + "/indexnow.json")
-        except Exception as err:                # the first deploy with IndexNow: nothing to compare with
-            print(f"no live manifest ({err}); every page will be sent")
-            old = {}
-        with open(path, "w", encoding="utf-8") as f:
-            json.dump(old, f)
-        return
-    with open(path, encoding="utf-8") as f:
-        old = json.load(f)
-    want = os.environ.get("GITHUB_SHA", "")
+    if cmd != "submit":
+        sys.exit(f"unknown command {cmd}: use submit <manifest last sent>")
+    try:
+        with open(path, encoding="utf-8") as f:
+            old = json.load(f)
+    except FileNotFoundError:                   # the first run: every page is sent
+        print(f"no manifest at {path}; every page will be sent")
+        old = {}
+    want = os.environ.get("DEPLOY_SHA") or os.environ.get("GITHUB_SHA", "")
     new, seen = {}, "nothing (no /indexnow.json)"
-    for _ in range(60):                         # Render deploys once CI passes: wait up to 40 minutes
+    for _ in range(15):                         # Render says it is live; allow the CDN 10 minutes
         try:
             new = fetch(f"{SITE_URL}/indexnow.json?t={int(time.time())}")
             seen = new.get("commit") or "a build with no commit"
-        except Exception as err:                # a build from before the manifest, or the site down
+        except Exception as err:
             new, seen = {}, f"nothing ({err})"
-        # This push's build, or a later one if pushes came close together.
-        moved = old.get("commit") and new.get("commit") != old["commit"] if new else False
+        # This deploy's build, or a later one if deploys came close together.
+        moved = bool(new) and new.get("commit") not in (old.get("commit"), None)
         if new and (not want or new.get("commit") == want or moved):
             break
         time.sleep(40)
     else:
-        # The alarm for a stalled deploy: CI passed, but the live site never changed.
-        sys.exit(f"logia.faith is behind main: after 40 minutes it still serves {seen}, not {want}. "
-                 "CI passed, so look at the deploy log of the logia service on Render. Nothing was sent to IndexNow.")
+        sys.exit(f"Render reported {want} live, but after 10 minutes logia.faith still serves {seen}. "
+                 "Nothing was sent to IndexNow.")
     smoke()
     urls = [SITE_URL + p for p in changed(old, new)]
-    if not urls:
+    if urls:
+        submit(urls)
+    else:
         print("IndexNow: no page changed")
-        return
-    submit(urls)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(new, f)
 
 
 if __name__ == "__main__":
