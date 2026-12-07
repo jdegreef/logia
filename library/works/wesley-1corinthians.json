@@ -1,0 +1,18 @@
+{
+ "id": "wesley-1corinthians",
+ "author": "wesley",
+ "title": "Explanatory Notes upon the New Testament: The First Epistle of St. Paul to the Corinthians",
+ "divisions": "verse",
+ "edition": "John Wesley, Explanatory Notes upon the New Testament (London, 1755), CCEL edition (\"Wesley's Notes on the Bible\"; CCEL does not name the printing it follows)",
+ "original_language": "English",
+ "translation": null,
+ "published": 1755,
+ "full_text_url": "https://www.ccel.org/ccel/wesley/notes.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: Wesley died in 1791; the printing CCEL transcribed (and any editor of it) is still to identify"
+ },
+ "source_kind": "digital",
+ "notes": "Chapters 1–16 are CCEL notes.i.viii.ii to notes.i.viii.xvii; Wesley's introduction to the epistle (notes.i.viii.i) is not included. One excerpt per verse note, whole: each note is taken as it stands, with its verse number and lemmas. A note that runs into numbered points (on 9:5 and 10:3) keeps them as further paragraphs. The outline that opens chapter 13 ('The necessity of love is shown, ver. 1-3...') is on the whole chapter. Headings are the note's lemma. The script is scripts/extract/1corinthians/build_wesley.py.",
+ "status": "ai_draft"
+}

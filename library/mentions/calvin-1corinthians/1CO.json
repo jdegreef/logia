@@ -1,0 +1,300 @@
+{
+ "work": "calvin-1corinthians",
+ "book": "1CO",
+ "mentions": [
+  {
+   "in": "calvin-1corinthians.1CO.1.2.5",
+   "at": 945,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.1.6.1",
+   "at": 493,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.1.11.1",
+   "at": 1181,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.1.17.9",
+   "at": 505,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.3.2.1",
+   "at": 1022,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.3.15.2",
+   "at": 439,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.3.15.2",
+   "at": 532,
+   "text": "Bernard",
+   "author": "bernard",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.4.2.2",
+   "at": 375,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.4.7.2",
+   "at": 45,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.4.9.1",
+   "at": 366,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.5.5.1",
+   "at": 240,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.5.5.1",
+   "at": 998,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.5.10.1",
+   "at": 505,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.5.10.2",
+   "at": 522,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.5.13.1",
+   "at": 952,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.6.3.1",
+   "at": 84,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.6.4.2",
+   "at": 0,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.6.4.3",
+   "at": 100,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.6.7.3",
+   "at": 440,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.7.6.2",
+   "at": 931,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.9.24.2",
+   "at": 419,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.11.19.3",
+   "at": 1320,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.11.21.2",
+   "at": 115,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.11.27.3",
+   "at": 1076,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.12.7.1",
+   "at": 935,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.12.8.1",
+   "at": 1625,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.12.12.2",
+   "at": 567,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.12.27.2",
+   "at": 19,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.12.28.5",
+   "at": 293,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.13.2.1",
+   "at": 1117,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.14.2.1",
+   "at": 1193,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.14.2.1",
+   "at": 1294,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.14.14.1",
+   "at": 773,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.14.14.1",
+   "at": 1647,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.14.23.1",
+   "at": 822,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.14.24.3",
+   "at": 1131,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.15.5.1",
+   "at": 633,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.15.5.1",
+   "at": 1549,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.15.29.1",
+   "at": 691,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.15.33.1",
+   "at": 707,
+   "text": "Basil",
+   "author": "basil",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.16.2.1",
+   "at": 449,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1corinthians.1CO.16.2.1",
+   "at": 899,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  }
+ ]
+}

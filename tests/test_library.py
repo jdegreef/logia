@@ -901,11 +901,11 @@ class Site(unittest.TestCase):
             self.assertIn(key, data["ui"])
 
     def test_a_chapter_without_commentary_still_reads(self):
-        # The library covers John; 1 Corinthians has no commentary yet.
-        text = self.read(os.path.join("1co", "1", "index.html"))
+        # The library covers John; 2 Corinthians has no commentary yet.
+        text = self.read(os.path.join("2co", "1", "index.html"))
         data = json.loads(re.search(r'id="chapter-data">(.*?)</script>', text, re.S)[1])
         self.assertEqual(data["commentaries"], [])
-        self.assertEqual(data["verses"][-1], 31)
+        self.assertEqual(data["verses"][-1], 24)
 
     def test_the_whole_bible_is_here(self):
         lib = build_site.Library()
@@ -1041,7 +1041,7 @@ class Site(unittest.TestCase):
         text = self.read("jhn/3/index.html")
         self.assertIn('class="lg-in-order"', text)
         self.assertIn('href="/works/westcott/jhn/3/"', text)
-        self.assertNotIn('class="lg-in-order"', self.read("1co/8/index.html"))
+        self.assertNotIn('class="lg-in-order"', self.read("2co/8/index.html"))
 
     def test_pages_carry_a_share_card_and_data_for_search_engines(self):
         home = self.read("index.html")
@@ -1224,8 +1224,8 @@ class Site(unittest.TestCase):
         for book, chapter, verse in lib.voices_on:
             path = os.path.join(build_site.SITE, book.lower(), str(chapter), str(verse), "index.html")
             self.assertTrue(os.path.isfile(path), (book, chapter, verse))
-        # 1 Corinthians has no commentary, so no verse pages.
-        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "1co", "1", "1")))
+        # 2 Corinthians has no commentary, so no verse pages.
+        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "2co", "1", "1")))
         sitemap = self.sitemap()
         self.assertIn("<loc>https://logia.faith/jhn/3/16/</loc>", sitemap)
         verse_locs = re.findall(r"<loc>https://logia\.faith/jhn/\d+/\d+/</loc>", sitemap)
@@ -1523,13 +1523,13 @@ class Site(unittest.TestCase):
         text = self.read(os.path.join("jhn", "3", "index.html"))
         self.assertIn('href="/jhn/3/16/"', text)
         self.assertIn('id="vpage"', text)
-        self.assertNotIn('id="by-verse"', self.read(os.path.join("1co", "1", "index.html")))
+        self.assertNotIn('id="by-verse"', self.read(os.path.join("2co", "1", "index.html")))
 
     # --- Search engines and answer engines ---
 
     def test_pages_with_only_the_bible_text_stay_out_of_search(self):
         sitemap = self.sitemap()
-        for page in ("exo/1/index.html", "exo/index.html", "1co/1/index.html"):
+        for page in ("exo/1/index.html", "exo/index.html", "2co/1/index.html"):
             self.assertIn('<meta name="robots" content="noindex">', self.read(page), page)
             self.assertNotIn(f"<loc>https://logia.faith/{page[:-len('index.html')]}</loc>", sitemap)
         for page in ("jhn/3/index.html", "jhn/index.html", "rom/8/index.html", "jhn/3/16/index.html"):

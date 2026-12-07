@@ -1,0 +1,657 @@
+{
+ "work": "jfb-1corinthians",
+ "book": "1CO",
+ "mentions": [
+  {
+   "in": "jfb-1corinthians.1CO.1.1.1",
+   "at": 461,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.1.1",
+   "at": 799,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.2.1",
+   "at": 578,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.2.1",
+   "at": 653,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.6.1",
+   "at": 115,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.6.1",
+   "at": 613,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.7.1",
+   "at": 478,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.8.1",
+   "at": 362,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.9.1",
+   "at": 248,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.10.1",
+   "at": 772,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.12.1",
+   "at": 1644,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.20.1",
+   "at": 1152,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.1.29.1",
+   "at": 275,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.2.4.1",
+   "at": 47,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.2.6-7.1",
+   "at": 1827,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.2.6-7.1",
+   "at": 1947,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.2.7.1",
+   "at": 807,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.2.10.1",
+   "at": 1638,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.2.13.1",
+   "at": 484,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.3.3.1",
+   "at": 130,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.3.10.1",
+   "at": 164,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.3.10.1",
+   "at": 889,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.3.12.1",
+   "at": 862,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.3.15.1",
+   "at": 429,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.3.15.1",
+   "at": 673,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.4.4.1",
+   "at": 87,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.4.9.2",
+   "at": 462,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.5.1.1",
+   "at": 53,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.5.2.1",
+   "at": 323,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.5.11.1",
+   "at": 1570,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.5.12.1",
+   "at": 310,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.6.1.1",
+   "at": 65,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.6.12.1",
+   "at": 1122,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.6.15.1",
+   "at": 267,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.2.1",
+   "at": 334,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.9.1",
+   "at": 142,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.16.1",
+   "at": 374,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.21.1",
+   "at": 281,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.21.1",
+   "at": 293,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.28.1",
+   "at": 346,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.28.1",
+   "at": 354,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.28.1",
+   "at": 386,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.7.31.1",
+   "at": 145,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.8.1.1",
+   "at": 1511,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.8.11.1",
+   "at": 211,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.9.24.1",
+   "at": 488,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.9.26.1",
+   "at": 696,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.9.27.1",
+   "at": 1172,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.10.1.1",
+   "at": 634,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.10.2.1",
+   "at": 17,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.10.2.1",
+   "at": 988,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.10.8.1",
+   "at": 1113,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.10.12.1",
+   "at": 59,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.3.1",
+   "at": 1284,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.4.1",
+   "at": 1145,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.8.1",
+   "at": 507,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.10.1",
+   "at": 721,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.10.1",
+   "at": 844,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.13.1",
+   "at": 196,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.15.1",
+   "at": 190,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.16.1",
+   "at": 821,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.18.1",
+   "at": 1070,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.19.1",
+   "at": 145,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.19.1",
+   "at": 973,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.21.1",
+   "at": 362,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.25.1",
+   "at": 240,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.11.28.1",
+   "at": 444,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.12.5-6.1",
+   "at": 425,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.12.8-10.1",
+   "at": 1976,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.12.26.1",
+   "at": 299,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.12.26.1",
+   "at": 436,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.13.5.1",
+   "at": 453,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.14.1.1",
+   "at": 728,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.14.3.1",
+   "at": 166,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.14.23.1",
+   "at": 568,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.14.24.1",
+   "at": 568,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.2.1",
+   "at": 107,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.3.1",
+   "at": 990,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.4.1",
+   "at": 317,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.7.1",
+   "at": 445,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.29.1",
+   "at": 914,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.30.1",
+   "at": 238,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.31.1",
+   "at": 184,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.32.1",
+   "at": 160,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.37.1",
+   "at": 79,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.49.1",
+   "at": 80,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.15.50.1",
+   "at": 830,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.16.2.2",
+   "at": 711,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.16.13.1",
+   "at": 374,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.16.20.1",
+   "at": 193,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.16.22.1",
+   "at": 521,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.16.23.1",
+   "at": 134,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1corinthians.1CO.16.24.1",
+   "at": 403,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  }
+ ]
+}
