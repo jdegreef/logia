@@ -1851,3 +1851,19 @@ class SearchEngines(unittest.TestCase):
         new = {"pages": {"/a/": "1", "/b/": "3", "/c/": "4"}}
         self.assertEqual(indexnow.changed(old, new), ["/b/", "/c/"])
         self.assertEqual(indexnow.changed({}, new), ["/a/", "/b/", "/c/"])
+
+
+def load_tests(loader, tests, pattern):
+    """LOGIA_TESTS=site runs only the tests that read the built site (Site);
+    LOGIA_TESTS=library runs the rest, which need no build, so CI can start
+    them at once on another machine (.github/workflows/ci.yml). Unset: all."""
+    which = os.environ.get("LOGIA_TESTS")
+    if not which:
+        return tests
+    suite = unittest.TestSuite()
+    for group in tests:
+        for case in (group if isinstance(group, unittest.TestSuite) else [group]):
+            needs_site = isinstance(case, Site)
+            if (which == "site") == needs_site:
+                suite.addTest(case)
+    return suite
