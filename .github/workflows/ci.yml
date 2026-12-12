@@ -5,9 +5,12 @@ on:
     branches: [main]
   pull_request:
 
-# Two jobs side by side: the library's own checks (a few minutes), and the
-# site, built once and then checked by the tests, the link checker and the
-# browser checks all at once (scripts/ci_parallel.py).
+# Jobs side by side, each on its own machine: the library's own checks and
+# the tests that need no built site; and three that each build the site and
+# check it one way (its tests, its links, the browser checks). Building the
+# site three times costs nothing on a public repository and is quicker than
+# passing its 3 GB from one machine to another, so the run takes about as
+# long as one build and its slowest check.
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -46,32 +49,51 @@ jobs:
         run: python3 scripts/validate.py
       - name: Check every excerpt against its source
         run: python3 scripts/verify_sources.py
+      - name: The tests that need no built site
+        run: python3 -m unittest discover -s tests -t .
+        env:
+          LOGIA_TESTS: library
 
   site:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        check: [tests, links, browser]
+    name: site (${{ matrix.check }})
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - uses: actions/setup-node@v4
+        if: matrix.check == 'browser'
         with:
           node-version: "22"
       - name: Install Pagefind, which indexes the words for /search/
         run: python3 -m pip install --quiet 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2'
       - name: Install the browser checks
+        if: matrix.check == 'browser'
         run: |
           npm install --no-save --no-package-lock playwright@1.49.1 axe-core@4.10.2
           npx playwright install --with-deps chromium
       - name: Build the site
         run: python3 scripts/build_site.py
-      - name: Tests, links, accessibility (axe, every colour theme) and budgets, side by side
-        run: >-
-          python3 scripts/ci_parallel.py
-          "Tests=python3 -m unittest discover -s tests -t ."
-          "Every link and #fragment inside the site=python3 scripts/check_links.py"
-          "Accessibility audit=node scripts/a11y_audit.js"
-          "Footer and header budgets=node scripts/footer_budget.js && node scripts/header_budget.js"
-          "Page weight budget=python3 scripts/page_weight.py"
+      - name: The tests that read the built site
+        if: matrix.check == 'tests'
+        run: python3 -m unittest discover -s tests -t .
         env:
           LOGIA_SITE_BUILT: "1"
+          LOGIA_TESTS: site
+      - name: Check every link and #fragment inside the site
+        if: matrix.check == 'links'
+        run: python3 scripts/check_links.py
+      - name: Page weight budget
+        if: matrix.check == 'links'
+        run: python3 scripts/page_weight.py
+      - name: Accessibility audit (axe, every colour theme)
+        if: matrix.check == 'browser'
+        run: node scripts/a11y_audit.js
+      - name: Footer and header budgets
+        if: matrix.check == 'browser'
+        run: node scripts/footer_budget.js && node scripts/header_budget.js
