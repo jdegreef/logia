@@ -1,6 +1,7 @@
 {
   "book_one": {"PSA": "Psalm"},
   "site": {
+    "og_locale": "en_US",
     "card_alt_page": "Logia: {title}",
     "skip_commentary": "Skip to the commentary",
     "name": "Logia",
@@ -834,6 +835,7 @@
     "heat_title_one": "{ref}: 1 voice, {words} words"
   },
   "commentators": {
+    "description": "{name} ({dates}). {bio} {n} excerpts in Logia on {books}, word for word from public-domain editions.",
     "differs": "Where {name} is heard on a disputed reading",
     "differs_note": "Passages the traditions read differently, where {name}'s own words are among those set out side by side.",
     "sec_differs": "Disputed readings",
@@ -876,7 +878,7 @@
     "work": "In Logia",
     "covers": "Covers",
     "coverage": "{book}: {n} of {total} verses",
-    "head_title": "{name} on {books}: commentary verse by verse · Logia",
+    "head_title": "{name}: commentary on {books}, verse by verse · Logia",
     "missing": "Verses with no comment from {name} ({n})",
     "timeline_note": "Each bar is a commentator's life, on one line of centuries from AD {a} to {b}, over the eras Logia groups them in.",
     "timeline_fold": "The hatched strip folds {a} to {b}, centuries with no commentator in Logia yet.",
@@ -1037,10 +1039,13 @@
     "hide_timeline": "Hide the timeline"
   },
   "work": {
+    "chapter_head_title": "{name} on {chapter}: commentary verse by verse · Logia",
+    "chapter_title": "{name} on {chapter}",
+    "description": "{title} by {name} ({dates}), in the edition of {year}: {n} excerpts on {books}, verse by verse, copied word for word from the public-domain text.",
     "group_one": "{division} {a}",
     "group_span": "{divisions} {a}–{b}",
     "sec_map": "Verse map",
-    "head_title": "{name}, {title} · Logia",
+    "head_title": "{name} on {books}: {title} · Logia",
     "cite_copy_short": "Copy",
     "cite_copy_as": "Copy the {style} citation",
     "cite_note": "Copy the edition in the form your paper or notes use. Link to the page for a single excerpt with the citation under it.",
@@ -1100,8 +1105,8 @@
     "bible_text": "Open Word Bible",
     "chapter_dek": "{n} excerpts on {name}, in order. Each links to its verse in the reader.",
     "chapter_dek_one": "1 excerpt on {name}. It links to its verse in the reader.",
-    "chapter_description": "{name}, {title}, on {chapter}: {n} excerpts in Logia.",
-    "chapter_description_one": "{name}, {title}, on {chapter}: 1 excerpt in Logia.",
+    "chapter_description": "{name} on {chapter}, verse by verse: {n} excerpts from {title} ({year}), copied word for word from the public-domain edition.",
+    "chapter_description_one": "{name} on {chapter}: 1 excerpt from {title} ({year}), copied word for word from the public-domain edition.",
     "open_verse": "Read {ref} with all its commentary",
     "straight_through": "Read straight through",
     "straight_through_note": "The {divisions} that hold Logia's excerpts, copied whole from their CCEL transcriptions. Each marks the passages Logia sets beside a verse.",
@@ -1424,8 +1429,8 @@
     "title_single": "{ref} meaning: commentary by {name}",
     "title_more": "{names} and {n} more",
     "and": " and ",
-    "description": "What the church has said about {ref}, “{text}”: {names}, word for word from public-domain editions.",
-    "description_gap": "What the church has said about {ref}, a verse the oldest manuscripts leave out: {names}, word for word from public-domain editions.",
+    "description": "What {names} said on {ref}, “{text}”, word for word from public-domain editions.",
+    "description_gap": "What {names} said on {ref}, a verse the oldest manuscripts leave out, word for word from public-domain editions.",
     "lead": "{n} commentators in Logia comment on {ref}, from {first} ({first_dates}) to {last} ({last_dates}): {names}.",
     "lead_one": "{name} ({dates}) comments on {ref} in Logia.",
     "contents": "On this page",
@@ -2595,7 +2600,7 @@
     "description": "{heading}: {dek} With what {names} wrote, word for word from public-domain editions.",
     "card": "{n} passages in {books}",
     "index_heading": "Topics",
-    "index_title": "Topics: what the church fathers, Reformers and later commentators said on baptism, the Lord's Supper, prayer and more · Logia",
+    "index_title": "Bible topics: what the church fathers and Reformers said · Logia",
     "index_description": "Subjects readers look up across the books in Logia, from creation and the Incarnation to prayer and forgiveness, each as the passages of Scripture on it with every commentator in Logia on each.",
     "index_dek": "Subjects readers look up across the books in Logia, each as the passages of Scripture on it, with what every commentator here wrote on each passage."
   },
@@ -3026,6 +3031,7 @@
     "book_title": "{book} on Logia: new commentaries"
   },
   "scripture_index": {
+    "head_title": "Scripture index of {name} on {books} · Logia",
     "heading": "Scripture index",
     "dek": "Every verse {title} cites, {verses} verses in {n} references, from Genesis to Revelation, each with where it is cited.",
     "dek_one": "Every verse {title} cites, from Genesis to Revelation, each with where it is cited.",
@@ -3294,6 +3300,7 @@
     "later": "Not now"
   },
   "side": {
+    "book_description": "Choose two commentators on {book} to see, chapter by chapter, the verses only one of them comments on and the verses both do, then read any chapter with the two side by side.",
     "book_link": "The two across the whole of {book} →",
     "book_heading": "{book}: two commentators across the book",
     "book_dek": "Choose two commentators to see, chapter by chapter, the verses only one of them comments on and the verses both do, then read any chapter with the two side by side.",
