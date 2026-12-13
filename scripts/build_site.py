@@ -146,17 +146,32 @@ DIVINE_CAPS = re.compile(r"\b(L)(ORD)\b|\b(G)(OD)\b")
 SKIP_TEXT = re.compile(r"(<(script|style|title|textarea)\b.*?</\2>|<[^>]*>)", re.S)
 
 
+SKIP_BLOCK = re.compile(r"<(script|style|title|textarea)\b.*?</\1>", re.S)
+
+
 def divine_caps(html):
     """Every LORD and GOD in a page's text (not in its tags, scripts or title)
-    in capitals and small capitals."""
-    def caps(m):
-        return f'{m[1] or m[3]}<span class="lg-sc">{m[2] or m[4]}</span>'
-    out, pos = [], 0
-    for m in SKIP_TEXT.finditer(html):
-        out.append(DIVINE_CAPS.sub(caps, html[pos:m.start()]))
-        out.append(m.group(0))
+    in capitals and small capitals. Only the words themselves are looked at:
+    one is skipped when it lies in a script, style, title or textarea, or
+    inside a tag (the last "<" before it comes after the last ">"), which
+    is what SKIP_TEXT marks off, without walking every tag of the page."""
+    hits = list(DIVINE_CAPS.finditer(html))
+    if not hits:
+        return html
+    blocks = [m.span() for m in SKIP_BLOCK.finditer(html)]
+    out, pos, bi = [], 0, 0
+    for m in hits:
+        at = m.start()
+        while bi < len(blocks) and blocks[bi][1] <= at:
+            bi += 1
+        if bi < len(blocks) and blocks[bi][0] <= at:
+            continue
+        if html.rfind("<", 0, at) > html.rfind(">", 0, at):
+            continue
+        out.append(html[pos:at])
+        out.append(f'{m[1] or m[3]}<span class="lg-sc">{m[2] or m[4]}</span>')
         pos = m.end()
-    out.append(DIVINE_CAPS.sub(caps, html[pos:]))
+    out.append(html[pos:])
     return "".join(out)
 LEADING_GAPS = {"compact": 5, "normal": 7, "spacious": 9}
 
@@ -577,7 +592,7 @@ class Library:
         return out
 
     def bible(self, book, chapter):
-        return load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json"))
+        return bible_file(book, chapter)
 
     def chapter_title(self, book, chapter):
         """The heading a chapter opens with ("Jesus and Nicodemus"), at the default wording."""
@@ -594,7 +609,14 @@ class Library:
 
     def ordered_works(self, ids=None):
         ids = self.works if ids is None else ids
-        return sorted(ids, key=lambda w: (ERAS.index(self.author_of(w)["era"]), self.author_of(w)["died"], w))
+        return sorted(ids, key=self._work_order)
+
+    def _work_order(self, w):
+        # Worked out once a work: by era, then by the year its author died.
+        order = self.__dict__.setdefault("_work_orders", {})
+        if w not in order:
+            order[w] = (ERAS.index(self.author_of(w)["era"]), self.author_of(w)["died"], w)
+        return order[w]
 
     def ordered_authors(self):
         # In the order they lived: by era, then by the year they were born.
@@ -702,19 +724,28 @@ class Library:
         only its heading's range covers it."""
         out = []
         b, ch, v = scripture.parse(ref)
-        for wid in self.ordered_works(self.texts):
+        for wid, x, lo, hi in self._text_spans.get(b, []):
+            if not lo <= (ch, v) <= hi:
+                continue
             w, a = self.works[wid], self.author_of(wid)
+            # Only a paragraph the text's page shows has an id to link to:
+            # the title and the short headings under it are shown as the head.
+            para = next((p for p in text_body(x) if p["verse"] == ref), None)
+            where = locus_label(w, para["locus"] if para and para["locus"].split(".")[-1] != "1" else x["locus"])
+            out.append({"author": a["name"], "short": short_name(a), "work_id": wid, "where": where,
+                        "href": f"/works/{wid}/{x['locus']}/" + (f"#{para['id']}" if para else "")})
+        return out
+
+    @functools.cached_property
+    def _text_spans(self):
+        """{book: [(work, text, (chapter, verse), (chapter, verse))]} for the
+        whole texts, in whole_on's order, their ranges read once."""
+        out = {}
+        for wid in self.ordered_works(self.texts):
             for x in self.texts[wid]:
                 sb, sc, sv = scripture.parse(x["verses"]["start"])
                 _, ec, ev = scripture.parse(x["verses"]["end"])
-                if sb != b or not (sc, sv) <= (ch, v) <= (ec, ev):
-                    continue
-                # Only a paragraph the text's page shows has an id to link to:
-                # the title and the short headings under it are shown as the head.
-                para = next((p for p in text_body(x) if p["verse"] == ref), None)
-                where = locus_label(w, para["locus"] if para and para["locus"].split(".")[-1] != "1" else x["locus"])
-                out.append({"author": a["name"], "short": short_name(a), "work_id": wid, "where": where,
-                            "href": f"/works/{wid}/{x['locus']}/" + (f"#{para['id']}" if para else "")})
+                out.setdefault(sb, []).append((wid, x, (sc, sv), (ec, ev)))
         return out
 
     def cited_by(self, book, chapter, verses):
@@ -819,10 +850,9 @@ class Library:
                 if not works or (key[0], key[1]) not in self.chapters:
                     continue
                 ref = f"{key[0]}.{key[1]}.{key[2]}"
-                exact = [c for c in self.comments if c["start"] == ref and c["work"] == works[-1]]
-                c = exact[0] if exact else next(c for c in self.comments if c["work"] == works[-1]
-                                                and ref_parts(c["start"])[:2] == key[:2]
-                                                and ref_parts(c["start"])[2] <= key[2] <= ref_parts(c["end"])[2])
+                c = self._first_from.get((works[-1], ref)) or next(
+                    c for c in self._by_work_chapter.get((works[-1], *key[:2]), [])
+                    if ref_parts(c["start"])[2] <= key[2] <= ref_parts(c["end"])[2])
                 a = self.author_of(c["work"])
                 rows.append({"ref": scripture.label(ref), "href": chapter_url(key[0], key[1]) + f"#v{key[2]}",
                              "n": len(works), "text": self.plain(key[0], key[1]).get(key[2], ""),
@@ -831,6 +861,22 @@ class Library:
                     break
             if rows:
                 out[v] = rows
+        return out
+
+    @functools.cached_property
+    def _first_from(self):
+        """{(work, start): the work's first excerpt that begins there}."""
+        out = {}
+        for c in self.comments:
+            out.setdefault((c["work"], c["start"]), c)
+        return out
+
+    @functools.cached_property
+    def _by_work_chapter(self):
+        """{(work, book, chapter): the work's excerpts that begin there, in the library's order}."""
+        out = {}
+        for c in self.comments:
+            out.setdefault((c["work"], *ref_parts(c["start"])[:2]), []).append(c)
         return out
 
     def coverage(self):
@@ -851,20 +897,28 @@ class Library:
         return {k: (len(w), sorted(v)) for k, (w, v) in cov.items()}
 
 
+@functools.lru_cache(maxsize=64)
+def bible_file(book, chapter):
+    """A chapter's Bible file, read once while the pages near it are built
+    (the build reads each chapter's file for its reader, verse pages, search
+    records and others' links to it). Read only: callers don't change it."""
+    return load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json"))
+
+
 @functools.lru_cache(maxsize=None)
 def chapter_title(book, chapter):
-    bible = load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json"))
+    bible = bible_file(book, chapter)
     return default_wording(next((r["heading"] for r in bible["records"] if r["heading"]), ""))
 
 
 @functools.lru_cache(maxsize=None)
 def chapter_plain(book, chapter):
-    return plain_verses(load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json")))
+    return plain_verses(bible_file(book, chapter))
 
 
 @functools.lru_cache(maxsize=None)
 def chapter_verses(book, chapter):
-    return tuple(load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json"))["verses"])
+    return tuple(bible_file(book, chapter)["verses"])
 
 
 def span_text(verses):
@@ -4347,7 +4401,15 @@ def passage_too_long(book, start, end):
 
 
 def passages_with_commentary(lib, book):
-    """The sections of a book that have commentary, with their excerpts."""
+    """The sections of a book that have commentary, with their excerpts:
+    worked out once a book, since every link to a passage asks."""
+    done = lib.__dict__.setdefault("_passages", {})
+    if book not in done:
+        done[book] = _passages_with_commentary(lib, book)
+    return done[book]
+
+
+def _passages_with_commentary(lib, book):
     out = []
     for heading, start, end in book_sections(book, lib.books[book]["chapters"]):
         if passage_too_long(book, start, end):
@@ -5445,6 +5507,18 @@ def word_counts(lib):
     return low, cap, forms
 
 
+@functools.lru_cache(maxsize=1)
+def word_totals(lib):
+    """(every commentator's counts added up, {key: how many commentators use it})."""
+    low, cap, _forms = word_counts(lib)
+    every, users = Counter(), Counter()
+    for b in low:
+        theirs = low[b] + cap[b]
+        every.update(theirs)
+        users.update(theirs.keys())
+    return every, users
+
+
 def distinctive_words(lib, author, n=12):
     """The words much commoner in an author's excerpts than in everyone
     else's: used often, mostly in lower case (not names), and by at least
@@ -5455,12 +5529,9 @@ def distinctive_words(lib, author, n=12):
         return []
     mine = low[a] + cap[a]
     total = sum(mine.values())
-    others, users = Counter(), Counter()
-    for b in low:
-        if b != a:
-            theirs = low[b] + cap[b]
-            others.update(theirs)
-            users.update(theirs.keys())
+    every, users_all = word_totals(lib)
+    others = every - mine
+    users = Counter({k: n - (k in mine) for k, n in users_all.items()})
     rest = sum(others.values()) or 1
     score = {k: (x / total) / ((others[k] + 5) / rest) for k, x in low[a].items()
              if x >= max(20, total / 25000) and len(k) > 3 and k not in NOT_WORDS and cap[a][k] < x * .3 and users[k] >= 4}
@@ -9580,7 +9651,9 @@ def sunday_page(lib, d, prev=None, nxt=None, days=()):
     preach or teach it."""
     r = d["readings"]
     name = d["name"] + (f' ({d["note"]})' if d.get("note") else "")
-    sections, toc, heard = [], [], set()
+    # heard keeps the order the voices came in, so that two commentators born
+    # the same year (Henry and Tong) are listed the same way every build.
+    sections, toc, heard = [], [], {}
     for kind, texts in (("gospel", r["gospel"]), ("others", list(dict.fromkeys(r["epistle"] + r["first_and_psalm"])))):
         for x in texts:
             slug = re.sub(r"[^a-z0-9]+", "-", x.lower()).strip("-")
@@ -9594,7 +9667,7 @@ def sunday_page(lib, d, prev=None, nxt=None, days=()):
                         have = merged.setdefault(wid, [])
                         have += [c for c in cs if c not in have]
             voices = [(wid, cs) for wid, cs in merged.items()]
-            heard.update(wid for wid in merged)
+            heard.update(dict.fromkeys(merged))
             rows = []
             for wid, cs in voices:
                 a = lib.author_of(wid)
