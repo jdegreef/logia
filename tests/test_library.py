@@ -1619,11 +1619,30 @@ class Site(unittest.TestCase):
         quotes = page["hasPart"]
         self.assertEqual({q["url"].split("#")[1] for q in quotes},
                          {c["id"] for c in lib.comments if c["start"] == "JHN.3.16"})
+        # Each Person and Book is given once, and the Quotations point to it by @id.
+        nodes = {x["@id"]: x for x in data["@graph"] if "@id" in x}
         for q in quotes:
             self.assertEqual(q["@type"], "Quotation")
-            self.assertTrue(q["creator"]["name"] and q["isPartOf"]["datePublished"])
+            self.assertTrue(nodes[q["creator"]["@id"]]["name"] and nodes[q["isPartOf"]["@id"]]["datePublished"])
             self.assertTrue(q["isBasedOn"].startswith("http"))
         self.assertIn("BreadcrumbList", [x["@type"] for x in data["@graph"]])
+
+    def test_pages_say_what_they_hold_for_search_engines(self):
+        def graph(*path):
+            text = self.read(os.path.join(*path, "index.html"))
+            ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1]
+            data = json.loads(ld.replace("<\\/", "</"))
+            return text, data.get("@graph", [data])
+        text, items = graph("jhn", "3")
+        self.assertIn('<meta property="og:locale" content="en_US">', text)
+        chapter = next(x for x in items if x["@type"] == "CollectionPage")
+        self.assertIn("https://logia.faith/jhn/3/16/", [x["url"] for x in chapter["mainEntity"]["itemListElement"]])
+        _text, items = graph("glossary")
+        terms = next(x for x in items if x["@type"] == "DefinedTermSet")["hasDefinedTerm"]
+        self.assertTrue(terms and all(x["url"].startswith("https://logia.faith/glossary/#") for x in terms))
+        text, items = graph("commentators", "calvin")
+        self.assertLessEqual(len(re.search(r"<title>(.*?)</title>", text)[1]), 70)
+        self.assertTrue(next(x for x in items if x["@type"] == "Person")["workExample"])
 
     def test_the_sitemap_dates_bible_pages_when_the_history_is_here(self):
         dates = build_site.git_dates()

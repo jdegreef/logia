@@ -1699,6 +1699,7 @@ def page(lib, title, body, path, current="", description="", scripts=(), styles=
 <meta name="description" content="{e(description)}">
 {f'<link rel="canonical" href="{own}">' if canonical else ""}{hreflang_links(path, alternates)}
 <meta property="og:site_name" content="Logia">
+<meta property="og:locale" content="{e(t("site.og_locale"))}">
 <meta property="og:type" content="website">{f'{chr(10)}<meta property="og:url" content="{own}">' if canonical else ""}
 <meta property="og:title" content="{e(full)}">
 <meta property="og:description" content="{e(description)}">
@@ -1753,6 +1754,10 @@ def organization_ld():
             "sameAs": ["https://github.com/jdegreef/logia"]}
 
 
+# The kinds of page that name Logia as their publisher.
+PUBLISHED = ("WebPage", "WebSite", "Dataset", "CollectionPage", "AboutPage")
+
+
 def json_ld(items):
     """schema.org data, one <script type="application/ld+json"> for the page.
     A WebPage, WebSite or Dataset names Logia as its publisher, and the
@@ -1760,8 +1765,8 @@ def json_ld(items):
     if not items:
         return ""
     items = list(items)
-    if any(x.get("@type") in ("WebPage", "WebSite", "Dataset") for x in items):
-        items = [{**x, "publisher": {"@id": ORG_ID}} if x.get("@type") in ("WebPage", "WebSite", "Dataset") else x
+    if any(x.get("@type") in PUBLISHED for x in items):
+        items = [{**x, "publisher": {"@id": ORG_ID}} if x.get("@type") in PUBLISHED else x
                  for x in items] + [organization_ld()]
     data = items[0] if len(items) == 1 else {"@context": "https://schema.org", "@graph": [
         {k: v for k, v in x.items() if k != "@context"} for x in items]}
@@ -3181,7 +3186,8 @@ def who_names_page(lib):
 {f'<section class="lg-block" id="catena"><h2>{e(t("names.catena"))}</h2><p class="lg-quiet">{e(t("names.catena_note"))}</p><ul class="lg-names-cat">{catena}</ul></section>' if catena else ""}
 <section class="lg-block"><h2>{e(t("names.how_title"))}</h2><p>{e(t("names.how"))}</p></section>
 </article>"""
-    return page(lib, t("names.heading"), body, "/who-names-whom/", current="/commentators/", description=t("names.dek"))
+    return page(lib, t("names.heading"), body, "/who-names-whom/", current="/commentators/", description=t("names.dek"),
+                ld=(breadcrumbs((t("commentators.title"), "/commentators/"), (t("names.heading"), "/who-names-whom/")),))
 
 
 @functools.lru_cache(maxsize=1)
@@ -3260,7 +3266,9 @@ def book_side_page(lib, book):
 <script type="application/json" id="sbk-data">{json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")}</script>
 </article>"""
     return page(lib, t("side.book_heading", book=name), body, f"/{book.lower()}/side-by-side/", current="/read/",
-                description=t("side.book_dek"))
+                description=t("side.book_description", book=name),
+                ld=(breadcrumbs((t("read.title"), "/read/"), (name, f"/{book.lower()}/"),
+                                (t("side.book_heading", book=name), f"/{book.lower()}/side-by-side/")),))
 
 
 def side_by_side_page(lib, book, chapter, comm):
@@ -3309,6 +3317,34 @@ def short_title(w):
         return title
     vol = re.search(r"Vol\. [IVX]+\W+(?:Part [IVX0-9]+\W+)?(?:St\. )?([A-Z][a-z]+)", title)
     return f"{head}, {vol[1]}" if vol else head
+
+
+def work_label(w):
+    """A work's title as people search for it, for page titles: the part
+    before the colon, without its volume or "by" line ("Commentary on the
+    Whole Bible", not "Commentary on the Whole Bible, Volume VI (Acts to
+    Revelation): Romans, by John Evans"). Its page keeps the whole title."""
+    title = re.sub(r",? by [A-Z][\w. ]+$", "", w["title"])
+    head = re.sub(r",? (?:Volume|Vol\.) [IVX0-9]+.*$", "", title.split(":")[0])
+    return head.rstrip(". ").strip()
+
+
+def work_book_names(lib, comments):
+    """The names of the books of the Bible a work's excerpts are on, in Bible order."""
+    canon = list(lib.books)
+    return [lib.books[b]["en"] for b in sorted({ref_parts(c["start"])[0] for c in comments}, key=canon.index)]
+
+
+def work_head_title(lib, wid, comments):
+    """A work page's <title>: who, on which books, then the work
+    ("John Evans on Romans: Commentary on the Whole Bible"), the words
+    people search with; a long title loses all after the label's first comma."""
+    a, w = lib.author_of(wid), lib.works[wid]
+    label, books = work_label(w), name_list(work_book_names(lib, comments))
+    title = t("work.head_title", name=a["name"], books=books, title=label)
+    if len(title) > 70 + len(" · Logia") and ", " in label:
+        title = t("work.head_title", name=a["name"], books=books, title=label.split(", ")[0])
+    return title
 
 
 def first_voice_html(c, peek, loading):
@@ -3490,9 +3526,20 @@ def chapter_page(lib, book, chapter, all_chapters):
     names = [c["short_name"] or c["author"] for c in commentaries]
     names = ", ".join(names[:3]) if len(names) <= 3 else t("chapter.head_more", names=", ".join(names[:3]), n=len(names) - 3)
     head_title = t("chapter.head_title", book=name, chapter=chapter, names=names) if commentaries else None
+    # The chapter as a collection of its verse pages (those where an excerpt
+    # begins, the ones search engines are given), and what it is about.
+    starts = sorted({ref_parts(c["start"])[2] for c in lib.by_chapter.get((book, chapter), [])
+                     if ref_parts(c["start"])[:2] == (book, chapter)})
+    ld = (crumbs,)
+    if starts:
+        here = f"{one(name)} {chapter}"
+        collection = collection_ld(here, chapter_url(book, chapter),
+                                   [(verse_ref(lib, book, chapter, v), verse_url(book, chapter, v)) for v in starts])
+        collection["about"] = {"@type": "CreativeWork", "name": here, "isPartOf": {"@type": "Book", "name": name}}
+        ld = (collection, crumbs)
     # A chapter with no commentary is only the Bible text, which
     # openwordbible.org publishes: it stays readable, out of search (indexed()).
-    return page(lib, f"{one(name)} {chapter}", body, chapter_url(book, chapter), current="/read/", ld=(crumbs,), head_title=head_title,
+    return page(lib, f"{one(name)} {chapter}", body, chapter_url(book, chapter), current="/read/", ld=ld, head_title=head_title,
                 description=description, noindex=not indexed(lib, chapter_url(book, chapter)), scripts=("sheets.js", "reader.js"), preload=(comm_url,) if comm_url and not parts else (),
                 skip_to=("#panel", t("site.skip_commentary"))), panel, comm
 
@@ -3881,7 +3928,7 @@ def breadcrumbs_ld(items):
 def person_ld(author, ids=None):
     """schema.org Person for a commentator: their page and dates, and their
     Wikidata item and Wikipedia article where library/identifiers.json has them."""
-    out = {"@context": "https://schema.org", "@type": "Person", "name": author["name"],
+    out = {"@context": "https://schema.org", "@type": "Person", "@id": person_id(author), "name": author["name"],
            "url": SITE_URL + f'/commentators/{author["id"]}/', "deathDate": f'{author["died"]:04d}'}
     if not author["dates"].lstrip().startswith("c."):      # "c. 347-407": the birth year is a guess
         out["birthDate"] = f"{born(author):04d}"
@@ -3891,6 +3938,16 @@ def person_ld(author, ids=None):
     if portraits().get(author["id"]) and os.path.exists(os.path.join(WEB, "portraits", f'{author["id"]}.jpg')):
         out["image"] = SITE_URL + f'/portraits/{author["id"]}.jpg'
     return out
+
+
+def person_id(author):
+    """The @id of a commentator's Person: one node however many pages name them."""
+    return SITE_URL + f'/commentators/{author["id"]}/#person'
+
+
+def book_id(wid):
+    """The @id of a work's Book."""
+    return SITE_URL + f"/works/{wid}/#book"
 
 
 def same_as(ids):
@@ -3905,23 +3962,27 @@ def work_ld(lib, wid):
     w = lib.works[wid]
     ids = lib.work_identifiers.get(wid, {})
     same = [w["full_text_url"]] + ([f"https://www.wikidata.org/wiki/{ids['wikidata']}"] if ids.get("wikidata") else [])
-    return {"@type": "Book", "name": w["title"], "url": SITE_URL + f"/works/{wid}/", "bookEdition": w["edition"],
+    a = lib.author_of(wid)
+    return {"@type": "Book", "@id": book_id(wid), "name": w["title"], "url": SITE_URL + f"/works/{wid}/", "bookEdition": w["edition"],
             "datePublished": str(w["published"]), "inLanguage": LANG, "sameAs": same if len(same) > 1 else same[0],
-            "author": {"@type": "Person", "name": lib.author_of(wid)["name"]}, "isAccessibleForFree": True}
+            "author": {"@type": "Person", "@id": person_id(a), "name": a["name"]}, "isAccessibleForFree": True}
 
 
 def verse_ld(lib, ref, path, voices, verse, book_name=None, chapter_name=None):
     """schema.org data for a verse page: each excerpt printed on it in full
-    as a Quotation, by its commentator, from its edition."""
-    parts = []
+    as a Quotation, by its commentator, from its edition. Each Person and
+    Book is given once and the Quotations point to it by @id, so a verse
+    with ten excerpts from one work doesn't repeat the work ten times."""
+    parts, nodes = [], {}
     for wid, cs in voices:
         a = lib.author_of(wid)
-        creator = {k: v for k, v in person_ld(a, lib.identifiers.get(a["id"])).items() if k != "@context"}
         for c in cs:
             if ref_parts(c["start"])[2] != verse:
                 continue                    # printed in full on the verse it begins at
+            nodes.setdefault(person_id(a), {k: v for k, v in person_ld(a, lib.identifiers.get(a["id"])).items() if k != "@context"})
+            nodes.setdefault(book_id(wid), work_ld(lib, wid))
             parts.append({"@type": "Quotation", "url": SITE_URL + path + "#" + c["id"],
-                          "text": opening_words(c, 60), "creator": creator, "isPartOf": work_ld(lib, wid),
+                          "text": opening_words(c, 60), "creator": {"@id": person_id(a)}, "isPartOf": {"@id": book_id(wid)},
                           "isBasedOn": c["source_url"], "about": ref})
     out = {"@context": "https://schema.org", "@type": "WebPage", "name": ref, "url": SITE_URL + path,
            "inLanguage": LANG, "isAccessibleForFree": True, "hasPart": parts}
@@ -3930,7 +3991,7 @@ def verse_ld(lib, ref, path, voices, verse, book_name=None, chapter_name=None):
         # Bible; and the chapter page it belongs to.
         out["about"] = {"@type": "CreativeWork", "name": ref, "isPartOf": {"@type": "Book", "name": book_name}}
         out["isPartOf"] = {"@type": "WebPage", "name": chapter_name, "url": SITE_URL + path.rsplit("/", 2)[0] + "/"}
-    return out
+    return [out, *nodes.values()]
 
 
 def voice_head(author, ref):
@@ -4161,15 +4222,18 @@ def verse_page(lib, book, chapter, verse, bible, pages_here, cited_by):
     # "Romans 8:28 meaning", the words people search, then who comments on it.
     title = (t("verse.title_single", ref=ref, name=names[0]) if len(names) == 1
              else t("verse.title", ref=ref, n=len(names), first=names[0], last=names[-1]))
-    description = (t("verse.description", ref=ref, text=snippet(text, 16), names=name_list(names)) if text
-                   else t("verse.description_gap", ref=ref, names=name_list(names)))
+    # Who comments first, then the verse: a results page cuts a description
+    # near 160 letters, and the names are what a searcher clicks for.
+    who = name_list(names if len(names) <= 5 else names[:4] + [t("chapter.more_names", n=len(names) - 4)])
+    description = (t("verse.description", ref=ref, text=snippet(text, 16), names=who) if text
+                   else t("verse.description_gap", ref=ref, names=who))
     # A verse where every excerpt began on an earlier verse (printed in full
     # there) repeats that verse's page: readers keep it, search engines don't.
     begins = any(int(ref_parts(c["start"])[1]) == chapter and int(ref_parts(c["start"])[2]) == verse
                  for _w, cs in voices for c in cs)
     return page(lib, title, body, verse_url(book, chapter, verse), label=ref,
                 noindex=not begins, current="/read/", description=description, skip_to=("#voices", t("site.skip_commentary")) if voices else None,
-                ld=(verse_ld(lib, ref, verse_url(book, chapter, verse), voices, verse, name, chapter_name), crumbs))
+                ld=(*verse_ld(lib, ref, verse_url(book, chapter, verse), voices, verse, name, chapter_name), crumbs))
 
 
 def voice_filters(authors):
@@ -4520,8 +4584,11 @@ def passage_page(lib, book, heading, start, end, voices, occasion=None):
 </article>
 <script type="application/ld+json">{breadcrumbs_ld(crumbs)}</script>"""
     whole = whole_chapter(book, start, end) and not occasion
+    # What the page is about: the passage, as a part of its book of the Bible.
+    about = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": SITE_URL + path, "inLanguage": LANG,
+             "isAccessibleForFree": True, "about": {"@type": "CreativeWork", "name": ref, "isPartOf": {"@type": "Book", "name": name}}}
     return page(lib, title, body, path, current="/read/", description=description, head_title=head_title,
-                canonical_path=chapter_url(book, start[0]) if whole else None)
+                canonical_path=chapter_url(book, start[0]) if whole else None, ld=() if whole else (about,))
 
 
 def passage_keys(book, start, end):
@@ -5921,13 +5988,21 @@ def author_page(lib, author):
 {differs}{related}{about}{neighbours}
 {last_line()}
 </div>"""
-    books = " · ".join(lib.books[b]["en"] for b in covered)
-    person = {**person_ld(author, lib.identifiers.get(aid)), "description": author["bio"].split("\n\n")[0]}
+    # The title names at most four books (search engines cut it near 60
+    # letters); the description names them all, after who the person was.
+    every = [lib.books[b]["en"] for b in covered]
+    books = name_list(every if len(every) <= 4 else every[:3] + [t("chapter.more_names", n=len(every) - 3)])
+    first_para = author["bio"].split("\n\n")[0]
+    # Their works in Logia, so a search for the person reaches what they wrote.
+    person = {**person_ld(author, lib.identifiers.get(aid)), "description": first_para,
+              "workExample": [{"@type": "Book", "@id": book_id(w), "name": lib.works[w]["title"], "url": SITE_URL + f"/works/{w}/"}
+                              for w in works]}
     crumbs = breadcrumbs((t("commentators.title"), "/commentators/"), (name, f'/commentators/{aid}/'))
     return page(lib, name, body, f'/commentators/{aid}/', current="/commentators/",
-                head_title=t("commentators.head_title", name=name, books=books) if books else None,
+                head_title=t("commentators.head_title", name=name, books=books) if every else None,
                 ld=(person, crumbs),
-                description=author["bio"].split("\n\n")[0])
+                description=t("commentators.description", name=name, dates=en_dash(author["dates"]), bio=first_para,
+                              n=f"{len(comments):,}", books=name_list(every)) if every else first_para)
 
 
 def rights_pills(w):
@@ -6204,8 +6279,10 @@ def work_page(lib, wid):
     crumbs = breadcrumbs((t("commentators.title"), "/commentators/"), (a["name"], f'/commentators/{a["id"]}/'),
                          (w["title"], f"/works/{wid}/"))
     return page(lib, w["title"], body, f"/works/{wid}/", current="/commentators/", ld=(book, crumbs),
-                head_title=t("work.head_title", name=short_name(a), title=w["title"]),
-                description=f'{a["name"]}, {w["title"]}: {len(comments)} excerpts in Logia.', meta=citation_meta(a, w))
+                head_title=work_head_title(lib, wid, comments), card=f'commentator-{a["id"]}.png',
+                description=t("work.description", title=work_label(w), name=a["name"], dates=en_dash(a["dates"]),
+                              year=w["published"], n=f"{len(comments):,}", books=name_list(work_book_names(lib, comments))),
+                meta=citation_meta(a, w))
 
 
 def citation_meta(a, w, part=""):
@@ -6414,8 +6491,19 @@ def work_chapter_page(lib, wid, book, chapter, comments):
 </article></div>"""
     crumbs = breadcrumbs((t("commentators.title"), "/commentators/"), (a["name"], f'/commentators/{a["id"]}/'),
                          (w["title"], f"/works/{wid}/"), (name, work_chapter_url(wid, book, chapter)))
-    return page(lib, f'{a["name"]} on {name}', body, work_chapter_url(wid, book, chapter), current="/commentators/",
-                ld=(crumbs,), description=t("work.chapter_description", name=a["name"], title=w["title"], chapter=name, n=len(here)))
+    # What the page is: one chapter of a work, by its commentator, about a
+    # chapter of the Bible.
+    own = SITE_URL + work_chapter_url(wid, book, chapter)
+    about = {"@context": "https://schema.org", "@type": "WebPage", "name": t("work.chapter_title", name=a["name"], chapter=name),
+             "url": own, "inLanguage": LANG, "isAccessibleForFree": True,
+             "about": {"@type": "CreativeWork", "name": name, "isPartOf": {"@type": "Book", "name": lib.books[book]["en"]}},
+             "mainEntity": {"@type": "Chapter", "name": name, "url": own, "author": {"@id": person_id(a)},
+                            "isPartOf": work_ld(lib, wid)}}
+    return page(lib, t("work.chapter_title", name=a["name"], chapter=name), body, work_chapter_url(wid, book, chapter),
+                current="/commentators/", ld=(about, crumbs), card=f'commentator-{a["id"]}.png',
+                head_title=t("work.chapter_head_title", name=a["name"], chapter=name),
+                description=t("work.chapter_description", name=a["name"], title=work_label(w), year=w["published"],
+                              chapter=name, n=len(here)))
 
 
 def text_titled(x):
@@ -6995,7 +7083,8 @@ def colophon_page(lib):
 <div class="prose">{paras}</div>
 <p class="lg-colophon-end">{e(t("beauty.colophon_end", n=f"{len(lib.comments):,}", date=datetime.date.today().isoformat()))}</p>
 </article>"""
-    return page(lib, t("beauty.colophon_title"), body, "/colophon/", current="/about/", description=t("beauty.colophon_description"))
+    return page(lib, t("beauty.colophon_title"), body, "/colophon/", current="/about/", description=t("beauty.colophon_description"),
+                ld=(breadcrumbs((t("about.title"), "/about/"), (t("beauty.colophon_title"), "/colophon/")),))
 
 
 def design_page(lib):
@@ -7042,7 +7131,10 @@ def about_page(lib):
 <h1>{e(t("about.heading"))}</h1><p class="dek">{e(t("about.dek"))}</p>{about_stats(lib)}</header>
 <div class="lg-ab-layout"><nav class="lg-ab-toc" aria-label="{e(t("about.toc"))}"><p class="label">{e(t("about.toc"))}</p><ul>{toc}</ul></nav>
 <div class="prose lg-ab">{parts}</div></div>"""
-    return page(lib, t("about.title"), body, "/about/", current="/about/", description=t("about.description"))
+    about = {"@context": "https://schema.org", "@type": "AboutPage", "name": t("about.title"), "url": SITE_URL + "/about/",
+             "inLanguage": LANG, "about": {"@id": ORG_ID}}
+    return page(lib, t("about.title"), body, "/about/", current="/about/", description=t("about.description"),
+                ld=(about, breadcrumbs((t("about.title"), "/about/"))))
 
 
 # --- Collections (/<book>/<id>/): passages that belong together -------------
@@ -7893,8 +7985,16 @@ def guide_page(lib, g):
 {f'<nav class="lg-block"><ol class="lg-guide-toc">{toc}</ol></nav>' if toc else ""}{az}
 {"".join(parts)}
 </article>"""
+    # A glossary's entries as schema.org DefinedTerms, each at its own anchor:
+    # the shape a definition question ("what does Paraclete mean") is answered from.
+    terms = [x for grp in g.get("groups", []) for x in grp["terms"]]
+    term_set = ({"@context": "https://schema.org", "@type": "DefinedTermSet", "@id": SITE_URL + g["path"] + "#terms",
+                 "name": g["title"], "url": SITE_URL + g["path"], "inLanguage": LANG, "hasDefinedTerm": [
+                     {"@type": "DefinedTerm", "name": x["term"], "description": x["text"],
+                      "url": SITE_URL + g["path"] + "#" + gloss_id(x["term"]), "inDefinedTermSet": {"@id": SITE_URL + g["path"] + "#terms"}}
+                     for x in terms]},) if terms else ()
     return page(lib, g["title"], body, g["path"], current="/read/", head_title=g["head_title"] + " · Logia",
-                description=g["description"], ld=(breadcrumbs(*([(name, f"/{book.lower()}/")] if book else []), (g["title"], g["path"])),))
+                description=g["description"], ld=(*term_set, breadcrumbs(*([(name, f"/{book.lower()}/")] if book else []), (g["title"], g["path"]))))
 
 
 # --- Creeds and councils (/creeds/, /creeds/<id>/) ---------------------------
@@ -8071,7 +8171,9 @@ def creeds_index(lib):
 <ul class="lg-creed-list">{"".join(map(row, rest))}</ul></section>
 </article>"""
     return page(lib, t("creeds.index_title"), body, "/creeds/", current="/read/",
-                head_title=t("creeds.index_title") + " · Logia", description=t("creeds.index_dek"))
+                head_title=t("creeds.index_title") + " · Logia", description=t("creeds.index_dek"),
+                ld=(collection_ld(t("creeds.index_title"), "/creeds/", [(d["title"], creed_url(d)) for d in shared + rest]),
+                    breadcrumbs((t("creeds.index_title"), "/creeds/"))))
 
 
 # --- Where the churches read a passage differently (/differ/<id>/) ------------
@@ -8248,7 +8350,7 @@ def differ_index(lib):
 {held}
 </article>"""
     return page(lib, t("differ.index_title"), body, "/differ/", current="/read/", head_title=t("differ.index_title") + " · Logia",
-                description=t("differ.index_dek"))
+                description=t("differ.index_dek"), ld=(breadcrumbs((t("differ.index_title"), "/differ/")),))
 
 
 # --- The most-discussed verses (/<book>/most-discussed/) ----------------------
@@ -8695,7 +8797,8 @@ def most_discussed_all(lib, top=100, shown=25):
 </article>"""
     first = ranked[0]
     return page(lib, t("most.all_heading"), body, "/most-discussed/", current="/read/",
-                description=t("most.all_description", ref=verse_ref(lib, *first[0]), n=first[1]))
+                description=t("most.all_description", ref=verse_ref(lib, *first[0]), n=first[1]),
+                ld=(breadcrumbs((t("most.all_heading"), "/most-discussed/")),))
 
 
 # --- Open data (/open-data/ and /downloads/) ---------------------------------

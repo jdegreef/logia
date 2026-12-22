@@ -562,6 +562,8 @@ def scripture_index_page(lib, wid):
 {body or f'<p class="lg-quiet">{e(t("scripture_index.none"))}</p>'}"""
     path = f"/works/{wid}/scripture/"
     return B.page(lib, f'{t("scripture_index.heading")}: {a["name"]}, {w["title"]}', html_body, path, current="/commentators/",
+                  head_title=t("scripture_index.head_title", name=a["name"],
+                               books=B.name_list(B.work_book_names(lib, [c for c in lib.comments if c["work"] == wid]))), card=f'commentator-{a["id"]}.png',
                   description=t("scripture_index.description", name=a["name"], title=w["title"], n=f"{len(by_ref):,}"),
                   ld=(B.breadcrumbs((a["name"], f'/commentators/{a["id"]}/'), (w["title"], f"/works/{wid}/"),
                                     (t("scripture_index.heading"), path)),))
