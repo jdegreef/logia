@@ -1335,24 +1335,6 @@
    "status": "detected"
   },
   {
-   "in": "godet-romans.ROM.1.28.2",
-   "at": 298,
-   "text": "ver. 32",
-   "start": "ROM.1.32",
-   "end": "ROM.1.32",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
-   "in": "godet-romans.ROM.1.28.2",
-   "at": 474,
-   "text": "ver. 32",
-   "start": "ROM.1.32",
-   "end": "ROM.1.32",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
    "in": "godet-romans.ROM.1.32.1",
    "at": 529,
    "text": "ver. 19",
@@ -8760,15 +8742,6 @@
    "status": "detected"
   },
   {
-   "in": "godet-romans.ROM.7.3.2",
-   "at": 1493,
-   "text": "ver. 4",
-   "start": "ROM.7.4",
-   "end": "ROM.7.4",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
    "in": "godet-romans.ROM.7.4.1",
    "at": 807,
    "text": "ver. 6",
@@ -11811,15 +11784,6 @@
    "status": "detected"
   },
   {
-   "in": "godet-romans.ROM.9.13.3",
-   "at": 944,
-   "text": "vv. 19-24",
-   "start": "ROM.9.19",
-   "end": "ROM.9.24",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
    "in": "godet-romans.ROM.9.14-16.1",
    "at": 399,
    "text": "ver. 14",
@@ -13593,15 +13557,6 @@
    "status": "detected"
   },
   {
-   "in": "godet-romans.ROM.11.27.1",
-   "at": 754,
-   "text": "ver. 28",
-   "start": "ROM.11.28",
-   "end": "ROM.11.28",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
    "in": "godet-romans.ROM.11.28-29.1",
    "at": 497,
    "text": "v. 10",
@@ -13652,15 +13607,6 @@
    "text": "ver. 2",
    "start": "ROM.11.2",
    "end": "ROM.11.2",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
-   "in": "godet-romans.ROM.11.30-31.1",
-   "at": 948,
-   "text": "ver. 31",
-   "start": "ROM.11.31",
-   "end": "ROM.11.31",
    "found": "pattern",
    "status": "detected"
   },

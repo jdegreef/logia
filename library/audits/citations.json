@@ -1,6 +1,6 @@
 {
  "about": "Scripture references printed after a quotation whose words fit another verse much better (scripts/audit_library.py). Each is a place to check first, not a verdict; only a person sets a citation's status. 'fit' is the share of the quotation's words found in the verse 'fits', 'fit_cited' in the verse cited.",
- "tested": 5714,
+ "tested": 5713,
  "flags": [
   {
    "in": "augustine-psalms.PSA.17.6.1",
@@ -606,17 +606,6 @@
    "fit": 1.0,
    "fit_cited": 0.0,
    "quoted": "After we have done the will of God, we receive the promise."
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.7.26.1",
-   "at": 703,
-   "text": "Neh. xiii. 16",
-   "start": "NEH.13.16",
-   "end": "NEH.13.16",
-   "fits": "NEH.13.26",
-   "fit": 0.91,
-   "fit_cited": 0.0,
-   "quoted": "among many nations there was no king like him, who was beloved of his God; nevertheless even him did outlandish women cause to err."
   },
   {
    "in": "bridges-ecclesiastes.ECC.8.11.5",

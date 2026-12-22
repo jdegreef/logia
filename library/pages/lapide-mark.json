@@ -1,0 +1,908 @@
+{
+ "work": "lapide-mark",
+ "about": "The leaf of the archive.org scan each excerpt begins on (counted from 0) and the page number printed on it, found by scripts/find_pages.py. Excerpts not found are left out.",
+ "scans": [
+  {
+   "id": "greatcommentaryo03lapi",
+   "files": [
+    {
+     "url": "https://archive.org/download/greatcommentaryo03lapi/greatcommentaryo03lapi_hocr_pageindex.json.gz",
+     "sha256": "7638ea69c7a19824f127c8e89dabed2682425bf4feded7947a256e6330a70a56"
+    },
+    {
+     "url": "https://archive.org/download/greatcommentaryo03lapi/greatcommentaryo03lapi_hocr_searchtext.txt.gz",
+     "sha256": "70fa8c8d421c05e7be7433ee3ead5943ebaca61d55e5423dae8ab48bf50cf7c6"
+    },
+    {
+     "url": "https://archive.org/download/greatcommentaryo03lapi/greatcommentaryo03lapi_page_numbers.json",
+     "sha256": "cbaf084ebfac2b79df4cc7aef6edf476161308c3bddc70835f7e4b850b9809ba"
+    }
+   ]
+  }
+ ],
+ "retrieved": "2026-12-22",
+ "found": 176,
+ "missed": 0,
+ "pages": {
+  "lapide-mark.MRK.1.1.1": [
+   "greatcommentaryo03lapi",
+   376,
+   "367"
+  ],
+  "lapide-mark.MRK.1.2-3.1": [
+   "greatcommentaryo03lapi",
+   377,
+   "368"
+  ],
+  "lapide-mark.MRK.1.2-3.2": [
+   "greatcommentaryo03lapi",
+   377,
+   "368"
+  ],
+  "lapide-mark.MRK.1.4.1": [
+   "greatcommentaryo03lapi",
+   378,
+   "369"
+  ],
+  "lapide-mark.MRK.1.12.1": [
+   "greatcommentaryo03lapi",
+   378,
+   "369"
+  ],
+  "lapide-mark.MRK.1.13.1": [
+   "greatcommentaryo03lapi",
+   378,
+   "369"
+  ],
+  "lapide-mark.MRK.1.14.1": [
+   "greatcommentaryo03lapi",
+   379,
+   "370"
+  ],
+  "lapide-mark.MRK.1.15.1": [
+   "greatcommentaryo03lapi",
+   379,
+   "370"
+  ],
+  "lapide-mark.MRK.1.19.1": [
+   "greatcommentaryo03lapi",
+   380,
+   "371"
+  ],
+  "lapide-mark.MRK.1.23.1": [
+   "greatcommentaryo03lapi",
+   380,
+   "371"
+  ],
+  "lapide-mark.MRK.1.24.1": [
+   "greatcommentaryo03lapi",
+   381,
+   "372"
+  ],
+  "lapide-mark.MRK.1.24.2": [
+   "greatcommentaryo03lapi",
+   381,
+   "372"
+  ],
+  "lapide-mark.MRK.1.25.1": [
+   "greatcommentaryo03lapi",
+   382,
+   "373"
+  ],
+  "lapide-mark.MRK.1.25.2": [
+   "greatcommentaryo03lapi",
+   382,
+   "373"
+  ],
+  "lapide-mark.MRK.1.26.1": [
+   "greatcommentaryo03lapi",
+   383,
+   "374"
+  ],
+  "lapide-mark.MRK.1.26.2": [
+   "greatcommentaryo03lapi",
+   383,
+   "374"
+  ],
+  "lapide-mark.MRK.1.27.1": [
+   "greatcommentaryo03lapi",
+   384,
+   "375"
+  ],
+  "lapide-mark.MRK.1.32.1": [
+   "greatcommentaryo03lapi",
+   384,
+   "375"
+  ],
+  "lapide-mark.MRK.1.33.1": [
+   "greatcommentaryo03lapi",
+   384,
+   "375"
+  ],
+  "lapide-mark.MRK.1.34.1": [
+   "greatcommentaryo03lapi",
+   384,
+   "375"
+  ],
+  "lapide-mark.MRK.1.35.1": [
+   "greatcommentaryo03lapi",
+   384,
+   "375"
+  ],
+  "lapide-mark.MRK.1.43.1": [
+   "greatcommentaryo03lapi",
+   385,
+   "376"
+  ],
+  "lapide-mark.MRK.1.44.1": [
+   "greatcommentaryo03lapi",
+   385,
+   "376"
+  ],
+  "lapide-mark.MRK.1.45.1": [
+   "greatcommentaryo03lapi",
+   385,
+   "376"
+  ],
+  "lapide-mark.MRK.2.1.1": [
+   "greatcommentaryo03lapi",
+   386,
+   "377"
+  ],
+  "lapide-mark.MRK.2.2.1": [
+   "greatcommentaryo03lapi",
+   386,
+   "377"
+  ],
+  "lapide-mark.MRK.2.5.1": [
+   "greatcommentaryo03lapi",
+   386,
+   "377"
+  ],
+  "lapide-mark.MRK.2.14.1": [
+   "greatcommentaryo03lapi",
+   386,
+   "377"
+  ],
+  "lapide-mark.MRK.2.26.1": [
+   "greatcommentaryo03lapi",
+   387,
+   "378"
+  ],
+  "lapide-mark.MRK.2.26.2": [
+   "greatcommentaryo03lapi",
+   388,
+   "379"
+  ],
+  "lapide-mark.MRK.2.28.1": [
+   "greatcommentaryo03lapi",
+   388,
+   "379"
+  ],
+  "lapide-mark.MRK.3.4.1": [
+   "greatcommentaryo03lapi",
+   389,
+   "380"
+  ],
+  "lapide-mark.MRK.3.4.2": [
+   "greatcommentaryo03lapi",
+   390,
+   "381"
+  ],
+  "lapide-mark.MRK.3.5.1": [
+   "greatcommentaryo03lapi",
+   390,
+   "381"
+  ],
+  "lapide-mark.MRK.3.5.2": [
+   "greatcommentaryo03lapi",
+   391,
+   "382"
+  ],
+  "lapide-mark.MRK.3.9.1": [
+   "greatcommentaryo03lapi",
+   391,
+   "382"
+  ],
+  "lapide-mark.MRK.3.10.1": [
+   "greatcommentaryo03lapi",
+   391,
+   "382"
+  ],
+  "lapide-mark.MRK.3.11.1": [
+   "greatcommentaryo03lapi",
+   391,
+   "382"
+  ],
+  "lapide-mark.MRK.3.11.2": [
+   "greatcommentaryo03lapi",
+   392,
+   "383"
+  ],
+  "lapide-mark.MRK.3.17.1": [
+   "greatcommentaryo03lapi",
+   393,
+   "384"
+  ],
+  "lapide-mark.MRK.3.17.2": [
+   "greatcommentaryo03lapi",
+   394,
+   "385"
+  ],
+  "lapide-mark.MRK.3.21.1": [
+   "greatcommentaryo03lapi",
+   394,
+   "385"
+  ],
+  "lapide-mark.MRK.4.10.1": [
+   "greatcommentaryo03lapi",
+   395,
+   "386"
+  ],
+  "lapide-mark.MRK.4.21.1": [
+   "greatcommentaryo03lapi",
+   395,
+   "386"
+  ],
+  "lapide-mark.MRK.4.22.1": [
+   "greatcommentaryo03lapi",
+   395,
+   "386"
+  ],
+  "lapide-mark.MRK.4.24.1": [
+   "greatcommentaryo03lapi",
+   396,
+   "387"
+  ],
+  "lapide-mark.MRK.4.25.1": [
+   "greatcommentaryo03lapi",
+   396,
+   "387"
+  ],
+  "lapide-mark.MRK.4.26.1": [
+   "greatcommentaryo03lapi",
+   397,
+   "388"
+  ],
+  "lapide-mark.MRK.4.27.1": [
+   "greatcommentaryo03lapi",
+   397,
+   "388"
+  ],
+  "lapide-mark.MRK.4.27.2": [
+   "greatcommentaryo03lapi",
+   397,
+   "388"
+  ],
+  "lapide-mark.MRK.4.28.1": [
+   "greatcommentaryo03lapi",
+   398,
+   "389"
+  ],
+  "lapide-mark.MRK.4.29.1": [
+   "greatcommentaryo03lapi",
+   399,
+   "390"
+  ],
+  "lapide-mark.MRK.4.33.1": [
+   "greatcommentaryo03lapi",
+   399,
+   "390"
+  ],
+  "lapide-mark.MRK.4.36.1": [
+   "greatcommentaryo03lapi",
+   399,
+   "390"
+  ],
+  "lapide-mark.MRK.5.7.1": [
+   "greatcommentaryo03lapi",
+   401,
+   "392"
+  ],
+  "lapide-mark.MRK.5.9.1": [
+   "greatcommentaryo03lapi",
+   401,
+   "392"
+  ],
+  "lapide-mark.MRK.5.25.1": [
+   "greatcommentaryo03lapi",
+   401,
+   "392"
+  ],
+  "lapide-mark.MRK.5.28.1": [
+   "greatcommentaryo03lapi",
+   402,
+   "393"
+  ],
+  "lapide-mark.MRK.5.30.1": [
+   "greatcommentaryo03lapi",
+   403,
+   "394"
+  ],
+  "lapide-mark.MRK.5.33.1": [
+   "greatcommentaryo03lapi",
+   404,
+   "395"
+  ],
+  "lapide-mark.MRK.5.34.1": [
+   "greatcommentaryo03lapi",
+   404,
+   "395"
+  ],
+  "lapide-mark.MRK.5.39.1": [
+   "greatcommentaryo03lapi",
+   404,
+   "395"
+  ],
+  "lapide-mark.MRK.5.42.1": [
+   "greatcommentaryo03lapi",
+   405,
+   "396"
+  ],
+  "lapide-mark.MRK.5.43.1": [
+   "greatcommentaryo03lapi",
+   405,
+   "396"
+  ],
+  "lapide-mark.MRK.6.1.1": [
+   "greatcommentaryo03lapi",
+   406,
+   "397"
+  ],
+  "lapide-mark.MRK.6.2.1": [
+   "greatcommentaryo03lapi",
+   406,
+   "397"
+  ],
+  "lapide-mark.MRK.6.5.1": [
+   "greatcommentaryo03lapi",
+   406,
+   "397"
+  ],
+  "lapide-mark.MRK.6.6.1": [
+   "greatcommentaryo03lapi",
+   406,
+   "397"
+  ],
+  "lapide-mark.MRK.6.13.1": [
+   "greatcommentaryo03lapi",
+   407,
+   "398"
+  ],
+  "lapide-mark.MRK.6.13.2": [
+   "greatcommentaryo03lapi",
+   407,
+   "398"
+  ],
+  "lapide-mark.MRK.6.16.1": [
+   "greatcommentaryo03lapi",
+   408,
+   "399"
+  ],
+  "lapide-mark.MRK.6.17.1": [
+   "greatcommentaryo03lapi",
+   408,
+   "399"
+  ],
+  "lapide-mark.MRK.6.17.2": [
+   "greatcommentaryo03lapi",
+   409,
+   "400"
+  ],
+  "lapide-mark.MRK.6.17.3": [
+   "greatcommentaryo03lapi",
+   409,
+   "400"
+  ],
+  "lapide-mark.MRK.6.17.4": [
+   "greatcommentaryo03lapi",
+   410,
+   "401"
+  ],
+  "lapide-mark.MRK.6.20.1": [
+   "greatcommentaryo03lapi",
+   410,
+   "401"
+  ],
+  "lapide-mark.MRK.6.22.1": [
+   "greatcommentaryo03lapi",
+   411,
+   "402"
+  ],
+  "lapide-mark.MRK.6.25.1": [
+   "greatcommentaryo03lapi",
+   411,
+   "402"
+  ],
+  "lapide-mark.MRK.6.25.2": [
+   "greatcommentaryo03lapi",
+   412,
+   "403"
+  ],
+  "lapide-mark.MRK.6.26.1": [
+   "greatcommentaryo03lapi",
+   412,
+   "403"
+  ],
+  "lapide-mark.MRK.6.27.1": [
+   "greatcommentaryo03lapi",
+   413,
+   "404"
+  ],
+  "lapide-mark.MRK.6.27.2": [
+   "greatcommentaryo03lapi",
+   414,
+   "405"
+  ],
+  "lapide-mark.MRK.6.28.1": [
+   "greatcommentaryo03lapi",
+   414,
+   "405"
+  ],
+  "lapide-mark.MRK.6.28.2": [
+   "greatcommentaryo03lapi",
+   415,
+   "406"
+  ],
+  "lapide-mark.MRK.6.29.1": [
+   "greatcommentaryo03lapi",
+   416,
+   "407"
+  ],
+  "lapide-mark.MRK.7.2.1": [
+   "greatcommentaryo03lapi",
+   417,
+   "408"
+  ],
+  "lapide-mark.MRK.7.3.1": [
+   "greatcommentaryo03lapi",
+   417,
+   "408"
+  ],
+  "lapide-mark.MRK.7.4.1": [
+   "greatcommentaryo03lapi",
+   417,
+   "408"
+  ],
+  "lapide-mark.MRK.7.15.1": [
+   "greatcommentaryo03lapi",
+   418,
+   "409"
+  ],
+  "lapide-mark.MRK.7.19.1": [
+   "greatcommentaryo03lapi",
+   418,
+   "409"
+  ],
+  "lapide-mark.MRK.7.26.1": [
+   "greatcommentaryo03lapi",
+   418,
+   "409"
+  ],
+  "lapide-mark.MRK.7.32.1": [
+   "greatcommentaryo03lapi",
+   418,
+   "409"
+  ],
+  "lapide-mark.MRK.7.33.1": [
+   "greatcommentaryo03lapi",
+   418,
+   "409"
+  ],
+  "lapide-mark.MRK.7.34.1": [
+   "greatcommentaryo03lapi",
+   419,
+   "410"
+  ],
+  "lapide-mark.MRK.7.36.1": [
+   "greatcommentaryo03lapi",
+   420,
+   "411"
+  ],
+  "lapide-mark.MRK.7.37.1": [
+   "greatcommentaryo03lapi",
+   420,
+   "411"
+  ],
+  "lapide-mark.MRK.8.15.1": [
+   "greatcommentaryo03lapi",
+   421,
+   "412"
+  ],
+  "lapide-mark.MRK.8.23.1": [
+   "greatcommentaryo03lapi",
+   421,
+   "412"
+  ],
+  "lapide-mark.MRK.8.24.1": [
+   "greatcommentaryo03lapi",
+   422,
+   "413"
+  ],
+  "lapide-mark.MRK.8.24.2": [
+   "greatcommentaryo03lapi",
+   423,
+   "414"
+  ],
+  "lapide-mark.MRK.8.25.1": [
+   "greatcommentaryo03lapi",
+   423,
+   "414"
+  ],
+  "lapide-mark.MRK.8.25.2": [
+   "greatcommentaryo03lapi",
+   424,
+   "415"
+  ],
+  "lapide-mark.MRK.8.38.1": [
+   "greatcommentaryo03lapi",
+   424,
+   "415"
+  ],
+  "lapide-mark.MRK.9.1.1": [
+   "greatcommentaryo03lapi",
+   425,
+   "416"
+  ],
+  "lapide-mark.MRK.9.12.1": [
+   "greatcommentaryo03lapi",
+   426,
+   "417"
+  ],
+  "lapide-mark.MRK.9.15.1": [
+   "greatcommentaryo03lapi",
+   426,
+   "417"
+  ],
+  "lapide-mark.MRK.9.20.1": [
+   "greatcommentaryo03lapi",
+   426,
+   "417"
+  ],
+  "lapide-mark.MRK.9.30.1": [
+   "greatcommentaryo03lapi",
+   427,
+   "418"
+  ],
+  "lapide-mark.MRK.9.32.1": [
+   "greatcommentaryo03lapi",
+   427,
+   "418"
+  ],
+  "lapide-mark.MRK.9.38.1": [
+   "greatcommentaryo03lapi",
+   427,
+   "418"
+  ],
+  "lapide-mark.MRK.9.38.2": [
+   "greatcommentaryo03lapi",
+   428,
+   "419"
+  ],
+  "lapide-mark.MRK.9.39.1": [
+   "greatcommentaryo03lapi",
+   428,
+   "419"
+  ],
+  "lapide-mark.MRK.9.40.1": [
+   "greatcommentaryo03lapi",
+   429,
+   "420"
+  ],
+  "lapide-mark.MRK.9.41.1": [
+   "greatcommentaryo03lapi",
+   429,
+   "420"
+  ],
+  "lapide-mark.MRK.9.42.1": [
+   "greatcommentaryo03lapi",
+   429,
+   "420"
+  ],
+  "lapide-mark.MRK.9.43.1": [
+   "greatcommentaryo03lapi",
+   429,
+   "420"
+  ],
+  "lapide-mark.MRK.9.44.1": [
+   "greatcommentaryo03lapi",
+   430,
+   "421"
+  ],
+  "lapide-mark.MRK.9.49.1": [
+   "greatcommentaryo03lapi",
+   430,
+   "421"
+  ],
+  "lapide-mark.MRK.9.49.2": [
+   "greatcommentaryo03lapi",
+   430,
+   "421"
+  ],
+  "lapide-mark.MRK.9.49.3": [
+   "greatcommentaryo03lapi",
+   431,
+   "422"
+  ],
+  "lapide-mark.MRK.9.50.1": [
+   "greatcommentaryo03lapi",
+   432,
+   "423"
+  ],
+  "lapide-mark.MRK.9.50.2": [
+   "greatcommentaryo03lapi",
+   433,
+   "424"
+  ],
+  "lapide-mark.MRK.10.21.1": [
+   "greatcommentaryo03lapi",
+   434,
+   "425"
+  ],
+  "lapide-mark.MRK.10.24.1": [
+   "greatcommentaryo03lapi",
+   434,
+   "425"
+  ],
+  "lapide-mark.MRK.10.30.1": [
+   "greatcommentaryo03lapi",
+   435,
+   "426"
+  ],
+  "lapide-mark.MRK.10.32.1": [
+   "greatcommentaryo03lapi",
+   435,
+   "426"
+  ],
+  "lapide-mark.MRK.10.38.1": [
+   "greatcommentaryo03lapi",
+   436,
+   "427"
+  ],
+  "lapide-mark.MRK.10.42.1": [
+   "greatcommentaryo03lapi",
+   436,
+   "427"
+  ],
+  "lapide-mark.MRK.10.46.1": [
+   "greatcommentaryo03lapi",
+   436,
+   "427"
+  ],
+  "lapide-mark.MRK.10.52.1": [
+   "greatcommentaryo03lapi",
+   437,
+   "428"
+  ],
+  "lapide-mark.MRK.11.10.1": [
+   "greatcommentaryo03lapi",
+   438,
+   "429"
+  ],
+  "lapide-mark.MRK.11.16.1": [
+   "greatcommentaryo03lapi",
+   438,
+   "429"
+  ],
+  "lapide-mark.MRK.11.22.1": [
+   "greatcommentaryo03lapi",
+   439,
+   "430"
+  ],
+  "lapide-mark.MRK.12.1.1": [
+   "greatcommentaryo03lapi",
+   440,
+   "431"
+  ],
+  "lapide-mark.MRK.12.33.1": [
+   "greatcommentaryo03lapi",
+   440,
+   "431"
+  ],
+  "lapide-mark.MRK.12.34.1": [
+   "greatcommentaryo03lapi",
+   441,
+   "432"
+  ],
+  "lapide-mark.MRK.12.38.1": [
+   "greatcommentaryo03lapi",
+   441,
+   "432"
+  ],
+  "lapide-mark.MRK.12.40.1": [
+   "greatcommentaryo03lapi",
+   441,
+   "432"
+  ],
+  "lapide-mark.MRK.12.41.1": [
+   "greatcommentaryo03lapi",
+   441,
+   "432"
+  ],
+  "lapide-mark.MRK.12.42.1": [
+   "greatcommentaryo03lapi",
+   442,
+   "433"
+  ],
+  "lapide-mark.MRK.12.43.1": [
+   "greatcommentaryo03lapi",
+   442,
+   "433"
+  ],
+  "lapide-mark.MRK.12.43.2": [
+   "greatcommentaryo03lapi",
+   443,
+   "434"
+  ],
+  "lapide-mark.MRK.13.6.1": [
+   "greatcommentaryo03lapi",
+   444,
+   "435"
+  ],
+  "lapide-mark.MRK.13.11.1": [
+   "greatcommentaryo03lapi",
+   444,
+   "435"
+  ],
+  "lapide-mark.MRK.14.3.1": [
+   "greatcommentaryo03lapi",
+   445,
+   "436"
+  ],
+  "lapide-mark.MRK.14.5.1": [
+   "greatcommentaryo03lapi",
+   445,
+   "436"
+  ],
+  "lapide-mark.MRK.14.11.1": [
+   "greatcommentaryo03lapi",
+   446,
+   "437"
+  ],
+  "lapide-mark.MRK.14.13.1": [
+   "greatcommentaryo03lapi",
+   446,
+   "437"
+  ],
+  "lapide-mark.MRK.14.14.1": [
+   "greatcommentaryo03lapi",
+   446,
+   "437"
+  ],
+  "lapide-mark.MRK.14.23.1": [
+   "greatcommentaryo03lapi",
+   446,
+   "437"
+  ],
+  "lapide-mark.MRK.14.33.1": [
+   "greatcommentaryo03lapi",
+   446,
+   "437"
+  ],
+  "lapide-mark.MRK.14.36.1": [
+   "greatcommentaryo03lapi",
+   446,
+   "437"
+  ],
+  "lapide-mark.MRK.14.38.1": [
+   "greatcommentaryo03lapi",
+   447,
+   "438"
+  ],
+  "lapide-mark.MRK.14.41.1": [
+   "greatcommentaryo03lapi",
+   447,
+   "438"
+  ],
+  "lapide-mark.MRK.14.44.1": [
+   "greatcommentaryo03lapi",
+   447,
+   "438"
+  ],
+  "lapide-mark.MRK.14.47.1": [
+   "greatcommentaryo03lapi",
+   447,
+   "438"
+  ],
+  "lapide-mark.MRK.14.51.1": [
+   "greatcommentaryo03lapi",
+   447,
+   "438"
+  ],
+  "lapide-mark.MRK.14.52.1": [
+   "greatcommentaryo03lapi",
+   448,
+   "439"
+  ],
+  "lapide-mark.MRK.14.68.1": [
+   "greatcommentaryo03lapi",
+   448,
+   "439"
+  ],
+  "lapide-mark.MRK.14.70.1": [
+   "greatcommentaryo03lapi",
+   448,
+   "439"
+  ],
+  "lapide-mark.MRK.14.72.1": [
+   "greatcommentaryo03lapi",
+   449,
+   "440"
+  ],
+  "lapide-mark.MRK.15.25.1": [
+   "greatcommentaryo03lapi",
+   450,
+   "441"
+  ],
+  "lapide-mark.MRK.15.28.1": [
+   "greatcommentaryo03lapi",
+   450,
+   "441"
+  ],
+  "lapide-mark.MRK.15.42.1": [
+   "greatcommentaryo03lapi",
+   451,
+   "442"
+  ],
+  "lapide-mark.MRK.16.1.1": [
+   "greatcommentaryo03lapi",
+   452,
+   "443"
+  ],
+  "lapide-mark.MRK.16.6.1": [
+   "greatcommentaryo03lapi",
+   452,
+   "443"
+  ],
+  "lapide-mark.MRK.16.7.1": [
+   "greatcommentaryo03lapi",
+   452,
+   "443"
+  ],
+  "lapide-mark.MRK.16.8.1": [
+   "greatcommentaryo03lapi",
+   453,
+   "444"
+  ],
+  "lapide-mark.MRK.16.9.1": [
+   "greatcommentaryo03lapi",
+   453,
+   "444"
+  ],
+  "lapide-mark.MRK.16.13.1": [
+   "greatcommentaryo03lapi",
+   454,
+   "445"
+  ],
+  "lapide-mark.MRK.16.14.1": [
+   "greatcommentaryo03lapi",
+   454,
+   "445"
+  ],
+  "lapide-mark.MRK.16.15.1": [
+   "greatcommentaryo03lapi",
+   455,
+   "446"
+  ],
+  "lapide-mark.MRK.16.16.1": [
+   "greatcommentaryo03lapi",
+   455,
+   "446"
+  ],
+  "lapide-mark.MRK.16.16.2": [
+   "greatcommentaryo03lapi",
+   456,
+   "447"
+  ],
+  "lapide-mark.MRK.16.18.1": [
+   "greatcommentaryo03lapi",
+   457,
+   ""
+  ],
+  "lapide-mark.MRK.16.19.1": [
+   "greatcommentaryo03lapi",
+   458,
+   ""
+  ]
+ }
+}

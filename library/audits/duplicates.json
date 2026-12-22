@@ -1,11 +1,6 @@
 {
  "about": "Excerpts with the same words apart from punctuation and case (scripts/audit_library.py). 'same_work' are copied twice within one work; 'across_works' are usually one note a commentator printed for parallel passages (Calvin's Harmony of the Gospels under Matthew, Mark and Luke) and may be meant.",
- "same_work": [
-  [
-   "augustine.JHN.20.30-31.1",
-   "augustine.JHN.21.1.1"
-  ]
- ],
+ "same_work": [],
  "across_works": [
   [
    "calvin-luke.LUK.10.25-37.1",

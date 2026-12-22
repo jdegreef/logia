@@ -10,7 +10,7 @@
  "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
  "rights": {
   "basis": "public domain: published before 1931 (US)",
-  "worldwide": "to confirm: death dates of every author and editor named (life + 70 years); A. R. Fausset died in 1910"
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1910 (A. R. Fausset (d. 1910); death years from Wikidata, library/audits/rights.json)"
  },
  "source_kind": "digital",
  "notes": "Isaiah 1-66 are CCEL jfb x.xxiii ii-lxvii, a page a chapter (scripts/extract/isaiah/build_jfb.py). Every note is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '5, 6.' or '4-7.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a chapter or section ('Isa 1:1-31.') is on the verses it names; one that runs into the next chapter ('Isa 52:13-53:12') is on its verses in the first. Notes on the same verses are kept together in entries of up to about 350 words. Fausset numbers the verses as English Bibles do; each entry is set on the Open Word Bible's verses, which follow the Hebrew (English 9:1 is 8:23, and 64:1 is 63:19). The chapter headings and the introduction to the book are left out.",

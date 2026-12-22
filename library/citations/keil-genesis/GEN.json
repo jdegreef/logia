@@ -1200,6 +1200,15 @@
    "status": "detected"
   },
   {
+   "in": "keil-genesis.GEN.12.10-13.1",
+   "at": 717,
+   "text": "ver. 13",
+   "start": "GEN.12.13",
+   "end": "GEN.12.13",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
    "in": "keil-genesis.GEN.12.10-20.1",
    "at": 648,
    "text": "xx. 13",
@@ -1223,15 +1232,6 @@
    "text": "Jer. xliv. 30",
    "start": "JER.44.30",
    "end": "JER.44.30",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
-   "in": "keil-genesis.GEN.12.10-13.1",
-   "at": 717,
-   "text": "ver. 13",
-   "start": "GEN.12.13",
-   "end": "GEN.12.13",
    "found": "pattern",
    "status": "detected"
   },
@@ -1358,15 +1358,6 @@
    "text": "2 Sam. xviii. 18",
    "start": "2SA.18.18",
    "end": "2SA.18.18",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
-   "in": "keil-genesis.GEN.13.17-18.1",
-   "at": 954,
-   "text": "John iii, 23",
-   "start": "JHN.3.23",
-   "end": "JHN.3.23",
    "found": "pattern",
    "status": "detected"
   },
@@ -2901,8 +2892,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.15-19.1",
-   "at": 491,
+   "in": "keil-genesis.GEN.36.20-30.1",
+   "at": 23,
    "text": "1 Chron. i. 38-42",
    "start": "1CH.1.38",
    "end": "1CH.1.42",
@@ -2910,8 +2901,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.15-19.1",
-   "at": 682,
+   "in": "keil-genesis.GEN.36.20-30.1",
+   "at": 214,
    "text": "Deut. ii. 12, 22",
    "start": "DEU.2.12",
    "end": "DEU.2.12",
@@ -2919,8 +2910,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.15-19.1",
-   "at": 682,
+   "in": "keil-genesis.GEN.36.20-30.1",
+   "at": 214,
    "text": "Deut. ii. 12, 22",
    "start": "DEU.2.22",
    "end": "DEU.2.22",
@@ -2928,8 +2919,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.15-19.1",
-   "at": 871,
+   "in": "keil-genesis.GEN.36.20-30.1",
+   "at": 403,
    "text": "ver. 22",
    "start": "GEN.36.22",
    "end": "GEN.36.22",
@@ -2937,8 +2928,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.15-19.1",
-   "at": 896,
+   "in": "keil-genesis.GEN.36.20-30.1",
+   "at": 428,
    "text": "ver. 25",
    "start": "GEN.36.25",
    "end": "GEN.36.25",
@@ -2946,8 +2937,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.15-19.1",
-   "at": 1092,
+   "in": "keil-genesis.GEN.36.20-30.1",
+   "at": 624,
    "text": "ver. 12",
    "start": "GEN.36.12",
    "end": "GEN.36.12",
@@ -2955,8 +2946,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.15-19.1",
-   "at": 1147,
+   "in": "keil-genesis.GEN.36.20-30.1",
+   "at": 679,
    "text": "ver. 2",
    "start": "GEN.36.2",
    "end": "GEN.36.2",
@@ -2964,8 +2955,8 @@
    "status": "detected"
   },
   {
-   "in": "keil-genesis.GEN.36.30.1",
-   "at": 276,
+   "in": "keil-genesis.GEN.36.31-39.1",
+   "at": 23,
    "text": "1 Chron. i. 43-50",
    "start": "1CH.1.43",
    "end": "1CH.1.50",

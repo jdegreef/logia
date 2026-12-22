@@ -4062,15 +4062,6 @@
    "status": "detected"
   },
   {
-   "in": "bengel-romans.ROM.4.14.1",
-   "at": 595,
-   "text": "ver. 13",
-   "start": "ROM.4.13",
-   "end": "ROM.4.13",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
    "in": "bengel-romans.ROM.4.15-16.1",
    "at": 264,
    "text": "v. 13",
@@ -10259,15 +10250,6 @@
    "text": "Eph. i. 5",
    "start": "EPH.1.5",
    "end": "EPH.1.5",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
-   "in": "bengel-romans.ROM.10.20-21.1",
-   "at": 1163,
-   "text": "ver. 8",
-   "start": "ROM.10.8",
-   "end": "ROM.10.8",
    "found": "pattern",
    "status": "detected"
   },

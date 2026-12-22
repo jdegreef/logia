@@ -3603,15 +3603,6 @@
    "status": "detected"
   },
   {
-   "in": "chrysostom-romans.ROM.9.20.4",
-   "at": 800,
-   "text": "Ver. 22, 23, 24",
-   "start": "ROM.9.22",
-   "end": "ROM.9.24",
-   "found": "source",
-   "status": "detected"
-  },
-  {
    "in": "chrysostom-romans.ROM.9.20.5",
    "at": 1310,
    "text": "2 Cor. xiii. 7",
@@ -3626,6 +3617,15 @@
    "text": "1 Cor. xv. 10",
    "start": "1CO.15.10",
    "end": "1CO.15.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.22-24.1",
+   "at": 0,
+   "text": "Ver. 22, 23, 24",
+   "start": "ROM.9.22",
+   "end": "ROM.9.24",
    "found": "source",
    "status": "detected"
   },
@@ -3819,15 +3819,6 @@
    "status": "detected"
   },
   {
-   "in": "chrysostom-romans.ROM.10.5.1",
-   "at": 839,
-   "text": "Ver. 6, 7, 8, 9",
-   "start": "ROM.10.6",
-   "end": "ROM.10.8",
-   "found": "source",
-   "status": "detected"
-  },
-  {
    "in": "chrysostom-romans.ROM.10.5.3",
    "at": 189,
    "text": "Rom. iv. 18–21",
@@ -3842,6 +3833,15 @@
    "text": "Rom. i. 4",
    "start": "ROM.1.4",
    "end": "ROM.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.10.6-9.1",
+   "at": 0,
+   "text": "Ver. 6, 7, 8, 9",
+   "start": "ROM.10.6",
+   "end": "ROM.10.8",
    "found": "source",
    "status": "detected"
   },

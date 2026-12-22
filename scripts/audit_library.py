@@ -203,10 +203,17 @@ def audit_citations(texts):
 
 
 def audit_boundaries(rows):
+    scans = {w["id"] for w in map(load, glob.glob(os.path.join(ROOT, "library", "works", "*.json")))
+             if w["source_kind"] == "scan"}
     cut, runs = [], []
-    for _work, e, t in rows:
+    for k, (work, e, t) in enumerate(rows):
         s = t.rstrip()
-        if s and s[-1].isalpha():
+        after = rows[k + 1][1] if k + 1 < len(rows) and rows[k + 1][0] == work else None
+        # A transcription's excerpt ends where its paragraph does, and a
+        # sentence that goes on in the next excerpt on the same verse is
+        # shown whole; only a scan's excerpt can stop at a page break.
+        if (s and s[-1].isalpha() and work in scans
+                and not (after and (after["start"], after["end"]) == (e["start"], e["end"]))):
             cut.append({"id": e["id"], "ends": s[-80:].split("\n")[-1]})
         _b, c1, v1 = parts(e["start"])
         _b, c2, v2 = parts(e["end"])
@@ -218,9 +225,9 @@ def audit_boundaries(rows):
                 runs.append({"id": e["id"], "heading": t[m.start():m.start() + 70].strip().split("\n")[0]})
             break
     write("boundaries.json", {
-        "about": "Excerpts that end on a letter, in the middle of a sentence ('cut'), and excerpts that hold the "
-                 "heading of a verse outside their own ('runs_on'), so the next verse's note may have been "
-                 "copied into them (scripts/audit_library.py).",
+        "about": "Excerpts of scanned works that end on a letter, in the middle of a sentence ('cut'), and "
+                 "excerpts that hold the heading of a verse outside their own ('runs_on'), so the next verse's "
+                 "note may have been copied into them (scripts/audit_library.py).",
         "cut": cut, "runs_on": runs})
     return len(cut), len(runs)
 

@@ -10,7 +10,7 @@
  "full_text_url": "https://archive.org/details/thetreasuryofdav01spuruoft",
  "rights": {
   "basis": "public domain: published before 1931 (US)",
-  "worldwide": "public domain: Spurgeon died in 1892"
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1892 (C. H. Spurgeon (d. 1892); death years from Wikidata, library/audits/rights.json)"
  },
  "source_kind": "scan",
  "notes": "Only Spurgeon's own Exposition is taken, not the Explanatory Notes and Quaint Sayings he gathered from other writers. Psalms 54, 60 and 123 are left out because their verse numbers could not be read; elsewhere a comment whose verse could not be placed is left out. Spurgeon prints the King James Version's verse numbers, which in a psalm with a title are one or two lower than the Hebrew numbers the Open Word Bible uses: each excerpt is set on the Open Word Bible's verse, found by the difference in the number of verses. Each excerpt is Spurgeon's comment on one verse (\"10. ...\") or on the group of verses he prints before it, up to about 350 words and cut at a sentence end. Misreadings are corrected in library/corrections/spurgeon.json only where the same scan prints the word correctly many times. Volume V (Psalms 111-119) is cut by scripts/extract/psalms/build_spurgeon5.py; in it the book prints the headings of Psalm 119:169-176 the wrong way round (\"NOTES ON VERSES 169 TO 176\" over the exposition), and the script follows the content, not the heading.",

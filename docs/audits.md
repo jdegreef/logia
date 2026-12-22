@@ -33,7 +33,7 @@ points to and with every verse two chapters either side, in the KJV and the
 Open Word Bible (renumbered to the Hebrew where they differ). It lists the
 references whose quotation shares a quarter of its words or fewer with the
 verse cited and at least six in ten with another verse that the excerpt does
-not cite as well. Of 5,714 quoted references, 160 are listed. Many are OCR
+not cite as well. Of 5,713 quoted references, 159 are listed. Many are OCR
 digit slips in the printed reference: "Lev. xix. 8" for 19:18 ("Thou shalt
 love thy neighbour as thyself"), "Prov. xvi. 19" for 16:18 ("Pride goeth
 before destruction"), "2 Pet. iii. 18" for 3:13. Others are the Psalms'
@@ -46,32 +46,45 @@ a person's.
 
 ## Boundaries: `boundaries.json`
 
-- `cut`: 618 excerpts end on a letter, in the middle of a sentence. Gregory
-  on Job has the most (172), then Godet (71) and Calvin on John (49). Each
-  needs a look at its source to see where the sentence goes on.
-- `runs_on`: 53 excerpts hold the "Ver. N" heading of a verse outside their
-  own, so the next note was copied into them; 40 are in Delitzsch on
-  Proverbs.
-
-Fixing these means changing the extraction scripts in `scripts/extract/`
-and running them again, a work at a time.
+- `cut`: excerpts of scanned works that end on a letter, in the middle of a
+  sentence. The first run found 618, most of them where the scan's page
+  break (a running head, a margin note) stopped the copy. 256 were trimmed
+  back to the last whole sentence, marked " ..." so the reader sees the gap;
+  the dropped words average about 50 letters, and nothing was added. The
+  check now leaves out digital works, whose excerpts end where the
+  transcription's paragraph or a footnote call ends, and a note whose
+  sentence goes on in the next excerpt on the same verse. 67 are left: the
+  printed paragraph ends there too.
+- `runs_on`: the first run found 53 excerpts holding the "Ver. N" heading of
+  a verse outside their own, 40 in Delitzsch on Proverbs. 52 notes were split
+  off at that heading into excerpts of their own on the right verse; 5 are
+  left, where the heading is a cross-reference.
+- OCR read an excerpt's closing "!" as " I" in 29 places (24 in Spurgeon);
+  each is a correction pair.
 
 ## Verses: `verses.json`
 
-In works that number their notes by verse, 62 excerpts open with a number
-outside the verses they are placed on. 35 are Spurgeon's notes on Psalms 15,
-29 and 44, each one verse later than its number says. Others are single
-notes in Calvin on the Psalms (119:151, 119:174), Lapide on John 10 and 11,
-and Chrysostom on John 17:18. Godet's 12 are footnote numbers, not verses,
-and can be ignored. An excerpt's id contains its verse and never changes once
-published (docs/references.md), so moving one means a new id.
+In works that number their notes by verse, the first run found 62 excerpts
+opening with a number outside the verses they are placed on. Spurgeon's notes
+on Psalms 15, 29 and 44 were each one verse late; they and six single notes
+(Calvin on Isaiah 65:1 and Psalms 92:16, 119:152, 119:175, 119:176,
+Chrysostom on Galatians 5:19-21, Haydock on Matthew 9:15) were moved to the
+verse their number names: 42 in all. An excerpt's id contains its verse and
+is never reused (docs/references.md), so a moved excerpt has a new id, with
+an index past any used before at that verse.
+
+20 are left on purpose. Godet's are footnote numbers, not verses. The rest
+(Calvin on Genesis 33:20, Chrysostom on John 17:18 and 19:25-27 and Romans
+2:28, Lapide on John 10 and 11, Ryle on John 1:16) are misprints in the book
+itself: the note's words belong to the verse it stands on.
 
 ## Duplicates: `duplicates.json`
 
-63 pairs of excerpts have the same words. 62 are across works and are meant:
+63 pairs of excerpts had the same words. 62 are across works and are meant:
 Calvin's Harmony of the Gospels prints one note for parallel passages, and
-Logia shows it under each Gospel. One is copied twice within a work:
-Augustine's Tractate on John 20:30–31 also stands on John 21:1.
+Logia shows it under each Gospel. One was copied twice within a work:
+Augustine's Tractate on John 20:30–31 also stood on John 21:1; the copy on
+21:1 is removed.
 
 ## Rights: `rights.json`
 
@@ -96,5 +109,7 @@ copyright": its reviser D. S. Schaff died in 1941, so it stays in copyright
 until 2042 where the term is life + 100 (Mexico). Every work is public domain
 in the US.
 
-The works' own `rights` fields are not changed by the script; a person
-updates them from this list.
+The script does not change the works' `rights` fields. They were updated
+from this list once, for the 57 public domain and likely works, naming the
+death years and, for a likely one, the match still to confirm. The other 31
+are unchanged.
