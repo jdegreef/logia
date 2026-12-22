@@ -2839,7 +2839,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 332,
+   "at": 331,
    "text": "Luke iv. 25",
    "start": "LUK.4.25",
    "end": "LUK.4.25",
@@ -2848,7 +2848,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 345,
+   "at": 344,
    "text": "ix. 27",
    "start": "LUK.9.27",
    "end": "LUK.9.27",
@@ -2857,7 +2857,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 423,
+   "at": 422,
    "text": "Neh. v. 13",
    "start": "NEH.5.13",
    "end": "NEH.5.13",
@@ -2866,7 +2866,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 435,
+   "at": 434,
    "text": "viii. 6",
    "start": "NEH.8.6",
    "end": "NEH.8.6",
@@ -2875,7 +2875,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 489,
+   "at": 488,
    "text": "Ps. xli. 13",
    "start": "PSA.41.14",
    "end": "PSA.41.14",
@@ -2884,7 +2884,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 502,
+   "at": 501,
    "text": "lxxii. 19",
    "start": "PSA.72.19",
    "end": "PSA.72.19",
@@ -2893,7 +2893,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 513,
+   "at": 512,
    "text": "lxxxix. 52",
    "start": "PSA.89.53",
    "end": "PSA.89.53",
@@ -2902,7 +2902,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 588,
+   "at": 587,
    "text": "Isai. lxv. 16",
    "start": "ISA.65.16",
    "end": "ISA.65.16",
@@ -2911,7 +2911,7 @@
   },
   {
    "in": "westcott.JHN.1.51.1",
-   "at": 608,
+   "at": 607,
    "text": "Rev. iii. 14",
    "start": "REV.3.14",
    "end": "REV.3.14",
@@ -4373,6 +4373,15 @@
    "text": "Luke xxiii. 13, 35",
    "start": "LUK.23.35",
    "end": "LUK.23.35",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "westcott.JHN.3.1.1",
+   "at": 745,
+   "text": "xxiv. 20",
+   "start": "LUK.24.20",
+   "end": "LUK.24.20",
    "found": "pattern",
    "status": "detected"
   },

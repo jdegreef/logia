@@ -1,0 +1,1630 @@
+{
+ "work": "bellarmine-psalms",
+ "about": "Scan misreadings in the source text, corrected at build time to match the printed page. Entries keep the scan's text; each pair is applied in order to every entry of this work.",
+ "corrections": [
+  {
+   "from": "abnndance",
+   "to": "abundance"
+  },
+  {
+   "from": "abont",
+   "to": "about"
+  },
+  {
+   "from": "absclutely",
+   "to": "absolutely"
+  },
+  {
+   "from": "abundanee",
+   "to": "abundance"
+  },
+  {
+   "from": "aceording",
+   "to": "according"
+  },
+  {
+   "from": "aetions",
+   "to": "actions"
+  },
+  {
+   "from": "afler",
+   "to": "after"
+  },
+  {
+   "from": "ainong",
+   "to": "among"
+  },
+  {
+   "from": "aiso",
+   "to": "also"
+  },
+  {
+   "from": "allusicn",
+   "to": "allusion"
+  },
+  {
+   "from": "Anotber",
+   "to": "Another"
+  },
+  {
+   "from": "antieipated",
+   "to": "anticipated"
+  },
+  {
+   "from": "appearanee",
+   "to": "appearance"
+  },
+  {
+   "from": "applicd",
+   "to": "applied"
+  },
+  {
+   "from": "aseend",
+   "to": "ascend"
+  },
+  {
+   "from": "assigus",
+   "to": "assigns"
+  },
+  {
+   "from": " aud ",
+   "to": " and "
+  },
+  {
+   "from": "Aud",
+   "to": "And"
+  },
+  {
+   "from": "Augels",
+   "to": "Angels"
+  },
+  {
+   "from": " auger ",
+   "to": " anger "
+  },
+  {
+   "from": "Auother",
+   "to": "Another"
+  },
+  {
+   "from": "auswer",
+   "to": "answer"
+  },
+  {
+   "from": "authcrity",
+   "to": "authority"
+  },
+  {
+   "from": "Autichrist",
+   "to": "Antichrist"
+  },
+  {
+   "from": "avhen",
+   "to": "when"
+  },
+  {
+   "from": "avoidiug",
+   "to": "avoiding"
+  },
+  {
+   "from": "ayarice",
+   "to": "avarice"
+  },
+  {
+   "from": "bappy",
+   "to": "happy"
+  },
+  {
+   "from": " bast ",
+   "to": " hast "
+  },
+  {
+   "from": " bave ",
+   "to": " have "
+  },
+  {
+   "from": "baving",
+   "to": "having"
+  },
+  {
+   "from": "bcholding",
+   "to": "beholding"
+  },
+  {
+   "from": "beantiful",
+   "to": "beautiful"
+  },
+  {
+   "from": "beart",
+   "to": "heart"
+  },
+  {
+   "from": "bebolds",
+   "to": "beholds"
+  },
+  {
+   "from": "becanse",
+   "to": "because"
+  },
+  {
+   "from": "becn",
+   "to": "been"
+  },
+  {
+   "from": "bedies",
+   "to": "bodies"
+  },
+  {
+   "from": "Beeause",
+   "to": "Because"
+  },
+  {
+   "from": "beeause",
+   "to": "because"
+  },
+  {
+   "from": "beeome",
+   "to": "become"
+  },
+  {
+   "from": "beiug",
+   "to": "being"
+  },
+  {
+   "from": "belicveth",
+   "to": "believeth"
+  },
+  {
+   "from": "biasphemed",
+   "to": "blasphemed"
+  },
+  {
+   "from": " bim ",
+   "to": " him "
+  },
+  {
+   "from": "bimself",
+   "to": "himself"
+  },
+  {
+   "from": " bolds ",
+   "to": " holds "
+  },
+  {
+   "from": "bope",
+   "to": "hope"
+  },
+  {
+   "from": "btindness",
+   "to": "blindness"
+  },
+  {
+   "from": "buman",
+   "to": "human"
+  },
+  {
+   "from": "burt",
+   "to": "hurt"
+  },
+  {
+   "from": "calis",
+   "to": "calls"
+  },
+  {
+   "from": "calumuies",
+   "to": "calumnies"
+  },
+  {
+   "from": " canse ",
+   "to": " cause "
+  },
+  {
+   "from": "canses",
+   "to": "causes"
+  },
+  {
+   "from": " carth ",
+   "to": " earth "
+  },
+  {
+   "from": "carual",
+   "to": "carnal"
+  },
+  {
+   "from": "Cathclic",
+   "to": "Catholic"
+  },
+  {
+   "from": " cau ",
+   "to": " can "
+  },
+  {
+   "from": "cbildren",
+   "to": "children"
+  },
+  {
+   "from": "ccrtainly",
+   "to": "certainly"
+  },
+  {
+   "from": "cenfirms",
+   "to": "confirms"
+  },
+  {
+   "from": "censcience",
+   "to": "conscience"
+  },
+  {
+   "from": "cffend",
+   "to": "offend"
+  },
+  {
+   "from": "cften",
+   "to": "often"
+  },
+  {
+   "from": "cighth",
+   "to": "eighth"
+  },
+  {
+   "from": "ciouds",
+   "to": "clouds"
+  },
+  {
+   "from": "cireumstances",
+   "to": "circumstances"
+  },
+  {
+   "from": "clemeney",
+   "to": "clemency"
+  },
+  {
+   "from": "clonds",
+   "to": "clouds"
+  },
+  {
+   "from": "cominitted",
+   "to": "committed"
+  },
+  {
+   "from": "compelied",
+   "to": "compelled"
+  },
+  {
+   "from": "conciude",
+   "to": "conclude"
+  },
+  {
+   "from": "condemuing",
+   "to": "condemning"
+  },
+  {
+   "from": "condenin",
+   "to": "condemn"
+  },
+  {
+   "from": "conelusion",
+   "to": "conclusion"
+  },
+  {
+   "from": "conimanded",
+   "to": "commanded"
+  },
+  {
+   "from": "consequenee",
+   "to": "consequence"
+  },
+  {
+   "from": "conspicnous",
+   "to": "conspicuous"
+  },
+  {
+   "from": "contemued",
+   "to": "contemned"
+  },
+  {
+   "from": "contnmacy",
+   "to": "contumacy"
+  },
+  {
+   "from": "conyey",
+   "to": "convey"
+  },
+  {
+   "from": "coufess",
+   "to": "confess"
+  },
+  {
+   "from": "couquered",
+   "to": "conquered"
+  },
+  {
+   "from": "cousequence",
+   "to": "consequence"
+  },
+  {
+   "from": "cousists",
+   "to": "consists"
+  },
+  {
+   "from": "crics",
+   "to": "cries"
+  },
+  {
+   "from": "crucl",
+   "to": "cruel"
+  },
+  {
+   "from": "cverlasting",
+   "to": "everlasting"
+  },
+  {
+   "from": "cxcellent",
+   "to": "excellent"
+  },
+  {
+   "from": "cxlyii",
+   "to": "cxlvii"
+  },
+  {
+   "from": "cyes",
+   "to": "eyes"
+  },
+  {
+   "from": "daugers",
+   "to": "dangers"
+  },
+  {
+   "from": "Dayid",
+   "to": "David"
+  },
+  {
+   "from": "deatb",
+   "to": "death"
+  },
+  {
+   "from": "deceiyed",
+   "to": "deceived"
+  },
+  {
+   "from": "deigus",
+   "to": "deigns"
+  },
+  {
+   "from": "descrve",
+   "to": "deserve"
+  },
+  {
+   "from": "desiguated",
+   "to": "designated"
+  },
+  {
+   "from": "deyil",
+   "to": "devil"
+  },
+  {
+   "from": "direeted",
+   "to": "directed"
+  },
+  {
+   "from": "direetly",
+   "to": "directly"
+  },
+  {
+   "from": "discases",
+   "to": "diseases"
+  },
+  {
+   "from": "diuner",
+   "to": "dinner"
+  },
+  {
+   "from": "dnly",
+   "to": "duly"
+  },
+  {
+   "from": "driuk",
+   "to": "drink"
+  },
+  {
+   "from": "duiy",
+   "to": "duly"
+  },
+  {
+   "from": "dweil",
+   "to": "dwell"
+  },
+  {
+   "from": " eame ",
+   "to": " came "
+  },
+  {
+   "from": "eandlestick",
+   "to": "candlestick"
+  },
+  {
+   "from": "eannot",
+   "to": "cannot"
+  },
+  {
+   "from": "eaptives",
+   "to": "captives"
+  },
+  {
+   "from": "eaptivity",
+   "to": "captivity"
+  },
+  {
+   "from": "earih",
+   "to": "earth"
+  },
+  {
+   "from": "ebservance",
+   "to": "observance"
+  },
+  {
+   "from": "ebserve",
+   "to": "observe"
+  },
+  {
+   "from": "ehildren",
+   "to": "children"
+  },
+  {
+   "from": " eity ",
+   "to": " city "
+  },
+  {
+   "from": "elcct",
+   "to": "elect"
+  },
+  {
+   "from": "elcquence",
+   "to": "eloquence"
+  },
+  {
+   "from": " eleet ",
+   "to": " elect "
+  },
+  {
+   "from": "elernity",
+   "to": "eternity"
+  },
+  {
+   "from": "eleyated",
+   "to": "elevated"
+  },
+  {
+   "from": "elothing",
+   "to": "clothing"
+  },
+  {
+   "from": "endeayour",
+   "to": "endeavour"
+  },
+  {
+   "from": "entertaiued",
+   "to": "entertained"
+  },
+  {
+   "from": "eontests",
+   "to": "contests"
+  },
+  {
+   "from": "eorresponding",
+   "to": "corresponding"
+  },
+  {
+   "from": "eountenance",
+   "to": "countenance"
+  },
+  {
+   "from": "Epbraim",
+   "to": "Ephraim"
+  },
+  {
+   "from": "eqnally",
+   "to": "equally"
+  },
+  {
+   "from": "ereation",
+   "to": "creation"
+  },
+  {
+   "from": "ereature",
+   "to": "creature"
+  },
+  {
+   "from": "eried",
+   "to": "cried"
+  },
+  {
+   "from": "eross",
+   "to": "cross"
+  },
+  {
+   "from": "erroncously",
+   "to": "erroneously"
+  },
+  {
+   "from": " ery ",
+   "to": " cry "
+  },
+  {
+   "from": "establishcd",
+   "to": "established"
+  },
+  {
+   "from": "euemies",
+   "to": "enemies"
+  },
+  {
+   "from": "eulightens",
+   "to": "enlightens"
+  },
+  {
+   "from": "eunning",
+   "to": "cunning"
+  },
+  {
+   "from": "eutire",
+   "to": "entire"
+  },
+  {
+   "from": "eveu",
+   "to": "even"
+  },
+  {
+   "from": "Excdus",
+   "to": "Exodus"
+  },
+  {
+   "from": "exeellence",
+   "to": "excellence"
+  },
+  {
+   "from": "exix",
+   "to": "cxix"
+  },
+  {
+   "from": "extel",
+   "to": "extol"
+  },
+  {
+   "from": " eyer ",
+   "to": " ever "
+  },
+  {
+   "from": "eyery",
+   "to": "every"
+  },
+  {
+   "from": "fauit",
+   "to": "fault"
+  },
+  {
+   "from": "favonrs",
+   "to": "favours"
+  },
+  {
+   "from": "fayours",
+   "to": "favours"
+  },
+  {
+   "from": "fercing",
+   "to": "forcing"
+  },
+  {
+   "from": " fier ",
+   "to": " her "
+  },
+  {
+   "from": "Finaliy",
+   "to": "Finally"
+  },
+  {
+   "from": "fiually",
+   "to": "finally"
+  },
+  {
+   "from": "Fiually",
+   "to": "Finally"
+  },
+  {
+   "from": "fiud",
+   "to": "find"
+  },
+  {
+   "from": "foresecing",
+   "to": "foreseeing"
+  },
+  {
+   "from": "foretcll",
+   "to": "foretell"
+  },
+  {
+   "from": "frands",
+   "to": "frauds"
+  },
+  {
+   "from": "frecd",
+   "to": "freed"
+  },
+  {
+   "from": "garnient",
+   "to": "garment"
+  },
+  {
+   "from": "gaye",
+   "to": "gave"
+  },
+  {
+   "from": "Gcd",
+   "to": "God"
+  },
+  {
+   "from": "gcds",
+   "to": "gods"
+  },
+  {
+   "from": "gencral",
+   "to": "general"
+  },
+  {
+   "from": "Geuesis",
+   "to": "Genesis"
+  },
+  {
+   "from": "giying",
+   "to": "giving"
+  },
+  {
+   "from": "gladuess",
+   "to": "gladness"
+  },
+  {
+   "from": "glery",
+   "to": "glory"
+  },
+  {
+   "from": "gocdness",
+   "to": "goodness"
+  },
+  {
+   "from": "gooduess",
+   "to": "goodness"
+  },
+  {
+   "from": "gospcl",
+   "to": "gospel"
+  },
+  {
+   "from": "grieyous",
+   "to": "grievous"
+  },
+  {
+   "from": "Haviug",
+   "to": "Having"
+  },
+  {
+   "from": "havoe",
+   "to": "havoc"
+  },
+  {
+   "from": "haye",
+   "to": "have"
+  },
+  {
+   "from": "hcirs",
+   "to": "heirs"
+  },
+  {
+   "from": "heaveuly",
+   "to": "heavenly"
+  },
+  {
+   "from": " heayen ",
+   "to": " heaven "
+  },
+  {
+   "from": "heayenly",
+   "to": "heavenly"
+  },
+  {
+   "from": "hecause",
+   "to": "because"
+  },
+  {
+   "from": "hegan",
+   "to": "began"
+  },
+  {
+   "from": "hegun",
+   "to": "begun"
+  },
+  {
+   "from": "hehold",
+   "to": "behold"
+  },
+  {
+   "from": "henignity",
+   "to": "benignity"
+  },
+  {
+   "from": "hfe",
+   "to": "life"
+  },
+  {
+   "from": "hnman",
+   "to": "human"
+  },
+  {
+   "from": "hons",
+   "to": "lions"
+  },
+  {
+   "from": "howeyer",
+   "to": "however"
+  },
+  {
+   "from": "humau",
+   "to": "human"
+  },
+  {
+   "from": "ihe",
+   "to": "the"
+  },
+  {
+   "from": "impreeation",
+   "to": "imprecation"
+  },
+  {
+   "from": "inasmnch",
+   "to": "inasmuch"
+  },
+  {
+   "from": "inasmueh",
+   "to": "inasmuch"
+  },
+  {
+   "from": "ineessantly",
+   "to": "incessantly"
+  },
+  {
+   "from": "ineredulity",
+   "to": "incredulity"
+  },
+  {
+   "from": "infaney",
+   "to": "infancy"
+  },
+  {
+   "from": "infaut",
+   "to": "infant"
+  },
+  {
+   "from": "iniqnity",
+   "to": "iniquity"
+  },
+  {
+   "from": "innoeence",
+   "to": "innocence"
+  },
+  {
+   "from": "innumerabie",
+   "to": "innumerable"
+  },
+  {
+   "from": "inost",
+   "to": "most"
+  },
+  {
+   "from": "inseusible",
+   "to": "insensible"
+  },
+  {
+   "from": "inspeetion",
+   "to": "inspection"
+  },
+  {
+   "from": "invenlions",
+   "to": "inventions"
+  },
+  {
+   "from": "Israclites",
+   "to": "Israelites"
+  },
+  {
+   "from": " iying ",
+   "to": " lying "
+  },
+  {
+   "from": "Jchn",
+   "to": "John"
+  },
+  {
+   "from": "Jobn",
+   "to": "John"
+  },
+  {
+   "from": "Josepb",
+   "to": "Joseph"
+  },
+  {
+   "from": "justificaticn",
+   "to": "justification"
+  },
+  {
+   "from": "justificd",
+   "to": "justified"
+  },
+  {
+   "from": "justiy",
+   "to": "justly"
+  },
+  {
+   "from": "kilt",
+   "to": "kill"
+  },
+  {
+   "from": "kinduess",
+   "to": "kindness"
+  },
+  {
+   "from": "kiugs",
+   "to": "kings"
+  },
+  {
+   "from": "kuow",
+   "to": "know"
+  },
+  {
+   "from": " langhter ",
+   "to": " laughter "
+  },
+  {
+   "from": "Lerd",
+   "to": "Lord"
+  },
+  {
+   "from": "leving",
+   "to": "loving"
+  },
+  {
+   "from": " lightuing ",
+   "to": " lightning "
+  },
+  {
+   "from": "lightuings",
+   "to": "lightnings"
+  },
+  {
+   "from": " lious ",
+   "to": " lions "
+  },
+  {
+   "from": " loye ",
+   "to": " love "
+  },
+  {
+   "from": "lsaac",
+   "to": "Isaac"
+  },
+  {
+   "from": "maguified",
+   "to": "magnified"
+  },
+  {
+   "from": "manuer",
+   "to": "manner"
+  },
+  {
+   "from": "meaniug",
+   "to": "meaning"
+  },
+  {
+   "from": "meauing",
+   "to": "meaning"
+  },
+  {
+   "from": "meaus",
+   "to": "means"
+  },
+  {
+   "from": " merey ",
+   "to": " mercy "
+  },
+  {
+   "from": "meritorions",
+   "to": "meritorious"
+  },
+  {
+   "from": "meuntain",
+   "to": "mountain"
+  },
+  {
+   "from": "millious",
+   "to": "millions"
+  },
+  {
+   "from": "miud",
+   "to": "mind"
+  },
+  {
+   "from": "monareh",
+   "to": "monarch"
+  },
+  {
+   "from": "monntains",
+   "to": "mountains"
+  },
+  {
+   "from": "moying",
+   "to": "moving"
+  },
+  {
+   "from": "multiphed",
+   "to": "multiplied"
+  },
+  {
+   "from": "multitnde",
+   "to": "multitude"
+  },
+  {
+   "from": "myrrb",
+   "to": "myrrh"
+  },
+  {
+   "from": "natnre",
+   "to": "nature"
+  },
+  {
+   "from": "nething",
+   "to": "nothing"
+  },
+  {
+   "from": "neyer",
+   "to": "never"
+  },
+  {
+   "from": "niost",
+   "to": "most"
+  },
+  {
+   "from": "nolice",
+   "to": "notice"
+  },
+  {
+   "from": "npon",
+   "to": "upon"
+  },
+  {
+   "from": "obseryance",
+   "to": "observance"
+  },
+  {
+   "from": "obserying",
+   "to": "observing"
+  },
+  {
+   "from": "oceupied",
+   "to": "occupied"
+  },
+  {
+   "from": "oecurred",
+   "to": "occurred"
+  },
+  {
+   "from": "omuipotence",
+   "to": "omnipotence"
+  },
+  {
+   "from": "oniy",
+   "to": "only"
+  },
+  {
+   "from": " ont ",
+   "to": " out "
+  },
+  {
+   "from": "oonsulted",
+   "to": "consulted"
+  },
+  {
+   "from": " oried ",
+   "to": " cried "
+  },
+  {
+   "from": " otber ",
+   "to": " other "
+  },
+  {
+   "from": "oue",
+   "to": "one"
+  },
+  {
+   "from": "ouly",
+   "to": "only"
+  },
+  {
+   "from": "oyerwhelm",
+   "to": "overwhelm"
+  },
+  {
+   "from": "patriarclis",
+   "to": "patriarchs"
+  },
+  {
+   "from": "Paui",
+   "to": "Paul"
+  },
+  {
+   "from": "pecple",
+   "to": "people"
+  },
+  {
+   "from": "perbaps",
+   "to": "perhaps"
+  },
+  {
+   "from": "perseeuted",
+   "to": "persecuted"
+  },
+  {
+   "from": "porsecution",
+   "to": "persecution"
+  },
+  {
+   "from": "powcr",
+   "to": "power"
+  },
+  {
+   "from": "praiscs",
+   "to": "praises"
+  },
+  {
+   "from": "preper",
+   "to": "proper"
+  },
+  {
+   "from": "prephet",
+   "to": "prophet"
+  },
+  {
+   "from": "prineipally",
+   "to": "principally"
+  },
+  {
+   "from": "priucipal",
+   "to": "principal"
+  },
+  {
+   "from": "propbet",
+   "to": "prophet"
+  },
+  {
+   "from": "Psaim",
+   "to": "Psalm"
+  },
+  {
+   "from": "Psalin",
+   "to": "Psalm"
+  },
+  {
+   "from": "qnest",
+   "to": "quest"
+  },
+  {
+   "from": "rcck",
+   "to": "rock"
+  },
+  {
+   "from": " reasou ",
+   "to": " reason "
+  },
+  {
+   "from": "reasous",
+   "to": "reasons"
+  },
+  {
+   "from": "reigu",
+   "to": "reign"
+  },
+  {
+   "from": "saiuts",
+   "to": "saints"
+  },
+  {
+   "from": "sanctificd",
+   "to": "sanctified"
+  },
+  {
+   "from": "sanetity",
+   "to": "sanctity"
+  },
+  {
+   "from": "Sanl",
+   "to": "Saul"
+  },
+  {
+   "from": " sce ",
+   "to": " see "
+  },
+  {
+   "from": "Sce",
+   "to": "See"
+  },
+  {
+   "from": "sced",
+   "to": "seed"
+  },
+  {
+   "from": "sceing",
+   "to": "seeing"
+  },
+  {
+   "from": "scek",
+   "to": "seek"
+  },
+  {
+   "from": " scen ",
+   "to": " seen "
+  },
+  {
+   "from": "sclf",
+   "to": "self"
+  },
+  {
+   "from": " scon ",
+   "to": " soon "
+  },
+  {
+   "from": "scrrows",
+   "to": "sorrows"
+  },
+  {
+   "from": "seascn",
+   "to": "season"
+  },
+  {
+   "from": "seccnd",
+   "to": "second"
+  },
+  {
+   "from": " secing ",
+   "to": " seeing "
+  },
+  {
+   "from": " seck ",
+   "to": " seek "
+  },
+  {
+   "from": "Seck",
+   "to": "Seek"
+  },
+  {
+   "from": "secking",
+   "to": "seeking"
+  },
+  {
+   "from": "secm",
+   "to": "seem"
+  },
+  {
+   "from": "seiise",
+   "to": "sense"
+  },
+  {
+   "from": "seleeted",
+   "to": "selected"
+  },
+  {
+   "from": "seriousiy",
+   "to": "seriously"
+  },
+  {
+   "from": " Seripture ",
+   "to": " Scripture "
+  },
+  {
+   "from": "Seriptures",
+   "to": "Scriptures"
+  },
+  {
+   "from": " seut ",
+   "to": " sent "
+  },
+  {
+   "from": "seutence",
+   "to": "sentence"
+  },
+  {
+   "from": "Shail",
+   "to": "Shall"
+  },
+  {
+   "from": "shail",
+   "to": "shall"
+  },
+  {
+   "from": "shali",
+   "to": "shall"
+  },
+  {
+   "from": "siguify",
+   "to": "signify"
+  },
+  {
+   "from": "siltest",
+   "to": "sittest"
+  },
+  {
+   "from": "silyer",
+   "to": "silver"
+  },
+  {
+   "from": "siuner",
+   "to": "sinner"
+  },
+  {
+   "from": " sius ",
+   "to": " sins "
+  },
+  {
+   "from": "slanghter",
+   "to": "slaughter"
+  },
+  {
+   "from": "slecpeth",
+   "to": "sleepeth"
+  },
+  {
+   "from": "slumbercd",
+   "to": "slumbered"
+  },
+  {
+   "from": "Snch",
+   "to": "Such"
+  },
+  {
+   "from": "socner",
+   "to": "sooner"
+  },
+  {
+   "from": "sonl",
+   "to": "soul"
+  },
+  {
+   "from": "sougbt",
+   "to": "sought"
+  },
+  {
+   "from": "sounduess",
+   "to": "soundness"
+  },
+  {
+   "from": "sovercignty",
+   "to": "sovereignty"
+  },
+  {
+   "from": "spcaks",
+   "to": "speaks"
+  },
+  {
+   "from": "speciaily",
+   "to": "specially"
+  },
+  {
+   "from": "staud",
+   "to": "stand"
+  },
+  {
+   "from": "strauge",
+   "to": "strange"
+  },
+  {
+   "from": "stuinbling",
+   "to": "stumbling"
+  },
+  {
+   "from": "sueceed",
+   "to": "succeed"
+  },
+  {
+   "from": "sueh",
+   "to": "such"
+  },
+  {
+   "from": "supportiug",
+   "to": "supporting"
+  },
+  {
+   "from": "suryey",
+   "to": "survey"
+  },
+  {
+   "from": "swectness",
+   "to": "sweetness"
+  },
+  {
+   "from": "sweel",
+   "to": "sweet"
+  },
+  {
+   "from": "tbat",
+   "to": "that"
+  },
+  {
+   "from": "Tbe",
+   "to": "The"
+  },
+  {
+   "from": " tbe ",
+   "to": " the "
+  },
+  {
+   "from": "thau",
+   "to": "than"
+  },
+  {
+   "from": "thcir",
+   "to": "their"
+  },
+  {
+   "from": "thcusand",
+   "to": "thousand"
+  },
+  {
+   "from": "thein",
+   "to": "them"
+  },
+  {
+   "from": "themselyes",
+   "to": "themselves"
+  },
+  {
+   "from": "thercfore",
+   "to": "therefore"
+  },
+  {
+   "from": "therefcre",
+   "to": "therefore"
+  },
+  {
+   "from": "thonghts",
+   "to": "thoughts"
+  },
+  {
+   "from": "thrcugh",
+   "to": "through"
+  },
+  {
+   "from": "throngh",
+   "to": "through"
+  },
+  {
+   "from": "tlie",
+   "to": "the"
+  },
+  {
+   "from": "tlius",
+   "to": "thus"
+  },
+  {
+   "from": "trausgress",
+   "to": "transgress"
+  },
+  {
+   "from": "turniug",
+   "to": "turning"
+  },
+  {
+   "from": "txxiii",
+   "to": "lxxiii"
+  },
+  {
+   "from": "uatural",
+   "to": "natural"
+  },
+  {
+   "from": "ultered",
+   "to": "uttered"
+  },
+  {
+   "from": "unbappiness",
+   "to": "unhappiness"
+  },
+  {
+   "from": "uncircumeised",
+   "to": "uncircumcised"
+  },
+  {
+   "from": "undertcok",
+   "to": "undertook"
+  },
+  {
+   "from": " uot ",
+   "to": " not "
+  },
+  {
+   "from": " uow ",
+   "to": " now "
+  },
+  {
+   "from": " upen ",
+   "to": " upon "
+  },
+  {
+   "from": "upou",
+   "to": "upon"
+  },
+  {
+   "from": "usnal",
+   "to": "usual"
+  },
+  {
+   "from": "uuable",
+   "to": "unable"
+  },
+  {
+   "from": "uuless",
+   "to": "unless"
+  },
+  {
+   "from": "uuspeakable",
+   "to": "unspeakable"
+  },
+  {
+   "from": "vanqnished",
+   "to": "vanquished"
+  },
+  {
+   "from": "waiked",
+   "to": "walked"
+  },
+  {
+   "from": "watkest",
+   "to": "walkest"
+  },
+  {
+   "from": "wbo",
+   "to": "who"
+  },
+  {
+   "from": "weakuess",
+   "to": "weakness"
+  },
+  {
+   "from": " weil ",
+   "to": " well "
+  },
+  {
+   "from": "wero",
+   "to": "were"
+  },
+  {
+   "from": " whe ",
+   "to": " who "
+  },
+  {
+   "from": "whem",
+   "to": "whom"
+  },
+  {
+   "from": "whenee",
+   "to": "whence"
+  },
+  {
+   "from": "Whenee",
+   "to": "Whence"
+  },
+  {
+   "from": "wheu",
+   "to": "when"
+  },
+  {
+   "from": "whieh",
+   "to": "which"
+  },
+  {
+   "from": "whon",
+   "to": "when"
+  },
+  {
+   "from": "whosoeyer",
+   "to": "whosoever"
+  },
+  {
+   "from": "wiih",
+   "to": "with"
+  },
+  {
+   "from": "wiil",
+   "to": "will"
+  },
+  {
+   "from": "wilh",
+   "to": "with"
+  },
+  {
+   "from": "wili",
+   "to": "will"
+  },
+  {
+   "from": "wisdcm",
+   "to": "wisdom"
+  },
+  {
+   "from": "withont",
+   "to": "without"
+  },
+  {
+   "from": "witl",
+   "to": "will"
+  },
+  {
+   "from": "wiud",
+   "to": "wind"
+  },
+  {
+   "from": "wolyes",
+   "to": "wolves"
+  },
+  {
+   "from": "wretcheduess",
+   "to": "wretchedness"
+  },
+  {
+   "from": "xiy",
+   "to": "xiv"
+  },
+  {
+   "from": "yalue",
+   "to": "value"
+  },
+  {
+   "from": "yarious",
+   "to": "various"
+  },
+  {
+   "from": " ycu ",
+   "to": " you "
+  },
+  {
+   "from": "ycur",
+   "to": "your"
+  },
+  {
+   "from": "yerses",
+   "to": "verses"
+  },
+  {
+   "from": " yery ",
+   "to": " very "
+  },
+  {
+   "from": "yeu",
+   "to": "you"
+  },
+  {
+   "from": "yieided",
+   "to": "yielded"
+  },
+  {
+   "from": "yirtues",
+   "to": "virtues"
+  },
+  {
+   "from": "yiz",
+   "to": "viz"
+  },
+  {
+   "from": "yoice",
+   "to": "voice"
+  },
+  {
+   "from": "yoluntary",
+   "to": "voluntary"
+  }
+ ]
+}

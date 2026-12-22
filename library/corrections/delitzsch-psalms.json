@@ -1,0 +1,74 @@
+{
+ "work": "delitzsch-psalms",
+ "about": "Scan misreadings in the source text, corrected at build time to match the printed page. Entries keep the scan's text; each pair is applied in order to every entry of this work.",
+ "corrections": [
+  {
+   "from": " bom ",
+   "to": " born "
+  },
+  {
+   "from": "hack",
+   "to": "back"
+  },
+  {
+   "from": "ivii",
+   "to": "lvii"
+  },
+  {
+   "from": "ixxvii",
+   "to": "lxxvii"
+  },
+  {
+   "from": "Ixxxix",
+   "to": "lxxxix"
+  },
+  {
+   "from": " liis ",
+   "to": " his "
+  },
+  {
+   "from": "modem",
+   "to": "modern"
+  },
+  {
+   "from": "npon",
+   "to": "upon"
+  },
+  {
+   "from": "sonl",
+   "to": "soul"
+  },
+  {
+   "from": "tbat",
+   "to": "that"
+  },
+  {
+   "from": "tliat",
+   "to": "that"
+  },
+  {
+   "from": " tlie ",
+   "to": " the "
+  },
+  {
+   "from": "tliem",
+   "to": "them"
+  },
+  {
+   "from": "tliis",
+   "to": "this"
+  },
+  {
+   "from": "Tliis",
+   "to": "This"
+  },
+  {
+   "from": "whicli",
+   "to": "which"
+  },
+  {
+   "from": "wliich",
+   "to": "which"
+  }
+ ]
+}

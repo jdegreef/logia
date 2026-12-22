@@ -499,6 +499,15 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.2.1-2.4",
+   "at": 1180,
+   "text": "Ps. cxxvi. 1, 2",
+   "start": "PSA.126.1",
+   "end": "PSA.126.2",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.2.1-2.4",
    "at": 1271,
    "text": "Isa. xxxv. 10",
    "start": "ISA.35.10",
@@ -620,6 +629,15 @@
    "text": "iv. 13",
    "start": "SNG.4.13",
    "end": "SNG.4.13",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.2.4-11.2",
+   "at": 924,
+   "text": "2 Chron. xxxv. 25",
+   "start": "2CH.35.25",
+   "end": "2CH.35.25",
    "found": "pattern",
    "status": "detected"
   },
@@ -1061,6 +1079,15 @@
    "text": "xiv. 1",
    "start": "JOB.14.1",
    "end": "JOB.14.1",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.3.9.1",
+   "at": 1357,
+   "text": "Ps. cxxvi. 1, 2",
+   "start": "PSA.126.1",
+   "end": "PSA.126.2",
    "found": "pattern",
    "status": "detected"
   },
@@ -2299,7 +2326,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.4.15-16.1",
-   "at": 638,
+   "at": 639,
    "text": "Ps. lxii. 9",
    "start": "PSA.62.10",
    "end": "PSA.62.10",
@@ -2308,7 +2335,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.4.15-16.1",
-   "at": 869,
+   "at": 870,
    "text": "2 Sam. xv. 6, 12, 13",
    "start": "2SA.15.12",
    "end": "2SA.15.13",
@@ -2317,7 +2344,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.4.15-16.1",
-   "at": 869,
+   "at": 870,
    "text": "2 Sam. xv. 6, 12, 13",
    "start": "2SA.15.6",
    "end": "2SA.15.6",
@@ -2345,7 +2372,7 @@
   {
    "in": "bridges-ecclesiastes.ECC.4.17.1",
    "at": 1159,
-   "text": "Ps. Ixxxix. 7",
+   "text": "Ps. lxxxix. 7",
    "start": "PSA.89.8",
    "end": "PSA.89.8",
    "found": "pattern",
@@ -2420,6 +2447,15 @@
    "text": "Prov. xv. 8",
    "start": "PRO.15.8",
    "end": "PRO.15.8",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.5.1-2.1",
+   "at": 927,
+   "text": "Lev. x. 1",
+   "start": "LEV.10.1",
+   "end": "LEV.10.1",
    "found": "pattern",
    "status": "detected"
   },
@@ -2537,6 +2573,15 @@
    "text": "Ps. lxxvi. 11",
    "start": "PSA.76.12",
    "end": "PSA.76.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.5.3-6.3",
+   "at": 391,
+   "text": "Gen. xxxv. 1, 2",
+   "start": "GEN.35.1",
+   "end": "GEN.35.2",
    "found": "pattern",
    "status": "detected"
   },
@@ -3064,6 +3109,15 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.6.9.2",
+   "at": 211,
+   "text": "Ps. cxix. 37",
+   "start": "PSA.119.37",
+   "end": "PSA.119.37",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.6.9.2",
    "at": 877,
    "text": "Rom. viii. 37",
    "start": "ROM.8.37",
@@ -3414,6 +3468,15 @@
    "status": "detected"
   },
   {
+   "in": "bridges-ecclesiastes.ECC.7.9.2",
+   "at": 1009,
+   "text": "cxviii. 12",
+   "start": "PSA.118.12",
+   "end": "PSA.118.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
    "in": "bridges-ecclesiastes.ECC.7.9.3",
    "at": 118,
    "text": "iii. 16",
@@ -3631,7 +3694,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.7.12.1",
-   "at": 595,
+   "at": 596,
    "text": "1 Cor. xi. 28",
    "start": "1CO.11.28",
    "end": "1CO.11.28",
@@ -3640,7 +3703,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.7.12.1",
-   "at": 610,
+   "at": 611,
    "text": "Gal. vi. 4",
    "start": "GAL.6.4",
    "end": "GAL.6.4",
@@ -3649,7 +3712,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.7.12.1",
-   "at": 1894,
+   "at": 1895,
    "text": "i. 9",
    "start": "ECC.1.9",
    "end": "ECC.1.9",
@@ -3667,7 +3730,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.7.13.1",
-   "at": 854,
+   "at": 853,
    "text": "Prov. xix. 4",
    "start": "PRO.19.4",
    "end": "PRO.19.4",
@@ -3676,7 +3739,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.7.13.1",
-   "at": 868,
+   "at": 867,
    "text": "x. 19",
    "start": "PRO.10.19",
    "end": "PRO.10.19",
@@ -3685,7 +3748,7 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.7.13.1",
-   "at": 1332,
+   "at": 1331,
    "text": "Prov. viii. 35",
    "start": "PRO.8.35",
    "end": "PRO.8.35",
@@ -3743,6 +3806,15 @@
    "text": "Ps. ii. 11",
    "start": "PSA.2.11",
    "end": "PSA.2.11",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.7.14.2",
+   "at": 1178,
+   "text": "Ps. cxix. 57",
+   "start": "PSA.119.57",
+   "end": "PSA.119.57",
    "found": "pattern",
    "status": "detected"
   },
@@ -5187,6 +5259,15 @@
    "status": "detected"
   },
   {
+   "in": "bridges-ecclesiastes.ECC.8.16.4",
+   "at": 857,
+   "text": "Ps. cxix. 130",
+   "start": "PSA.119.130",
+   "end": "PSA.119.130",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
    "in": "bridges-ecclesiastes.ECC.9.1-2.1",
    "at": 317,
    "text": "Ps. xlvi. 10",
@@ -5674,6 +5755,15 @@
   },
   {
    "in": "bridges-ecclesiastes.ECC.10.1.2",
+   "at": 924,
+   "text": "Ps. cxix. 66",
+   "start": "PSA.119.66",
+   "end": "PSA.119.66",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.10.1.2",
    "at": 1508,
    "text": "Rev. xvi. 15",
    "start": "REV.16.15",
@@ -6114,6 +6204,15 @@
    "status": "detected"
   },
   {
+   "in": "bridges-ecclesiastes.ECC.11.1.3",
+   "at": 1328,
+   "text": "Ps. cxxvi. 5, 6",
+   "start": "PSA.126.5",
+   "end": "PSA.126.6",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
    "in": "bridges-ecclesiastes.ECC.11.1.4",
    "at": 686,
    "text": "Gal. vi. 9",
@@ -6254,6 +6353,15 @@
    "text": "1 Pet. ii. 7",
    "start": "1PE.2.7",
    "end": "1PE.2.7",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.11.5.1",
+   "at": 500,
+   "text": "Ps. cxxxix. 12-14",
+   "start": "PSA.139.12",
+   "end": "PSA.139.14",
    "found": "pattern",
    "status": "detected"
   },
@@ -6452,6 +6560,15 @@
    "text": "Zech. xii. 1",
    "start": "ZEC.12.1",
    "end": "ZEC.12.1",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.12.1.1",
+   "at": 560,
+   "text": "Ps. cxxxix. 14-16",
+   "start": "PSA.139.14",
+   "end": "PSA.139.16",
    "found": "pattern",
    "status": "detected"
   },
@@ -6839,6 +6956,15 @@
    "text": "2 Tim. iii. 15",
    "start": "2TI.3.15",
    "end": "2TI.3.15",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bridges-ecclesiastes.ECC.12.13.1",
+   "at": 343,
+   "text": "Ps. cxix. 72",
+   "start": "PSA.119.72",
+   "end": "PSA.119.72",
    "found": "pattern",
    "status": "detected"
   },

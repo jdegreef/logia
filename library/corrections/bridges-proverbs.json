@@ -1,0 +1,370 @@
+{
+ "work": "bridges-proverbs",
+ "about": "Scan misreadings in the source text, corrected at build time to match the printed page. Entries keep the scan's text; each pair is applied in order to every entry of this work.",
+ "corrections": [
+  {
+   "from": "aiigels",
+   "to": "angels"
+  },
+  {
+   "from": " aud ",
+   "to": " and "
+  },
+  {
+   "from": "Bisliop",
+   "to": "Bishop"
+  },
+  {
+   "from": "blessetli",
+   "to": "blesseth"
+  },
+  {
+   "from": "bloocl",
+   "to": "blood"
+  },
+  {
+   "from": " bom ",
+   "to": " born "
+  },
+  {
+   "from": "bumble",
+   "to": "humble"
+  },
+  {
+   "from": "caiiseth",
+   "to": "causeth"
+  },
+  {
+   "from": "Christiau",
+   "to": "Christian"
+  },
+  {
+   "from": "coine",
+   "to": "come"
+  },
+  {
+   "from": "corifidence",
+   "to": "confidence"
+  },
+  {
+   "from": " Corne ",
+   "to": " Come "
+  },
+  {
+   "from": "cwn",
+   "to": "own"
+  },
+  {
+   "from": "delav",
+   "to": "delay"
+  },
+  {
+   "from": "dvvelleth",
+   "to": "dwelleth"
+  },
+  {
+   "from": "eafe",
+   "to": "ease"
+  },
+  {
+   "from": "earlh",
+   "to": "earth"
+  },
+  {
+   "from": "elernity",
+   "to": "eternity"
+  },
+  {
+   "from": " ery ",
+   "to": " cry "
+  },
+  {
+   "from": "estale",
+   "to": "estate"
+  },
+  {
+   "from": "exoellency",
+   "to": "excellency"
+  },
+  {
+   "from": "eyil",
+   "to": "evil"
+  },
+  {
+   "from": "faise",
+   "to": "false"
+  },
+  {
+   "from": "faitbful",
+   "to": "faithful"
+  },
+  {
+   "from": "fiee",
+   "to": "flee"
+  },
+  {
+   "from": "fillirig",
+   "to": "filling"
+  },
+  {
+   "from": "filthv",
+   "to": "filthy"
+  },
+  {
+   "from": "frcm",
+   "to": "from"
+  },
+  {
+   "from": "Gcd",
+   "to": "God"
+  },
+  {
+   "from": "givelh",
+   "to": "giveth"
+  },
+  {
+   "from": "guiltv",
+   "to": "guilty"
+  },
+  {
+   "from": "hacl",
+   "to": "had"
+  },
+  {
+   "from": "hahit",
+   "to": "habit"
+  },
+  {
+   "from": "Hainan",
+   "to": "Haman"
+  },
+  {
+   "from": "hatcth",
+   "to": "hateth"
+  },
+  {
+   "from": "heaveuly",
+   "to": "heavenly"
+  },
+  {
+   "from": "heen",
+   "to": "been"
+  },
+  {
+   "from": "heyond",
+   "to": "beyond"
+  },
+  {
+   "from": "hirn",
+   "to": "him"
+  },
+  {
+   "from": "hlack",
+   "to": "black"
+  },
+  {
+   "from": " ihe ",
+   "to": " the "
+  },
+  {
+   "from": "ihus",
+   "to": "thus"
+  },
+  {
+   "from": "iiveth",
+   "to": "liveth"
+  },
+  {
+   "from": "inslead",
+   "to": "instead"
+  },
+  {
+   "from": "ioved",
+   "to": "loved"
+  },
+  {
+   "from": "Lerd",
+   "to": "Lord"
+  },
+  {
+   "from": "liave",
+   "to": "have"
+  },
+  {
+   "from": "Maiiy",
+   "to": "Many"
+  },
+  {
+   "from": "mauy",
+   "to": "many"
+  },
+  {
+   "from": "oniy",
+   "to": "only"
+  },
+  {
+   "from": "onr",
+   "to": "our"
+  },
+  {
+   "from": "oourse",
+   "to": "course"
+  },
+  {
+   "from": "piace",
+   "to": "place"
+  },
+  {
+   "from": "piire",
+   "to": "pure"
+  },
+  {
+   "from": "poisened",
+   "to": "poisoned"
+  },
+  {
+   "from": "Provideuce",
+   "to": "Providence"
+  },
+  {
+   "from": "psaim",
+   "to": "psalm"
+  },
+  {
+   "from": "Rehoboain",
+   "to": "Rehoboam"
+  },
+  {
+   "from": "ricli",
+   "to": "rich"
+  },
+  {
+   "from": "rnaketh",
+   "to": "maketh"
+  },
+  {
+   "from": "rnelech",
+   "to": "melech"
+  },
+  {
+   "from": "rnidst",
+   "to": "midst"
+  },
+  {
+   "from": "rnind",
+   "to": "mind"
+  },
+  {
+   "from": " rny ",
+   "to": " my "
+  },
+  {
+   "from": "rohbery",
+   "to": "robbery"
+  },
+  {
+   "from": "saiih",
+   "to": "saith"
+  },
+  {
+   "from": "scatteretli",
+   "to": "scattereth"
+  },
+  {
+   "from": "scemeth",
+   "to": "seemeth"
+  },
+  {
+   "from": "Sodorn",
+   "to": "Sodom"
+  },
+  {
+   "from": "soiil",
+   "to": "soul"
+  },
+  {
+   "from": "tbat",
+   "to": "that"
+  },
+  {
+   "from": "tbe",
+   "to": "the"
+  },
+  {
+   "from": "tbou",
+   "to": "thou"
+  },
+  {
+   "from": "tby",
+   "to": "thy"
+  },
+  {
+   "from": "tfie",
+   "to": "the"
+  },
+  {
+   "from": " thv ",
+   "to": " thy "
+  },
+  {
+   "from": "tife",
+   "to": "life"
+  },
+  {
+   "from": "tliat",
+   "to": "that"
+  },
+  {
+   "from": "tlie",
+   "to": "the"
+  },
+  {
+   "from": "tliou",
+   "to": "thou"
+  },
+  {
+   "from": "uunatural",
+   "to": "unnatural"
+  },
+  {
+   "from": " whe ",
+   "to": " who "
+  },
+  {
+   "from": "whieh",
+   "to": "which"
+  },
+  {
+   "from": "wiih",
+   "to": "with"
+  },
+  {
+   "from": " wilh ",
+   "to": " with "
+  },
+  {
+   "from": "wilhin",
+   "to": "within"
+  },
+  {
+   "from": "witb",
+   "to": "with"
+  },
+  {
+   "from": "withont",
+   "to": "without"
+  },
+  {
+   "from": "witli",
+   "to": "with"
+  },
+  {
+   "from": "wraih",
+   "to": "wrath"
+  },
+  {
+   "from": "yot",
+   "to": "yet"
+  }
+ ]
+}
