@@ -2,10 +2,10 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 66268,
-   "marked": 61680,
-   "right": 58588,
-   "caught": 59730,
+   "found": 66262,
+   "marked": 61678,
+   "right": 58582,
+   "caught": 59724,
    "precision": 0.884,
    "recall": 0.968
   },
@@ -139,10 +139,10 @@
     "recall": 0.986
    },
    "chrysostom": {
-    "found": 589,
-    "marked": 680,
-    "right": 546,
-    "caught": 547,
+    "found": 588,
+    "marked": 679,
+    "right": 545,
+    "caught": 546,
     "precision": 0.927,
     "recall": 0.804
    },
@@ -163,28 +163,28 @@
     "recall": 0.943
    },
    "chrysostom-galatians": {
-    "found": 138,
+    "found": 136,
     "marked": 291,
-    "right": 132,
-    "caught": 132,
-    "precision": 0.957,
-    "recall": 0.454
+    "right": 130,
+    "caught": 130,
+    "precision": 0.956,
+    "recall": 0.447
    },
    "chrysostom-hebrews": {
-    "found": 702,
-    "marked": 675,
-    "right": 657,
-    "caught": 657,
+    "found": 701,
+    "marked": 674,
+    "right": 656,
+    "caught": 656,
     "precision": 0.936,
     "recall": 0.973
    },
    "chrysostom-romans": {
-    "found": 425,
+    "found": 423,
     "marked": 776,
-    "right": 402,
-    "caught": 402,
+    "right": 400,
+    "caught": 400,
     "precision": 0.946,
-    "recall": 0.518
+    "recall": 0.515
    },
    "henry": {
     "found": 3192,

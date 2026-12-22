@@ -157,7 +157,7 @@
   },
   {
    "in": "lapide.JHN.4.1.1",
-   "at": 542,
+   "at": 541,
    "text": "Matt. iv. 12",
    "start": "MAT.4.12",
    "end": "MAT.4.12",
@@ -193,7 +193,7 @@
   },
   {
    "in": "lapide.JHN.5.8.1",
-   "at": 1030,
+   "at": 1029,
    "text": "Mark v. 43",
    "start": "MRK.5.43",
    "end": "MRK.5.43",
@@ -400,7 +400,7 @@
   },
   {
    "in": "lapide.JHN.7.9-10.1",
-   "at": 245,
+   "at": 244,
    "text": "Luke ix. 51, 53",
    "start": "LUK.9.51",
    "end": "LUK.9.51",
@@ -409,7 +409,7 @@
   },
   {
    "in": "lapide.JHN.7.9-10.1",
-   "at": 245,
+   "at": 244,
    "text": "Luke ix. 51, 53",
    "start": "LUK.9.53",
    "end": "LUK.9.53",
@@ -418,7 +418,7 @@
   },
   {
    "in": "lapide.JHN.7.9-10.1",
-   "at": 263,
+   "at": 262,
    "text": "Mark ix. 29",
    "start": "MRK.9.29",
    "end": "MRK.9.29",
@@ -436,7 +436,7 @@
   },
   {
    "in": "lapide.JHN.7.16.1",
-   "at": 340,
+   "at": 339,
    "text": "Isaiah xi. 2",
    "start": "ISA.11.2",
    "end": "ISA.11.2",
@@ -526,7 +526,7 @@
   },
   {
    "in": "lapide.JHN.7.49.1",
-   "at": 647,
+   "at": 646,
    "text": "Deut. xviii. 19",
    "start": "DEU.18.19",
    "end": "DEU.18.19",
@@ -823,7 +823,7 @@
   },
   {
    "in": "lapide.JHN.10.7.1",
-   "at": 1089,
+   "at": 1088,
    "text": "ver. 2",
    "start": "JHN.10.2",
    "end": "JHN.10.2",
@@ -985,7 +985,7 @@
   },
   {
    "in": "lapide.JHN.11.26.1",
-   "at": 998,
+   "at": 999,
    "text": "Mark ix. 23",
    "start": "MRK.9.23",
    "end": "MRK.9.23",
@@ -994,7 +994,7 @@
   },
   {
    "in": "lapide.JHN.11.26.1",
-   "at": 1086,
+   "at": 1087,
    "text": "Matt. ix. 2",
    "start": "MAT.9.2",
    "end": "MAT.9.2",
@@ -1165,7 +1165,7 @@
   },
   {
    "in": "lapide.JHN.12.31.1",
-   "at": 1847,
+   "at": 1845,
    "text": "Luke viii. 31",
    "start": "LUK.8.31",
    "end": "LUK.8.31",
@@ -1174,7 +1174,7 @@
   },
   {
    "in": "lapide.JHN.12.32.1",
-   "at": 819,
+   "at": 818,
    "text": "iii. 14",
    "start": "JHN.3.14",
    "end": "JHN.3.14",
@@ -1246,7 +1246,16 @@
   },
   {
    "in": "lapide.JHN.12.36.1",
-   "at": 403,
+   "at": 391,
+   "text": "John i, 5",
+   "start": "JHN.1.5",
+   "end": "JHN.1.5",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "lapide.JHN.12.36.1",
+   "at": 402,
    "text": "John i. 4",
    "start": "JHN.1.4",
    "end": "JHN.1.4",
@@ -1255,7 +1264,7 @@
   },
   {
    "in": "lapide.JHN.12.36.1",
-   "at": 415,
+   "at": 414,
    "text": "Eph. V. 8",
    "start": "EPH.5.8",
    "end": "EPH.5.8",
@@ -1264,7 +1273,7 @@
   },
   {
    "in": "lapide.JHN.12.36.1",
-   "at": 996,
+   "at": 995,
    "text": "Luke xxi. 37",
    "start": "LUK.21.37",
    "end": "LUK.21.37",
@@ -1453,7 +1462,7 @@
   },
   {
    "in": "lapide.JHN.16.20.1",
-   "at": 899,
+   "at": 898,
    "text": "Job xxi. 9",
    "start": "JOB.21.9",
    "end": "JOB.21.9",
@@ -1462,7 +1471,7 @@
   },
   {
    "in": "lapide.JHN.16.20.1",
-   "at": 911,
+   "at": 910,
    "text": "Ps. Ixxxiii. 2",
    "start": "PSA.83.3",
    "end": "PSA.83.3",
@@ -1471,7 +1480,7 @@
   },
   {
    "in": "lapide.JHN.16.20.1",
-   "at": 1092,
+   "at": 1091,
    "text": "Luke vi. 25",
    "start": "LUK.6.25",
    "end": "LUK.6.25",
@@ -1480,7 +1489,7 @@
   },
   {
    "in": "lapide.JHN.16.20.1",
-   "at": 1109,
+   "at": 1108,
    "text": "James v. 2, 3",
    "start": "JAS.5.2",
    "end": "JAS.5.3",
@@ -1489,7 +1498,7 @@
   },
   {
    "in": "lapide.JHN.16.20.1",
-   "at": 1129,
+   "at": 1128,
    "text": "Rom. viii. 18",
    "start": "ROM.8.18",
    "end": "ROM.8.18",
@@ -1669,7 +1678,7 @@
   },
   {
    "in": "lapide.JHN.17.22.1",
-   "at": 442,
+   "at": 441,
    "text": "v. 4",
    "start": "JHN.17.4",
    "end": "JHN.17.4",
@@ -1867,7 +1876,7 @@
   },
   {
    "in": "lapide.JHN.20.28.1",
-   "at": 1291,
+   "at": 1290,
    "text": "ver. 27",
    "start": "JHN.20.27",
    "end": "JHN.20.27",

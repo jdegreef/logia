@@ -10,7 +10,7 @@
  "full_text_url": "https://www.ccel.org/ccel/henry/mhc6.html",
  "rights": {
   "basis": "public domain: published before 1931 (US)",
-  "worldwide": "to confirm: death dates of every author and editor named (life + 70 years); Matthew Henry died in 1714 and Simon Browne in 1732"
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1732 (Simon Browne (d. 1732); death years from Wikidata, library/audits/rights.json)"
  },
  "source_kind": "digital",
  "notes": "Matthew Henry died in 1714, having reached the end of Acts; the exposition of the Epistles was completed by other ministers, and First Corinthians, as the CCEL edition's own heading says, was 'Completed by Simon Browne'. The work is therefore Browne's (library/authors/browne.json). Chapters 1–16 are CCEL mhc6 iCor.ii–iCor.xvii; the introduction (iCor.i) and each chapter's opening outline are not included. Every paragraph of exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each of the exposition's points is placed on the verse it names near its start ('(v. 7)', 'v. 11-15'), and a point naming no verse goes on its section (CCEL's 'Bible:1Cor.1.1-1Cor.1.9'), as in henry-acts. The script is scripts/extract/1corinthians/build_henry.py.",

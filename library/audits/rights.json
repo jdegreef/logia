@@ -1,0 +1,2268 @@
+{
+ "about": "Where each work's edition is in the public domain, as of 2026, from the death years of everyone it names (scripts/audit_rights.py). 'to_find' lists who is still unknown.",
+ "works": [
+  {
+   "work": "augustine-1john",
+   "published": 1888,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1875,
+   "people": [
+    {
+     "name": "Augustine of Hippo",
+     "role": "author",
+     "died": 430,
+     "source": "library/authors/augustine.json",
+     "match": "matched"
+    },
+    {
+     "name": "Henry Browne",
+     "role": "translator",
+     "died": 1875,
+     "source": "https://www.wikidata.org/wiki/Q5718723",
+     "match": "matched"
+    },
+    {
+     "name": "Joseph H. Myers",
+     "role": "reviser",
+     "died": null,
+     "source": null,
+     "match": null
+    }
+   ],
+   "to_find": [
+    "Joseph H. Myers"
+   ]
+  },
+  {
+   "work": "augustine-psalms",
+   "published": 1888,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1896,
+   "people": [
+    {
+     "name": "Augustine of Hippo",
+     "role": "author",
+     "died": 430,
+     "source": "library/authors/augustine.json",
+     "match": "matched"
+    },
+    {
+     "name": "A. Cleveland Coxe",
+     "role": "editor",
+     "died": 1896,
+     "source": "https://www.wikidata.org/wiki/Q4798289",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "augustine-sermon-mount",
+   "published": 1888,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "in copyright until 2042"
+   },
+   "last_death": 1941,
+   "people": [
+    {
+     "name": "Augustine of Hippo",
+     "role": "author",
+     "died": 430,
+     "source": "library/authors/augustine.json",
+     "match": "matched"
+    },
+    {
+     "name": "William Findlay",
+     "role": "translator",
+     "died": 1912,
+     "source": "https://www.wikidata.org/wiki/Q99646919",
+     "match": "likely"
+    },
+    {
+     "name": "D. S. Schaff",
+     "role": "reviser",
+     "died": 1941,
+     "source": "https://www.wikidata.org/wiki/Q5239542",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "augustine",
+   "published": 1888,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 430,
+   "people": [
+    {
+     "name": "Augustine of Hippo",
+     "role": "author",
+     "died": 430,
+     "source": "library/authors/augustine.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Gibb",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    },
+    {
+     "name": "James Innes",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    }
+   ],
+   "to_find": [
+    "John Gibb",
+    "James Innes",
+    "the volume's other editors"
+   ]
+  },
+  {
+   "work": "basil-genesis",
+   "published": 1895,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1905,
+   "people": [
+    {
+     "name": "Basil of Caesarea",
+     "role": "author",
+     "died": 379,
+     "source": "library/authors/basil.json",
+     "match": "matched"
+    },
+    {
+     "name": "Blomfield Jackson",
+     "role": "translator",
+     "died": 1905,
+     "source": "https://www.wikidata.org/wiki/Q62058269",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "bellarmine-psalms",
+   "published": 1866,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1874,
+   "people": [
+    {
+     "name": "Robert Bellarmine",
+     "role": "author",
+     "died": 1621,
+     "source": "library/authors/bellarmine.json",
+     "match": "matched"
+    },
+    {
+     "name": "John O'Sullivan",
+     "role": "translator",
+     "died": 1874,
+     "source": "https://www.wikidata.org/wiki/Q129502604",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "bengel-romans",
+   "published": 1857,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "Johann Albrecht Bengel",
+     "role": "author",
+     "died": 1752,
+     "source": "library/authors/bengel.json",
+     "match": "matched"
+    },
+    {
+     "name": "James Bryce",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    },
+    {
+     "name": "Andrew R. Fausset",
+     "role": "translator and editor",
+     "died": 1910,
+     "source": "https://www.wikidata.org/wiki/Q18670721",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "James Bryce"
+   ]
+  },
+  {
+   "work": "bengel",
+   "published": 1858,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "Johann Albrecht Bengel",
+     "role": "author",
+     "died": 1752,
+     "source": "library/authors/bengel.json",
+     "match": "matched"
+    },
+    {
+     "name": "Andrew R. Fausset",
+     "role": "translator and editor",
+     "died": 1910,
+     "source": "https://www.wikidata.org/wiki/Q18670721",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "bernard-song",
+   "published": 1896,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1153,
+   "people": [
+    {
+     "name": "Bernard of Clairvaux",
+     "role": "author",
+     "died": 1153,
+     "source": "library/authors/bernard.json",
+     "match": "matched"
+    },
+    {
+     "name": "Samuel J. Eales",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    }
+   ],
+   "to_find": [
+    "Samuel J. Eales"
+   ]
+  },
+  {
+   "work": "bridges-ecclesiastes",
+   "published": 1860,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1869,
+   "people": [
+    {
+     "name": "Charles Bridges",
+     "role": "author",
+     "died": 1869,
+     "source": "library/authors/bridges.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "bridges-proverbs",
+   "published": 1846,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1869,
+   "people": [
+    {
+     "name": "Charles Bridges",
+     "role": "author",
+     "died": 1869,
+     "source": "library/authors/bridges.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-1corinthians",
+   "published": 1848,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1564,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Pringle",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    }
+   ],
+   "to_find": [
+    "John Pringle"
+   ]
+  },
+  {
+   "work": "calvin-acts",
+   "published": 1844,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1863,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "Christopher Fetherstone",
+     "role": "translator",
+     "died": 1587,
+     "source": "https://www.wikidata.org/wiki/Q101072835",
+     "match": "matched"
+    },
+    {
+     "name": "Henry Beveridge",
+     "role": "editor",
+     "died": 1863,
+     "source": "https://www.wikidata.org/wiki/Q16743446",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-galatians",
+   "published": 1854,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1873,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "William Pringle",
+     "role": "translator",
+     "died": 1873,
+     "source": "https://www.wikidata.org/wiki/Q101052346",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-genesis",
+   "published": 1847,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1564,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "John King",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    }
+   ],
+   "to_find": [
+    "John King"
+   ]
+  },
+  {
+   "work": "calvin-hebrews",
+   "published": 1853,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1867,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Owen",
+     "role": "translator",
+     "died": 1867,
+     "source": "https://www.wikidata.org/wiki/Q20733588",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-isaiah",
+   "published": 1853,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1873,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "William Pringle",
+     "role": "translator",
+     "died": 1873,
+     "source": "https://www.wikidata.org/wiki/Q101052346",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-luke",
+   "published": 1846,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1873,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "William Pringle",
+     "role": "translator",
+     "died": 1873,
+     "source": "https://www.wikidata.org/wiki/Q101052346",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-mark",
+   "published": 1846,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1873,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "William Pringle",
+     "role": "translator",
+     "died": 1873,
+     "source": "https://www.wikidata.org/wiki/Q101052346",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-matthew",
+   "published": 1846,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1873,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "William Pringle",
+     "role": "translator",
+     "died": 1873,
+     "source": "https://www.wikidata.org/wiki/Q101052346",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-psalms",
+   "published": 1849,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1863,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "James Anderson",
+     "role": "translator",
+     "died": 1863,
+     "source": "https://www.wikidata.org/wiki/Q66413118",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin-romans",
+   "published": 1849,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1867,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Owen",
+     "role": "translator",
+     "died": 1867,
+     "source": "https://www.wikidata.org/wiki/Q20733588",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "calvin",
+   "published": 1847,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1873,
+   "people": [
+    {
+     "name": "John Calvin",
+     "role": "author",
+     "died": 1564,
+     "source": "library/authors/calvin.json",
+     "match": "matched"
+    },
+    {
+     "name": "William Pringle",
+     "role": "translator",
+     "died": 1873,
+     "source": "https://www.wikidata.org/wiki/Q101052346",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "catena-luke",
+   "published": 1843,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1890,
+   "people": [
+    {
+     "name": "Thomas Aquinas",
+     "role": "author",
+     "died": 1274,
+     "source": "library/authors/aquinas.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Henry Newman",
+     "role": "editor",
+     "died": 1890,
+     "source": "https://www.wikidata.org/wiki/Q44490",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the translators of Vol. III"
+   ]
+  },
+  {
+   "work": "catena-mark",
+   "published": 1842,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1890,
+   "people": [
+    {
+     "name": "Thomas Aquinas",
+     "role": "author",
+     "died": 1274,
+     "source": "library/authors/aquinas.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Henry Newman",
+     "role": "editor",
+     "died": 1890,
+     "source": "https://www.wikidata.org/wiki/Q44490",
+     "match": "matched"
+    },
+    {
+     "name": "John Dobrée Dalgairns",
+     "role": "translator",
+     "died": 1876,
+     "source": "https://www.wikidata.org/wiki/Q6229542",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "catena-matthew",
+   "published": 1842,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1890,
+   "people": [
+    {
+     "name": "Thomas Aquinas",
+     "role": "author",
+     "died": 1274,
+     "source": "library/authors/aquinas.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Henry Newman",
+     "role": "editor",
+     "died": 1890,
+     "source": "https://www.wikidata.org/wiki/Q44490",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the translators of Vol. I"
+   ]
+  },
+  {
+   "work": "catena",
+   "published": 1845,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1890,
+   "people": [
+    {
+     "name": "Thomas Aquinas",
+     "role": "author",
+     "died": 1274,
+     "source": "library/authors/aquinas.json",
+     "match": "matched"
+    },
+    {
+     "name": "John Henry Newman",
+     "role": "editor",
+     "died": 1890,
+     "source": "https://www.wikidata.org/wiki/Q44490",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the translators of Vol. IV"
+   ]
+  },
+  {
+   "work": "chrysostom-1corinthians",
+   "published": 1889,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1896,
+   "people": [
+    {
+     "name": "John Chrysostom",
+     "role": "author",
+     "died": 407,
+     "source": "library/authors/chrysostom.json",
+     "match": "matched"
+    },
+    {
+     "name": "Hubert Kestell Cornish",
+     "role": "translator",
+     "died": 1873,
+     "source": "https://www.wikidata.org/wiki/Q57769494",
+     "match": "matched"
+    },
+    {
+     "name": "John Medley",
+     "role": "translator",
+     "died": 1892,
+     "source": "https://www.wikidata.org/wiki/Q15461158",
+     "match": "matched"
+    },
+    {
+     "name": "Talbot W. Chambers",
+     "role": "reviser",
+     "died": 1896,
+     "source": "https://www.wikidata.org/wiki/Q23899338",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "chrysostom-acts",
+   "published": 1889,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1906,
+   "people": [
+    {
+     "name": "John Chrysostom",
+     "role": "author",
+     "died": 407,
+     "source": "library/authors/chrysostom.json",
+     "match": "matched"
+    },
+    {
+     "name": "Henry Browne",
+     "role": "translator",
+     "died": 1875,
+     "source": "https://www.wikidata.org/wiki/Q5718723",
+     "match": "matched"
+    },
+    {
+     "name": "J. Walker",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    },
+    {
+     "name": "J. Sheppard",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    },
+    {
+     "name": "George B. Stevens",
+     "role": "reviser",
+     "died": 1906,
+     "source": "https://www.wikidata.org/wiki/Q16066492",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "J. Walker",
+    "J. Sheppard"
+   ]
+  },
+  {
+   "work": "chrysostom-galatians",
+   "published": 1889,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 407,
+   "people": [
+    {
+     "name": "John Chrysostom",
+     "role": "author",
+     "died": 407,
+     "source": "library/authors/chrysostom.json",
+     "match": "matched"
+    },
+    {
+     "name": "Gross Alexander",
+     "role": "reviser",
+     "died": null,
+     "source": null,
+     "match": null
+    }
+   ],
+   "to_find": [
+    "Gross Alexander",
+    "the Oxford translator"
+   ]
+  },
+  {
+   "work": "chrysostom-hebrews",
+   "published": 1889,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1889,
+   "people": [
+    {
+     "name": "John Chrysostom",
+     "role": "author",
+     "died": 407,
+     "source": "library/authors/chrysostom.json",
+     "match": "matched"
+    },
+    {
+     "name": "Thomas Keble",
+     "role": "translator",
+     "died": 1875,
+     "source": "https://www.wikidata.org/wiki/Q7791447",
+     "match": "matched"
+    },
+    {
+     "name": "Frederic Gardiner",
+     "role": "reviser",
+     "died": 1889,
+     "source": "https://www.wikidata.org/wiki/Q109855915",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "chrysostom-matthew",
+   "published": 1888,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1916,
+   "people": [
+    {
+     "name": "John Chrysostom",
+     "role": "author",
+     "died": 407,
+     "source": "library/authors/chrysostom.json",
+     "match": "matched"
+    },
+    {
+     "name": "George Prevost",
+     "role": "translator",
+     "died": 1893,
+     "source": "https://www.wikidata.org/wiki/Q16062234",
+     "match": "matched"
+    },
+    {
+     "name": "M. B. Riddle",
+     "role": "reviser",
+     "died": 1916,
+     "source": "https://www.wikidata.org/wiki/Q12067269",
+     "match": "matched"
+    },
+    {
+     "name": "Philip Schaff",
+     "role": "editor",
+     "died": 1893,
+     "source": "https://www.wikidata.org/wiki/Q115922",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "chrysostom-romans",
+   "published": 1889,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1893,
+   "people": [
+    {
+     "name": "John Chrysostom",
+     "role": "author",
+     "died": 407,
+     "source": "library/authors/chrysostom.json",
+     "match": "matched"
+    },
+    {
+     "name": "Philip Schaff",
+     "role": "editor",
+     "died": 1893,
+     "source": "https://www.wikidata.org/wiki/Q115922",
+     "match": "matched"
+    },
+    {
+     "name": "J. B. Morris",
+     "role": "translator",
+     "died": 1880,
+     "source": "https://www.wikidata.org/wiki/Q6222963",
+     "match": "matched"
+    },
+    {
+     "name": "W. H. Simcox",
+     "role": "reviser",
+     "died": 1889,
+     "source": "https://www.wikidata.org/wiki/Q109854308",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "chrysostom",
+   "published": 1889,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1893,
+   "people": [
+    {
+     "name": "John Chrysostom",
+     "role": "author",
+     "died": 407,
+     "source": "library/authors/chrysostom.json",
+     "match": "matched"
+    },
+    {
+     "name": "Philip Schaff",
+     "role": "editor",
+     "died": 1893,
+     "source": "https://www.wikidata.org/wiki/Q115922",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the Oxford translator"
+   ]
+  },
+  {
+   "work": "cyril-luke",
+   "published": 1859,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1895,
+   "people": [
+    {
+     "name": "Cyril of Alexandria",
+     "role": "author",
+     "died": 444,
+     "source": "library/authors/cyril.json",
+     "match": "matched"
+    },
+    {
+     "name": "R. Payne Smith",
+     "role": "translator",
+     "died": 1895,
+     "source": "https://www.wikidata.org/wiki/Q2158465",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "cyril",
+   "published": 1874,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1880,
+   "people": [
+    {
+     "name": "Cyril of Alexandria",
+     "role": "author",
+     "died": 444,
+     "source": "library/authors/cyril.json",
+     "match": "matched"
+    },
+    {
+     "name": "P. E. Pusey",
+     "role": "translator",
+     "died": 1880,
+     "source": "https://www.wikidata.org/wiki/Q7183492",
+     "match": "matched"
+    },
+    {
+     "name": "Thomas Randell",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    }
+   ],
+   "to_find": [
+    "Thomas Randell"
+   ]
+  },
+  {
+   "work": "delitzsch-proverbs",
+   "published": 1874,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1894,
+   "people": [
+    {
+     "name": "Franz Delitzsch",
+     "role": "author",
+     "died": 1890,
+     "source": "library/authors/delitzsch.json",
+     "match": "matched"
+    },
+    {
+     "name": "M. G. Easton",
+     "role": "translator",
+     "died": 1894,
+     "source": "https://www.wikidata.org/wiki/Q6790549",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "delitzsch-psalms",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1898,
+   "people": [
+    {
+     "name": "Franz Delitzsch",
+     "role": "author",
+     "died": 1890,
+     "source": "library/authors/delitzsch.json",
+     "match": "matched"
+    },
+    {
+     "name": "Francis Bolton",
+     "role": "translator",
+     "died": 1898,
+     "source": "https://www.wikidata.org/wiki/Q99522799",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "godet-romans",
+   "published": 1881,
+   "status": {
+    "us": "public domain",
+    "life+70": "likely public domain",
+    "life+100": "likely public domain"
+   },
+   "last_death": 1900,
+   "people": [
+    {
+     "name": "Frédéric Louis Godet",
+     "role": "author",
+     "died": 1900,
+     "source": "library/authors/godet.json",
+     "match": "matched"
+    },
+    {
+     "name": "A. Cusin",
+     "role": "translator",
+     "died": 1890,
+     "source": "https://www.wikidata.org/wiki/Q99658248",
+     "match": "likely"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "gregory-job",
+   "published": 1844,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1858,
+   "people": [
+    {
+     "name": "Gregory the Great",
+     "role": "author",
+     "died": 604,
+     "source": "library/authors/gregory.json",
+     "match": "matched"
+    },
+    {
+     "name": "James Bliss",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    },
+    {
+     "name": "Charles Marriott",
+     "role": "translator",
+     "died": 1858,
+     "source": "https://www.wikidata.org/wiki/Q5080667",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "James Bliss",
+    "the translators (the volumes name none)"
+   ]
+  },
+  {
+   "work": "haydock-genesis",
+   "published": 1859,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1849,
+   "people": [
+    {
+     "name": "George Leo Haydock",
+     "role": "author",
+     "died": 1849,
+     "source": "library/authors/haydock.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the 1859 edition's editors"
+   ]
+  },
+  {
+   "work": "haydock-mark",
+   "published": 1859,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1849,
+   "people": [
+    {
+     "name": "George Leo Haydock",
+     "role": "author",
+     "died": 1849,
+     "source": "library/authors/haydock.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the 1859 edition's editors"
+   ]
+  },
+  {
+   "work": "haydock-matthew",
+   "published": 1859,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1849,
+   "people": [
+    {
+     "name": "George Leo Haydock",
+     "role": "author",
+     "died": 1849,
+     "source": "library/authors/haydock.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the 1859 edition's editors"
+   ]
+  },
+  {
+   "work": "haydock-romans",
+   "published": 1859,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1849,
+   "people": [
+    {
+     "name": "George Leo Haydock",
+     "role": "author",
+     "died": 1849,
+     "source": "library/authors/haydock.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the 1859 edition's editors"
+   ]
+  },
+  {
+   "work": "henry-1corinthians",
+   "published": 1721,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1732,
+   "people": [
+    {
+     "name": "Simon Browne",
+     "role": "author",
+     "died": 1732,
+     "source": "library/authors/browne.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-1john",
+   "published": 1721,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1727,
+   "people": [
+    {
+     "name": "John Reynolds",
+     "role": "author",
+     "died": 1727,
+     "source": "library/authors/reynolds.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-acts",
+   "published": 1721,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-ecclesiastes",
+   "published": 1710,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-genesis",
+   "published": 1708,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-hebrews",
+   "published": 1721,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1727,
+   "people": [
+    {
+     "name": "William Tong",
+     "role": "author",
+     "died": 1727,
+     "source": "library/authors/tong.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-isaiah",
+   "published": 1712,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-luke",
+   "published": 1710,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-mark",
+   "published": 1710,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-matthew",
+   "published": 1710,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-proverbs",
+   "published": 1710,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-psalms",
+   "published": 1710,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry-romans",
+   "published": 1721,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1730,
+   "people": [
+    {
+     "name": "John Evans",
+     "role": "author",
+     "died": 1730,
+     "source": "library/authors/evans.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "henry",
+   "published": 1710,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1714,
+   "people": [
+    {
+     "name": "Matthew Henry",
+     "role": "author",
+     "died": 1714,
+     "source": "library/authors/henry.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "hodge-romans",
+   "published": 1835,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1878,
+   "people": [
+    {
+     "name": "Charles Hodge",
+     "role": "author",
+     "died": 1878,
+     "source": "library/authors/hodge.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-1corinthians",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "A. R. Fausset",
+     "role": "author",
+     "died": 1910,
+     "source": "library/authors/fausset.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-1john",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "A. R. Fausset",
+     "role": "author",
+     "died": 1910,
+     "source": "library/authors/fausset.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-acts",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1897,
+   "people": [
+    {
+     "name": "David Brown",
+     "role": "author",
+     "died": 1897,
+     "source": "library/authors/brown.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-ecclesiastes",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "A. R. Fausset",
+     "role": "author",
+     "died": 1910,
+     "source": "library/authors/fausset.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-genesis",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1880,
+   "people": [
+    {
+     "name": "Robert Jamieson",
+     "role": "author",
+     "died": 1880,
+     "source": "library/authors/jamieson.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "jfb-hebrews",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "A. R. Fausset",
+     "role": "author",
+     "died": 1910,
+     "source": "library/authors/fausset.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-isaiah",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "A. R. Fausset",
+     "role": "author",
+     "died": 1910,
+     "source": "library/authors/fausset.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-luke",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1897,
+   "people": [
+    {
+     "name": "David Brown",
+     "role": "author",
+     "died": 1897,
+     "source": "library/authors/brown.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-mark",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1897,
+   "people": [
+    {
+     "name": "David Brown",
+     "role": "author",
+     "died": 1897,
+     "source": "library/authors/brown.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-matthew",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1897,
+   "people": [
+    {
+     "name": "David Brown",
+     "role": "author",
+     "died": 1897,
+     "source": "library/authors/brown.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-proverbs",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "A. R. Fausset",
+     "role": "author",
+     "died": 1910,
+     "source": "library/authors/fausset.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "jfb-psalms",
+   "published": 1871,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1910,
+   "people": [
+    {
+     "name": "A. R. Fausset",
+     "role": "author",
+     "died": 1910,
+     "source": "library/authors/fausset.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "keil-genesis",
+   "published": 1866,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1888,
+   "people": [
+    {
+     "name": "C. F. Keil",
+     "role": "author",
+     "died": 1888,
+     "source": "library/authors/keil.json",
+     "match": "matched"
+    },
+    {
+     "name": "James Martin",
+     "role": "translator",
+     "died": 1877,
+     "source": "https://www.wikidata.org/wiki/Q99518164",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "lapide-mark",
+   "published": 1891,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1885,
+   "people": [
+    {
+     "name": "Cornelius a Lapide",
+     "role": "author",
+     "died": 1637,
+     "source": "library/authors/lapide.json",
+     "match": "matched"
+    },
+    {
+     "name": "Thomas W. Mossman",
+     "role": "translator",
+     "died": 1885,
+     "source": "https://www.wikidata.org/wiki/Q21292864",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the scholars who assisted Mossman"
+   ]
+  },
+  {
+   "work": "lapide",
+   "published": 1908,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1885,
+   "people": [
+    {
+     "name": "Cornelius a Lapide",
+     "role": "author",
+     "died": 1637,
+     "source": "library/authors/lapide.json",
+     "match": "matched"
+    },
+    {
+     "name": "Samuel J. Eales",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    },
+    {
+     "name": "James Bliss",
+     "role": "translator",
+     "died": null,
+     "source": null,
+     "match": null
+    },
+    {
+     "name": "Thomas W. Mossman",
+     "role": "translator",
+     "died": 1885,
+     "source": "https://www.wikidata.org/wiki/Q21292864",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "Samuel J. Eales",
+    "James Bliss",
+    "Mr. Macpherson"
+   ]
+  },
+  {
+   "work": "luther-galatians",
+   "published": 1891,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1546,
+   "people": [
+    {
+     "name": "Martin Luther",
+     "role": "author",
+     "died": 1546,
+     "source": "library/authors/luther.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the 1891 printing's editor, if any"
+   ]
+  },
+  {
+   "work": "origen",
+   "published": 1896,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1916,
+   "people": [
+    {
+     "name": "Origen",
+     "role": "author",
+     "died": 253,
+     "source": "library/authors/origen.json",
+     "match": "matched"
+    },
+    {
+     "name": "Allan Menzies",
+     "role": "editor",
+     "died": 1916,
+     "source": "https://www.wikidata.org/wiki/Q15728588",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "who translated the Commentary on John"
+   ]
+  },
+  {
+   "work": "ryle-mark",
+   "published": 1879,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1900,
+   "people": [
+    {
+     "name": "J. C. Ryle",
+     "role": "author",
+     "died": 1900,
+     "source": "library/authors/ryle.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "ryle-matthew",
+   "published": 1856,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1900,
+   "people": [
+    {
+     "name": "J. C. Ryle",
+     "role": "author",
+     "died": 1900,
+     "source": "library/authors/ryle.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "which printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "ryle",
+   "published": 1879,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1900,
+   "people": [
+    {
+     "name": "J. C. Ryle",
+     "role": "author",
+     "died": 1900,
+     "source": "library/authors/ryle.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "spurgeon-psalms",
+   "published": 1881,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1892,
+   "people": [
+    {
+     "name": "C. H. Spurgeon",
+     "role": "author",
+     "died": 1892,
+     "source": "library/authors/spurgeon.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  },
+  {
+   "work": "wesley-1corinthians",
+   "published": 1755,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1791,
+   "people": [
+    {
+     "name": "John Wesley",
+     "role": "author",
+     "died": 1791,
+     "source": "library/authors/wesley.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "wesley-1john",
+   "published": 1755,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1791,
+   "people": [
+    {
+     "name": "John Wesley",
+     "role": "author",
+     "died": 1791,
+     "source": "library/authors/wesley.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "wesley-acts",
+   "published": 1755,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1791,
+   "people": [
+    {
+     "name": "John Wesley",
+     "role": "author",
+     "died": 1791,
+     "source": "library/authors/wesley.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "wesley-mark",
+   "published": 1755,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1791,
+   "people": [
+    {
+     "name": "John Wesley",
+     "role": "author",
+     "died": 1791,
+     "source": "library/authors/wesley.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "wesley-matthew",
+   "published": 1755,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1791,
+   "people": [
+    {
+     "name": "John Wesley",
+     "role": "author",
+     "died": 1791,
+     "source": "library/authors/wesley.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "wesley-romans",
+   "published": 1755,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1791,
+   "people": [
+    {
+     "name": "John Wesley",
+     "role": "author",
+     "died": 1791,
+     "source": "library/authors/wesley.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "wesley",
+   "published": 1755,
+   "status": {
+    "us": "public domain",
+    "life+70": "to confirm",
+    "life+100": "to confirm"
+   },
+   "last_death": 1791,
+   "people": [
+    {
+     "name": "John Wesley",
+     "role": "author",
+     "died": 1791,
+     "source": "library/authors/wesley.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": [
+    "the printing CCEL transcribed"
+   ]
+  },
+  {
+   "work": "westcott",
+   "published": 1892,
+   "status": {
+    "us": "public domain",
+    "life+70": "public domain",
+    "life+100": "public domain"
+   },
+   "last_death": 1901,
+   "people": [
+    {
+     "name": "B. F. Westcott",
+     "role": "author",
+     "died": 1901,
+     "source": "library/authors/westcott.json",
+     "match": "matched"
+    }
+   ],
+   "to_find": []
+  }
+ ]
+}

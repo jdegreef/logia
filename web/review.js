@@ -74,6 +74,7 @@
       '<blockquote class="lg-review-ctx"><p>…' + esc(r[5]) + "<mark>" + esc(r[2]) + "</mark>" + esc(r[6]) + '…</p></blockquote>' +
       '<p class="lg-quiet"><a href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label(excerpt[1] + "." + excerpt[2] + "." + excerpt[3], excerpt[1] + "." + excerpt[2] + "." + excerpt[3])) + "</a> · " + esc(U.points_to) + "</p>" +
       '<div class="lg-review-target"><b>' + esc(label(r[3], r[4])) + "</b> " + (r[7] ? esc(r[7]) : '<span class="lg-quiet">' + esc(U.no_text) + "</span>") + "</div>" +
+      (r[8] ? '<p class="lg-review-flag">' + esc(fmt(U.flag, { ref: label(r[8], r[8]) })) + "</p>" : "") +
       '<p class="lg-review-keys"><button type="button" class="button lg-rv-yes" data-a="y"><span class="kbd">Y</span> ' + esc(U.right) + "</button> " +
       '<button type="button" class="button lg-rv-no" data-a="n"><span class="kbd">N</span> ' + esc(U.wrong) + "</button> " +
       '<button type="button" class="button ghost" data-a="s"><span class="kbd">S</span> ' + esc(U.skip) + "</button> " +

@@ -730,10 +730,15 @@ def help_page(lib):
 
 
 def review_data(lib):
-    """{(work, book): [[excerpt, at, printed, start, end, before, after, verse text]]}
-    for every citation still "detected"."""
+    """{(work, book): [[excerpt, at, printed, start, end, before, after, verse text, fits]]}
+    for every citation still "detected". "fits" is the verse the quoted words
+    read like when library/audits/citations.json flags the reference
+    (scripts/audit_library.py), else ""; flagged ones come first."""
     out = {}
     plain = {}
+    audit = os.path.join(B.ROOT, "library", "audits", "citations.json")
+    flags = ({(f["in"], f["at"], f["start"]): f["fits"] for f in B.load(audit)["flags"]}
+             if os.path.exists(audit) else {})
     for path in sorted(B.glob.glob(os.path.join(B.ROOT, "library", "citations", "*", "*.json"))):
         data = B.load(path)
         rows = []
@@ -758,8 +763,10 @@ def review_data(lib):
                         plain[key] = {}
                 last = ev if ech == ch else max(plain[key], default=v)
                 words = " ".join(plain[key].get(i, "") for i in range(v, min(last, v + 2) + 1)).strip()
-            rows.append([x["in"], at, x["text"], x["start"], x["end"], before, after, words])
+            rows.append([x["in"], at, x["text"], x["start"], x["end"], before, after, words,
+                         flags.get((x["in"], at, x["start"]), "")])
         if rows:
+            rows.sort(key=lambda r: not r[8])
             out[(data["work"], data["book"])] = rows
     return out
 

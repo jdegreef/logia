@@ -10,7 +10,7 @@
  "full_text_url": "https://www.ccel.org/ccel/calvin/calcom41.html",
  "rights": {
   "basis": "public domain: published before 1931 (US)",
-  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), William Pringle's among them"
+  "worldwide": "likely public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1873 (John Calvin (d. 1564), William Pringle (d. 1873)); to confirm: that the Wikidata item for William Pringle is the translator (matched by name and dates only; library/audits/rights.json)"
  },
  "source_kind": "digital",
  "notes": "Galatians 1–6 are CCEL calcom41 iii.iii to iii.viii, a page a section (scripts/extract/galatians/build_calvin.py). Every comment paragraph is kept, in the order printed: each of Calvin's lemmas (the verse number or the italic words he comments on) opens an entry, with the paragraphs after it; a lemma's comment longer than about 350 words goes on in the next entry, and a paragraph cut between entries is marked with ' ...'. An entry is placed on the verse number Calvin prints, or else on the verse CCEL's Commentary mark puts it under. The Latin and English text Calvin prints before each section, the dedication, the Argument and the translator's footnotes are left out.",

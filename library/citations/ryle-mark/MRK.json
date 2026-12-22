@@ -544,7 +544,7 @@
   },
   {
    "in": "ryle-mark.MRK.3.31-35.4",
-   "at": 1195,
+   "at": 1196,
    "text": "Luke i. 47",
    "start": "LUK.1.47",
    "end": "LUK.1.47",
@@ -797,7 +797,7 @@
   {
    "in": "ryle-mark.MRK.5.18-20.7",
    "at": 639,
-   "text": "Psal. Ixvi. 16",
+   "text": "Psal. lxvi. 16",
    "start": "PSA.66.16",
    "end": "PSA.66.16",
    "found": "pattern",
@@ -805,7 +805,7 @@
   },
   {
    "in": "ryle-mark.MRK.5.21-34.1",
-   "at": 1271,
+   "at": 1270,
    "text": "Prov. xiii. 12",
    "start": "PRO.13.12",
    "end": "PRO.13.12",
@@ -926,15 +926,6 @@
    "text": "Col. iv. 12",
    "start": "COL.4.12",
    "end": "COL.4.12",
-   "found": "pattern",
-   "status": "detected"
-  },
-  {
-   "in": "ryle-mark.MRK.6.35-46.3",
-   "at": 1663,
-   "text": "James iv. 2",
-   "start": "JAS.4.2",
-   "end": "JAS.4.2",
    "found": "pattern",
    "status": "detected"
   },
@@ -1794,6 +1785,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.14.1-9.4",
+   "at": 1585,
+   "text": "Psalm cxvi. 12",
+   "start": "PSA.116.12",
+   "end": "PSA.116.12",
+   "found": "pattern",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.14.10-16.2",
    "at": 667,
    "text": "1 Tim. vi. 10",
@@ -2146,7 +2146,7 @@
   },
   {
    "in": "ryle-mark.MRK.15.16-32.4",
-   "at": 592,
+   "at": 591,
    "text": "2 Cor. v. 4",
    "start": "2CO.5.4",
    "end": "2CO.5.4",
@@ -2155,7 +2155,7 @@
   },
   {
    "in": "ryle-mark.MRK.15.16-32.4",
-   "at": 605,
+   "at": 604,
    "text": "Rom xii. 1",
    "start": "ROM.12.1",
    "end": "ROM.12.1",
@@ -2191,7 +2191,7 @@
   },
   {
    "in": "ryle-mark.MRK.15.33-38.5",
-   "at": 918,
+   "at": 916,
    "text": "Isaiah 1. 10",
    "start": "ISA.1.10",
    "end": "ISA.1.10",
@@ -2200,7 +2200,7 @@
   },
   {
    "in": "ryle-mark.MRK.15.33-38.5",
-   "at": 932,
+   "at": 930,
    "text": "Psalm xlii. 11",
    "start": "PSA.42.12",
    "end": "PSA.42.12",
@@ -2299,7 +2299,7 @@
   },
   {
    "in": "ryle-mark.MRK.16.19-20.1",
-   "at": 1074,
+   "at": 1073,
    "text": "Heb. vii. 25",
    "start": "HEB.7.25",
    "end": "HEB.7.25",

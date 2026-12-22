@@ -86,9 +86,26 @@
      "sha256": "24661e6eff6fa2b2c04bb2973130390e0a90aefebc3797a5a95e5dd96c0d8463"
     }
    ]
+  },
+  {
+   "id": "catenaaureacomme00thomuoft",
+   "files": [
+    {
+     "url": "https://archive.org/download/catenaaureacomme00thomuoft/catenaaureacomme00thomuoft_hocr_pageindex.json.gz",
+     "sha256": "fecd077df70ea2e975b0aa699384d175867336f72dd311a925132ad84f05f34a"
+    },
+    {
+     "url": "https://archive.org/download/catenaaureacomme00thomuoft/catenaaureacomme00thomuoft_hocr_searchtext.txt.gz",
+     "sha256": "1fa69f0c7ce13403aa68f94364cc6489b5a8c32ae3c1485c5af66e024d17a07c"
+    },
+    {
+     "url": "https://archive.org/download/catenaaureacomme00thomuoft/catenaaureacomme00thomuoft_page_numbers.json",
+     "sha256": "4a4308c60967334e0a4b4fbe56d3503eb456e377258777eb4b0549c363b25873"
+    }
+   ]
   }
  ],
- "retrieved": "2026-11-29",
+ "retrieved": "2026-12-22",
  "found": 1025,
  "missed": 1,
  "pages": {

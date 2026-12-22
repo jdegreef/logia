@@ -1,0 +1,97 @@
+{
+ "about": "Excerpts that open with a verse number outside the verses they are placed on, in works whose numbered notes otherwise match their verses at least nine times in ten (scripts/audit_library.py). An off-by-one run usually means a psalm title was counted, or not.",
+ "works": {
+  "calvin-genesis": [
+   {
+    "id": "calvin-genesis.GEN.33.20.3",
+    "opens": "21. And he called it El-eloh-Israel This name appears little suitable to the alt"
+   }
+  ],
+  "chrysostom": [
+   {
+    "id": "chrysostom.JHN.17.18.1",
+    "opens": "Ver. 17. “As Thou hast sent Me into the world, even so have I also sent them int"
+   },
+   {
+    "id": "chrysostom.JHN.19.25-27.1",
+    "opens": "Ver. 24. “These things the soldiers did.” But He on the Cross, committeth His mo"
+   }
+  ],
+  "chrysostom-romans": [
+   {
+    "id": "chrysostom-romans.ROM.2.28.1",
+    "opens": "Ver. 12. “For he is not a Jew which is one outwardly.”"
+   }
+  ],
+  "godet-romans": [
+   {
+    "id": "godet-romans.ROM.2.14-15.2",
+    "opens": "3. Tholuck, Lange, Schaff likewise join the for with ... but they hold at the sa"
+   },
+   {
+    "id": "godet-romans.ROM.3.30.1",
+    "opens": "Ver. 80. The Alex, read ... if truly. This readily might suffice if the apostle "
+   },
+   {
+    "id": "godet-romans.ROM.4.2.4",
+    "opens": "3. Ver. 3 does not naturally connect itself with ver. 2 when thus understood, fo"
+   },
+   {
+    "id": "godet-romans.ROM.6.2.3",
+    "opens": "1. Many find in this and the relative expressions in the following verses nothin"
+   },
+   {
+    "id": "godet-romans.ROM.6.2.4",
+    "opens": "3. Death to sin is regarded by most commentators as expressing figuratively the "
+   },
+   {
+    "id": "godet-romans.ROM.7.6.6",
+    "opens": "4. After his dispute with Pelagius, Augustine, who had formerly adhered to the p"
+   },
+   {
+    "id": "godet-romans.ROM.7.10-11.3",
+    "opens": "12, 13. So that the law assuredly is Jioly, and the ... holy, just, and good. Wa"
+   },
+   {
+    "id": "godet-romans.ROM.7.14-25.2",
+    "opens": "1. Paul has just delineated w. 7-13, the deadly action of the law upon him, from"
+   },
+   {
+    "id": "godet-romans.ROM.7.14-25.3",
+    "opens": "2. ... omission, not less inexplicable, would be his passing over the profound c"
+   },
+   {
+    "id": "godet-romans.ROM.9.33.3",
+    "opens": "2. Others think that the apostle expounds the two points of view side \"by side w"
+   },
+   {
+    "id": "godet-romans.ROM.9.33.11",
+    "opens": "2. We must beware of confounding liberty and arbitrariness on the part of God, a"
+   },
+   {
+    "id": "godet-romans.ROM.10.6-7.6",
+    "opens": "3. How could we suppose the apostle addressing this saying to ... 1 Has the righ"
+   }
+  ],
+  "lapide": [
+   {
+    "id": "lapide.JHN.10.22.1",
+    "opens": "Ver. 21. — And it was at Jerusalem the feast of the dedication. When the first t"
+   },
+   {
+    "id": "lapide.JHN.10.42.1",
+    "opens": "Ver. 41. — And many believed on Him, for doubtless, as S. Augustine says, \" they"
+   },
+   {
+    "id": "lapide.JHN.11.23.1",
+    "opens": "Ver. 21.— Jesus saith unto her. Thy brother shall rise again. Jesus solaces Mart"
+   }
+  ],
+  "ryle": [
+   {
+    "id": "ryle.JHN.1.16.2",
+    "opens": "6. Some think that it means \" accumulated grace, abundant grace, grace upon grac"
+   }
+  ]
+ }
+}

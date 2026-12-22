@@ -2758,6 +2758,7 @@ mark.lg-hl { background: color-mix(in srgb, var(--gold) 32%, transparent); color
 .lg-review-ctx { margin: 8px 0; font-family: var(--serif); font-size: 17px; }
 .lg-review-ctx mark { background: var(--accent-soft); color: inherit; padding: 0 2px; border-radius: 3px; }
 .lg-review-target { padding: 8px 12px; border-left: 3px solid var(--gold); font-family: var(--serif); margin: 6px 0 14px; }
+.lg-review-flag { margin: -6px 0 14px; padding: 6px 12px; border-left: 3px solid var(--warn); background: var(--warn-bg); font-size: .92em; }
 .lg-review-keys { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .lg-review-keys .kbd, .lg-review .kbd { font: 600 11px var(--sans); border: 1px solid currentColor; border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; opacity: .8; }
 .lg-review-send label { display: block; font-size: 14px; }

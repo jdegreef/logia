@@ -1,0 +1,1853 @@
+{
+ "work": "ryle-mark",
+ "about": "The leaf of the archive.org scan each excerpt begins on (counted from 0) and the page number printed on it, found by scripts/find_pages.py. Excerpts not found are left out.",
+ "scans": [
+  {
+   "id": "expositorythough00ryleuoft",
+   "files": [
+    {
+     "url": "https://archive.org/download/expositorythough00ryleuoft/expositorythough00ryleuoft_hocr_pageindex.json.gz",
+     "sha256": "0f49bd2b03c08b757553cf77f96743a994a5e4e6bc33d1d03d9b73367335d877"
+    },
+    {
+     "url": "https://archive.org/download/expositorythough00ryleuoft/expositorythough00ryleuoft_hocr_searchtext.txt.gz",
+     "sha256": "80f6060c88de8e83a50b625d45efc33ad3f9ead689738afd657aa9df2e3f3bb9"
+    },
+    {
+     "url": "https://archive.org/download/expositorythough00ryleuoft/expositorythough00ryleuoft_page_numbers.json",
+     "sha256": "1ae758882e8301b5317a0c1ecf2b5f2c6e9c3a3c46cb48219f86ffa647b5842d"
+    }
+   ]
+  }
+ ],
+ "retrieved": "2026-12-22",
+ "found": 365,
+ "missed": 0,
+ "pages": {
+  "ryle-mark.MRK.1.1-8.1": [
+   "expositorythough00ryleuoft",
+   14,
+   ""
+  ],
+  "ryle-mark.MRK.1.1-8.2": [
+   "expositorythough00ryleuoft",
+   15,
+   ""
+  ],
+  "ryle-mark.MRK.1.1-8.3": [
+   "expositorythough00ryleuoft",
+   16,
+   "3"
+  ],
+  "ryle-mark.MRK.1.1-8.4": [
+   "expositorythough00ryleuoft",
+   17,
+   "4"
+  ],
+  "ryle-mark.MRK.1.1-8.5": [
+   "expositorythough00ryleuoft",
+   18,
+   "5"
+  ],
+  "ryle-mark.MRK.1.9-20.1": [
+   "expositorythough00ryleuoft",
+   19,
+   "6"
+  ],
+  "ryle-mark.MRK.1.9-20.2": [
+   "expositorythough00ryleuoft",
+   20,
+   "7"
+  ],
+  "ryle-mark.MRK.1.9-20.3": [
+   "expositorythough00ryleuoft",
+   22,
+   "9"
+  ],
+  "ryle-mark.MRK.1.9-20.4": [
+   "expositorythough00ryleuoft",
+   23,
+   "10"
+  ],
+  "ryle-mark.MRK.1.21-34.1": [
+   "expositorythough00ryleuoft",
+   24,
+   "11"
+  ],
+  "ryle-mark.MRK.1.21-34.2": [
+   "expositorythough00ryleuoft",
+   25,
+   "12"
+  ],
+  "ryle-mark.MRK.1.21-34.3": [
+   "expositorythough00ryleuoft",
+   26,
+   "13"
+  ],
+  "ryle-mark.MRK.1.21-34.4": [
+   "expositorythough00ryleuoft",
+   27,
+   "14"
+  ],
+  "ryle-mark.MRK.1.21-34.5": [
+   "expositorythough00ryleuoft",
+   28,
+   "15"
+  ],
+  "ryle-mark.MRK.1.21-34.6": [
+   "expositorythough00ryleuoft",
+   29,
+   "16"
+  ],
+  "ryle-mark.MRK.1.35-39.1": [
+   "expositorythough00ryleuoft",
+   29,
+   "16"
+  ],
+  "ryle-mark.MRK.1.35-39.2": [
+   "expositorythough00ryleuoft",
+   31,
+   "18"
+  ],
+  "ryle-mark.MRK.1.35-39.3": [
+   "expositorythough00ryleuoft",
+   32,
+   "19"
+  ],
+  "ryle-mark.MRK.1.35-39.4": [
+   "expositorythough00ryleuoft",
+   33,
+   "20"
+  ],
+  "ryle-mark.MRK.1.40-45.1": [
+   "expositorythough00ryleuoft",
+   34,
+   "21"
+  ],
+  "ryle-mark.MRK.1.40-45.2": [
+   "expositorythough00ryleuoft",
+   35,
+   "22"
+  ],
+  "ryle-mark.MRK.1.40-45.3": [
+   "expositorythough00ryleuoft",
+   36,
+   "23"
+  ],
+  "ryle-mark.MRK.1.40-45.4": [
+   "expositorythough00ryleuoft",
+   37,
+   "24"
+  ],
+  "ryle-mark.MRK.1.40-45.5": [
+   "expositorythough00ryleuoft",
+   37,
+   "24"
+  ],
+  "ryle-mark.MRK.2.1-12.1": [
+   "expositorythough00ryleuoft",
+   39,
+   "26"
+  ],
+  "ryle-mark.MRK.2.1-12.2": [
+   "expositorythough00ryleuoft",
+   40,
+   "27"
+  ],
+  "ryle-mark.MRK.2.1-12.3": [
+   "expositorythough00ryleuoft",
+   41,
+   "28"
+  ],
+  "ryle-mark.MRK.2.1-12.4": [
+   "expositorythough00ryleuoft",
+   42,
+   "29"
+  ],
+  "ryle-mark.MRK.2.1-12.5": [
+   "expositorythough00ryleuoft",
+   43,
+   "30"
+  ],
+  "ryle-mark.MRK.2.13-22.1": [
+   "expositorythough00ryleuoft",
+   44,
+   "31"
+  ],
+  "ryle-mark.MRK.2.13-22.2": [
+   "expositorythough00ryleuoft",
+   45,
+   "32"
+  ],
+  "ryle-mark.MRK.2.13-22.3": [
+   "expositorythough00ryleuoft",
+   46,
+   "33"
+  ],
+  "ryle-mark.MRK.2.13-22.4": [
+   "expositorythough00ryleuoft",
+   47,
+   "34"
+  ],
+  "ryle-mark.MRK.2.13-22.5": [
+   "expositorythough00ryleuoft",
+   48,
+   "35"
+  ],
+  "ryle-mark.MRK.2.23-28.1": [
+   "expositorythough00ryleuoft",
+   49,
+   "36"
+  ],
+  "ryle-mark.MRK.2.23-28.2": [
+   "expositorythough00ryleuoft",
+   50,
+   "37"
+  ],
+  "ryle-mark.MRK.2.23-28.3": [
+   "expositorythough00ryleuoft",
+   51,
+   "38"
+  ],
+  "ryle-mark.MRK.2.23-28.4": [
+   "expositorythough00ryleuoft",
+   52,
+   "39"
+  ],
+  "ryle-mark.MRK.2.23-28.5": [
+   "expositorythough00ryleuoft",
+   53,
+   "40"
+  ],
+  "ryle-mark.MRK.2.23-28.6": [
+   "expositorythough00ryleuoft",
+   54,
+   "41"
+  ],
+  "ryle-mark.MRK.3.1-12.1": [
+   "expositorythough00ryleuoft",
+   56,
+   "43"
+  ],
+  "ryle-mark.MRK.3.1-12.2": [
+   "expositorythough00ryleuoft",
+   57,
+   "44"
+  ],
+  "ryle-mark.MRK.3.1-12.3": [
+   "expositorythough00ryleuoft",
+   58,
+   "45"
+  ],
+  "ryle-mark.MRK.3.1-12.4": [
+   "expositorythough00ryleuoft",
+   59,
+   "46"
+  ],
+  "ryle-mark.MRK.3.1-12.5": [
+   "expositorythough00ryleuoft",
+   60,
+   "47"
+  ],
+  "ryle-mark.MRK.3.13-21.1": [
+   "expositorythough00ryleuoft",
+   61,
+   "48"
+  ],
+  "ryle-mark.MRK.3.13-21.2": [
+   "expositorythough00ryleuoft",
+   62,
+   "49"
+  ],
+  "ryle-mark.MRK.3.13-21.3": [
+   "expositorythough00ryleuoft",
+   63,
+   "50"
+  ],
+  "ryle-mark.MRK.3.13-21.4": [
+   "expositorythough00ryleuoft",
+   64,
+   "51"
+  ],
+  "ryle-mark.MRK.3.13-21.5": [
+   "expositorythough00ryleuoft",
+   65,
+   "52"
+  ],
+  "ryle-mark.MRK.3.22-30.1": [
+   "expositorythough00ryleuoft",
+   66,
+   "53"
+  ],
+  "ryle-mark.MRK.3.22-30.2": [
+   "expositorythough00ryleuoft",
+   67,
+   "54"
+  ],
+  "ryle-mark.MRK.3.22-30.3": [
+   "expositorythough00ryleuoft",
+   68,
+   "55"
+  ],
+  "ryle-mark.MRK.3.22-30.4": [
+   "expositorythough00ryleuoft",
+   69,
+   "56"
+  ],
+  "ryle-mark.MRK.3.31-35.1": [
+   "expositorythough00ryleuoft",
+   71,
+   "58"
+  ],
+  "ryle-mark.MRK.3.31-35.2": [
+   "expositorythough00ryleuoft",
+   71,
+   "58"
+  ],
+  "ryle-mark.MRK.3.31-35.3": [
+   "expositorythough00ryleuoft",
+   72,
+   "59"
+  ],
+  "ryle-mark.MRK.3.31-35.4": [
+   "expositorythough00ryleuoft",
+   73,
+   "60"
+  ],
+  "ryle-mark.MRK.3.31-35.5": [
+   "expositorythough00ryleuoft",
+   74,
+   "61"
+  ],
+  "ryle-mark.MRK.4.1-20.1": [
+   "expositorythough00ryleuoft",
+   76,
+   "63"
+  ],
+  "ryle-mark.MRK.4.1-20.2": [
+   "expositorythough00ryleuoft",
+   78,
+   "65"
+  ],
+  "ryle-mark.MRK.4.1-20.3": [
+   "expositorythough00ryleuoft",
+   79,
+   "66"
+  ],
+  "ryle-mark.MRK.4.1-20.4": [
+   "expositorythough00ryleuoft",
+   80,
+   "67"
+  ],
+  "ryle-mark.MRK.4.21-25.1": [
+   "expositorythough00ryleuoft",
+   81,
+   "68"
+  ],
+  "ryle-mark.MRK.4.21-25.2": [
+   "expositorythough00ryleuoft",
+   82,
+   "69"
+  ],
+  "ryle-mark.MRK.4.21-25.3": [
+   "expositorythough00ryleuoft",
+   83,
+   "70"
+  ],
+  "ryle-mark.MRK.4.21-25.4": [
+   "expositorythough00ryleuoft",
+   84,
+   "71"
+  ],
+  "ryle-mark.MRK.4.26-29.1": [
+   "expositorythough00ryleuoft",
+   85,
+   "72"
+  ],
+  "ryle-mark.MRK.4.26-29.2": [
+   "expositorythough00ryleuoft",
+   86,
+   "73"
+  ],
+  "ryle-mark.MRK.4.26-29.3": [
+   "expositorythough00ryleuoft",
+   87,
+   "74"
+  ],
+  "ryle-mark.MRK.4.26-29.4": [
+   "expositorythough00ryleuoft",
+   89,
+   "76"
+  ],
+  "ryle-mark.MRK.4.30-34.1": [
+   "expositorythough00ryleuoft",
+   90,
+   "77"
+  ],
+  "ryle-mark.MRK.4.30-34.2": [
+   "expositorythough00ryleuoft",
+   91,
+   "78"
+  ],
+  "ryle-mark.MRK.4.30-34.3": [
+   "expositorythough00ryleuoft",
+   92,
+   "79"
+  ],
+  "ryle-mark.MRK.4.30-34.4": [
+   "expositorythough00ryleuoft",
+   93,
+   "80"
+  ],
+  "ryle-mark.MRK.4.30-34.5": [
+   "expositorythough00ryleuoft",
+   94,
+   "81"
+  ],
+  "ryle-mark.MRK.4.35-41.1": [
+   "expositorythough00ryleuoft",
+   95,
+   "82"
+  ],
+  "ryle-mark.MRK.4.35-41.2": [
+   "expositorythough00ryleuoft",
+   96,
+   "83"
+  ],
+  "ryle-mark.MRK.4.35-41.3": [
+   "expositorythough00ryleuoft",
+   96,
+   "83"
+  ],
+  "ryle-mark.MRK.4.35-41.4": [
+   "expositorythough00ryleuoft",
+   98,
+   "85"
+  ],
+  "ryle-mark.MRK.4.35-41.5": [
+   "expositorythough00ryleuoft",
+   99,
+   "86"
+  ],
+  "ryle-mark.MRK.5.1-17.1": [
+   "expositorythough00ryleuoft",
+   100,
+   "87"
+  ],
+  "ryle-mark.MRK.5.1-17.2": [
+   "expositorythough00ryleuoft",
+   101,
+   "88"
+  ],
+  "ryle-mark.MRK.5.1-17.3": [
+   "expositorythough00ryleuoft",
+   102,
+   "89"
+  ],
+  "ryle-mark.MRK.5.1-17.4": [
+   "expositorythough00ryleuoft",
+   103,
+   "90"
+  ],
+  "ryle-mark.MRK.5.1-17.5": [
+   "expositorythough00ryleuoft",
+   104,
+   "91"
+  ],
+  "ryle-mark.MRK.5.1-17.6": [
+   "expositorythough00ryleuoft",
+   105,
+   "92"
+  ],
+  "ryle-mark.MRK.5.18-20.1": [
+   "expositorythough00ryleuoft",
+   106,
+   "93"
+  ],
+  "ryle-mark.MRK.5.18-20.2": [
+   "expositorythough00ryleuoft",
+   106,
+   "93"
+  ],
+  "ryle-mark.MRK.5.18-20.3": [
+   "expositorythough00ryleuoft",
+   107,
+   "94"
+  ],
+  "ryle-mark.MRK.5.18-20.4": [
+   "expositorythough00ryleuoft",
+   108,
+   "95"
+  ],
+  "ryle-mark.MRK.5.18-20.5": [
+   "expositorythough00ryleuoft",
+   109,
+   "96"
+  ],
+  "ryle-mark.MRK.5.18-20.6": [
+   "expositorythough00ryleuoft",
+   110,
+   "97"
+  ],
+  "ryle-mark.MRK.5.18-20.7": [
+   "expositorythough00ryleuoft",
+   110,
+   "97"
+  ],
+  "ryle-mark.MRK.5.21-34.1": [
+   "expositorythough00ryleuoft",
+   111,
+   "98"
+  ],
+  "ryle-mark.MRK.5.21-34.2": [
+   "expositorythough00ryleuoft",
+   112,
+   "99"
+  ],
+  "ryle-mark.MRK.5.21-34.3": [
+   "expositorythough00ryleuoft",
+   113,
+   "100"
+  ],
+  "ryle-mark.MRK.5.21-34.4": [
+   "expositorythough00ryleuoft",
+   114,
+   "101"
+  ],
+  "ryle-mark.MRK.5.21-34.5": [
+   "expositorythough00ryleuoft",
+   115,
+   "102"
+  ],
+  "ryle-mark.MRK.5.35-43.1": [
+   "expositorythough00ryleuoft",
+   116,
+   "103"
+  ],
+  "ryle-mark.MRK.5.35-43.2": [
+   "expositorythough00ryleuoft",
+   117,
+   "104"
+  ],
+  "ryle-mark.MRK.5.35-43.3": [
+   "expositorythough00ryleuoft",
+   118,
+   "105"
+  ],
+  "ryle-mark.MRK.5.35-43.4": [
+   "expositorythough00ryleuoft",
+   119,
+   "106"
+  ],
+  "ryle-mark.MRK.6.1-6.1": [
+   "expositorythough00ryleuoft",
+   120,
+   "107"
+  ],
+  "ryle-mark.MRK.6.1-6.2": [
+   "expositorythough00ryleuoft",
+   121,
+   "108"
+  ],
+  "ryle-mark.MRK.6.1-6.3": [
+   "expositorythough00ryleuoft",
+   122,
+   "109"
+  ],
+  "ryle-mark.MRK.6.1-6.4": [
+   "expositorythough00ryleuoft",
+   123,
+   "110"
+  ],
+  "ryle-mark.MRK.6.7-13.1": [
+   "expositorythough00ryleuoft",
+   124,
+   "111"
+  ],
+  "ryle-mark.MRK.6.7-13.2": [
+   "expositorythough00ryleuoft",
+   125,
+   "112"
+  ],
+  "ryle-mark.MRK.6.7-13.3": [
+   "expositorythough00ryleuoft",
+   126,
+   "113"
+  ],
+  "ryle-mark.MRK.6.7-13.4": [
+   "expositorythough00ryleuoft",
+   126,
+   "113"
+  ],
+  "ryle-mark.MRK.6.7-13.5": [
+   "expositorythough00ryleuoft",
+   127,
+   "114"
+  ],
+  "ryle-mark.MRK.6.7-13.6": [
+   "expositorythough00ryleuoft",
+   128,
+   "115"
+  ],
+  "ryle-mark.MRK.6.14-29.1": [
+   "expositorythough00ryleuoft",
+   130,
+   "117"
+  ],
+  "ryle-mark.MRK.6.14-29.2": [
+   "expositorythough00ryleuoft",
+   131,
+   "118"
+  ],
+  "ryle-mark.MRK.6.14-29.3": [
+   "expositorythough00ryleuoft",
+   132,
+   "119"
+  ],
+  "ryle-mark.MRK.6.14-29.4": [
+   "expositorythough00ryleuoft",
+   133,
+   "120"
+  ],
+  "ryle-mark.MRK.6.14-29.5": [
+   "expositorythough00ryleuoft",
+   134,
+   "121"
+  ],
+  "ryle-mark.MRK.6.30-34.1": [
+   "expositorythough00ryleuoft",
+   135,
+   "122"
+  ],
+  "ryle-mark.MRK.6.30-34.2": [
+   "expositorythough00ryleuoft",
+   136,
+   "123"
+  ],
+  "ryle-mark.MRK.6.30-34.3": [
+   "expositorythough00ryleuoft",
+   137,
+   "124"
+  ],
+  "ryle-mark.MRK.6.30-34.4": [
+   "expositorythough00ryleuoft",
+   138,
+   "125"
+  ],
+  "ryle-mark.MRK.6.35-46.1": [
+   "expositorythough00ryleuoft",
+   139,
+   "126"
+  ],
+  "ryle-mark.MRK.6.35-46.2": [
+   "expositorythough00ryleuoft",
+   140,
+   "127"
+  ],
+  "ryle-mark.MRK.6.35-46.3": [
+   "expositorythough00ryleuoft",
+   141,
+   "128"
+  ],
+  "ryle-mark.MRK.6.47-56.1": [
+   "expositorythough00ryleuoft",
+   143,
+   "130"
+  ],
+  "ryle-mark.MRK.6.47-56.2": [
+   "expositorythough00ryleuoft",
+   144,
+   "131"
+  ],
+  "ryle-mark.MRK.6.47-56.3": [
+   "expositorythough00ryleuoft",
+   144,
+   "131"
+  ],
+  "ryle-mark.MRK.6.47-56.4": [
+   "expositorythough00ryleuoft",
+   145,
+   "132"
+  ],
+  "ryle-mark.MRK.7.1-13.1": [
+   "expositorythough00ryleuoft",
+   147,
+   "134"
+  ],
+  "ryle-mark.MRK.7.1-13.2": [
+   "expositorythough00ryleuoft",
+   148,
+   "135"
+  ],
+  "ryle-mark.MRK.7.1-13.3": [
+   "expositorythough00ryleuoft",
+   149,
+   "136"
+  ],
+  "ryle-mark.MRK.7.1-13.4": [
+   "expositorythough00ryleuoft",
+   150,
+   "137"
+  ],
+  "ryle-mark.MRK.7.1-13.5": [
+   "expositorythough00ryleuoft",
+   151,
+   "138"
+  ],
+  "ryle-mark.MRK.7.14-23.1": [
+   "expositorythough00ryleuoft",
+   153,
+   "140"
+  ],
+  "ryle-mark.MRK.7.14-23.2": [
+   "expositorythough00ryleuoft",
+   154,
+   "141"
+  ],
+  "ryle-mark.MRK.7.14-23.3": [
+   "expositorythough00ryleuoft",
+   155,
+   "142"
+  ],
+  "ryle-mark.MRK.7.14-23.4": [
+   "expositorythough00ryleuoft",
+   156,
+   "143"
+  ],
+  "ryle-mark.MRK.7.14-23.5": [
+   "expositorythough00ryleuoft",
+   157,
+   "144"
+  ],
+  "ryle-mark.MRK.7.24-30.1": [
+   "expositorythough00ryleuoft",
+   158,
+   "145"
+  ],
+  "ryle-mark.MRK.7.24-30.2": [
+   "expositorythough00ryleuoft",
+   158,
+   "145"
+  ],
+  "ryle-mark.MRK.7.24-30.3": [
+   "expositorythough00ryleuoft",
+   160,
+   "147"
+  ],
+  "ryle-mark.MRK.7.24-30.4": [
+   "expositorythough00ryleuoft",
+   161,
+   "148"
+  ],
+  "ryle-mark.MRK.7.31-37.1": [
+   "expositorythough00ryleuoft",
+   162,
+   "149"
+  ],
+  "ryle-mark.MRK.7.31-37.2": [
+   "expositorythough00ryleuoft",
+   163,
+   "150"
+  ],
+  "ryle-mark.MRK.7.31-37.3": [
+   "expositorythough00ryleuoft",
+   163,
+   "150"
+  ],
+  "ryle-mark.MRK.7.31-37.4": [
+   "expositorythough00ryleuoft",
+   164,
+   "151"
+  ],
+  "ryle-mark.MRK.8.1-13.1": [
+   "expositorythough00ryleuoft",
+   166,
+   "153"
+  ],
+  "ryle-mark.MRK.8.1-13.2": [
+   "expositorythough00ryleuoft",
+   167,
+   "154"
+  ],
+  "ryle-mark.MRK.8.1-13.3": [
+   "expositorythough00ryleuoft",
+   168,
+   "155"
+  ],
+  "ryle-mark.MRK.8.1-13.4": [
+   "expositorythough00ryleuoft",
+   169,
+   "156"
+  ],
+  "ryle-mark.MRK.8.14-21.1": [
+   "expositorythough00ryleuoft",
+   170,
+   "157"
+  ],
+  "ryle-mark.MRK.8.14-21.2": [
+   "expositorythough00ryleuoft",
+   171,
+   "158"
+  ],
+  "ryle-mark.MRK.8.14-21.3": [
+   "expositorythough00ryleuoft",
+   172,
+   "159"
+  ],
+  "ryle-mark.MRK.8.22-26.1": [
+   "expositorythough00ryleuoft",
+   174,
+   "161"
+  ],
+  "ryle-mark.MRK.8.22-26.2": [
+   "expositorythough00ryleuoft",
+   175,
+   "162"
+  ],
+  "ryle-mark.MRK.8.22-26.3": [
+   "expositorythough00ryleuoft",
+   175,
+   "162"
+  ],
+  "ryle-mark.MRK.8.27-33.1": [
+   "expositorythough00ryleuoft",
+   176,
+   "163"
+  ],
+  "ryle-mark.MRK.8.27-33.2": [
+   "expositorythough00ryleuoft",
+   177,
+   "164"
+  ],
+  "ryle-mark.MRK.8.27-33.3": [
+   "expositorythough00ryleuoft",
+   179,
+   "166"
+  ],
+  "ryle-mark.MRK.8.27-33.4": [
+   "expositorythough00ryleuoft",
+   179,
+   "166"
+  ],
+  "ryle-mark.MRK.8.27-33.5": [
+   "expositorythough00ryleuoft",
+   181,
+   "168"
+  ],
+  "ryle-mark.MRK.8.34-38.1": [
+   "expositorythough00ryleuoft",
+   182,
+   "169"
+  ],
+  "ryle-mark.MRK.8.34-38.2": [
+   "expositorythough00ryleuoft",
+   183,
+   "170"
+  ],
+  "ryle-mark.MRK.8.34-38.3": [
+   "expositorythough00ryleuoft",
+   183,
+   "170"
+  ],
+  "ryle-mark.MRK.8.34-38.4": [
+   "expositorythough00ryleuoft",
+   184,
+   "171"
+  ],
+  "ryle-mark.MRK.8.34-38.5": [
+   "expositorythough00ryleuoft",
+   185,
+   "172"
+  ],
+  "ryle-mark.MRK.9.1-13.1": [
+   "expositorythough00ryleuoft",
+   187,
+   "174"
+  ],
+  "ryle-mark.MRK.9.1-13.2": [
+   "expositorythough00ryleuoft",
+   187,
+   "174"
+  ],
+  "ryle-mark.MRK.9.1-13.3": [
+   "expositorythough00ryleuoft",
+   188,
+   "175"
+  ],
+  "ryle-mark.MRK.9.1-13.4": [
+   "expositorythough00ryleuoft",
+   189,
+   "176"
+  ],
+  "ryle-mark.MRK.9.1-13.5": [
+   "expositorythough00ryleuoft",
+   190,
+   "177"
+  ],
+  "ryle-mark.MRK.9.1-13.6": [
+   "expositorythough00ryleuoft",
+   191,
+   "178"
+  ],
+  "ryle-mark.MRK.9.14-29.1": [
+   "expositorythough00ryleuoft",
+   192,
+   "179"
+  ],
+  "ryle-mark.MRK.9.14-29.2": [
+   "expositorythough00ryleuoft",
+   192,
+   "179"
+  ],
+  "ryle-mark.MRK.9.14-29.3": [
+   "expositorythough00ryleuoft",
+   193,
+   "180"
+  ],
+  "ryle-mark.MRK.9.14-29.4": [
+   "expositorythough00ryleuoft",
+   194,
+   "181"
+  ],
+  "ryle-mark.MRK.9.14-29.5": [
+   "expositorythough00ryleuoft",
+   195,
+   "182"
+  ],
+  "ryle-mark.MRK.9.14-29.6": [
+   "expositorythough00ryleuoft",
+   196,
+   "183"
+  ],
+  "ryle-mark.MRK.9.14-29.7": [
+   "expositorythough00ryleuoft",
+   197,
+   "184"
+  ],
+  "ryle-mark.MRK.9.30-37.1": [
+   "expositorythough00ryleuoft",
+   198,
+   "185"
+  ],
+  "ryle-mark.MRK.9.30-37.2": [
+   "expositorythough00ryleuoft",
+   198,
+   "185"
+  ],
+  "ryle-mark.MRK.9.30-37.3": [
+   "expositorythough00ryleuoft",
+   199,
+   "186"
+  ],
+  "ryle-mark.MRK.9.30-37.4": [
+   "expositorythough00ryleuoft",
+   200,
+   "187"
+  ],
+  "ryle-mark.MRK.9.30-37.5": [
+   "expositorythough00ryleuoft",
+   201,
+   "188"
+  ],
+  "ryle-mark.MRK.9.38-50.1": [
+   "expositorythough00ryleuoft",
+   202,
+   "189"
+  ],
+  "ryle-mark.MRK.9.38-50.2": [
+   "expositorythough00ryleuoft",
+   204,
+   "191"
+  ],
+  "ryle-mark.MRK.9.38-50.3": [
+   "expositorythough00ryleuoft",
+   205,
+   "192"
+  ],
+  "ryle-mark.MRK.9.38-50.4": [
+   "expositorythough00ryleuoft",
+   206,
+   "193"
+  ],
+  "ryle-mark.MRK.9.38-50.5": [
+   "expositorythough00ryleuoft",
+   207,
+   "194"
+  ],
+  "ryle-mark.MRK.10.1-12.1": [
+   "expositorythough00ryleuoft",
+   208,
+   "195"
+  ],
+  "ryle-mark.MRK.10.1-12.2": [
+   "expositorythough00ryleuoft",
+   209,
+   "196"
+  ],
+  "ryle-mark.MRK.10.1-12.3": [
+   "expositorythough00ryleuoft",
+   209,
+   "196"
+  ],
+  "ryle-mark.MRK.10.1-12.4": [
+   "expositorythough00ryleuoft",
+   210,
+   "197"
+  ],
+  "ryle-mark.MRK.10.1-12.5": [
+   "expositorythough00ryleuoft",
+   212,
+   "199"
+  ],
+  "ryle-mark.MRK.10.1-12.6": [
+   "expositorythough00ryleuoft",
+   213,
+   "200"
+  ],
+  "ryle-mark.MRK.10.13-16.1": [
+   "expositorythough00ryleuoft",
+   214,
+   "201"
+  ],
+  "ryle-mark.MRK.10.13-16.2": [
+   "expositorythough00ryleuoft",
+   214,
+   "201"
+  ],
+  "ryle-mark.MRK.10.13-16.3": [
+   "expositorythough00ryleuoft",
+   215,
+   "202"
+  ],
+  "ryle-mark.MRK.10.13-16.4": [
+   "expositorythough00ryleuoft",
+   215,
+   "202"
+  ],
+  "ryle-mark.MRK.10.13-16.5": [
+   "expositorythough00ryleuoft",
+   216,
+   "203"
+  ],
+  "ryle-mark.MRK.10.13-16.6": [
+   "expositorythough00ryleuoft",
+   217,
+   "204"
+  ],
+  "ryle-mark.MRK.10.13-16.7": [
+   "expositorythough00ryleuoft",
+   219,
+   "206"
+  ],
+  "ryle-mark.MRK.10.17-27.1": [
+   "expositorythough00ryleuoft",
+   220,
+   "207"
+  ],
+  "ryle-mark.MRK.10.17-27.2": [
+   "expositorythough00ryleuoft",
+   221,
+   "208"
+  ],
+  "ryle-mark.MRK.10.17-27.3": [
+   "expositorythough00ryleuoft",
+   222,
+   "209"
+  ],
+  "ryle-mark.MRK.10.17-27.4": [
+   "expositorythough00ryleuoft",
+   222,
+   "209"
+  ],
+  "ryle-mark.MRK.10.17-27.5": [
+   "expositorythough00ryleuoft",
+   223,
+   "210"
+  ],
+  "ryle-mark.MRK.10.28-34.1": [
+   "expositorythough00ryleuoft",
+   224,
+   "211"
+  ],
+  "ryle-mark.MRK.10.28-34.2": [
+   "expositorythough00ryleuoft",
+   225,
+   "212"
+  ],
+  "ryle-mark.MRK.10.28-34.3": [
+   "expositorythough00ryleuoft",
+   226,
+   "213"
+  ],
+  "ryle-mark.MRK.10.28-34.4": [
+   "expositorythough00ryleuoft",
+   227,
+   "214"
+  ],
+  "ryle-mark.MRK.10.28-34.5": [
+   "expositorythough00ryleuoft",
+   228,
+   "215"
+  ],
+  "ryle-mark.MRK.10.35-45.1": [
+   "expositorythough00ryleuoft",
+   229,
+   "216"
+  ],
+  "ryle-mark.MRK.10.35-45.2": [
+   "expositorythough00ryleuoft",
+   230,
+   "217"
+  ],
+  "ryle-mark.MRK.10.35-45.3": [
+   "expositorythough00ryleuoft",
+   230,
+   "217"
+  ],
+  "ryle-mark.MRK.10.35-45.4": [
+   "expositorythough00ryleuoft",
+   232,
+   "219"
+  ],
+  "ryle-mark.MRK.10.35-45.5": [
+   "expositorythough00ryleuoft",
+   232,
+   "219"
+  ],
+  "ryle-mark.MRK.10.46-52.1": [
+   "expositorythough00ryleuoft",
+   234,
+   "221"
+  ],
+  "ryle-mark.MRK.10.46-52.2": [
+   "expositorythough00ryleuoft",
+   234,
+   "221"
+  ],
+  "ryle-mark.MRK.10.46-52.3": [
+   "expositorythough00ryleuoft",
+   235,
+   "222"
+  ],
+  "ryle-mark.MRK.10.46-52.4": [
+   "expositorythough00ryleuoft",
+   236,
+   "223"
+  ],
+  "ryle-mark.MRK.10.46-52.5": [
+   "expositorythough00ryleuoft",
+   237,
+   "224"
+  ],
+  "ryle-mark.MRK.10.46-52.6": [
+   "expositorythough00ryleuoft",
+   238,
+   "225"
+  ],
+  "ryle-mark.MRK.11.1-11.1": [
+   "expositorythough00ryleuoft",
+   239,
+   "226"
+  ],
+  "ryle-mark.MRK.11.1-11.2": [
+   "expositorythough00ryleuoft",
+   240,
+   "227"
+  ],
+  "ryle-mark.MRK.11.1-11.3": [
+   "expositorythough00ryleuoft",
+   241,
+   "228"
+  ],
+  "ryle-mark.MRK.11.1-11.4": [
+   "expositorythough00ryleuoft",
+   241,
+   "228"
+  ],
+  "ryle-mark.MRK.11.1-11.5": [
+   "expositorythough00ryleuoft",
+   242,
+   "229"
+  ],
+  "ryle-mark.MRK.11.1-11.6": [
+   "expositorythough00ryleuoft",
+   243,
+   "230"
+  ],
+  "ryle-mark.MRK.11.12-21.1": [
+   "expositorythough00ryleuoft",
+   244,
+   "231"
+  ],
+  "ryle-mark.MRK.11.12-21.2": [
+   "expositorythough00ryleuoft",
+   244,
+   "231"
+  ],
+  "ryle-mark.MRK.11.12-21.3": [
+   "expositorythough00ryleuoft",
+   246,
+   "233"
+  ],
+  "ryle-mark.MRK.11.12-21.4": [
+   "expositorythough00ryleuoft",
+   246,
+   "233"
+  ],
+  "ryle-mark.MRK.11.12-21.5": [
+   "expositorythough00ryleuoft",
+   247,
+   "234"
+  ],
+  "ryle-mark.MRK.11.12-21.6": [
+   "expositorythough00ryleuoft",
+   247,
+   "234"
+  ],
+  "ryle-mark.MRK.11.12-21.7": [
+   "expositorythough00ryleuoft",
+   248,
+   "235"
+  ],
+  "ryle-mark.MRK.11.12-21.8": [
+   "expositorythough00ryleuoft",
+   249,
+   "236"
+  ],
+  "ryle-mark.MRK.11.22-26.1": [
+   "expositorythough00ryleuoft",
+   250,
+   "237"
+  ],
+  "ryle-mark.MRK.11.22-26.2": [
+   "expositorythough00ryleuoft",
+   251,
+   "238"
+  ],
+  "ryle-mark.MRK.11.22-26.3": [
+   "expositorythough00ryleuoft",
+   252,
+   "239"
+  ],
+  "ryle-mark.MRK.11.22-26.4": [
+   "expositorythough00ryleuoft",
+   253,
+   "240"
+  ],
+  "ryle-mark.MRK.11.27-33.1": [
+   "expositorythough00ryleuoft",
+   254,
+   "241"
+  ],
+  "ryle-mark.MRK.11.27-33.2": [
+   "expositorythough00ryleuoft",
+   256,
+   "243"
+  ],
+  "ryle-mark.MRK.11.27-33.3": [
+   "expositorythough00ryleuoft",
+   257,
+   "244"
+  ],
+  "ryle-mark.MRK.11.27-33.4": [
+   "expositorythough00ryleuoft",
+   258,
+   "245"
+  ],
+  "ryle-mark.MRK.12.1-12.1": [
+   "expositorythough00ryleuoft",
+   260,
+   "247"
+  ],
+  "ryle-mark.MRK.12.1-12.2": [
+   "expositorythough00ryleuoft",
+   261,
+   "248"
+  ],
+  "ryle-mark.MRK.12.1-12.3": [
+   "expositorythough00ryleuoft",
+   262,
+   "249"
+  ],
+  "ryle-mark.MRK.12.1-12.4": [
+   "expositorythough00ryleuoft",
+   263,
+   "250"
+  ],
+  "ryle-mark.MRK.12.13-17.1": [
+   "expositorythough00ryleuoft",
+   264,
+   "251"
+  ],
+  "ryle-mark.MRK.12.13-17.2": [
+   "expositorythough00ryleuoft",
+   265,
+   "252"
+  ],
+  "ryle-mark.MRK.12.13-17.3": [
+   "expositorythough00ryleuoft",
+   266,
+   "253"
+  ],
+  "ryle-mark.MRK.12.13-17.4": [
+   "expositorythough00ryleuoft",
+   267,
+   "254"
+  ],
+  "ryle-mark.MRK.12.18-27.1": [
+   "expositorythough00ryleuoft",
+   269,
+   "256"
+  ],
+  "ryle-mark.MRK.12.18-27.2": [
+   "expositorythough00ryleuoft",
+   269,
+   "256"
+  ],
+  "ryle-mark.MRK.12.18-27.3": [
+   "expositorythough00ryleuoft",
+   270,
+   "257"
+  ],
+  "ryle-mark.MRK.12.18-27.4": [
+   "expositorythough00ryleuoft",
+   271,
+   "258"
+  ],
+  "ryle-mark.MRK.12.18-27.5": [
+   "expositorythough00ryleuoft",
+   272,
+   "259"
+  ],
+  "ryle-mark.MRK.12.28-34.1": [
+   "expositorythough00ryleuoft",
+   274,
+   "261"
+  ],
+  "ryle-mark.MRK.12.28-34.2": [
+   "expositorythough00ryleuoft",
+   275,
+   "262"
+  ],
+  "ryle-mark.MRK.12.28-34.3": [
+   "expositorythough00ryleuoft",
+   276,
+   "263"
+  ],
+  "ryle-mark.MRK.12.28-34.4": [
+   "expositorythough00ryleuoft",
+   277,
+   "264"
+  ],
+  "ryle-mark.MRK.12.35-44.1": [
+   "expositorythough00ryleuoft",
+   279,
+   "266"
+  ],
+  "ryle-mark.MRK.12.35-44.2": [
+   "expositorythough00ryleuoft",
+   279,
+   "266"
+  ],
+  "ryle-mark.MRK.12.35-44.3": [
+   "expositorythough00ryleuoft",
+   280,
+   "267"
+  ],
+  "ryle-mark.MRK.12.35-44.4": [
+   "expositorythough00ryleuoft",
+   281,
+   "268"
+  ],
+  "ryle-mark.MRK.12.35-44.5": [
+   "expositorythough00ryleuoft",
+   282,
+   "269"
+  ],
+  "ryle-mark.MRK.13.1-8.1": [
+   "expositorythough00ryleuoft",
+   284,
+   "271"
+  ],
+  "ryle-mark.MRK.13.1-8.2": [
+   "expositorythough00ryleuoft",
+   285,
+   "272"
+  ],
+  "ryle-mark.MRK.13.1-8.3": [
+   "expositorythough00ryleuoft",
+   286,
+   "273"
+  ],
+  "ryle-mark.MRK.13.1-8.4": [
+   "expositorythough00ryleuoft",
+   287,
+   "274"
+  ],
+  "ryle-mark.MRK.13.1-8.5": [
+   "expositorythough00ryleuoft",
+   289,
+   "276"
+  ],
+  "ryle-mark.MRK.13.9-13.1": [
+   "expositorythough00ryleuoft",
+   290,
+   "277"
+  ],
+  "ryle-mark.MRK.13.9-13.2": [
+   "expositorythough00ryleuoft",
+   291,
+   "278"
+  ],
+  "ryle-mark.MRK.13.9-13.3": [
+   "expositorythough00ryleuoft",
+   292,
+   "279"
+  ],
+  "ryle-mark.MRK.13.14-23.1": [
+   "expositorythough00ryleuoft",
+   294,
+   "281"
+  ],
+  "ryle-mark.MRK.13.14-23.2": [
+   "expositorythough00ryleuoft",
+   295,
+   "282"
+  ],
+  "ryle-mark.MRK.13.14-23.3": [
+   "expositorythough00ryleuoft",
+   295,
+   "282"
+  ],
+  "ryle-mark.MRK.13.14-23.4": [
+   "expositorythough00ryleuoft",
+   296,
+   "283"
+  ],
+  "ryle-mark.MRK.13.14-23.5": [
+   "expositorythough00ryleuoft",
+   297,
+   "284"
+  ],
+  "ryle-mark.MRK.13.24-31.1": [
+   "expositorythough00ryleuoft",
+   299,
+   "286"
+  ],
+  "ryle-mark.MRK.13.24-31.2": [
+   "expositorythough00ryleuoft",
+   300,
+   "287"
+  ],
+  "ryle-mark.MRK.13.24-31.3": [
+   "expositorythough00ryleuoft",
+   300,
+   "287"
+  ],
+  "ryle-mark.MRK.13.24-31.4": [
+   "expositorythough00ryleuoft",
+   301,
+   "288"
+  ],
+  "ryle-mark.MRK.13.24-31.5": [
+   "expositorythough00ryleuoft",
+   302,
+   "289"
+  ],
+  "ryle-mark.MRK.13.32-37.1": [
+   "expositorythough00ryleuoft",
+   303,
+   "290"
+  ],
+  "ryle-mark.MRK.13.32-37.2": [
+   "expositorythough00ryleuoft",
+   306,
+   "293"
+  ],
+  "ryle-mark.MRK.13.32-37.3": [
+   "expositorythough00ryleuoft",
+   307,
+   "294"
+  ],
+  "ryle-mark.MRK.14.1-9.1": [
+   "expositorythough00ryleuoft",
+   309,
+   "296"
+  ],
+  "ryle-mark.MRK.14.1-9.2": [
+   "expositorythough00ryleuoft",
+   310,
+   "297"
+  ],
+  "ryle-mark.MRK.14.1-9.3": [
+   "expositorythough00ryleuoft",
+   311,
+   "298"
+  ],
+  "ryle-mark.MRK.14.1-9.4": [
+   "expositorythough00ryleuoft",
+   311,
+   "298"
+  ],
+  "ryle-mark.MRK.14.1-9.5": [
+   "expositorythough00ryleuoft",
+   313,
+   "300"
+  ],
+  "ryle-mark.MRK.14.1-9.6": [
+   "expositorythough00ryleuoft",
+   314,
+   "301"
+  ],
+  "ryle-mark.MRK.14.10-16.1": [
+   "expositorythough00ryleuoft",
+   314,
+   "301"
+  ],
+  "ryle-mark.MRK.14.10-16.2": [
+   "expositorythough00ryleuoft",
+   315,
+   "302"
+  ],
+  "ryle-mark.MRK.14.10-16.3": [
+   "expositorythough00ryleuoft",
+   316,
+   "303"
+  ],
+  "ryle-mark.MRK.14.10-16.4": [
+   "expositorythough00ryleuoft",
+   317,
+   "304"
+  ],
+  "ryle-mark.MRK.14.10-16.5": [
+   "expositorythough00ryleuoft",
+   318,
+   "305"
+  ],
+  "ryle-mark.MRK.14.17-25.1": [
+   "expositorythough00ryleuoft",
+   320,
+   "307"
+  ],
+  "ryle-mark.MRK.14.17-25.2": [
+   "expositorythough00ryleuoft",
+   321,
+   "308"
+  ],
+  "ryle-mark.MRK.14.17-25.3": [
+   "expositorythough00ryleuoft",
+   322,
+   "309"
+  ],
+  "ryle-mark.MRK.14.17-25.4": [
+   "expositorythough00ryleuoft",
+   322,
+   "309"
+  ],
+  "ryle-mark.MRK.14.17-25.5": [
+   "expositorythough00ryleuoft",
+   323,
+   "310"
+  ],
+  "ryle-mark.MRK.14.26-31.1": [
+   "expositorythough00ryleuoft",
+   325,
+   "312"
+  ],
+  "ryle-mark.MRK.14.26-31.2": [
+   "expositorythough00ryleuoft",
+   326,
+   "313"
+  ],
+  "ryle-mark.MRK.14.26-31.3": [
+   "expositorythough00ryleuoft",
+   327,
+   "314"
+  ],
+  "ryle-mark.MRK.14.26-31.4": [
+   "expositorythough00ryleuoft",
+   327,
+   "314"
+  ],
+  "ryle-mark.MRK.14.26-31.5": [
+   "expositorythough00ryleuoft",
+   328,
+   "315"
+  ],
+  "ryle-mark.MRK.14.32-42.1": [
+   "expositorythough00ryleuoft",
+   329,
+   "316"
+  ],
+  "ryle-mark.MRK.14.32-42.2": [
+   "expositorythough00ryleuoft",
+   330,
+   "317"
+  ],
+  "ryle-mark.MRK.14.32-42.3": [
+   "expositorythough00ryleuoft",
+   332,
+   "319"
+  ],
+  "ryle-mark.MRK.14.32-42.4": [
+   "expositorythough00ryleuoft",
+   333,
+   "320"
+  ],
+  "ryle-mark.MRK.14.43-52.1": [
+   "expositorythough00ryleuoft",
+   334,
+   "321"
+  ],
+  "ryle-mark.MRK.14.43-52.2": [
+   "expositorythough00ryleuoft",
+   335,
+   "322"
+  ],
+  "ryle-mark.MRK.14.43-52.3": [
+   "expositorythough00ryleuoft",
+   336,
+   "323"
+  ],
+  "ryle-mark.MRK.14.43-52.4": [
+   "expositorythough00ryleuoft",
+   337,
+   "324"
+  ],
+  "ryle-mark.MRK.14.53-65.1": [
+   "expositorythough00ryleuoft",
+   339,
+   "326"
+  ],
+  "ryle-mark.MRK.14.53-65.2": [
+   "expositorythough00ryleuoft",
+   340,
+   "327"
+  ],
+  "ryle-mark.MRK.14.53-65.3": [
+   "expositorythough00ryleuoft",
+   341,
+   "328"
+  ],
+  "ryle-mark.MRK.14.53-65.4": [
+   "expositorythough00ryleuoft",
+   342,
+   "329"
+  ],
+  "ryle-mark.MRK.14.53-65.5": [
+   "expositorythough00ryleuoft",
+   343,
+   "330"
+  ],
+  "ryle-mark.MRK.14.66-72.1": [
+   "expositorythough00ryleuoft",
+   344,
+   "331"
+  ],
+  "ryle-mark.MRK.14.66-72.2": [
+   "expositorythough00ryleuoft",
+   345,
+   "332"
+  ],
+  "ryle-mark.MRK.14.66-72.3": [
+   "expositorythough00ryleuoft",
+   346,
+   "333"
+  ],
+  "ryle-mark.MRK.14.66-72.4": [
+   "expositorythough00ryleuoft",
+   347,
+   "334"
+  ],
+  "ryle-mark.MRK.15.1-15.1": [
+   "expositorythough00ryleuoft",
+   348,
+   "335"
+  ],
+  "ryle-mark.MRK.15.1-15.2": [
+   "expositorythough00ryleuoft",
+   349,
+   "336"
+  ],
+  "ryle-mark.MRK.15.1-15.3": [
+   "expositorythough00ryleuoft",
+   350,
+   "337"
+  ],
+  "ryle-mark.MRK.15.1-15.4": [
+   "expositorythough00ryleuoft",
+   351,
+   "338"
+  ],
+  "ryle-mark.MRK.15.1-15.5": [
+   "expositorythough00ryleuoft",
+   352,
+   "339"
+  ],
+  "ryle-mark.MRK.15.16-32.1": [
+   "expositorythough00ryleuoft",
+   353,
+   "340"
+  ],
+  "ryle-mark.MRK.15.16-32.2": [
+   "expositorythough00ryleuoft",
+   354,
+   "341"
+  ],
+  "ryle-mark.MRK.15.16-32.3": [
+   "expositorythough00ryleuoft",
+   355,
+   "342"
+  ],
+  "ryle-mark.MRK.15.16-32.4": [
+   "expositorythough00ryleuoft",
+   356,
+   "343"
+  ],
+  "ryle-mark.MRK.15.33-38.1": [
+   "expositorythough00ryleuoft",
+   357,
+   "344"
+  ],
+  "ryle-mark.MRK.15.33-38.2": [
+   "expositorythough00ryleuoft",
+   358,
+   "345"
+  ],
+  "ryle-mark.MRK.15.33-38.3": [
+   "expositorythough00ryleuoft",
+   359,
+   "346"
+  ],
+  "ryle-mark.MRK.15.33-38.4": [
+   "expositorythough00ryleuoft",
+   360,
+   "347"
+  ],
+  "ryle-mark.MRK.15.33-38.5": [
+   "expositorythough00ryleuoft",
+   361,
+   "348"
+  ],
+  "ryle-mark.MRK.15.39-47.1": [
+   "expositorythough00ryleuoft",
+   362,
+   "349"
+  ],
+  "ryle-mark.MRK.15.39-47.2": [
+   "expositorythough00ryleuoft",
+   363,
+   "350"
+  ],
+  "ryle-mark.MRK.15.39-47.3": [
+   "expositorythough00ryleuoft",
+   364,
+   "351"
+  ],
+  "ryle-mark.MRK.15.39-47.4": [
+   "expositorythough00ryleuoft",
+   365,
+   "352"
+  ],
+  "ryle-mark.MRK.16.1-8.1": [
+   "expositorythough00ryleuoft",
+   366,
+   "353"
+  ],
+  "ryle-mark.MRK.16.1-8.2": [
+   "expositorythough00ryleuoft",
+   367,
+   "354"
+  ],
+  "ryle-mark.MRK.16.1-8.3": [
+   "expositorythough00ryleuoft",
+   368,
+   "355"
+  ],
+  "ryle-mark.MRK.16.1-8.4": [
+   "expositorythough00ryleuoft",
+   369,
+   "356"
+  ],
+  "ryle-mark.MRK.16.1-8.5": [
+   "expositorythough00ryleuoft",
+   370,
+   "357"
+  ],
+  "ryle-mark.MRK.16.9-14.1": [
+   "expositorythough00ryleuoft",
+   371,
+   "358"
+  ],
+  "ryle-mark.MRK.16.9-14.2": [
+   "expositorythough00ryleuoft",
+   372,
+   "359"
+  ],
+  "ryle-mark.MRK.16.9-14.3": [
+   "expositorythough00ryleuoft",
+   372,
+   "359"
+  ],
+  "ryle-mark.MRK.16.9-14.4": [
+   "expositorythough00ryleuoft",
+   373,
+   "360"
+  ],
+  "ryle-mark.MRK.16.9-14.5": [
+   "expositorythough00ryleuoft",
+   374,
+   "361"
+  ],
+  "ryle-mark.MRK.16.9-14.6": [
+   "expositorythough00ryleuoft",
+   375,
+   "362"
+  ],
+  "ryle-mark.MRK.16.15-18.1": [
+   "expositorythough00ryleuoft",
+   376,
+   "363"
+  ],
+  "ryle-mark.MRK.16.15-18.2": [
+   "expositorythough00ryleuoft",
+   376,
+   "363"
+  ],
+  "ryle-mark.MRK.16.15-18.3": [
+   "expositorythough00ryleuoft",
+   377,
+   "364"
+  ],
+  "ryle-mark.MRK.16.15-18.4": [
+   "expositorythough00ryleuoft",
+   378,
+   "365"
+  ],
+  "ryle-mark.MRK.16.15-18.5": [
+   "expositorythough00ryleuoft",
+   379,
+   "366"
+  ],
+  "ryle-mark.MRK.16.19-20.1": [
+   "expositorythough00ryleuoft",
+   380,
+   "367"
+  ],
+  "ryle-mark.MRK.16.19-20.2": [
+   "expositorythough00ryleuoft",
+   381,
+   "368"
+  ],
+  "ryle-mark.MRK.16.19-20.3": [
+   "expositorythough00ryleuoft",
+   382,
+   "369"
+  ],
+  "ryle-mark.MRK.16.19-20.4": [
+   "expositorythough00ryleuoft",
+   383,
+   ""
+  ]
+ }
+}

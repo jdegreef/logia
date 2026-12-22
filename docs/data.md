@@ -26,6 +26,12 @@ person has reviewed the biography, `bio_reviewer` (their name; only they set
 `worldwide`: what is still to confirm), `source_kind` (`digital` or `scan`),
 `notes`, `status` (`ai_draft` until a named person reviews it).
 
+**`library/audits/`**: lists of places for a person to check, written by
+`scripts/audit_library.py` and `scripts/audit_rights.py` (docs/audits.md):
+citations whose quotation fits another verse, excerpts cut short or on the
+wrong verse, duplicates, and each edition's rights from the death years of
+everyone it names.
+
 **`library/comments/<work>/<BOOK>.json`**: the excerpts of one work on one
 book. `work`, `book`, `entries`: each `id` (`<work>.<start>[-<end
 verse>].<n>`, never changed once published), `start`, `end`, `heading` (the
