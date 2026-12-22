@@ -1,0 +1,275 @@
+{
+ "about": "Excerpts that open with a verse number outside the verses they are placed on, in works whose numbered notes otherwise match their verses at least nine times in ten (scripts/audit_library.py). An off-by-one run usually means a psalm title was counted, or not.",
+ "works": {
+  "calvin-genesis": [
+   {
+    "id": "calvin-genesis.GEN.33.20.3",
+    "opens": "21. And he called it El-eloh-Israel This name appears little suitable to the alt"
+   }
+  ],
+  "calvin-isaiah": [
+   {
+    "id": "calvin-isaiah.ISA.65.2.3",
+    "opens": "1. To them that asked not. When he says that God manifested himself “to them tha"
+   }
+  ],
+  "calvin-psalms": [
+   {
+    "id": "calvin-psalms.PSA.92.13-14.3",
+    "opens": "15. That they may show that Jehovah is upright. It is evident from this verse th"
+   },
+   {
+    "id": "calvin-psalms.PSA.119.151.2",
+    "opens": "152. I have known from thy testimonies from the beginning. Others here translate"
+   },
+   {
+    "id": "calvin-psalms.PSA.119.174.2",
+    "opens": "175. Let my soul live and let it praise thee. As the verbs are in the future ten"
+   },
+   {
+    "id": "calvin-psalms.PSA.119.174.4",
+    "opens": "176. I have wandered like a lost sheep. He is not to be understood as here confe"
+   }
+  ],
+  "chrysostom": [
+   {
+    "id": "chrysostom.JHN.17.18.1",
+    "opens": "Ver. 17. “As Thou hast sent Me into the world, even so have I also sent them int"
+   },
+   {
+    "id": "chrysostom.JHN.19.25-27.1",
+    "opens": "Ver. 24. “These things the soldiers did.” But He on the Cross, committeth His mo"
+   }
+  ],
+  "chrysostom-galatians": [
+   {
+    "id": "chrysostom-galatians.GAL.5.18.2",
+    "opens": "Ver. 19, 20, 21. “Now the works of the flesh are manifest, which are these; forn"
+   }
+  ],
+  "chrysostom-romans": [
+   {
+    "id": "chrysostom-romans.ROM.2.28.1",
+    "opens": "Ver. 12. “For he is not a Jew which is one outwardly.”"
+   }
+  ],
+  "godet-romans": [
+   {
+    "id": "godet-romans.ROM.2.14-15.2",
+    "opens": "3. Tholuck, Lange, Schaff likewise join the for with ... but they hold at the sa"
+   },
+   {
+    "id": "godet-romans.ROM.3.30.1",
+    "opens": "Ver. 80. The Alex, read ... if truly. This readily might suffice if the apostle "
+   },
+   {
+    "id": "godet-romans.ROM.4.2.4",
+    "opens": "3. Ver. 3 does not naturally connect itself with ver. 2 when thus understood, fo"
+   },
+   {
+    "id": "godet-romans.ROM.6.2.3",
+    "opens": "1. Many find in this and the relative expressions in the following verses nothin"
+   },
+   {
+    "id": "godet-romans.ROM.6.2.4",
+    "opens": "3. Death to sin is regarded by most commentators as expressing figuratively the "
+   },
+   {
+    "id": "godet-romans.ROM.7.6.6",
+    "opens": "4. After his dispute with Pelagius, Augustine, who had formerly adhered to the p"
+   },
+   {
+    "id": "godet-romans.ROM.7.10-11.3",
+    "opens": "12, 13. So that the law assuredly is Jioly, and the ... holy, just, and good. Wa"
+   },
+   {
+    "id": "godet-romans.ROM.7.14-25.2",
+    "opens": "1. Paul has just delineated w. 7-13, the deadly action of the law upon him, from"
+   },
+   {
+    "id": "godet-romans.ROM.7.14-25.3",
+    "opens": "2. ... omission, not less inexplicable, would be his passing over the profound c"
+   },
+   {
+    "id": "godet-romans.ROM.9.33.3",
+    "opens": "2. Others think that the apostle expounds the two points of view side \"by side w"
+   },
+   {
+    "id": "godet-romans.ROM.9.33.11",
+    "opens": "2. We must beware of confounding liberty and arbitrariness on the part of God, a"
+   },
+   {
+    "id": "godet-romans.ROM.10.6-7.6",
+    "opens": "3. How could we suppose the apostle addressing this saying to ... 1 Has the righ"
+   }
+  ],
+  "haydock-matthew": [
+   {
+    "id": "haydock-matthew.MAT.9.14.2",
+    "opens": "Ver 15. Can the children of the bridegroom. \"1 This, by a Hebraism, signifies th"
+   }
+  ],
+  "lapide": [
+   {
+    "id": "lapide.JHN.10.22.1",
+    "opens": "Ver. 21. — And it was at Jerusalem the feast of the dedication. When the first t"
+   },
+   {
+    "id": "lapide.JHN.10.42.1",
+    "opens": "Ver. 41. — And many believed on Him, for doubtless, as S. Augustine says, \" they"
+   },
+   {
+    "id": "lapide.JHN.11.23.1",
+    "opens": "Ver. 21.— Jesus saith unto her. Thy brother shall rise again. Jesus solaces Mart"
+   }
+  ],
+  "ryle": [
+   {
+    "id": "ryle.JHN.1.16.2",
+    "opens": "6. Some think that it means \" accumulated grace, abundant grace, grace upon grac"
+   }
+  ],
+  "spurgeon-psalms": [
+   {
+    "id": "spurgeon-psalms.PSA.15.2.1",
+    "opens": "1. — THE QUESTION. Jehovah. Thou high and holy One, who shall be permitted to ha"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.15.3.1",
+    "opens": "2. — THE ANSWER. The Lord in answer to the question informs us by his Holy Spiri"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.15.4.1",
+    "opens": "3. After the positive comes the negative. \" He that backbiteth not with his tong"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.15.5.1",
+    "opens": "4. \"In whose eyes a vile person is contemned ; but he honoureth them that fear t"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.2.1",
+    "opens": "1. \" Give,\" i.e., ascribe. Neither men nor angels can confer anything upon Jehov"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.3.1",
+    "opens": "2. \" Give unto the Lord the glory due unto his name.\" A third time the admonitio"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.4.1",
+    "opens": "3. \" The voice of the Lord is upon the waters.\" The thunder is not only poetical"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.5.1",
+    "opens": "4. \" The voice of the Lord is powerful.\" An irresistible power attends the light"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.6.1",
+    "opens": "5. \" The voice of the Lord breaketh the cedars.\""
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.7.1",
+    "opens": "6. \" He maketh them also to skip like a calf ; Lebanon and Sirion like a young u"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.8.1",
+    "opens": "7. \" The voice of the Lord divideth the flames of fire.\" As when sparks fly from"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.9.1",
+    "opens": "8. As the storm travelled, it burst over the desert. \" The voice of the Lord sha"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.10.1",
+    "opens": "9. \" The voice of the Lord maketh the hinds to calve,\" those timid creatures, in"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.29.11.1",
+    "opens": "10. \" The Lord sitteth upon the flood.\" Flood follows tempest, but Jehovah is re"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.3.1",
+    "opens": "1. \" We have heard with our ears, O God.\" Thy mighty acts have been the subjects"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.4.1",
+    "opens": "2. \" How thoa didst drive out the heathen with thy hand.\" The destruction of the"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.6.1",
+    "opens": "4. \" Thou art my King, O God.\" Knowing right well thy power and grace my heart i"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.7.1",
+    "opens": "5. \" Through thee will we push down our enemies.\" The fight was very close, bows"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.8.1",
+    "opens": "6. \" For I will not trust in my bow, neither shall my sword save me.\" Thy people"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.9.1",
+    "opens": "7. \" But thou hast saved us from our enemies.\" In ages past all our rescues have"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.10.1",
+    "opens": "8. \" In God we. boast alt the day long.\" We have abundant reason for doing so wh"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.11.1",
+    "opens": "9. \" But thou hast cast off, and put us to shame.\" Here the patriot bard begins "
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.12.1",
+    "opens": "10. \" Thoumakest us to turnback from the enemy.\" The humiliating consciousness t"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.13.1",
+    "opens": "11. \" Thou hast given us like sheep appointed for meat.\" As sheep are slaughtere"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.14.1",
+    "opens": "12. \" Thou sellest thy people [or nought.\" As men sell merchandise to any one wh"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.15.1",
+    "opens": "13. \" Thou makest us a reproach to our neighbours.\" Scorn is always an intensely"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.17.1",
+    "opens": "15. \" My confusion is continually before me.\" The poet makes himself the represe"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.18.1",
+    "opens": "16. \" For the voice of him that reproacheth and blasphemeth.\" It seems that from"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.19.1",
+    "opens": "17. \" All this is come upon us ; yet have we not forgotten thee.\" Here the Psalm"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.20.1",
+    "opens": "18. \" Our heart is not turned back, neither have our steps declined from thy way"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.21.1",
+    "opens": "19. \" Though thou hast sore broken us in the place of dragons.\" Though utterly c"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.23.1",
+    "opens": "21. \"Shall not God search this out?\" Could such idolatry be concealed from him ?"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.24.1",
+    "opens": "22. \" Yea,\" i.e., assuredly, certainly, \" for thy sake,\" not for our offences, b"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.25.1",
+    "opens": "23. \"Awake, why sleepest thou, O Lord ? \" God sleepeth not, but the Psalmist put"
+   },
+   {
+    "id": "spurgeon-psalms.PSA.44.27.1",
+    "opens": "25. \"For our soul is bowed down to the dust.\" Our heart is low as low can be, as"
+   }
+  ]
+ }
+}

@@ -1,0 +1,461 @@
+{
+ "about": "The translators, editors and revisers each work's edition names (from its translation and rights fields), with the Wikidata item a person matched by name, description and dates: 'matched' where the description fits the edition (the right trade, place and years), 'likely' where only a name and plausible dates fit. Death years are not typed here: scripts/audit_rights.py reads them from Wikidata. A null item is still to find.",
+ "people": [
+  {
+   "name": "Henry Browne",
+   "wikidata": "Q5718723",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "augustine-1john",
+    "chrysostom-acts"
+   ]
+  },
+  {
+   "name": "Joseph H. Myers",
+   "wikidata": null,
+   "match": null,
+   "role": "reviser",
+   "works": [
+    "augustine-1john"
+   ]
+  },
+  {
+   "name": "A. Cleveland Coxe",
+   "wikidata": "Q4798289",
+   "match": "matched",
+   "role": "editor",
+   "works": [
+    "augustine-psalms"
+   ]
+  },
+  {
+   "name": "William Findlay",
+   "wikidata": "Q99646919",
+   "match": "likely",
+   "role": "translator",
+   "works": [
+    "augustine-sermon-mount"
+   ]
+  },
+  {
+   "name": "D. S. Schaff",
+   "wikidata": "Q5239542",
+   "match": "matched",
+   "role": "reviser",
+   "works": [
+    "augustine-sermon-mount"
+   ]
+  },
+  {
+   "name": "John Gibb",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "augustine"
+   ]
+  },
+  {
+   "name": "James Innes",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "augustine"
+   ]
+  },
+  {
+   "name": "Blomfield Jackson",
+   "wikidata": "Q62058269",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "basil-genesis"
+   ]
+  },
+  {
+   "name": "John O'Sullivan",
+   "wikidata": "Q129502604",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "bellarmine-psalms"
+   ]
+  },
+  {
+   "name": "James Bryce",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "bengel-romans"
+   ]
+  },
+  {
+   "name": "Andrew R. Fausset",
+   "wikidata": "Q18670721",
+   "match": "matched",
+   "role": "translator and editor",
+   "works": [
+    "bengel-romans",
+    "bengel"
+   ]
+  },
+  {
+   "name": "Samuel J. Eales",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "bernard-song",
+    "lapide"
+   ]
+  },
+  {
+   "name": "John Pringle",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "calvin-1corinthians"
+   ]
+  },
+  {
+   "name": "Christopher Fetherstone",
+   "wikidata": "Q101072835",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "calvin-acts"
+   ]
+  },
+  {
+   "name": "Henry Beveridge",
+   "wikidata": "Q16743446",
+   "match": "matched",
+   "role": "editor",
+   "works": [
+    "calvin-acts"
+   ]
+  },
+  {
+   "name": "William Pringle",
+   "wikidata": "Q101052346",
+   "match": "likely",
+   "role": "translator",
+   "works": [
+    "calvin",
+    "calvin-galatians",
+    "calvin-isaiah",
+    "calvin-luke",
+    "calvin-mark",
+    "calvin-matthew"
+   ]
+  },
+  {
+   "name": "John King",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "calvin-genesis"
+   ]
+  },
+  {
+   "name": "John Owen",
+   "wikidata": "Q20733588",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "calvin-hebrews",
+    "calvin-romans"
+   ]
+  },
+  {
+   "name": "James Anderson",
+   "wikidata": "Q66413118",
+   "match": "likely",
+   "role": "translator",
+   "works": [
+    "calvin-psalms"
+   ]
+  },
+  {
+   "name": "John Henry Newman",
+   "wikidata": "Q44490",
+   "match": "matched",
+   "role": "editor",
+   "works": [
+    "catena",
+    "catena-luke",
+    "catena-mark",
+    "catena-matthew"
+   ]
+  },
+  {
+   "name": "John Dobrée Dalgairns",
+   "wikidata": "Q6229542",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "catena-mark"
+   ]
+  },
+  {
+   "name": "Hubert Kestell Cornish",
+   "wikidata": "Q57769494",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "chrysostom-1corinthians"
+   ]
+  },
+  {
+   "name": "John Medley",
+   "wikidata": "Q15461158",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "chrysostom-1corinthians"
+   ]
+  },
+  {
+   "name": "Talbot W. Chambers",
+   "wikidata": "Q23899338",
+   "match": "matched",
+   "role": "reviser",
+   "works": [
+    "chrysostom-1corinthians"
+   ]
+  },
+  {
+   "name": "J. Walker",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "chrysostom-acts"
+   ]
+  },
+  {
+   "name": "J. Sheppard",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "chrysostom-acts"
+   ]
+  },
+  {
+   "name": "George B. Stevens",
+   "wikidata": "Q16066492",
+   "match": "matched",
+   "role": "reviser",
+   "works": [
+    "chrysostom-acts"
+   ]
+  },
+  {
+   "name": "Gross Alexander",
+   "wikidata": null,
+   "match": null,
+   "role": "reviser",
+   "works": [
+    "chrysostom-galatians"
+   ]
+  },
+  {
+   "name": "Thomas Keble",
+   "wikidata": "Q7791447",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "chrysostom-hebrews"
+   ]
+  },
+  {
+   "name": "Frederic Gardiner",
+   "wikidata": "Q109855915",
+   "match": "likely",
+   "role": "reviser",
+   "works": [
+    "chrysostom-hebrews"
+   ]
+  },
+  {
+   "name": "George Prevost",
+   "wikidata": "Q16062234",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "chrysostom-matthew"
+   ]
+  },
+  {
+   "name": "M. B. Riddle",
+   "wikidata": "Q12067269",
+   "match": "matched",
+   "role": "reviser",
+   "works": [
+    "chrysostom-matthew"
+   ]
+  },
+  {
+   "name": "Philip Schaff",
+   "wikidata": "Q115922",
+   "match": "matched",
+   "role": "editor",
+   "works": [
+    "chrysostom",
+    "chrysostom-matthew",
+    "chrysostom-romans"
+   ]
+  },
+  {
+   "name": "J. B. Morris",
+   "wikidata": "Q6222963",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "chrysostom-romans"
+   ]
+  },
+  {
+   "name": "W. H. Simcox",
+   "wikidata": "Q109854308",
+   "match": "matched",
+   "role": "reviser",
+   "works": [
+    "chrysostom-romans"
+   ]
+  },
+  {
+   "name": "R. Payne Smith",
+   "wikidata": "Q2158465",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "cyril-luke"
+   ]
+  },
+  {
+   "name": "P. E. Pusey",
+   "wikidata": "Q7183492",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "cyril"
+   ]
+  },
+  {
+   "name": "Thomas Randell",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "cyril"
+   ]
+  },
+  {
+   "name": "M. G. Easton",
+   "wikidata": "Q6790549",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "delitzsch-proverbs"
+   ]
+  },
+  {
+   "name": "Francis Bolton",
+   "wikidata": "Q99522799",
+   "match": "likely",
+   "role": "translator",
+   "works": [
+    "delitzsch-psalms"
+   ]
+  },
+  {
+   "name": "A. Cusin",
+   "wikidata": "Q99658248",
+   "match": "likely",
+   "role": "translator",
+   "works": [
+    "godet-romans"
+   ]
+  },
+  {
+   "name": "James Bliss",
+   "wikidata": null,
+   "match": null,
+   "role": "translator",
+   "works": [
+    "gregory-job",
+    "lapide"
+   ]
+  },
+  {
+   "name": "Charles Marriott",
+   "wikidata": "Q5080667",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "gregory-job"
+   ]
+  },
+  {
+   "name": "James Martin",
+   "wikidata": "Q99518164",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "keil-genesis"
+   ]
+  },
+  {
+   "name": "Thomas W. Mossman",
+   "wikidata": "Q21292864",
+   "match": "matched",
+   "role": "translator",
+   "works": [
+    "lapide",
+    "lapide-mark"
+   ]
+  },
+  {
+   "name": "Allan Menzies",
+   "wikidata": "Q15728588",
+   "match": "matched",
+   "role": "editor",
+   "works": [
+    "origen"
+   ]
+  }
+ ],
+ "unnamed": {
+  "augustine": "the volume's other editors",
+  "catena": "the translators of Vol. IV",
+  "catena-luke": "the translators of Vol. III",
+  "catena-matthew": "the translators of Vol. I",
+  "chrysostom": "the Oxford translator",
+  "chrysostom-galatians": "the Oxford translator",
+  "gregory-job": "the translators (the volumes name none)",
+  "lapide": "Mr. Macpherson",
+  "lapide-mark": "the scholars who assisted Mossman",
+  "origen": "who translated the Commentary on John",
+  "haydock-genesis": "the 1859 edition's editors",
+  "haydock-mark": "the 1859 edition's editors",
+  "haydock-matthew": "the 1859 edition's editors",
+  "haydock-romans": "the 1859 edition's editors",
+  "luther-galatians": "the 1891 printing's editor, if any",
+  "wesley": "the printing CCEL transcribed",
+  "wesley-1corinthians": "the printing CCEL transcribed",
+  "wesley-1john": "the printing CCEL transcribed",
+  "wesley-acts": "the printing CCEL transcribed",
+  "wesley-mark": "the printing CCEL transcribed",
+  "wesley-matthew": "the printing CCEL transcribed",
+  "wesley-romans": "the printing CCEL transcribed",
+  "ryle-matthew": "which printing CCEL transcribed",
+  "jfb-genesis": "the printing CCEL transcribed"
+ }
+}
