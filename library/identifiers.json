@@ -1,9 +1,228 @@
 {
-  "about": "Each commentator's entry in Wikidata and English Wikipedia, for the sameAs links in Logia's schema.org data. Written by scripts/fetch_wikidata.py, which accepts an entry only when Wikidata says the person is human and gives the same year of death as library/authors/; never typed. Under \"works\", each work of the early church's Wikidata item and its number in the Clavis Patrum Graecorum or Latinorum, accepted only when the item's author is the commentator's item and its label clearly matches the work's title.",
+  "about": "Each commentator's entry in Wikidata and English Wikipedia, for the sameAs links in Logia's schema.org data. Written by scripts/fetch_wikidata.py and scripts/fetch_aliases.py (the same rule, through the Wikidata Query Service), which accept an entry only when Wikidata says the person is human and gives the same year of death as library/authors/; never typed. Under \"works\", each work of the early church's Wikidata item and its number in the Clavis Patrum Graecorum or Latinorum, accepted only when the item's author is the commentator's item and its label clearly matches the work's title. Under each author, \"aliases\" are the other English names Wikidata gives them (skos:altLabel), as Wikidata has them: the site lists them as schema.org alternateName and shows the ones that are a form of the name or a title of honour.",
   "authors": {
+    "aquinas": {
+      "wikidata": "Q9438",
+      "wikipedia": "Thomas_Aquinas",
+      "aliases": [
+        "Angelic Doctor",
+        "Aquinas",
+        "Dumb Ox",
+        "Saint Thomas",
+        "Saint Thomas Aquinas",
+        "St Thomas Aquinas",
+        "St. Thomas Aquinas",
+        "Thomas of Aquino",
+        "Tommaso d'Aquino"
+      ]
+    },
     "augustine": {
       "wikidata": "Q8018",
-      "wikipedia": "Augustine_of_Hippo"
+      "wikipedia": "Augustine_of_Hippo",
+      "aliases": [
+        "Augustine",
+        "Augustinus",
+        "Augustinus, Aurelius",
+        "Aurelius Augustine",
+        "Aurelius Augustinus",
+        "Aurelius Augustinus Hipponensis",
+        "Saint Augustine",
+        "Saint Augustine of Hippo",
+        "Saint Austin",
+        "St Augustine",
+        "St Augustine of Hippo",
+        "St. Augoustinos",
+        "St. Augustine",
+        "St. Augustine of Hippo",
+        "bishop of Hippo"
+      ]
+    },
+    "basil": {
+      "wikidata": "Q44258",
+      "wikipedia": "Basil_of_Caesarea",
+      "aliases": [
+        "Basil the Great",
+        "Basilius Magnus",
+        "Saint Basil the Great",
+        "St. Basil The Great"
+      ]
+    },
+    "bellarmine": {
+      "wikidata": "Q298664",
+      "wikipedia": "Robert_Bellarmine",
+      "aliases": [
+        "Roberto Francesco Romulo Bellarmino"
+      ]
+    },
+    "bengel": {
+      "wikidata": "Q77562",
+      "wikipedia": "Johann_Albrecht_Bengel"
+    },
+    "bernard": {
+      "wikidata": "Q188411",
+      "wikipedia": "Bernard_of_Clairvaux",
+      "aliases": [
+        "Bernardus Claraevallensis",
+        "Bernardus Claravallensis",
+        "Bernhard",
+        "Saint Bernard",
+        "Saint Bernard of Clairvaux",
+        "St. Bernard",
+        "St. Bernard of Clairvaux"
+      ]
+    },
+    "bridges": {
+      "wikidata": "Q5075775",
+      "wikipedia": "Charles_Bridges_(theologian)"
+    },
+    "browne": {
+      "wikidata": "Q5587952",
+      "wikipedia": "Simon_Browne"
+    },
+    "calvin": {
+      "wikidata": "Q37577",
+      "wikipedia": "John_Calvin",
+      "aliases": [
+        "Cauvin",
+        "Ioannes Calvinus",
+        "Johannes Calvinus"
+      ]
+    },
+    "chrysostom": {
+      "wikidata": "Q43706",
+      "wikipedia": "John_Chrysostom",
+      "aliases": [
+        "Chrysostomus",
+        "Chryssorhoas",
+        "Giovanni Crisostomo",
+        "Ioannes Crisostomus",
+        "Iohannes Antiochiensis",
+        "Joannes Chrysostomos",
+        "Joannes Chrysostomus",
+        "Johannes Chrysostomus",
+        "John I Chrysostom",
+        "Saint John Chrysostom",
+        "St. John Chrysostom"
+      ]
+    },
+    "cyril": {
+      "wikidata": "Q44079",
+      "wikipedia": "Cyril_of_Alexandria",
+      "aliases": [
+        "Cyrillus Alexandrinus",
+        "Doctor of the Incarnation"
+      ]
+    },
+    "delitzsch": {
+      "wikidata": "Q65153",
+      "wikipedia": "Franz_Delitzsch",
+      "aliases": [
+        "Franz Julius Delitzsch"
+      ]
+    },
+    "godet": {
+      "wikidata": "Q116788",
+      "wikipedia": "Frédéric_Louis_Godet",
+      "aliases": [
+        "Frederic Louis Godet",
+        "Frederick Godet"
+      ]
+    },
+    "gregory": {
+      "wikidata": "Q42827",
+      "wikipedia": "Pope_Gregory_I",
+      "aliases": [
+        "Gregorius Anicius",
+        "Gregorius Magnus",
+        "Gregory",
+        "Gregory The Great",
+        "Pope Gregory the Great",
+        "Pope Saint Gregory I",
+        "Pope Saint Gregory I the Great",
+        "Pope St. Gregory I",
+        "Saint Gregorius Magnus",
+        "Saint Gregory",
+        "Saint Gregory I",
+        "Saint Gregory the Dialogist",
+        "Saint Gregory the Great",
+        "St Gregory",
+        "St Gregory I",
+        "St Gregory the Great",
+        "St. Gregory the Dialogist",
+        "St. Gregory the Great"
+      ]
+    },
+    "haydock": {
+      "wikidata": "Q97159376",
+      "wikipedia": "George_Leo_Haydock"
+    },
+    "henry": {
+      "wikidata": "Q663216",
+      "wikipedia": "Matthew_Henry",
+      "aliases": [
+        "Mathew Henry",
+        "Reverend Mathew Henry"
+      ]
+    },
+    "hodge": {
+      "wikidata": "Q970981",
+      "wikipedia": "Charles_Hodge"
+    },
+    "jamieson": {
+      "wikidata": "Q18527289",
+      "wikipedia": "Robert_Jamieson_(moderator)",
+      "aliases": [
+        "Robert Jamison"
+      ]
+    },
+    "keil": {
+      "wikidata": "Q86763",
+      "wikipedia": "Carl_Friedrich_Keil",
+      "aliases": [
+        "Johann Friedrich Karl Keil"
+      ]
+    },
+    "lapide": {
+      "wikidata": "Q1134021",
+      "wikipedia": "Cornelius_a_Lapide",
+      "aliases": [
+        "Cornelius Cornelii a Lapide"
+      ]
+    },
+    "luther": {
+      "wikidata": "Q9554",
+      "wikipedia": "Martin_Luther",
+      "aliases": [
+        "Junker Jörg"
+      ]
+    },
+    "reynolds": {
+      "wikidata": "Q18783767",
+      "wikipedia": null
+    },
+    "ryle": {
+      "wikidata": "Q1076075",
+      "wikipedia": "J._C._Ryle",
+      "aliases": [
+        "John C. Ryle",
+        "John Ryle"
+      ]
+    },
+    "spurgeon": {
+      "wikidata": "Q278825",
+      "wikipedia": "Charles_Spurgeon",
+      "aliases": [
+        "Charles Haddon",
+        "Charles Haddon Spurgeon"
+      ]
+    },
+    "tong": {
+      "wikidata": "Q8019461",
+      "wikipedia": "William_Tong_(minister)"
+    },
+    "wesley": {
+      "wikidata": "Q213393",
+      "wikipedia": "John_Wesley"
     }
   },
   "works": {}

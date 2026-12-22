@@ -670,7 +670,7 @@ class Site(unittest.TestCase):
     def sitemap(self):
         """Every address in the sitemap: sitemap.xml is an index of one file per book and one for the rest."""
         index = self.read("sitemap.xml")
-        parts = re.findall(r"<sitemap><loc>https://logia\.faith/(sitemap-[a-z0-9]+\.xml)</loc>", index)
+        parts = re.findall(r"<sitemap><loc>https://logia\.faith/(sitemap-[a-z0-9-]+\.xml)</loc>", index)
         self.assertIn("sitemap-site.xml", parts)
         return "".join(self.read(p) for p in parts)
 
@@ -737,7 +737,7 @@ class Site(unittest.TestCase):
         # (JS_PARTS); a page that needs one names it, and one that doesn't,
         # doesn't.
         days = sorted(d for d in os.listdir(os.path.join(build_site.SITE, "readings"))
-                      if re.match(r"\d{4}-\d\d-\d\d$", d))
+                      if re.match(r"[a-z0-9-]+-year-[abc]$", d))
         sunday = f"readings/{days[0]}/index.html"
         for part, path in (("logia-read.js", "read/index.html"), ("logia-share.js", "index.html"),
                            ("logia-share.js", "topics/baptism/index.html"),
@@ -759,14 +759,14 @@ class Site(unittest.TestCase):
         # Luke 1:26-38 is the Gospel for the Fourth Sunday of Advent in Year B.
         text = self.read("luk/1/30/index.html")
         self.assertIn("Read on these days", text)
-        self.assertIn('href="/readings/2026-12-20/">Fourth Sunday of Advent, Year B</a>', text)
+        self.assertIn('href="/readings/fourth-sunday-of-advent-year-b/">Fourth Sunday of Advent, Year B</a>', text)
 
     def test_a_sunday_page_names_its_topics_and_can_be_shared(self):
         lib = build_site.Library()
         day = next(d for d in build_site.lectionary_days() if d["date"] == "2027-01-10")   # Baptism of the Lord
         tids = build_site.topics_in_readings(lib, day)
         self.assertIn("creation", tids)                                                     # Genesis 1:1-5
-        text = self.read("readings/2027-01-10/index.html")
+        text = self.read("readings/baptism-of-the-lord-first-sunday-after-the-epiphany-year-b/index.html")
         self.assertIn("Topics in these readings", text)
         for x in tids:
             self.assertIn(f'href="/topics/{x}/"', text)
@@ -1104,8 +1104,8 @@ class Site(unittest.TestCase):
         books = {build_site.load(p)["book"] for p in files}
         self.assertEqual(len(re.findall(r'<li data-book="\w+" data-rank="\d+"><a', start)), len(books))
         # A long list keeps its closed chapters' rows in files of their own (LAZY_LIST).
-        self.assertIn('data-src="/commentators/chrysostom/ch/jhn-1.html"', text)
-        rows = self.read("commentators/chrysostom/ch/jhn-1.html")
+        self.assertIn('data-src="/parts/chrysostom/jhn-1.html"', text)
+        rows = self.read("parts/chrysostom/jhn-1.html")
         self.assertIn('<p class="lg-ex-verse">In the beginning was the Word', rows)
         self.assertIn("Read the homily from here", rows)
         self.assertIn('aria-controls="by-whole"', text)
@@ -1162,7 +1162,7 @@ class Site(unittest.TestCase):
     def test_whole_texts_have_pages(self):
         with open(os.path.join(build_site.SITE, "works", "augustine", "1", "index.html"), encoding="utf-8") as f:
             page = f.read()
-        self.assertIn("<h1>Tractate 1</h1>", page)
+        self.assertIn("<h1 class=\"lg-long\">Tractate 1 <span class=\"lg-h1-sub\">Augustine, ", page)
         # Section 13 is the passage Logia sets beside John 1:3 and the Catena quotes.
         sec = page[page.index('id="s13"'):page.index('id="s14"')]
         self.assertRegex(sec, r'class="lg-held[" ]')
@@ -1267,9 +1267,10 @@ class Site(unittest.TestCase):
         data = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', text, re.S)[1])
         ld = next(x for x in data["@graph"] if x["@type"] == "BreadcrumbList")
         self.assertEqual([x["item"] for x in ld["itemListElement"]][-2:],
-                         ["https://logia.faith/jhn/3/", "https://logia.faith/jhn/3/16/"])
+                         ["https://logia.faith/jhn/3/1-21/", "https://logia.faith/jhn/3/16/"])   # the passage it is in
         self.assertIn('<link rel="canonical" href="https://logia.faith/jhn/3/16/">', text)
-        self.assertRegex(text, r'<title>John 3:16 meaning: \d+ commentators, [^<]+</title>')
+        # Where the early church speaks first, the title says so ("church fathers on John 3:16").
+        self.assertRegex(text, r'<title>John 3:16 meaning: church fathers to [^,<]+, \d+ commentators</title>')
         self.assertNotIn(re.search(r'name="description" content="([^"]*)"', text)[1],
                          self.read(os.path.join("jhn", "3", "17", "index.html")))
 
@@ -1296,7 +1297,7 @@ class Site(unittest.TestCase):
         lib = build_site.Library()
         text = self.read(os.path.join("jhn", "2", "1-12", "index.html"))
         self.assertIn("<h1>The wedding at Cana (John 2:1–12)</h1>", text)
-        self.assertIn("<title>John 2:1–12 commentary: The wedding at Cana · Logia</title>", text)
+        self.assertIn("<title>The wedding at Cana (John 2:1–12): meaning and commentary</title>", text)
         on_it = [c for c in lib.comments if "JHN.2.1" <= c["start"] and c["start"].startswith("JHN.2.")
                  and build_site.ref_parts(c["start"])[2] <= 12]
         self.assertTrue(on_it)
@@ -1719,7 +1720,12 @@ class Site(unittest.TestCase):
         self.assertRegex(page, r'class="lg-season-banner" data-season="\d{4}-\d\d-\d\d:\d{4}-\d\d-\d\d" hidden>'
                                r'<a href="/readings/')
         self.assertIn("/readings/sunday.xml", self.read("readings/index.html"))
-        self.assertIn('href="/readings/2026-12-06/sheet/"', self.read("readings/2026-12-06/index.html"))
+        lasting = self.read("readings/second-sunday-of-advent-year-b/index.html")
+        self.assertIn('href="/readings/2026-12-06/sheet/"', lasting)
+        # The dated address of a reading is kept, and sends readers to its lasting one.
+        moved = self.read("readings/2026-12-06/index.html")
+        self.assertIn('rel="canonical" href="https://logia.faith/readings/second-sunday-of-advent-year-b/"', moved)
+        self.assertIn('content="noindex', moved)
 
 
 class Wikidata(unittest.TestCase):

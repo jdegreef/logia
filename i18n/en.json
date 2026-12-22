@@ -543,6 +543,7 @@
     }
   },
   "book": {
+    "h1_sub": "commentary verse by verse",
     "key_less": "less",
     "key_more": "most commentary",
     "key_none": "text only",
@@ -640,6 +641,7 @@
     "dek_none_one": "1 chapter, with the Bible text, its original words and translation notes. Commentary on it is still to come."
   },
   "chapter": {
+    "h1_ref": "{ref}:",
     "time_comm": "commentary {time}",
     "time_text": "text {time}",
     "time_h": "about {n} h",
@@ -661,6 +663,9 @@
     "previous": "Previous chapter",
     "next": "Next chapter",
     "description": "{book} {chapter} verse by verse with {names}, from public-domain commentaries. Most discussed: {hot}.",
+    "opening_heading": "{name} on {chapter}: the chapter in brief",
+    "opening_from": "From {name}, {title}.",
+    "opening_more": "Read {name} on the whole chapter",
     "description_plain": "{book} {chapter} verse by verse with {names}, from public-domain commentaries of the early church to the 1800s.",
     "head_title": "{book} {chapter} commentary: {names}, verse by verse · Logia",
     "head_more": "{names} and {n} more",
@@ -835,6 +840,7 @@
     "heat_title_one": "{ref}: 1 voice, {words} words"
   },
   "commentators": {
+    "aka": "Also known as {names}",
     "description": "{name} ({dates}). {bio} {n} excerpts in Logia on {books}, word for word from public-domain editions.",
     "differs": "Where {name} is heard on a disputed reading",
     "differs_note": "Passages the traditions read differently, where {name}'s own words are among those set out side by side.",
@@ -1039,6 +1045,9 @@
     "hide_timeline": "Hide the timeline"
   },
   "work": {
+    "also_reader": "{chapter} with every commentator",
+    "also_chapter": "Also on {chapter}",
+    "chapter_head_known": "{known}: {chapter}, by {name} · Logia",
     "chapter_head_title": "{name} on {chapter}: commentary verse by verse · Logia",
     "chapter_title": "{name} on {chapter}",
     "description": "{title} by {name} ({dates}), in the edition of {year}: {n} excerpts on {books}, verse by verse, copied word for word from the public-domain text.",
@@ -1317,6 +1326,10 @@
     "none": "Nothing is saved yet. Logia keeps each page you open, and a book's page has a button to keep the whole book.",
     "home": "Home"
   },
+  "moved": {
+    "heading": "This page has moved",
+    "link": "Go to its new address"
+  },
   "not_found": {
     "title": "Page not found",
     "heading": "Page not found",
@@ -1391,6 +1404,8 @@
     }
   },
   "text": {
+    "head_title_on": "{title}: {subject} · Logia",
+    "h1_sub": "{name}, {title}",
     "byline": "By {name} · from {source} · {minutes}",
     "source_ccel": "CCEL",
     "toc_find": "Find a verse or number",
@@ -1404,6 +1419,9 @@
     "description": "{name}, {title}, {where}: the whole text, with the passages Logia sets beside each verse."
   },
   "verse": {
+    "in_order_link": "{name} on {chapter}, in order",
+    "old_wording": "In older English, as printed in {name}, {work}:",
+    "title_fathers": "{ref} meaning: church fathers to {last}, {n} commentators",
     "parallel_voices_one": "1 voice",
     "parallel_voices": "{n} voices",
     "gospel_parallels": "Also told in",
@@ -1492,8 +1510,9 @@
     "bible_credit": "Bible text: {link} (CC0), Balanced. An AI draft awaiting human review."
   },
   "passage": {
+    "known_as": "{name}: {heading}",
     "eyebrow": "Passages",
-    "title": "{ref} commentary: {heading}",
+    "title": "{heading} ({ref}): meaning and commentary",
     "description": "What the church has said about “{heading}”, {ref}: {n} excerpts from {names}, word for word from public-domain editions.",
     "description_one": "What the church has said about “{heading}”, {ref}: 1 excerpt from {names}, word for word from public-domain editions.",
     "lead": "{n} excerpts from {k} commentators on {ref}, from {first} ({first_dates}) to {last} ({last_dates}).",
@@ -2226,6 +2245,7 @@
     "baptist": "Baptist"
   },
   "guide": {
+    "terms_here": "Words explained in the glossary:",
     "all_uses": "See all {n} →",
     "az": "A to Z",
     "find": "Find a word:",
@@ -2321,6 +2341,30 @@
     "feed_title": "New on Logia",
     "no_history": "The list of additions is built from the repository's history, which this copy does not have.",
     "all": "Everything added, newest first"
+  },
+  "words": {
+    "index_heading": "Greek and Hebrew words",
+    "index_title": "Greek and Hebrew words of the Bible, with the verses the commentators discuss · Logia",
+    "index_dek": "{n} words of the Bible's Greek and Hebrew, each with its glosses and every verse it is in, the verses the commentators say most about first.",
+    "index_description": "{n} Greek and Hebrew words of the Bible: each word's dictionary form, its English glosses, and every verse it is in, with what the commentators said on them.",
+    "source": "The words, their dictionary forms, Strong's numbers, glosses and grammar are the Open Word Bible's, from MACULA's Greek and Hebrew data.",
+    "lang_g": "Greek",
+    "lang_h": "Hebrew",
+    "lang_a": "Aramaic",
+    "set_g": "Greek words of the New Testament",
+    "set_h": "Hebrew words of the Old Testament",
+    "set_a": "Aramaic words of the Old Testament",
+    "strong": "Strong's {n}",
+    "dek": "A {language} {kind}, glossed {glosses}. It is in {n} verses; the commentators in Logia write on {k} of them.",
+    "top": "Where the commentators say most",
+    "every": "Every verse with it ({n})",
+    "more": "And {n} more verses.",
+    "voices": "{n} commentators",
+    "voices_one": "1 commentator",
+    "in_verses": "{n} verses with commentary",
+    "count": "{n} words",
+    "head_title": "{name} ({strong}) meaning: {language} word for “{gloss}” · Logia",
+    "description": "{name}, a {language} word of the Bible glossed {glosses}: in {n} verses, {k} of them with commentary from the church fathers to the 1800s."
   },
   "explore": {
     "title": "Explore the library",
@@ -2446,7 +2490,7 @@
     "gospel_label": "Gospel",
     "reading_label": "Also read",
     "page_dek": "Each of the day's readings, with what Logia's commentators say on it, from the early church to the 1800s.",
-    "head_title": "{name}, {date} · Logia",
+    "head_title": "{name}, Year {year}: readings and commentary · Logia",
     "page_description": "The readings for {name} ({date}) beside what the church's commentators have said on each.",
     "n_one": "{n} excerpts from 1 commentator",
     "ics_others": "Also read: {others}",
@@ -2913,6 +2957,85 @@
         "confess": "If we confess our sins"
       }
     }
+,
+    "mary": {
+      "heading": "Mary, the mother of Jesus",
+      "dek": "The passages on Mary: the angel's greeting, her visit to Elizabeth, the Magnificat, the virgin birth in Matthew, the wedding at Cana, and Mary at the cross.",
+      "note": "Catholic, Orthodox and Protestant commentators read these passages differently, on Mary's place and on Matthew 1:25; each is shown in their own words.",
+      "items": {
+        "annunciation": "The angel's greeting",
+        "visitation": "Mary visits Elizabeth",
+        "magnificat": "My soul magnifies the Lord",
+        "virgin": "Born of a virgin",
+        "cana": "Do whatever he tells you",
+        "cross": "Behold your mother"
+      }
+    },
+    "sin": {
+      "heading": "Sin",
+      "dek": "Where sin begins in Genesis, all have sinned, sin entering by one man, the wages of sin, the struggle of Romans 7, and the confession of sin.",
+      "note": "How sin passes from Adam (Romans 5:12) and whose struggle Romans 7 describes are read differently by the commentators.",
+      "items": {
+        "first": "The serpent and the fruit",
+        "all-have": "All have sinned",
+        "one-man": "By one man sin entered",
+        "wages": "The wages of sin",
+        "wretched": "O wretched man that I am",
+        "confess": "If we say we have no sin"
+      }
+    },
+    "the-church": {
+      "heading": "The church",
+      "dek": "The church in Scripture: the rock of Matthew 16, two or three gathered, the first church in Acts, one body with many members, the vine and the branches, and Christ's prayer that they may be one.",
+      "note": "What the rock of Matthew 16:18 is, and what it means for the church, are read differently by the commentators.",
+      "items": {
+        "rock": "Upon this rock",
+        "gathered": "Where two or three are gathered",
+        "first-church": "They continued in the apostles' teaching",
+        "body": "One body, many members",
+        "vine": "I am the vine",
+        "one": "That they all may be one"
+      }
+    },
+    "angels": {
+      "heading": "Angels",
+      "dek": "Angels in Scripture: the charge given over us in Psalm 91, Gabriel, the angels and the shepherds, the angels of the little ones, ministering spirits, and strangers who were angels.",
+      "note": "",
+      "items": {
+        "charge": "He shall give his angels charge",
+        "gabriel": "The angel Gabriel was sent",
+        "shepherds": "Glory to God in the highest",
+        "little-ones": "Their angels always behold",
+        "ministering": "Ministering spirits",
+        "unawares": "Angels unawares"
+      }
+    },
+    "heaven": {
+      "heading": "Heaven",
+      "dek": "What the commentators say of heaven: many mansions, paradise today, a better country, face to face, the change at the last trumpet, and seeing him as he is.",
+      "note": "",
+      "items": {
+        "mansions": "In my Father's house are many mansions",
+        "paradise": "Today you will be with me in paradise",
+        "better-country": "They desire a better country",
+        "face-to-face": "Then face to face",
+        "changed": "We shall all be changed",
+        "see-him": "We shall see him as he is"
+      }
+    },
+    "humility": {
+      "heading": "Humility",
+      "dek": "Humility in Scripture: the poor in spirit, becoming as a little child, the washing of feet, the Pharisee and the publican, a quieted soul, and pride before a fall.",
+      "note": "",
+      "items": {
+        "poor-in-spirit": "Blessed are the poor in spirit",
+        "child": "Become as little children",
+        "feet": "You also ought to wash one another's feet",
+        "publican": "God be merciful to me a sinner",
+        "lowly": "My heart is not haughty",
+        "pride": "Pride goes before destruction"
+      }
+    }
   },
   "kinds": {
     "shared": "Church Fathers",
@@ -3031,6 +3154,11 @@
     "book_title": "{book} on Logia: new commentaries"
   },
   "scripture_index": {
+    "book_description": "Every verse of {book} that {name} cites in {title}: {n} references, each linked to where it is cited.",
+    "book_dek": "{n} verses of {book} cited in {title}, each with where it is cited.",
+    "book_head_title": "Verses of {book} cited by {name} on {books} · Logia",
+    "book_h1": "Verses of {book} that {name} cites on {books}",
+    "h1": "Scripture index: {name} on {books}",
     "head_title": "Scripture index of {name} on {books} · Logia",
     "heading": "Scripture index",
     "dek": "Every verse {title} cites, {verses} verses in {n} references, from Genesis to Revelation, each with where it is cited.",
@@ -3146,6 +3274,16 @@
         "text": "When Logia adds a language, a native speaker approves each translation."
       }
     }
+  },
+  "loved": {
+    "heading": "The most-loved verses",
+    "title": "The most-loved Bible verses, with what the commentators said · Logia",
+    "dek": "The verses people look up most, from John 3:16 to the Lord's blessing in Numbers: {n} of them with commentary in Logia, each with how many commentators wrote on it.",
+    "voices": "{n} commentators",
+    "voices_one": "1 commentator",
+    "later": "Still to come",
+    "later_note": "These loved verses are in books Logia has no commentary on yet. They link to the Bible text.",
+    "description": "The most-loved Bible verses, John 3:16, Romans 8:28, Psalm 23 and more: {n} of them with commentary from the church fathers to the 1800s."
   },
   "most_cited": {
     "heading": "The most-cited verses",

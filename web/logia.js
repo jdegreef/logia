@@ -255,10 +255,19 @@
     // The names come from /search.json (the page no longer carries them).
     withData(function () {
     var path = decodeURIComponent(location.pathname).replace(/\.html?$/, "").replace(/^\/+|\/+$/g, "");
-    var words = path.replace(/[\/_+-]+/g, " ").replace(/([a-z])(\d)/gi, "$1 $2").trim();
-    var r = parseRef(words) || parseRef(words.replace(/ (\d+) (\d+)$/, " $1:$2"));
+    // A hyphen between two numbers is a range (/jhn/3/16-18/), kept as one.
+    var words = path.replace(/(\d)-(?=\d)/g, "$1\u2013").replace(/[\/_+-]+/g, " ").replace(/([a-z])(\d)/gi, "$1 $2").trim();
+    var r = parseRef(words) || parseRef(words.replace(/ (\d+) (\d+)(?=$|\u2013)/, " $1:$2"));
     var href, label;
-    if (r) { href = refHref(r); label = refLabel(r); }
+    if (r && r.to) { href = rangeHref(r); label = rangeLabel(r); }
+    else if (r) {
+      // A verse's own page where its chapter has commentary (it has one if
+      // anyone comments on the verse); if that is this very address, the
+      // verse has none, and the reader at the verse is the place.
+      var own = r.verse ? "/" + r.code.toLowerCase() + "/" + r.chapter + "/" + r.verse + "/" : null;
+      href = own && D.has && hasCommentary(r.code, r.chapter) && location.pathname !== own ? own : refHref(r);
+      label = refLabel(r);
+    }
     else {
       var code = bookOf(words.split(" ")[0]);
       if (code) { href = "/" + code.toLowerCase() + "/"; label = D.names[code]; }

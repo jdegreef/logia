@@ -8,7 +8,7 @@
 - who made the English (/translators/);
 - how to help, with live counts (/about/help/), and the citation review tool
   (/review/citations/, its data under /review/data/);
-- the most-cited verses (/explore/most-cited/) and a random excerpt (/random/);
+- the most-cited verses (/explore/most-cited/), the most-loved (/loved/) and a random excerpt (/random/);
 - the parish widget (/widget/, /widget.js, /widget/sundays.json);
 - the pieces build_site.py prints on verse and work pages: the verse grid,
   excerpts that cite the same verses, corrections applied, the scan page.
@@ -307,7 +307,7 @@ def rcl_plan_page(lib, season):
     rows, data = [], []
     for i, (date, kind, d, readings) in enumerate(days, 1):
         name = B.sunday_name(d)
-        page_href = f'/readings/{d["date"]}/'
+        page_href = f'{B.reading_url(d["date"])}'
         if kind == "day":
             links = (f'<a href="{page_href}"><b>{e(name)}</b></a> <span class="lg-quiet">{e(t("plans.rcl_all", n=len(readings)))}</span>')
             badge = f' <span class="lg-badge">{e(name)}</span>'
@@ -344,7 +344,7 @@ def rcl_plan_ics(lib, season):
     events = []
     for i, (date, kind, d, readings) in enumerate(rcl_plan_days(lib, season), 1):
         what = B.sunday_name(d) if kind == "day" else "; ".join(readings)
-        href = f'/readings/{d["date"]}/' if kind == "day" else reading_href(lib, readings[0])
+        href = f'{B.reading_url(d["date"])}' if kind == "day" else reading_href(lib, readings[0])
         events.append((date, f"rcl-{season}-{date:%Y%m%d}", t("plans.ics_day", plan=rcl_plan_heading(season), n=i, ref=what),
                        B.SITE_URL + href, t("plans.rcl_for", name=B.sunday_name(d))))
     return ics(rcl_plan_heading(season), events)
@@ -523,7 +523,6 @@ def work_citations(wid):
 
 def scripture_index_page(lib, wid):
     """Every verse a work cites, by book and chapter, as the index at the back of a printed volume."""
-    w, a = lib.works[wid], lib.author_of(wid)
     cites = [x for x in work_citations(wid) if x["status"] != "rejected" and x["start"].split(".")[0] in lib.books]
     order = list(lib.books)
     by_ref = {}
@@ -547,26 +546,60 @@ def scripture_index_page(lib, wid):
             if c:
                 places.append(f'<a href="{e(B.excerpt_href(lib, c))}">{e(B.scripture.label(c["start"], c["end"]))}</a>')
         label = B.scripture.label(*se)
-        href = lib.verse_link(se[0])
+        href = B.verse_href(lib, se[0])
         name = f'<a href="{e(href)}">{e(label)}</a>' if href else e(label)
         rows.append(f'<li><b>{name}</b> <span class="lg-quiet">{e(t("scripture_index.in"))}</span> {", ".join(dict.fromkeys(places))}</li>')
     if rows:
         groups.append((current, rows))
-    jump = " · ".join(f'<a href="#b-{bk.lower()}">{e(lib.books[bk]["en"])}</a>' for bk, _r in groups)
-    body = "".join(f'<section class="lg-block" id="b-{bk.lower()}"><h2>{e(lib.books[bk]["en"])}</h2>'
-                   f'<ul class="lg-scripture-index">{"".join(r)}</ul></section>' for bk, r in groups)
+    return scripture_index_pages(lib, wid, groups, cites, by_ref)
+
+
+# A Scripture index longer than this many references is split, a page for
+# each book it cites (/works/<id>/scripture/<book>/), so no page runs to
+# hundreds of kilobytes (Henry on the Psalms cites over 9,000 places).
+INDEX_SPLIT = 1500
+
+
+def scripture_index_pages(lib, wid, groups, cites, by_ref):
+    """{path: html} for a work's Scripture index: one page, or, when long, a
+    first page listing the books and a page for each book."""
+    w, a = lib.works[wid], lib.author_of(wid)
+    path = f"/works/{wid}/scripture/"
+    books = B.name_list(B.work_book_names(lib, [c for c in lib.comments if c["work"] == wid]))
+    split = len(by_ref) > INDEX_SPLIT
+    out = {}
+    crumbs = [(a["name"], f'/commentators/{a["id"]}/'), (w["title"], f"/works/{wid}/"), (t("scripture_index.heading"), path)]
+    if split:
+        for bk, r in groups:
+            sub = f"{path}{bk.lower()}/"
+            bname = lib.books[bk]["en"]
+            others = " · ".join(f'<a href="{path}{b.lower()}/"' + (' aria-current="page"' if b == bk else "")
+                                + f'>{e(lib.books[b]["en"])}</a>' for b, _r in groups)
+            html_body = f"""
+<header class="page-head"><p class="eyebrow"><a href="/commentators/{a["id"]}/">{e(a["name"])}</a> · <a href="{path}">{e(t("scripture_index.heading"))}</a></p>
+<h1>{e(t("scripture_index.book_h1", name=a["name"], book=bname, books=books))}</h1><p class="dek">{e(t("scripture_index.book_dek", n=f"{len(r):,}", title=w["title"], book=bname))}</p>
+<p class="lg-quiet">{e(t("scripture_index.note"))}</p><p class="lg-index-jump">{others}</p></header>
+<section class="lg-block"><ul class="lg-scripture-index">{"".join(r)}</ul></section>"""
+            out[sub] = B.page(lib, t("scripture_index.book_h1", name=a["name"], book=bname, books=books), html_body, sub, current="/commentators/",
+                              head_title=t("scripture_index.book_head_title", name=a["name"], book=bname, books=books),
+                              card=f'commentator-{a["id"]}.png',
+                              description=t("scripture_index.book_description", name=a["name"], title=w["title"], book=bname, n=f"{len(r):,}"),
+                              ld=(B.breadcrumbs(*crumbs, (bname, sub)),))
+    jump = " · ".join((f'<a href="{path}{bk.lower()}/">{e(lib.books[bk]["en"])}</a> <span class="lg-quiet">{len(_r):,}</span>' if split
+                       else f'<a href="#b-{bk.lower()}">{e(lib.books[bk]["en"])}</a>') for bk, _r in groups)
+    body = "" if split else "".join(f'<section class="lg-block" id="b-{bk.lower()}"><h2>{e(lib.books[bk]["en"])}</h2>'
+                                    f'<ul class="lg-scripture-index">{"".join(r)}</ul></section>' for bk, r in groups)
+    h1 = t("scripture_index.h1", name=a["name"], books=books)
     html_body = f"""
 <header class="page-head"><p class="eyebrow"><a href="/commentators/{a["id"]}/">{e(a["name"])}</a> · <a href="/works/{wid}/">{e(w["title"])}</a></p>
-<h1>{e(t("scripture_index.heading"))}</h1><p class="dek">{e(t("scripture_index.dek", n=f"{len(cites):,}", verses=f"{len(by_ref):,}", title=w["title"]))}</p>
+<h1>{e(h1)}</h1><p class="dek">{e(t("scripture_index.dek", n=f"{len(cites):,}", verses=f"{len(by_ref):,}", title=w["title"]))}</p>
 <p class="lg-quiet">{e(t("scripture_index.note"))}</p><p class="lg-index-jump">{jump}</p></header>
-{body or f'<p class="lg-quiet">{e(t("scripture_index.none"))}</p>'}"""
-    path = f"/works/{wid}/scripture/"
-    return B.page(lib, f'{t("scripture_index.heading")}: {a["name"]}, {w["title"]}', html_body, path, current="/commentators/",
-                  head_title=t("scripture_index.head_title", name=a["name"],
-                               books=B.name_list(B.work_book_names(lib, [c for c in lib.comments if c["work"] == wid]))), card=f'commentator-{a["id"]}.png',
-                  description=t("scripture_index.description", name=a["name"], title=w["title"], n=f"{len(by_ref):,}"),
-                  ld=(B.breadcrumbs((a["name"], f'/commentators/{a["id"]}/'), (w["title"], f"/works/{wid}/"),
-                                    (t("scripture_index.heading"), path)),))
+{body if groups else f'<p class="lg-quiet">{e(t("scripture_index.none"))}</p>'}"""
+    out[path] = B.page(lib, h1, html_body, path, current="/commentators/",
+                       head_title=t("scripture_index.head_title", name=a["name"], books=books), card=f'commentator-{a["id"]}.png',
+                       description=t("scripture_index.description", name=a["name"], title=w["title"], n=f"{len(by_ref):,}"),
+                       ld=(B.breadcrumbs(*crumbs),))
+    return out
 
 
 def raw_texts(wid):
@@ -831,6 +864,55 @@ def most_cited_page(lib):
                   ld=(B.breadcrumbs((t("nav.explore"), "/explore/"), (t("most_cited.heading"), "/explore/most-cited/")),))
 
 
+def loved_page(lib):
+    """/loved/: the verses people look up most (library/names.json "loved"),
+    each with how many commentators Logia has on it; those still without
+    commentary are listed after, linked to the Bible text."""
+    have, wait = [], []
+    for ref in B.NAMES.get("loved", []):
+        bk, ch, v = B.ref_parts(ref)
+        if bk not in lib.books and not B.os.path.exists(B.bible_file(bk, ch)):
+            continue
+        try:
+            words = B.snippet(B.chapter_plain(bk, ch).get(v, ""), 24)
+        except OSError:
+            words = ""
+        works = lib.voices_on.get((bk, ch, v), ())
+        n = len({lib.works[w]["author"] for w in works})
+        if works:
+            href = B.verse_href(lib, ref)
+            have.append(f'<li><a href="{e(href)}"><b>{e(B.scripture.label(ref))}</b></a> '
+                        f'<span class="lg-quiet">{e(t("loved.voices" if n != 1 else "loved.voices_one", n=n))}</span>'
+                        f'<p class="lg-loved-text">{e(words)}</p></li>')
+        else:
+            wait.append(f'<li><a href="{e(B.OWB_SITE + B.chapter_url(bk, ch))}#v{v}">{e(B.scripture.label(ref))}</a></li>')
+    later = (f'<section class="lg-block" aria-labelledby="h-later"><h2 id="h-later">{e(t("loved.later"))}</h2>'
+             f'<p class="lg-quiet">{e(t("loved.later_note"))}</p><ul class="lg-loved-later">{"".join(wait)}</ul></section>' if wait else "")
+    body = f"""
+<header class="page-head"><p class="eyebrow"><a href="/explore/">{e(t("nav.explore"))}</a></p>
+<h1>{e(t("loved.heading"))}</h1><p class="dek">{e(t("loved.dek", n=len(have)))}</p></header>
+<ol class="lg-loved">{"".join(have)}</ol>
+{later}"""
+    return B.page(lib, t("loved.title"), body, "/loved/", current="/explore/", description=t("loved.description", n=len(have)),
+                  ld=(B.breadcrumbs((t("nav.explore"), "/explore/"), (t("loved.heading"), "/loved/")),))
+
+
+def coverage_json(lib):
+    """/coverage.json: how many commentators Logia has on each chapter and
+    verse, {"JHN.3": {"voices": 14, "verses": {"16": {"voices": 13}}}}, for
+    the Open Word Bible's links to Logia (its scripts/fetch_logia.py). The
+    shape is the old /api/v1/coverage.json's, which went with the API."""
+    out = {}
+    for (b, c, v), works in sorted(lib.voices_on.items()):
+        ch = out.setdefault(f"{b}.{c}", {"voices": set(), "verses": {}})
+        who = {lib.works[w]["author"] for w in works}
+        ch["voices"] |= who
+        ch["verses"][str(v)] = {"voices": len(who)}
+    for ch in out.values():
+        ch["voices"] = len(ch["voices"])
+    return json.dumps(out, separators=(",", ":"))
+
+
 def random_json(lib):
     """{"jhn/1": [verses with a page]} for /random/ to choose from."""
     out = {}
@@ -1039,7 +1121,8 @@ def build(lib, write, pages):
     used = lib.fixes_used
     for wid in lib.ordered_works():
         if work_citations(wid):
-            page_at(f"/works/{wid}/scripture/", scripture_index_page(lib, wid))
+            for path, text in scripture_index_page(lib, wid).items():
+                page_at(path, text)
         if lib.fixes.get(wid):
             page_at(f"/works/{wid}/corrections/", corrections_page(lib, wid, used))
     page_at("/translators/", translators_page(lib))
@@ -1049,7 +1132,9 @@ def build(lib, write, pages):
         write(f"/review/data/{wid}.{book}.json", json.dumps(rows, ensure_ascii=False, separators=(",", ":")))
     write("/review/citations/", review_page(lib, data))
     page_at("/explore/most-cited/", most_cited_page(lib))
+    page_at("/loved/", loved_page(lib))
     write("/random.json", random_json(lib))
+    write("/coverage.json", coverage_json(lib))
     write("/random/", random_page(lib))
     page_at("/quiz/", quiz_page(lib))
     page_at("/widget/", widget_page(lib))
@@ -1067,10 +1152,17 @@ def sitemaps(lib, pages, rows_for):
     """{file name: sitemap text}: one per book of the Bible with commentary
     (its chapters, verses and passages) and one for everything else, and the
     index that lists them. rows_for(pages) gives the <url> rows."""
+    # Verse pages apart from the rest of their book, and the works,
+    # commentators and Sundays each in a file of their own, so a search
+    # engine's report of what it left out says which kind of page it was.
     groups = {}
     for p in pages:
-        m = re.match(r"/([0-9a-z]{3})/", p)
-        key = m[1] if m and m[1].upper() in lib.books else "site"
+        m = re.match(r"/([0-9a-z]{3})/(?:\d+/\d+/$)?", p)
+        if m and m[1].upper() in lib.books:
+            key = m[1] + ("-verses" if m[0] != f"/{m[1]}/" else "")
+        else:
+            top = p.strip("/").split("/")[0]
+            key = top if top in ("works", "commentators", "readings") else "site"
         groups.setdefault(key, []).append(p)
     out = {}
     for key, ps in groups.items():
