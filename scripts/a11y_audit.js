@@ -29,7 +29,9 @@ const PAGES = ["/", "/read/", "/jhn/", "/jhn/3/", "/jhn/8/", "/rom/8/", "/gen/1/
   // Two commentators across a book, and a Sunday's page (built for every day the lectionary data holds).
   "/jhn/side-by-side/", "/readings/fourth-sunday-of-advent-year-b/",
   // A season's plan from the Sunday readings.
-  "/readings/advent/", "/works/"];
+  "/readings/advent/", "/works/",
+  // The most-loved verses, and the Greek and Hebrew words.
+  "/loved/", "/words/", "/words/g26-agape/"];
 const THEMES = ["light", "sepia", "dark", "night"];
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".json": "application/json",
   ".svg": "image/svg+xml", ".png": "image/png", ".woff2": "font/woff2", ".xml": "application/xml", ".txt": "text/plain" };

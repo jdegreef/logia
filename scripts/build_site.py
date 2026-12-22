@@ -4275,7 +4275,7 @@ def verse_page(lib, book, chapter, verse, bible, pages_here, cited_by):
         w = lib.works[wid]
         meta = (f'<p class="lg-vmeta">{e(a["dates"])} · '
                 f'{e(a["tradition"])} · <i title="{e(w["title"])}">{e(short_title(w))}</i> · '
-                f'<a href="{work_chapter_url(wid, book, chapter)}">{e(t("verse.in_order_link", name=short_name(a), chapter=f"{one(name)} {chapter}"))}</a></p>')
+                f'<a class="lg-in-order" href="{work_chapter_url(wid, book, chapter)}">{e(t("verse.in_order_link", name=short_name(a), chapter=f"{one(name)} {chapter}"))}</a></p>')
         words = sum(len(c["text"].split()) for c in cs)
         # Several long excerpts from one voice read as one block with one
         # "Read all" (web/logia.js), not a fade and a button each.

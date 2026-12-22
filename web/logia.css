@@ -4372,3 +4372,6 @@ footer.site .lg-canon-key .lg-canon-b { height: 0; width: 18px; border: 0; borde
 .lg-opening { margin: 2rem 0 1rem; }
 .lg-opening h2 { font-size: 1.1rem; }
 .lg-opening blockquote { margin: .6rem 0; padding-left: 1rem; border-left: 3px solid var(--line); font-family: var(--serif, Georgia, serif); }
+
+/* The link to a commentator's chapter in order, inside a verse page's meta line: underlined, not told apart by colour alone */
+.lg-vmeta a.lg-in-order { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
