@@ -91,6 +91,9 @@ jobs:
       - name: Page weight budget
         if: matrix.check == 'links'
         run: python3 scripts/page_weight.py
+      - name: Search check (titles, descriptions, h1s)
+        if: matrix.check == 'links'
+        run: python3 scripts/seo_check.py
       - name: Accessibility audit (axe, every colour theme)
         if: matrix.check == 'browser'
         run: node scripts/a11y_audit.js

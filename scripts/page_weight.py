@@ -49,7 +49,8 @@ def pages():
     out = dict(BUDGETS)
     for page, budget in MORE.items():
         if page == "sunday":
-            days = sorted(d for d in os.listdir(os.path.join(SITE, "readings")) if re.match(r"\d{4}-\d\d-\d\d$", d))
+            days = sorted(d for d in os.listdir(os.path.join(SITE, "readings"))
+                          if re.match(r"[a-z0-9-]+-year-[abc]$", d))
             if days:
                 out[f"/readings/{days[0]}/"] = budget
         else:

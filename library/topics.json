@@ -1,10 +1,10 @@
 {
   "about": "Topics: the passages of Scripture where readers look for what the church has said on a subject, across the books in Logia, each a page at /topics/<id>/. A topic chooses passages, never excerpts: every commentator Logia holds on each passage is shown. The words are in i18n/<lang>.json under topics.<id>. The families group the topics on /topics/, their names under topic.family_<id>; every topic is in one.",
   "families": [
-    {"id": "god", "topics": ["creation", "incarnation", "holy-spirit", "the-cross", "resurrection", "shepherd", "the-trinity"]},
-    {"id": "salvation", "topics": ["the-fall", "new-birth", "repentance", "justification", "grace-and-law", "election", "christs-return", "adoption"]},
-    {"id": "church", "topics": ["baptism", "lords-supper", "peter"]},
-    {"id": "life", "topics": ["prayer", "love", "faith", "suffering", "wisdom", "marriage", "forgiveness"]}
+    {"id": "god", "topics": ["creation", "incarnation", "holy-spirit", "the-cross", "resurrection", "shepherd", "the-trinity", "angels"]},
+    {"id": "salvation", "topics": ["the-fall", "new-birth", "repentance", "justification", "grace-and-law", "election", "christs-return", "adoption", "sin", "heaven"]},
+    {"id": "church", "topics": ["baptism", "lords-supper", "peter", "the-church", "mary"]},
+    {"id": "life", "topics": ["prayer", "love", "faith", "suffering", "wisdom", "marriage", "forgiveness", "humility"]}
   ],
   "topics": [
     {"id": "creation", "items": [
@@ -189,6 +189,54 @@
       {"key": "prodigal", "start": "LUK.15.20", "end": "LUK.15.24"},
       {"key": "father-forgive", "start": "LUK.23.34", "end": "LUK.23.34"},
       {"key": "confess", "start": "1JN.1.9", "end": "1JN.1.9"}
+    ]},
+    {"id": "mary", "items": [
+      {"key": "annunciation", "start": "LUK.1.26", "end": "LUK.1.38"},
+      {"key": "visitation", "start": "LUK.1.39", "end": "LUK.1.45"},
+      {"key": "magnificat", "start": "LUK.1.46", "end": "LUK.1.55"},
+      {"key": "virgin", "start": "MAT.1.18", "end": "MAT.1.25"},
+      {"key": "cana", "start": "JHN.2.1", "end": "JHN.2.5"},
+      {"key": "cross", "start": "JHN.19.25", "end": "JHN.19.27"}
+    ]},
+    {"id": "sin", "items": [
+      {"key": "first", "start": "GEN.3.1", "end": "GEN.3.7"},
+      {"key": "all-have", "start": "ROM.3.23", "end": "ROM.3.23"},
+      {"key": "one-man", "start": "ROM.5.12", "end": "ROM.5.12"},
+      {"key": "wages", "start": "ROM.6.23", "end": "ROM.6.23"},
+      {"key": "wretched", "start": "ROM.7.18", "end": "ROM.7.25"},
+      {"key": "confess", "start": "1JN.1.8", "end": "1JN.1.10"}
+    ]},
+    {"id": "the-church", "items": [
+      {"key": "rock", "start": "MAT.16.18", "end": "MAT.16.19"},
+      {"key": "gathered", "start": "MAT.18.20", "end": "MAT.18.20"},
+      {"key": "first-church", "start": "ACT.2.42", "end": "ACT.2.47"},
+      {"key": "body", "start": "1CO.12.12", "end": "1CO.12.27"},
+      {"key": "vine", "start": "JHN.15.1", "end": "JHN.15.5"},
+      {"key": "one", "start": "JHN.17.20", "end": "JHN.17.23"}
+    ]},
+    {"id": "angels", "items": [
+      {"key": "charge", "start": "PSA.91.11", "end": "PSA.91.12"},
+      {"key": "gabriel", "start": "LUK.1.26", "end": "LUK.1.27"},
+      {"key": "shepherds", "start": "LUK.2.8", "end": "LUK.2.14"},
+      {"key": "little-ones", "start": "MAT.18.10", "end": "MAT.18.10"},
+      {"key": "ministering", "start": "HEB.1.13", "end": "HEB.1.14"},
+      {"key": "unawares", "start": "HEB.13.2", "end": "HEB.13.2"}
+    ]},
+    {"id": "heaven", "items": [
+      {"key": "mansions", "start": "JHN.14.1", "end": "JHN.14.3"},
+      {"key": "paradise", "start": "LUK.23.42", "end": "LUK.23.43"},
+      {"key": "better-country", "start": "HEB.11.13", "end": "HEB.11.16"},
+      {"key": "face-to-face", "start": "1CO.13.12", "end": "1CO.13.12"},
+      {"key": "changed", "start": "1CO.15.51", "end": "1CO.15.55"},
+      {"key": "see-him", "start": "1JN.3.2", "end": "1JN.3.2"}
+    ]},
+    {"id": "humility", "items": [
+      {"key": "poor-in-spirit", "start": "MAT.5.3", "end": "MAT.5.3"},
+      {"key": "child", "start": "MAT.18.1", "end": "MAT.18.4"},
+      {"key": "feet", "start": "JHN.13.12", "end": "JHN.13.17"},
+      {"key": "publican", "start": "LUK.18.9", "end": "LUK.18.14"},
+      {"key": "lowly", "start": "PSA.131.1", "end": "PSA.131.2"},
+      {"key": "pride", "start": "PRO.16.18", "end": "PRO.16.19"}
     ]}
   ]
 }

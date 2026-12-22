@@ -7,11 +7,13 @@ services:
   - type: web
     name: logia
     runtime: static
-    # The About page's "Recently added" reads when each work was first
-    # committed, so the build needs the whole history, not a shallow clone.
+    # The About page's "Recently added" and the sitemaps' <lastmod> read when
+    # files were committed, so the build needs the whole history, not a
+    # shallow clone. Render's clone may have no "origin" to fetch from (the
+    # live sitemaps had no dates), so the public repository is named too.
     # A block scalar, so the ": " in the echo below is not read as YAML.
     buildCommand: >-
-      (git fetch --unshallow --quiet || true) && (python3 -m pip install --quiet --user 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2' || echo "Pagefind not installed: no word search in this build") && python3 scripts/build_site.py
+      (git fetch --unshallow --quiet || git fetch --unshallow --quiet https://github.com/jdegreef/logia.git || echo "History not fetched: no dates in the sitemaps") && (python3 -m pip install --quiet --user 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2' || echo "Pagefind not installed: no word search in this build") && python3 scripts/build_site.py
     staticPublishPath: site
     pullRequestPreviewsEnabled: true
     # Deploy main only once CI (.github/workflows/ci.yml) passes.
@@ -57,6 +59,14 @@ services:
       - path: /fonts/*
         name: Cache-Control
         value: public, max-age=2592000
+      # Pieces of pages (a commentator's later chapters, fetched as they are
+      # opened) and the citation-review tool: for readers, not for search.
+      - path: /parts/*
+        name: X-Robots-Tag
+        value: noindex
+      - path: /review/*
+        name: X-Robots-Tag
+        value: noindex
       - path: /panel/*
         name: Cache-Control
         value: public, max-age=31536000, immutable
@@ -626,6 +636,423 @@ services:
       - type: redirect
         source: /revelation/*
         destination: /rev/*
+      - type: redirect
+        source: /aquinas/*
+        destination: /commentators/aquinas/
+      - type: redirect
+        source: /thomas-aquinas/*
+        destination: /commentators/aquinas/
+      - type: redirect
+        source: /augustine/*
+        destination: /commentators/augustine/
+      - type: redirect
+        source: /augustine-of-hippo/*
+        destination: /commentators/augustine/
+      - type: redirect
+        source: /basil/*
+        destination: /commentators/basil/
+      - type: redirect
+        source: /basil-of-caesarea/*
+        destination: /commentators/basil/
+      - type: redirect
+        source: /bellarmine/*
+        destination: /commentators/bellarmine/
+      - type: redirect
+        source: /robert-bellarmine/*
+        destination: /commentators/bellarmine/
+      - type: redirect
+        source: /bengel/*
+        destination: /commentators/bengel/
+      - type: redirect
+        source: /johann-albrecht-bengel/*
+        destination: /commentators/bengel/
+      - type: redirect
+        source: /bernard/*
+        destination: /commentators/bernard/
+      - type: redirect
+        source: /bernard-of-clairvaux/*
+        destination: /commentators/bernard/
+      - type: redirect
+        source: /bridges/*
+        destination: /commentators/bridges/
+      - type: redirect
+        source: /charles-bridges/*
+        destination: /commentators/bridges/
+      - type: redirect
+        source: /brown/*
+        destination: /commentators/brown/
+      - type: redirect
+        source: /david-brown/*
+        destination: /commentators/brown/
+      - type: redirect
+        source: /browne/*
+        destination: /commentators/browne/
+      - type: redirect
+        source: /simon-browne/*
+        destination: /commentators/browne/
+      - type: redirect
+        source: /calvin/*
+        destination: /commentators/calvin/
+      - type: redirect
+        source: /john-calvin/*
+        destination: /commentators/calvin/
+      - type: redirect
+        source: /chrysostom/*
+        destination: /commentators/chrysostom/
+      - type: redirect
+        source: /john-chrysostom/*
+        destination: /commentators/chrysostom/
+      - type: redirect
+        source: /cyril/*
+        destination: /commentators/cyril/
+      - type: redirect
+        source: /cyril-of-alexandria/*
+        destination: /commentators/cyril/
+      - type: redirect
+        source: /delitzsch/*
+        destination: /commentators/delitzsch/
+      - type: redirect
+        source: /franz-delitzsch/*
+        destination: /commentators/delitzsch/
+      - type: redirect
+        source: /evans/*
+        destination: /commentators/evans/
+      - type: redirect
+        source: /john-evans/*
+        destination: /commentators/evans/
+      - type: redirect
+        source: /a-r-fausset/*
+        destination: /commentators/fausset/
+      - type: redirect
+        source: /fausset/*
+        destination: /commentators/fausset/
+      - type: redirect
+        source: /frederic-louis-godet/*
+        destination: /commentators/godet/
+      - type: redirect
+        source: /godet/*
+        destination: /commentators/godet/
+      - type: redirect
+        source: /gregory/*
+        destination: /commentators/gregory/
+      - type: redirect
+        source: /gregory-the-great/*
+        destination: /commentators/gregory/
+      - type: redirect
+        source: /george-leo-haydock/*
+        destination: /commentators/haydock/
+      - type: redirect
+        source: /haydock/*
+        destination: /commentators/haydock/
+      - type: redirect
+        source: /henry/*
+        destination: /commentators/henry/
+      - type: redirect
+        source: /matthew-henry/*
+        destination: /commentators/henry/
+      - type: redirect
+        source: /charles-hodge/*
+        destination: /commentators/hodge/
+      - type: redirect
+        source: /hodge/*
+        destination: /commentators/hodge/
+      - type: redirect
+        source: /jamieson/*
+        destination: /commentators/jamieson/
+      - type: redirect
+        source: /robert-jamieson/*
+        destination: /commentators/jamieson/
+      - type: redirect
+        source: /c-f-keil/*
+        destination: /commentators/keil/
+      - type: redirect
+        source: /keil/*
+        destination: /commentators/keil/
+      - type: redirect
+        source: /cornelius-a-lapide/*
+        destination: /commentators/lapide/
+      - type: redirect
+        source: /lapide/*
+        destination: /commentators/lapide/
+      - type: redirect
+        source: /luther/*
+        destination: /commentators/luther/
+      - type: redirect
+        source: /martin-luther/*
+        destination: /commentators/luther/
+      - type: redirect
+        source: /origen/*
+        destination: /commentators/origen/
+      - type: redirect
+        source: /john-reynolds/*
+        destination: /commentators/reynolds/
+      - type: redirect
+        source: /reynolds/*
+        destination: /commentators/reynolds/
+      - type: redirect
+        source: /j-c-ryle/*
+        destination: /commentators/ryle/
+      - type: redirect
+        source: /ryle/*
+        destination: /commentators/ryle/
+      - type: redirect
+        source: /c-h-spurgeon/*
+        destination: /commentators/spurgeon/
+      - type: redirect
+        source: /spurgeon/*
+        destination: /commentators/spurgeon/
+      - type: redirect
+        source: /tong/*
+        destination: /commentators/tong/
+      - type: redirect
+        source: /william-tong/*
+        destination: /commentators/tong/
+      - type: redirect
+        source: /john-wesley/*
+        destination: /commentators/wesley/
+      - type: redirect
+        source: /wesley/*
+        destination: /commentators/wesley/
+      - type: redirect
+        source: /b-f-westcott/*
+        destination: /commentators/westcott/
+      - type: redirect
+        source: /westcott/*
+        destination: /commentators/westcott/
+      - type: redirect
+        source: /creation/*
+        destination: /gen/1/1-2.3/
+      - type: redirect
+        source: /the-fall/*
+        destination: /gen/3/1-24/
+      - type: redirect
+        source: /tower-of-babel/*
+        destination: /gen/11/1-9/
+      - type: redirect
+        source: /call-of-abram/*
+        destination: /gen/12/1-9/
+      - type: redirect
+        source: /binding-of-isaac/*
+        destination: /gen/22/1-19/
+      - type: redirect
+        source: /jacobs-ladder/*
+        destination: /gen/28/10-22/
+      - type: redirect
+        source: /proverbs-31-woman/*
+        destination: /pro/31/10-31/
+      - type: redirect
+        source: /call-of-isaiah/*
+        destination: /isa/6/1-13/
+      - type: redirect
+        source: /immanuel-prophecy/*
+        destination: /isa/7/10-17/
+      - type: redirect
+        source: /unto-us-a-child-is-born/*
+        destination: /isa/9/1-6/
+      - type: redirect
+        source: /suffering-servant/*
+        destination: /isa/52/13-53.12/
+      - type: redirect
+        source: /visit-of-the-magi/*
+        destination: /mat/2/1-12/
+      - type: redirect
+        source: /temptation-of-christ/*
+        destination: /mat/4/1-11/
+      - type: redirect
+        source: /beatitudes/*
+        destination: /mat/5/1-12/
+      - type: redirect
+        source: /wise-and-foolish-builders/*
+        destination: /mat/7/24-27/
+      - type: redirect
+        source: /parable-of-the-sower/*
+        destination: /mat/13/1-23/
+      - type: redirect
+        source: /wheat-and-tares/*
+        destination: /mat/13/24-30/
+      - type: redirect
+        source: /feeding-of-the-five-thousand/*
+        destination: /mat/14/13-21/
+      - type: redirect
+        source: /walking-on-water/*
+        destination: /mat/14/22-33/
+      - type: redirect
+        source: /peters-confession/*
+        destination: /mat/16/13-20/
+      - type: redirect
+        source: /transfiguration/*
+        destination: /mat/17/1-8/
+      - type: redirect
+        source: /unforgiving-servant/*
+        destination: /mat/18/23-35/
+      - type: redirect
+        source: /workers-in-the-vineyard/*
+        destination: /mat/20/1-16/
+      - type: redirect
+        source: /triumphal-entry/*
+        destination: /mat/21/1-11/
+      - type: redirect
+        source: /ten-virgins/*
+        destination: /mat/25/1-13/
+      - type: redirect
+        source: /parable-of-the-talents/*
+        destination: /mat/25/14-30/
+      - type: redirect
+        source: /sheep-and-goats/*
+        destination: /mat/25/31-46/
+      - type: redirect
+        source: /last-supper/*
+        destination: /mat/26/17-35/
+      - type: redirect
+        source: /gethsemane/*
+        destination: /mat/26/36-46/
+      - type: redirect
+        source: /great-commission/*
+        destination: /mat/28/16-20/
+      - type: redirect
+        source: /calming-the-storm/*
+        destination: /mrk/4/35-41/
+      - type: redirect
+        source: /rich-young-ruler/*
+        destination: /mrk/10/17-31/
+      - type: redirect
+        source: /greatest-commandment/*
+        destination: /mrk/12/28-34/
+      - type: redirect
+        source: /widows-mite/*
+        destination: /mrk/12/41-44/
+      - type: redirect
+        source: /magnificat/*
+        destination: /luk/1/46-56/
+      - type: redirect
+        source: /benedictus/*
+        destination: /luk/1/67-80/
+      - type: redirect
+        source: /nativity/*
+        destination: /luk/2/1-20/
+      - type: redirect
+        source: /nunc-dimittis/*
+        destination: /luk/2/25-35/
+      - type: redirect
+        source: /finding-in-the-temple/*
+        destination: /luk/2/41-52/
+      - type: redirect
+        source: /good-samaritan/*
+        destination: /luk/10/25-37/
+      - type: redirect
+        source: /mary-and-martha/*
+        destination: /luk/10/38-42/
+      - type: redirect
+        source: /rich-fool/*
+        destination: /luk/12/13-21/
+      - type: redirect
+        source: /lost-sheep/*
+        destination: /luk/15/1-7/
+      - type: redirect
+        source: /lost-coin/*
+        destination: /luk/15/8-10/
+      - type: redirect
+        source: /prodigal-son/*
+        destination: /luk/15/11-32/
+      - type: redirect
+        source: /unjust-steward/*
+        destination: /luk/16/1-13/
+      - type: redirect
+        source: /rich-man-and-lazarus/*
+        destination: /luk/16/19-31/
+      - type: redirect
+        source: /persistent-widow/*
+        destination: /luk/18/1-8/
+      - type: redirect
+        source: /pharisee-and-the-tax-collector/*
+        destination: /luk/18/9-14/
+      - type: redirect
+        source: /road-to-emmaus/*
+        destination: /luk/24/13-35/
+      - type: redirect
+        source: /prologue-of-john/*
+        destination: /jhn/1/1-18/
+      - type: redirect
+        source: /woman-at-the-well/*
+        destination: /jhn/4/1-42/
+      - type: redirect
+        source: /bread-of-life/*
+        destination: /jhn/6/22-59/
+      - type: redirect
+        source: /good-shepherd/*
+        destination: /jhn/10/1-18/
+      - type: redirect
+        source: /raising-of-lazarus/*
+        destination: /jhn/11/1-44/
+      - type: redirect
+        source: /washing-of-the-feet/*
+        destination: /jhn/13/1-11/
+      - type: redirect
+        source: /doubting-thomas/*
+        destination: /jhn/20/26-29/
+      - type: redirect
+        source: /feed-my-sheep/*
+        destination: /jhn/21/15-19/
+      - type: redirect
+        source: /stoning-of-stephen/*
+        destination: /act/7/54-60/
+      - type: redirect
+        source: /conversion-of-paul/*
+        destination: /act/9/1-18/
+      - type: redirect
+        source: /council-of-jerusalem/*
+        destination: /act/15/1-35/
+      - type: redirect
+        source: /areopagus/*
+        destination: /act/17/16-34/
+      - type: redirect
+        source: /nothing-can-separate-us/*
+        destination: /rom/8/31-39/
+      - type: redirect
+        source: /fruit-of-the-spirit/*
+        destination: /gal/5/16-26/
+      - type: redirect
+        source: /shepherd-psalm/*
+        destination: /psa/23/
+      - type: redirect
+        source: /miserere/*
+        destination: /psa/51/
+      - type: redirect
+        source: /de-profundis/*
+        destination: /psa/130/
+      - type: redirect
+        source: /sermon-on-the-mount/*
+        destination: /mat/5/
+      - type: redirect
+        source: /lords-prayer/*
+        destination: /mat/6/9-15/
+      - type: redirect
+        source: /noahs-ark/*
+        destination: /gen/6/9-22/
+      - type: redirect
+        source: /wedding-at-cana/*
+        destination: /jhn/2/1-12/
+      - type: redirect
+        source: /woman-caught-in-adultery/*
+        destination: /jhn/7/53-8.11/
+      - type: redirect
+        source: /true-vine/*
+        destination: /jhn/15/1-11/
+      - type: redirect
+        source: /high-priestly-prayer/*
+        destination: /jhn/17/
+      - type: redirect
+        source: /love-chapter/*
+        destination: /1co/13/
+      - type: redirect
+        source: /resurrection-chapter/*
+        destination: /1co/15/
+      - type: redirect
+        source: /hall-of-faith/*
+        destination: /heb/11/
+      - type: redirect
+        source: /a-time-for-everything/*
+        destination: /ecc/3/1-8/
       - type: redirect
         source: /gen/18/1-50.26/
         destination: /gen/18/

@@ -1,0 +1,550 @@
+{
+  "about": "The names people search for, beside the names Logia's sources give. \"works\": the name a work is known by where it is not its title or its author's name (Jamieson-Fausset-Brown for David Brown's part of the Commentary Critical and Explanatory; Matthew Henry's Commentary for the volumes his successors finished). \"passages\": the traditional names of well-known passages, which the Open Word Bible's headings do not use (the Prodigal Son, the Beatitudes); a name whose verses match a heading's section names that passage's page, and one that spans several sections gets a page of its own. \"places\": a traditional name for a whole chapter or one section, used only as a short address. Each slug is a short address (logia.faith/prodigal-son/) that redirects to the page (scripts/redirects.py). References are numbered as the Open Word Bible numbers them (Hebrew numbering in Genesis 32 and Isaiah 9). These are names, not commentary: no excerpt's text comes from here. \"loved\": the verses people most often look up, in that order (a judgement from lists of popular verses, not from Logia's own traffic); /loved/ shows those with commentary.",
+  "works": {
+    "jfb-1corinthians": "Jamieson-Fausset-Brown",
+    "jfb-1john": "Jamieson-Fausset-Brown",
+    "jfb-acts": "Jamieson-Fausset-Brown",
+    "jfb-ecclesiastes": "Jamieson-Fausset-Brown",
+    "jfb-genesis": "Jamieson-Fausset-Brown",
+    "jfb-hebrews": "Jamieson-Fausset-Brown",
+    "jfb-isaiah": "Jamieson-Fausset-Brown",
+    "jfb-luke": "Jamieson-Fausset-Brown",
+    "jfb-mark": "Jamieson-Fausset-Brown",
+    "jfb-matthew": "Jamieson-Fausset-Brown",
+    "jfb-proverbs": "Jamieson-Fausset-Brown",
+    "jfb-psalms": "Jamieson-Fausset-Brown",
+    "catena": "Catena Aurea",
+    "catena-luke": "Catena Aurea",
+    "catena-mark": "Catena Aurea",
+    "catena-matthew": "Catena Aurea",
+    "spurgeon-psalms": "Treasury of David",
+    "delitzsch-proverbs": "Keil & Delitzsch",
+    "delitzsch-psalms": "Keil & Delitzsch",
+    "keil-genesis": "Keil & Delitzsch",
+    "henry-1corinthians": "Matthew Henry's Commentary",
+    "henry-1john": "Matthew Henry's Commentary",
+    "henry-hebrews": "Matthew Henry's Commentary",
+    "henry-romans": "Matthew Henry's Commentary",
+    "haydock-genesis": "Haydock Bible Commentary",
+    "haydock-mark": "Haydock Bible Commentary",
+    "haydock-matthew": "Haydock Bible Commentary",
+    "haydock-romans": "Haydock Bible Commentary",
+    "wesley": "Wesley's Notes",
+    "wesley-1corinthians": "Wesley's Notes",
+    "wesley-1john": "Wesley's Notes",
+    "wesley-acts": "Wesley's Notes",
+    "wesley-mark": "Wesley's Notes",
+    "wesley-matthew": "Wesley's Notes",
+    "wesley-romans": "Wesley's Notes",
+    "bengel": "Gnomon of the New Testament",
+    "bengel-romans": "Gnomon of the New Testament"
+  },
+  "passages": [
+    {
+      "ref": "GEN.1.1-GEN.2.3",
+      "name": "The Creation",
+      "slug": "creation"
+    },
+    {
+      "ref": "GEN.3.1-GEN.3.24",
+      "name": "The Fall",
+      "slug": "the-fall"
+    },
+    {
+      "ref": "GEN.11.1-GEN.11.9",
+      "name": "The Tower of Babel",
+      "slug": "tower-of-babel"
+    },
+    {
+      "ref": "GEN.12.1-GEN.12.9",
+      "name": "The Call of Abram",
+      "slug": "call-of-abram"
+    },
+    {
+      "ref": "GEN.22.1-GEN.22.19",
+      "name": "The Binding of Isaac",
+      "slug": "binding-of-isaac"
+    },
+    {
+      "ref": "GEN.28.10-GEN.28.22",
+      "name": "Jacob's Ladder",
+      "slug": "jacobs-ladder"
+    },
+    {
+      "ref": "PRO.31.10-PRO.31.31",
+      "name": "The Virtuous Woman",
+      "slug": "proverbs-31-woman"
+    },
+    {
+      "ref": "ISA.6.1-ISA.6.13",
+      "name": "The Call of Isaiah",
+      "slug": "call-of-isaiah"
+    },
+    {
+      "ref": "ISA.7.10-ISA.7.17",
+      "name": "The Immanuel Prophecy",
+      "slug": "immanuel-prophecy"
+    },
+    {
+      "ref": "ISA.9.1-ISA.9.6",
+      "name": "Unto Us a Child Is Born",
+      "slug": "unto-us-a-child-is-born"
+    },
+    {
+      "ref": "ISA.52.13-ISA.53.12",
+      "name": "The Suffering Servant",
+      "slug": "suffering-servant"
+    },
+    {
+      "ref": "MAT.2.1-MAT.2.12",
+      "name": "The Visit of the Magi",
+      "slug": "visit-of-the-magi"
+    },
+    {
+      "ref": "MAT.4.1-MAT.4.11",
+      "name": "The Temptation of Christ",
+      "slug": "temptation-of-christ"
+    },
+    {
+      "ref": "MAT.5.1-MAT.5.12",
+      "name": "The Beatitudes",
+      "slug": "beatitudes"
+    },
+    {
+      "ref": "MAT.7.24-MAT.7.27",
+      "name": "The Wise and Foolish Builders",
+      "slug": "wise-and-foolish-builders"
+    },
+    {
+      "ref": "MAT.13.1-MAT.13.23",
+      "name": "The Parable of the Sower",
+      "slug": "parable-of-the-sower"
+    },
+    {
+      "ref": "MAT.13.24-MAT.13.30",
+      "name": "The Wheat and the Tares",
+      "slug": "wheat-and-tares"
+    },
+    {
+      "ref": "MAT.14.13-MAT.14.21",
+      "name": "The Feeding of the Five Thousand",
+      "slug": "feeding-of-the-five-thousand"
+    },
+    {
+      "ref": "MAT.14.22-MAT.14.33",
+      "name": "Jesus Walks on the Water",
+      "slug": "walking-on-water"
+    },
+    {
+      "ref": "MAT.16.13-MAT.16.20",
+      "name": "Peter's Confession",
+      "slug": "peters-confession"
+    },
+    {
+      "ref": "MAT.17.1-MAT.17.8",
+      "name": "The Transfiguration",
+      "slug": "transfiguration"
+    },
+    {
+      "ref": "MAT.18.23-MAT.18.35",
+      "name": "The Unforgiving Servant",
+      "slug": "unforgiving-servant"
+    },
+    {
+      "ref": "MAT.20.1-MAT.20.16",
+      "name": "The Workers in the Vineyard",
+      "slug": "workers-in-the-vineyard"
+    },
+    {
+      "ref": "MAT.21.1-MAT.21.11",
+      "name": "The Triumphal Entry",
+      "slug": "triumphal-entry"
+    },
+    {
+      "ref": "MAT.25.1-MAT.25.13",
+      "name": "The Ten Virgins",
+      "slug": "ten-virgins"
+    },
+    {
+      "ref": "MAT.25.14-MAT.25.30",
+      "name": "The Parable of the Talents",
+      "slug": "parable-of-the-talents"
+    },
+    {
+      "ref": "MAT.25.31-MAT.25.46",
+      "name": "The Sheep and the Goats",
+      "slug": "sheep-and-goats"
+    },
+    {
+      "ref": "MAT.26.17-MAT.26.35",
+      "name": "The Last Supper",
+      "slug": "last-supper"
+    },
+    {
+      "ref": "MAT.26.36-MAT.26.46",
+      "name": "The Agony in the Garden",
+      "slug": "gethsemane"
+    },
+    {
+      "ref": "MAT.28.16-MAT.28.20",
+      "name": "The Great Commission",
+      "slug": "great-commission"
+    },
+    {
+      "ref": "MRK.4.1-MRK.4.20",
+      "name": "The Parable of the Sower"
+    },
+    {
+      "ref": "MRK.4.35-MRK.4.41",
+      "name": "Jesus Calms the Storm",
+      "slug": "calming-the-storm"
+    },
+    {
+      "ref": "MRK.6.30-MRK.6.44",
+      "name": "The Feeding of the Five Thousand"
+    },
+    {
+      "ref": "MRK.9.2-MRK.9.8",
+      "name": "The Transfiguration"
+    },
+    {
+      "ref": "MRK.10.17-MRK.10.31",
+      "name": "The Rich Young Ruler",
+      "slug": "rich-young-ruler"
+    },
+    {
+      "ref": "MRK.11.1-MRK.11.11",
+      "name": "The Triumphal Entry"
+    },
+    {
+      "ref": "MRK.12.28-MRK.12.34",
+      "name": "The Greatest Commandment",
+      "slug": "greatest-commandment"
+    },
+    {
+      "ref": "MRK.12.41-MRK.12.44",
+      "name": "The Widow's Mite",
+      "slug": "widows-mite"
+    },
+    {
+      "ref": "LUK.1.26-LUK.1.38",
+      "name": "The Annunciation"
+    },
+    {
+      "ref": "LUK.1.46-LUK.1.56",
+      "name": "The Magnificat",
+      "slug": "magnificat"
+    },
+    {
+      "ref": "LUK.1.67-LUK.1.80",
+      "name": "The Benedictus",
+      "slug": "benedictus"
+    },
+    {
+      "ref": "LUK.2.1-LUK.2.20",
+      "name": "The Nativity",
+      "slug": "nativity"
+    },
+    {
+      "ref": "LUK.2.25-LUK.2.35",
+      "name": "The Nunc Dimittis",
+      "slug": "nunc-dimittis"
+    },
+    {
+      "ref": "LUK.2.41-LUK.2.52",
+      "name": "The Finding in the Temple",
+      "slug": "finding-in-the-temple"
+    },
+    {
+      "ref": "LUK.10.25-LUK.10.37",
+      "name": "The Good Samaritan",
+      "slug": "good-samaritan"
+    },
+    {
+      "ref": "LUK.10.38-LUK.10.42",
+      "name": "Mary and Martha",
+      "slug": "mary-and-martha"
+    },
+    {
+      "ref": "LUK.11.1-LUK.11.4",
+      "name": "The Lord's Prayer"
+    },
+    {
+      "ref": "LUK.12.13-LUK.12.21",
+      "name": "The Rich Fool",
+      "slug": "rich-fool"
+    },
+    {
+      "ref": "LUK.15.1-LUK.15.7",
+      "name": "The Lost Sheep",
+      "slug": "lost-sheep"
+    },
+    {
+      "ref": "LUK.15.8-LUK.15.10",
+      "name": "The Lost Coin",
+      "slug": "lost-coin"
+    },
+    {
+      "ref": "LUK.15.11-LUK.15.32",
+      "name": "The Prodigal Son",
+      "slug": "prodigal-son"
+    },
+    {
+      "ref": "LUK.16.1-LUK.16.13",
+      "name": "The Unjust Steward",
+      "slug": "unjust-steward"
+    },
+    {
+      "ref": "LUK.16.19-LUK.16.31",
+      "name": "The Rich Man and Lazarus",
+      "slug": "rich-man-and-lazarus"
+    },
+    {
+      "ref": "LUK.18.1-LUK.18.8",
+      "name": "The Persistent Widow",
+      "slug": "persistent-widow"
+    },
+    {
+      "ref": "LUK.18.9-LUK.18.14",
+      "name": "The Pharisee and the Tax Collector",
+      "slug": "pharisee-and-the-tax-collector"
+    },
+    {
+      "ref": "LUK.24.13-LUK.24.35",
+      "name": "The Road to Emmaus",
+      "slug": "road-to-emmaus"
+    },
+    {
+      "ref": "JHN.1.1-JHN.1.18",
+      "name": "The Prologue of John",
+      "slug": "prologue-of-john"
+    },
+    {
+      "ref": "JHN.4.1-JHN.4.42",
+      "name": "The Woman at the Well",
+      "slug": "woman-at-the-well"
+    },
+    {
+      "ref": "JHN.6.1-JHN.6.15",
+      "name": "The Feeding of the Five Thousand"
+    },
+    {
+      "ref": "JHN.6.22-JHN.6.59",
+      "name": "The Bread of Life Discourse",
+      "slug": "bread-of-life"
+    },
+    {
+      "ref": "JHN.10.1-JHN.10.18",
+      "name": "The Good Shepherd",
+      "slug": "good-shepherd"
+    },
+    {
+      "ref": "JHN.11.1-JHN.11.44",
+      "name": "The Raising of Lazarus",
+      "slug": "raising-of-lazarus"
+    },
+    {
+      "ref": "JHN.13.1-JHN.13.11",
+      "name": "The Washing of the Feet",
+      "slug": "washing-of-the-feet"
+    },
+    {
+      "ref": "JHN.20.26-JHN.20.29",
+      "name": "Doubting Thomas",
+      "slug": "doubting-thomas"
+    },
+    {
+      "ref": "JHN.21.15-JHN.21.19",
+      "name": "Feed My Sheep",
+      "slug": "feed-my-sheep"
+    },
+    {
+      "ref": "ACT.7.54-ACT.7.60",
+      "name": "The Stoning of Stephen",
+      "slug": "stoning-of-stephen"
+    },
+    {
+      "ref": "ACT.9.1-ACT.9.18",
+      "name": "The Conversion of Saul",
+      "slug": "conversion-of-paul"
+    },
+    {
+      "ref": "ACT.15.1-ACT.15.35",
+      "name": "The Council of Jerusalem",
+      "slug": "council-of-jerusalem"
+    },
+    {
+      "ref": "ACT.17.16-ACT.17.34",
+      "name": "Paul at the Areopagus",
+      "slug": "areopagus"
+    },
+    {
+      "ref": "ROM.8.31-ROM.8.39",
+      "name": "Nothing Can Separate Us from the Love of God",
+      "slug": "nothing-can-separate-us"
+    },
+    {
+      "ref": "GAL.5.16-GAL.5.26",
+      "name": "The Fruit of the Spirit",
+      "slug": "fruit-of-the-spirit"
+    }
+  ],
+  "places": [
+    {
+      "slug": "shepherd-psalm",
+      "name": "The Shepherd Psalm",
+      "path": "/psa/23/"
+    },
+    {
+      "slug": "miserere",
+      "name": "Miserere",
+      "path": "/psa/51/"
+    },
+    {
+      "slug": "de-profundis",
+      "name": "De Profundis",
+      "path": "/psa/130/"
+    },
+    {
+      "slug": "sermon-on-the-mount",
+      "name": "The Sermon on the Mount",
+      "path": "/mat/5/"
+    },
+    {
+      "slug": "lords-prayer",
+      "name": "The Lord's Prayer",
+      "path": "/mat/6/9-15/"
+    },
+    {
+      "slug": "noahs-ark",
+      "name": "Noah's Ark",
+      "path": "/gen/6/9-22/"
+    },
+    {
+      "slug": "wedding-at-cana",
+      "name": "The Wedding at Cana",
+      "path": "/jhn/2/1-12/"
+    },
+    {
+      "slug": "woman-caught-in-adultery",
+      "name": "The Woman Caught in Adultery",
+      "path": "/jhn/7/53-8.11/"
+    },
+    {
+      "slug": "true-vine",
+      "name": "The True Vine",
+      "path": "/jhn/15/1-11/"
+    },
+    {
+      "slug": "high-priestly-prayer",
+      "name": "The High Priestly Prayer",
+      "path": "/jhn/17/"
+    },
+    {
+      "slug": "love-chapter",
+      "name": "The Love Chapter",
+      "path": "/1co/13/"
+    },
+    {
+      "slug": "resurrection-chapter",
+      "name": "The Resurrection Chapter",
+      "path": "/1co/15/"
+    },
+    {
+      "slug": "hall-of-faith",
+      "name": "The Hall of Faith",
+      "path": "/heb/11/"
+    },
+    {
+      "slug": "a-time-for-everything",
+      "name": "A Time for Everything",
+      "path": "/ecc/3/1-8/"
+    }
+  ],
+  "loved": [
+    "JHN.3.16",
+    "JER.29.11",
+    "PHP.4.13",
+    "ROM.8.28",
+    "PSA.23.1",
+    "PRO.3.5",
+    "PRO.3.6",
+    "ISA.41.10",
+    "MAT.11.28",
+    "ROM.12.2",
+    "JOS.1.9",
+    "PHP.4.6",
+    "PHP.4.7",
+    "GAL.2.20",
+    "GEN.1.1",
+    "HEB.11.1",
+    "2TI.3.16",
+    "ROM.3.23",
+    "ROM.6.23",
+    "MAT.28.19",
+    "MAT.28.20",
+    "JHN.14.6",
+    "JHN.1.1",
+    "EPH.2.8",
+    "EPH.2.9",
+    "1CO.13.4",
+    "1CO.13.13",
+    "ROM.10.9",
+    "ROM.5.8",
+    "ROM.8.38",
+    "ROM.8.39",
+    "MAT.6.33",
+    "MAT.6.34",
+    "PSA.46.10",
+    "PSA.119.105",
+    "ISA.40.31",
+    "ISA.53.5",
+    "ISA.9.6",
+    "2CO.5.17",
+    "2CO.12.9",
+    "1JN.1.9",
+    "1JN.4.8",
+    "1JN.4.19",
+    "JHN.10.10",
+    "JHN.11.25",
+    "JHN.11.35",
+    "JHN.15.13",
+    "JHN.16.33",
+    "MAT.5.16",
+    "MAT.7.7",
+    "MAT.22.37",
+    "MAT.22.39",
+    "MIC.6.8",
+    "LAM.3.22",
+    "LAM.3.23",
+    "HEB.12.1",
+    "HEB.13.8",
+    "HEB.4.12",
+    "JAS.1.2",
+    "JAS.1.5",
+    "1PE.5.7",
+    "GAL.5.22",
+    "GAL.5.23",
+    "PSA.27.1",
+    "PSA.37.4",
+    "PSA.51.10",
+    "PSA.139.14",
+    "PSA.91.1",
+    "PRO.22.6",
+    "ECC.3.1",
+    "GEN.50.20",
+    "DEU.31.6",
+    "NUM.6.24",
+    "ACT.1.8",
+    "ACT.2.38",
+    "ACT.4.12",
+    "COL.3.23",
+    "2CH.7.14",
+    "ISA.26.3",
+    "REV.21.4",
+    "LUK.1.37",
+    "LUK.2.11",
+    "MRK.10.27",
+    "MRK.16.15"
+  ]
+}

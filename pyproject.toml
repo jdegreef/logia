@@ -21,3 +21,4 @@ ignore = [
 # Page markup is kept on whole lines.
 "scripts/build_site.py" = ["E501"]
 "scripts/build_more.py" = ["E501"]
+"scripts/build_words.py" = ["E501"]

@@ -83,7 +83,10 @@ def main():
     for aid, ids in load(os.path.join(ROOT, "library", "identifiers.json"))["authors"].items():
         if aid not in authors:
             say(f"library/identifiers.json: {aid!r} has no library/authors/ file")
-        if set(ids) != {"wikidata", "wikipedia"} or not re.fullmatch(r"Q\d+", str(ids.get("wikidata"))):
+        aliases = ids.get("aliases", [])
+        if not isinstance(aliases, list) or not all(isinstance(x, str) and x.strip() for x in aliases):
+            say(f"library/identifiers.json: {aid}: aliases must be a list of names (scripts/fetch_aliases.py)")
+        if set(ids) - {"aliases"} != {"wikidata", "wikipedia"} or not re.fullmatch(r"Q\d+", str(ids.get("wikidata"))):
             say(f"library/identifiers.json: {aid}: needs a wikidata item (Q123) and a wikipedia title or null")
 
     works = {}
