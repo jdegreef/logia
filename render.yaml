@@ -741,6 +741,12 @@ services:
         source: /gregory-the-great/*
         destination: /commentators/gregory/
       - type: redirect
+        source: /harris/*
+        destination: /commentators/harris/
+      - type: redirect
+        source: /william-harris/*
+        destination: /commentators/harris/
+      - type: redirect
         source: /george-leo-haydock/*
         destination: /commentators/haydock/
       - type: redirect

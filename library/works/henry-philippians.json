@@ -1,0 +1,18 @@
+{
+ "id": "henry-philippians",
+ "author": "harris",
+ "title": "Commentary on the Whole Bible, Volume VI (Acts to Revelation): Philippians, by William Harris",
+ "divisions": "verse",
+ "edition": "Matthew Henry, Exposition of the Old and New Testaments (1706-1721), the exposition of Philippians written by William Harris after Henry's death; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1721,
+ "full_text_url": "https://www.ccel.org/ccel/henry/mhc6.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1740 (William Harris (d. 1740); death year from Wikidata Q16859323)"
+ },
+ "source_kind": "digital",
+ "notes": "Matthew Henry died in 1714, having reached the end of Acts; the exposition of the Epistles was completed by other ministers, and Philippians, as the CCEL edition's own heading says, was 'Completed by William Harris'. The work is therefore Harris's (library/authors/harris.json). Chapters 1–4 are CCEL mhc6 Phi.ii–Phi.v; the introduction (Phi.i) and each chapter's opening outline are not included. Every paragraph of exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each of the exposition's points is placed on the verse it names near its start ('(v. 7)', 'v. 11-15'), and a point naming no verse goes on its section (CCEL's 'Bible:Phil.1.3-Phil.1.6'), as in henry-ephesians. The script is scripts/extract/philippians/build_henry.py.",
+ "status": "ai_draft"
+}
