@@ -1,0 +1,18 @@
+{
+ "id": "spurgeon-ephesians",
+ "author": "spurgeon",
+ "title": "Sermons on Texts from Ephesians",
+ "divisions": "verse",
+ "edition": "The New Park Street Pulpit (London: Passmore and Alabaster, 1855-60) and The Metropolitan Tabernacle Pulpit (1861-1917), the sermons on texts from Ephesians in Vols. 3-62 (Nos. 127-3496); CCEL edition (spurgeon/sermons03-62)",
+ "original_language": "English",
+ "translation": null,
+ "published": 1917,
+ "full_text_url": "https://ccel.org/ccel/spurgeon/sermons01",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: the preacher died in 1892 (C. H. Spurgeon); still to confirm which printing CCEL's transcription follows (it is not named on the pages), and that the sermons published after his death (to 1917) name no editor"
+ },
+ "source_kind": "digital",
+ "notes": "A gathering made for Logia, not a printed book: the 65 sermons that CCEL's Index of Scripture Commentary for each volume of the New Park Street and Metropolitan Tabernacle Pulpit lists under Ephesians, one CCEL page each. Each sermon is kept whole, paragraph by paragraph, from the paragraph after its text to its last paragraph, in entries of up to about 350 words on the verses of its text (read from the reference printed after the text) and headed with the sermon's title; a paragraph cut between entries is marked with ' ...'. The masthead (title, number, date and place) and the text are not repeated, and what the pages print after the sermon (the Scripture read before it, Spurgeon's exposition of that reading, the hymns and his letters to readers) is left out. CCEL's page for No. 1448 prints 'Ephesians 4:82' after the words of Ephesians 4:32; that sermon is placed on 4:32. Several sermons share a verse (five on 1:6). The script is scripts/extract/ephesians/build_spurgeon.py.",
+ "status": "ai_draft"
+}

@@ -2,7 +2,7 @@
 
 The scripts that made `library/comments/<work>/EPH.json` for henry-ephesians
 (Samuel Rosewell's completion of Henry), calvin-ephesians, jfb-ephesians,
-wesley-ephesians and chrysostom-ephesians, kept as a record, like
+wesley-ephesians, chrysostom-ephesians and spurgeon-ephesians, kept as a record, like
 `../1corinthians/`. They use the helpers in `../romans/` (`fetch_ccel.py`
 saved the CCEL pages, `ccelparas.py` reads them, `chunk.py` packs entries) and
 are run from the repository root. They are not part of the site build or CI.
@@ -17,3 +17,7 @@ does.
   script cuts them. Their headings read 'Chapter I. Verses 1–2' or
   'Ephesians iv. 4–7', and several homilies open on the same verse, so a
   homily runs at least to the last verse its own heading names.
+- `build_spurgeon.py`: Spurgeon's 65 sermons on texts from Ephesians (CCEL
+  spurgeon/sermons03-62, the pages each volume's Index of Scripture
+  Commentary lists under Ephesians), each sermon whole on the verses of its
+  text.

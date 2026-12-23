@@ -1,0 +1,398 @@
+{
+ "work": "spurgeon-ephesians",
+ "book": "EPH",
+ "mentions": [
+  {
+   "in": "spurgeon-ephesians.EPH.1.5.21",
+   "at": 842,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.6.28",
+   "at": 269,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.6.79",
+   "at": 1505,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.7.2",
+   "at": 304,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.7.31",
+   "at": 225,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.7.31",
+   "at": 425,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.7.87",
+   "at": 847,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.7.87",
+   "at": 1224,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.7.89",
+   "at": 770,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.1.7.89",
+   "at": 1090,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.1.42",
+   "at": 375,
+   "text": "Hodge",
+   "author": "hodge",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 3,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 478,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 601,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 673,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 753,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 830,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 1071,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.3",
+   "at": 1278,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.4",
+   "at": 99,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.4",
+   "at": 139,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.5.4",
+   "at": 536,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.7.5",
+   "at": 260,
+   "text": "Wesley",
+   "author": "wesley",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.9.2",
+   "at": 108,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.9.2",
+   "at": 1072,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.9-10.3",
+   "at": 43,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.9-10.3",
+   "at": 972,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.2.9-10.4",
+   "at": 518,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.8.16",
+   "at": 838,
+   "text": "Bernard",
+   "author": "bernard",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.8.23",
+   "at": 1270,
+   "text": "Bernard",
+   "author": "bernard",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.10.21",
+   "at": 257,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.10.34",
+   "at": 889,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.15.17",
+   "at": 1343,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.15.17",
+   "at": 1354,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.16-19.11",
+   "at": 131,
+   "text": "Matthew Henry",
+   "author": "henry",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.3.19.28",
+   "at": 1418,
+   "text": "Wesley",
+   "author": "wesley",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.5",
+   "at": 909,
+   "text": "Wesley",
+   "author": "wesley",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 778,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 897,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 1001,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 1012,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 1101,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 1132,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 1171,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.11",
+   "at": 1193,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.12",
+   "at": 9,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.12",
+   "at": 35,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.4.3.21",
+   "at": 453,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.5.14.23",
+   "at": 637,
+   "text": "Matthew Henry",
+   "author": "henry",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.5.20.13",
+   "at": 0,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.5.25-27.17",
+   "at": 1211,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.5.25-27.17",
+   "at": 1222,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.5.25-27.17",
+   "at": 1362,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.5.25-27.17",
+   "at": 1385,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.6.7.12",
+   "at": 1214,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "spurgeon-ephesians.EPH.6.7.12",
+   "at": 1290,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  }
+ ]
+}
