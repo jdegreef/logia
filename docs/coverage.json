@@ -334,12 +334,21 @@
    "one_voice": 0,
    "no_voice_at": [],
    "one_voice_at": []
+  },
+  "REV": {
+   "verses": 405,
+   "no_voice": 0,
+   "one_voice": 1,
+   "no_voice_at": [],
+   "one_voice_at": [
+    "REV.12.18"
+   ]
   }
  },
  "lectionary": {
   "readings": 1124,
-  "in_logia": 874,
-  "share": 0.778,
+  "in_logia": 886,
+  "share": 0.788,
   "books_to_add": [
    {
     "book": "Jeremiah",
@@ -356,10 +365,6 @@
    {
     "book": "1 Samuel",
     "readings": 13
-   },
-   {
-    "book": "Revelation",
-    "readings": 12
    },
    {
     "book": "Deuteronomy",

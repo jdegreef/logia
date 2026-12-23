@@ -1,0 +1,18 @@
+{
+ "id": "wesley-revelation",
+ "author": "wesley",
+ "title": "Explanatory Notes upon the New Testament: The Revelation of St. John the Divine",
+ "divisions": "verse",
+ "edition": "John Wesley, Explanatory Notes upon the New Testament (London, 1755), CCEL edition (\"Wesley's Notes on the Bible\"; CCEL does not name the printing it follows)",
+ "original_language": "English",
+ "translation": null,
+ "published": 1755,
+ "full_text_url": "https://www.ccel.org/ccel/wesley/notes.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: Wesley died in 1791; the printing CCEL transcribed (and any editor of it) is still to identify"
+ },
+ "source_kind": "digital",
+ "notes": "Chapters 1–22 are CCEL notes.i.xxviii.ii to notes.i.xxviii.xxiii; Wesley's introduction to the book (notes.i.xxviii.i) is not included. Each verse note is taken as it stands, with its verse number and lemmas; a note longer than about 350 words (13:1 runs to about 3,700) goes on in the next entry, cut at a sentence end and marked with ' ...'. A note that runs into numbered points (on 17:8 and 20:2) keeps them as further paragraphs. Headings are the note's lemma. Wesley drew much of his Revelation from Bengel, as his introduction says. The script is scripts/extract/revelation/build_wesley.py.",
+ "status": "ai_draft"
+}

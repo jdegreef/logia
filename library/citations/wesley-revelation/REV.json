@@ -1,0 +1,816 @@
+{
+ "work": "wesley-revelation",
+ "book": "REV",
+ "citations": [
+  {
+   "in": "wesley-revelation.REV.1.9.1",
+   "at": 878,
+   "text": "2 Tim. ii, 12",
+   "start": "2TI.2.12",
+   "end": "2TI.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.1.14.1",
+   "at": 164,
+   "text": "Dan. vii, 9",
+   "start": "DAN.7.9",
+   "end": "DAN.7.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.1.17.1",
+   "at": 1322,
+   "text": "Matt. xxvi, 64",
+   "start": "MAT.26.64",
+   "end": "MAT.26.64",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.2.6.1",
+   "at": 212,
+   "text": "Acts vi, 5",
+   "start": "ACT.6.5",
+   "end": "ACT.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.2.16.1",
+   "at": 342,
+   "text": "Num. xxii, 23",
+   "start": "NUM.22.23",
+   "end": "NUM.22.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.2.18.1",
+   "at": 449,
+   "text": "Job xlii, 2",
+   "start": "JOB.42.2",
+   "end": "JOB.42.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.2.20.1",
+   "at": 76,
+   "text": "1 Tim. ii, 12",
+   "start": "1TI.2.12",
+   "end": "1TI.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.3.7.1",
+   "at": 314,
+   "text": "Isaiah xxii, 22",
+   "start": "ISA.22.22",
+   "end": "ISA.22.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.3.9.1",
+   "at": 325,
+   "text": "Job xlii, 7",
+   "start": "JOB.42.7",
+   "end": "JOB.42.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.3.14.1",
+   "at": 89,
+   "text": "Colossians ii, 1",
+   "start": "COL.2.1",
+   "end": "COL.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.3.1",
+   "at": 763,
+   "text": "Gen. ix, 9",
+   "start": "GEN.9.9",
+   "end": "GEN.9.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.4.1",
+   "at": 156,
+   "text": "Isaiah xxiv, 23",
+   "start": "ISA.24.23",
+   "end": "ISA.24.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.4.1",
+   "at": 173,
+   "text": "Heb. xii, 1",
+   "start": "HEB.12.1",
+   "end": "HEB.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.6.2",
+   "at": 37,
+   "text": "Ezek. i, 10",
+   "start": "EZK.1.10",
+   "end": "EZK.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.8.2",
+   "at": 160,
+   "text": "Heb. xii, 10",
+   "start": "HEB.12.10",
+   "end": "HEB.12.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.8.2",
+   "at": 445,
+   "text": "Lev. x, 3",
+   "start": "LEV.10.3",
+   "end": "LEV.10.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.8.2",
+   "at": 456,
+   "text": "Isaiah vi, 3",
+   "start": "ISA.6.3",
+   "end": "ISA.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.4.8.2",
+   "at": 913,
+   "text": "Isaiah vi, 3",
+   "start": "ISA.6.3",
+   "end": "ISA.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.5.1",
+   "at": 215,
+   "text": "Gen. xlix, 9",
+   "start": "GEN.49.9",
+   "end": "GEN.49.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.5.1",
+   "at": 412,
+   "text": "Isaiah xi, 1, 10",
+   "start": "ISA.11.1",
+   "end": "ISA.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.5.1",
+   "at": 412,
+   "text": "Isaiah xi, 1, 10",
+   "start": "ISA.11.10",
+   "end": "ISA.11.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.6.1",
+   "at": 1005,
+   "text": "Zech. iii, 9",
+   "start": "ZEC.3.9",
+   "end": "ZEC.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.6.1",
+   "at": 1019,
+   "text": "Zech. iv, 10",
+   "start": "ZEC.4.10",
+   "end": "ZEC.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.7.1",
+   "at": 39,
+   "text": "Psalm ii, 8",
+   "start": "PSA.2.8",
+   "end": "PSA.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.10.1",
+   "at": 402,
+   "text": "Dan. vii, 27",
+   "start": "DAN.7.27",
+   "end": "DAN.7.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.5.13.1",
+   "at": 792,
+   "text": "1 Cor. xv, 27, 28",
+   "start": "1CO.15.27",
+   "end": "1CO.15.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.6.2.1",
+   "at": 1491,
+   "text": "Dan. ii, 40",
+   "start": "DAN.2.40",
+   "end": "DAN.2.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.6.5.1",
+   "at": 393,
+   "text": "Gen. xli, 49",
+   "start": "GEN.41.49",
+   "end": "GEN.41.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.6.5.1",
+   "at": 495,
+   "text": "Ezek. iv, 16",
+   "start": "EZK.4.16",
+   "end": "EZK.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.7.14.1",
+   "at": 99,
+   "text": "Zech. i, 9",
+   "start": "ZEC.1.9",
+   "end": "ZEC.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.7.14.1",
+   "at": 111,
+   "text": "iv, 4",
+   "start": "ZEC.4.4",
+   "end": "ZEC.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.7.14.1",
+   "at": 118,
+   "text": "vi, 4",
+   "start": "ZEC.6.4",
+   "end": "ZEC.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.8.2.1",
+   "at": 1508,
+   "text": "Lev. xxv, 9",
+   "start": "LEV.25.9",
+   "end": "LEV.25.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.8.2.1",
+   "at": 1521,
+   "text": "Num. x, 2",
+   "start": "NUM.10.2",
+   "end": "NUM.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.8.2.1",
+   "at": 1532,
+   "text": "Amos iii, 6",
+   "start": "AMO.3.6",
+   "end": "AMO.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.8.2.1",
+   "at": 1704,
+   "text": "Josh. vi, 4",
+   "start": "JOS.6.4",
+   "end": "JOS.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.8.2.1",
+   "at": 1717,
+   "text": "2 Chron. xiii, 14",
+   "start": "2CH.13.14",
+   "end": "2CH.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.8.8.1",
+   "at": 338,
+   "text": "Jer. li, 25",
+   "start": "JER.51.25",
+   "end": "JER.51.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.8.12.1",
+   "at": 1728,
+   "text": "Ezek. xxxii, 8",
+   "start": "EZK.32.8",
+   "end": "EZK.32.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.10.1.1",
+   "at": 506,
+   "text": "Matt. xiii, 43",
+   "start": "MAT.13.43",
+   "end": "MAT.13.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.10.5.1",
+   "at": 879,
+   "text": "Dan. xii, 7",
+   "start": "DAN.12.7",
+   "end": "DAN.12.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.1-19.1",
+   "at": 879,
+   "text": "Ezek. xliii, 11",
+   "start": "EZK.43.11",
+   "end": "EZK.43.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.2.1",
+   "at": 288,
+   "text": "Matt. iv, 5",
+   "start": "MAT.4.5",
+   "end": "MAT.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.4.1",
+   "at": 114,
+   "text": "Zech. iii, 9",
+   "start": "ZEC.3.9",
+   "end": "ZEC.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.5.1",
+   "at": 79,
+   "text": "Num. xvi, 41",
+   "start": "NUM.17.6",
+   "end": "NUM.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.13.1",
+   "at": 897,
+   "text": "Jer. xiii, 16",
+   "start": "JER.13.16",
+   "end": "JER.13.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.15.1",
+   "at": 374,
+   "text": "1 Thess. iv, 16",
+   "start": "1TH.4.16",
+   "end": "1TH.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.15.1",
+   "at": 1084,
+   "text": "Zech. xiv, 9",
+   "start": "ZEC.14.9",
+   "end": "ZEC.14.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.11.19.1",
+   "at": 617,
+   "text": "Heb. ix, 4",
+   "start": "HEB.9.4",
+   "end": "HEB.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.12.1.1",
+   "at": 583,
+   "text": "Eph. ii, 6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.12.7.1",
+   "at": 338,
+   "text": "Jude 9",
+   "start": "JUD.1.9",
+   "end": "JUD.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.12.8.1",
+   "at": 261,
+   "text": "Luke x, 18",
+   "start": "LUK.10.18",
+   "end": "LUK.10.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.12.14.1",
+   "at": 179,
+   "text": "Ezek. xvii, 3",
+   "start": "EZK.17.3",
+   "end": "EZK.17.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.13.1.7",
+   "at": 388,
+   "text": "2 Thess. ii, 4",
+   "start": "2TH.2.4",
+   "end": "2TH.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.15.3.1",
+   "at": 149,
+   "text": "Exod. xv, 11",
+   "start": "EXO.15.11",
+   "end": "EXO.15.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.15.3.1",
+   "at": 241,
+   "text": "Deut. xxxii, 3, 4",
+   "start": "DEU.32.3",
+   "end": "DEU.32.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.15.3.1",
+   "at": 1115,
+   "text": "Psalm cxxxvi, 1-26",
+   "start": "PSA.136.1",
+   "end": "PSA.136.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.16.2.1",
+   "at": 512,
+   "text": "Exod. ix, 10, 11",
+   "start": "EXO.9.10",
+   "end": "EXO.9.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.16.16.1",
+   "at": 358,
+   "text": "Judg. v, 19",
+   "start": "JDG.5.19",
+   "end": "JDG.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.17.4.1",
+   "at": 265,
+   "text": "Jer. li, 7",
+   "start": "JER.51.7",
+   "end": "JER.51.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.18.7.1",
+   "at": 285,
+   "text": "Isai xlvii, 8, 9",
+   "start": "ISA.47.8",
+   "end": "ISA.47.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.18.19.1",
+   "at": 187,
+   "text": "Ezek. xxvi, 1",
+   "start": "EZK.26.1",
+   "end": "EZK.26.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.18.24.1",
+   "at": 245,
+   "text": "Matt. xxiii, 35",
+   "start": "MAT.23.35",
+   "end": "MAT.23.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.19.1.1",
+   "at": 221,
+   "text": "Exod. iii, 14",
+   "start": "EXO.3.14",
+   "end": "EXO.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.19.13.1",
+   "at": 105,
+   "text": "Isaiah lxiii, 1",
+   "start": "ISA.63.1",
+   "end": "ISA.63.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.19.17.1",
+   "at": 173,
+   "text": "Ezek. xxxix, 17",
+   "start": "EZK.39.17",
+   "end": "EZK.39.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.19.19.1",
+   "at": 332,
+   "text": "Zech. xiv, 1",
+   "start": "ZEC.14.1",
+   "end": "ZEC.14.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.2.1",
+   "at": 152,
+   "text": "Matt. xxv, 41",
+   "start": "MAT.25.41",
+   "end": "MAT.25.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.4.1",
+   "at": 58,
+   "text": "Matt. xix, 28",
+   "start": "MAT.19.28",
+   "end": "MAT.19.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.4.1",
+   "at": 73,
+   "text": "Luke xxii, 30",
+   "start": "LUK.22.30",
+   "end": "LUK.22.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.4.1",
+   "at": 155,
+   "text": "Dan. vii, 22",
+   "start": "DAN.7.22",
+   "end": "DAN.7.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.4.1",
+   "at": 216,
+   "text": "1 Cor. vi, 2",
+   "start": "1CO.6.2",
+   "end": "1CO.6.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.8.1",
+   "at": 424,
+   "text": "Ezek. xxxviii, 2",
+   "start": "EZK.38.2",
+   "end": "EZK.38.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.12.1",
+   "at": 139,
+   "text": "1 Cor. xv, 51",
+   "start": "1CO.15.51",
+   "end": "1CO.15.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.20.12.1",
+   "at": 1084,
+   "text": "Mal. iii, 16",
+   "start": "MAL.3.16",
+   "end": "MAL.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.1.1",
+   "at": 549,
+   "text": "Isai xxxiv, 4",
+   "start": "ISA.34.4",
+   "end": "ISA.34.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.1.1",
+   "at": 563,
+   "text": "Matt. xxiv, 29",
+   "start": "MAT.24.29",
+   "end": "MAT.24.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.1.1",
+   "at": 658,
+   "text": "2 Pet. iii, 10, 12",
+   "start": "2PE.3.10",
+   "end": "2PE.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.1.1",
+   "at": 658,
+   "text": "2 Pet. iii, 10, 12",
+   "start": "2PE.3.12",
+   "end": "2PE.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.10.1",
+   "at": 375,
+   "text": "Ezek. xl, 1",
+   "start": "EZK.40.1",
+   "end": "EZK.40.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.10.1",
+   "at": 387,
+   "text": "Ezek. xlviii, 35",
+   "start": "EZK.48.35",
+   "end": "EZK.48.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.11.1",
+   "at": 64,
+   "text": "Isaiah xl, 1, 2",
+   "start": "ISA.40.1",
+   "end": "ISA.40.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.11.1",
+   "at": 81,
+   "text": "Zech. ii, 5",
+   "start": "ZEC.2.9",
+   "end": "ZEC.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.21.24.1",
+   "at": 52,
+   "text": "Isaiah lx, 3",
+   "start": "ISA.60.3",
+   "end": "ISA.60.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.1.1",
+   "at": 112,
+   "text": "Ezek. xlvii, 1-12",
+   "start": "EZK.47.1",
+   "end": "EZK.47.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.4.1",
+   "at": 263,
+   "text": "1 John iii, 2",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.16.1",
+   "at": 328,
+   "text": "Num. xxiv, 17",
+   "start": "NUM.24.17",
+   "end": "NUM.24.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.18-19.1",
+   "at": 643,
+   "text": "Deut. iv, 2",
+   "start": "DEU.4.2",
+   "end": "DEU.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.18-19.1",
+   "at": 660,
+   "text": "Deut. xii, 32",
+   "start": "DEU.13.1",
+   "end": "DEU.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.18-19.1",
+   "at": 699,
+   "text": "Mal. iv, 4",
+   "start": "MAL.3.22",
+   "end": "MAL.3.22",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}
