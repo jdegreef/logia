@@ -307,6 +307,13 @@
    "no_voice_at": [],
    "one_voice_at": []
   },
+  "PHP": {
+   "verses": 104,
+   "no_voice": 0,
+   "one_voice": 0,
+   "no_voice_at": [],
+   "one_voice_at": []
+  },
   "HEB": {
    "verses": 303,
    "no_voice": 0,
@@ -324,8 +331,8 @@
  },
  "lectionary": {
   "readings": 1124,
-  "in_logia": 851,
-  "share": 0.757,
+  "in_logia": 867,
+  "share": 0.771,
   "books_to_add": [
    {
     "book": "Jeremiah",
@@ -334,10 +341,6 @@
    {
     "book": "Exodus",
     "readings": 20
-   },
-   {
-    "book": "Philippians",
-    "readings": 16
    },
    {
     "book": "2 Corinthians",

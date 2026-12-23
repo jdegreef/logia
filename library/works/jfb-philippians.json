@@ -1,0 +1,18 @@
+{
+ "id": "jfb-philippians",
+ "author": "fausset",
+ "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: Philippians",
+ "divisions": "verse",
+ "edition": "Robert Jamieson, A. R. Fausset and David Brown, Commentary Critical and Explanatory on the Whole Bible (1871); Philippians is Fausset's; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1871,
+ "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1910 (A. R. Fausset (d. 1910); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "Philippians 1-4 are CCEL jfb xi.xi ii-v, a page a chapter; the introduction (xi.xi.i) is not included. Every note on Philippians is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '39-41.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a chapter ('Php 1:1-30. Inscription...') is on its verses. A cross-reference in a note ('(Php 2:5)') does not move it. The script is scripts/extract/philippians/build_jfb.py.",
+ "status": "ai_draft"
+}

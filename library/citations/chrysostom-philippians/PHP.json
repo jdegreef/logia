@@ -1,0 +1,2490 @@
+{
+ "work": "chrysostom-philippians",
+ "book": "PHP",
+ "citations": [
+  {
+   "in": "chrysostom-philippians.PHP.1.1.1",
+   "at": 790,
+   "text": "Rom. i. 1",
+   "start": "ROM.1.1",
+   "end": "ROM.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.1.2",
+   "at": 221,
+   "text": "Ex. xix. 6",
+   "start": "EXO.19.6",
+   "end": "EXO.19.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.1.2",
+   "at": 233,
+   "text": "Deut. vii. 6",
+   "start": "DEU.7.6",
+   "end": "DEU.7.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.1.2",
+   "at": 771,
+   "text": "1 Tim. v. 22",
+   "start": "1TI.5.22",
+   "end": "1TI.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.1.2",
+   "at": 872,
+   "text": "1 Tim. iv. 14",
+   "start": "1TI.4.14",
+   "end": "1TI.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.1.2",
+   "at": 1145,
+   "text": "Tit. i. 5, 6",
+   "start": "TIT.1.5",
+   "end": "TIT.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.1.2",
+   "at": 1306,
+   "text": "Tit. i. 7",
+   "start": "TIT.1.7",
+   "end": "TIT.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.2.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "PHP.1.2",
+   "end": "PHP.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.3.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "PHP.1.3",
+   "end": "PHP.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.3.1",
+   "at": 293,
+   "text": "Heb. xiii. 17",
+   "start": "HEB.13.17",
+   "end": "HEB.13.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "PHP.1.4",
+   "end": "PHP.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "PHP.1.5",
+   "end": "PHP.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.5.1",
+   "at": 726,
+   "text": "2 Tim. i. 15",
+   "start": "2TI.1.15",
+   "end": "2TI.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.5.1",
+   "at": 820,
+   "text": "2 Tim. iv. 10, 16",
+   "start": "2TI.4.10",
+   "end": "2TI.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.5.1",
+   "at": 820,
+   "text": "2 Tim. iv. 10, 16",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.5.3",
+   "at": 419,
+   "text": "Luke xvi. 9",
+   "start": "LUK.16.9",
+   "end": "LUK.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "PHP.1.6",
+   "end": "PHP.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "PHP.1.7",
+   "end": "PHP.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.7.2",
+   "at": 1208,
+   "text": "2 Cor. xii. 9",
+   "start": "2CO.12.9",
+   "end": "2CO.12.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.9-10.1",
+   "at": 0,
+   "text": "Ver. 9",
+   "start": "PHP.1.9",
+   "end": "PHP.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.9-10.1",
+   "at": 451,
+   "text": "Rom. xiii. 8",
+   "start": "ROM.13.8",
+   "end": "ROM.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.9-10.2",
+   "at": 22,
+   "text": "Rom. xii. 18",
+   "start": "ROM.12.18",
+   "end": "ROM.12.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.9-10.2",
+   "at": 214,
+   "text": "Matt. v. 29",
+   "start": "MAT.5.29",
+   "end": "MAT.5.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.11.1",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "PHP.1.11",
+   "end": "PHP.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.12-13.1",
+   "at": 0,
+   "text": "Ver. 12, 13",
+   "start": "PHP.1.12",
+   "end": "PHP.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "PHP.1.14",
+   "end": "PHP.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "PHP.1.15",
+   "end": "PHP.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.16.1",
+   "at": 0,
+   "text": "Ver. 16",
+   "start": "PHP.1.16",
+   "end": "PHP.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.17.1",
+   "at": 0,
+   "text": "Ver. 17",
+   "start": "PHP.1.17",
+   "end": "PHP.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.18.1",
+   "at": 0,
+   "text": "Ver. 18",
+   "start": "PHP.1.18",
+   "end": "PHP.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.18-19.2",
+   "at": 576,
+   "text": "2 Tim. iv. 16",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.18-19.2",
+   "at": 1051,
+   "text": "Ps. xxxiii. 22",
+   "start": "PSA.33.22",
+   "end": "PSA.33.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.18-19.2",
+   "at": 1202,
+   "text": "Ecclus. ii. 10",
+   "start": "SIR.2.10",
+   "end": "SIR.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.18-19.2",
+   "at": 1288,
+   "text": "Rom. v. 5",
+   "start": "ROM.5.5",
+   "end": "ROM.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.19.1",
+   "at": 0,
+   "text": "Ver. 19",
+   "start": "PHP.1.19",
+   "end": "PHP.1.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.20.1",
+   "at": 767,
+   "text": "2 Cor. i. 9",
+   "start": "2CO.1.9",
+   "end": "2CO.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.20.3",
+   "at": 384,
+   "text": "Rom. i. 16",
+   "start": "ROM.1.16",
+   "end": "ROM.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.20.3",
+   "at": 509,
+   "text": "1 Cor. iv. 6",
+   "start": "1CO.4.6",
+   "end": "1CO.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.1",
+   "at": 0,
+   "text": "Ver. 21",
+   "start": "PHP.1.21",
+   "end": "PHP.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.1",
+   "at": 588,
+   "text": "Gal. ii. 20",
+   "start": "GAL.2.20",
+   "end": "GAL.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.1",
+   "at": 1300,
+   "text": "Gal. vi. 14",
+   "start": "GAL.6.14",
+   "end": "GAL.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.1",
+   "at": 1625,
+   "text": "Rom. vi. 2",
+   "start": "ROM.6.2",
+   "end": "ROM.6.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.2",
+   "at": 185,
+   "text": "Philip. iii. 20",
+   "start": "PHP.3.20",
+   "end": "PHP.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.2",
+   "at": 304,
+   "text": "Acts xvii. 28",
+   "start": "ACT.17.28",
+   "end": "ACT.17.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.2",
+   "at": 913,
+   "text": "Rom. vii. 24",
+   "start": "ROM.7.24",
+   "end": "ROM.7.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.21.2",
+   "at": 1672,
+   "text": "Gal. ii. 20",
+   "start": "GAL.2.20",
+   "end": "GAL.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22.1",
+   "at": 0,
+   "text": "Ver. 22",
+   "start": "PHP.1.22",
+   "end": "PHP.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.2",
+   "at": 1326,
+   "text": "2 Cor. xi. 23, 29",
+   "start": "2CO.11.23",
+   "end": "2CO.11.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.2",
+   "at": 1326,
+   "text": "2 Cor. xi. 23, 29",
+   "start": "2CO.11.29",
+   "end": "2CO.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.2",
+   "at": 1482,
+   "text": "2 Cor. vi. 5, 6",
+   "start": "2CO.6.5",
+   "end": "2CO.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.3",
+   "at": 215,
+   "text": "Gal. v. 4",
+   "start": "GAL.5.4",
+   "end": "GAL.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.3",
+   "at": 1258,
+   "text": "1 Cor. ix. 27",
+   "start": "1CO.9.27",
+   "end": "1CO.9.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.4",
+   "at": 362,
+   "text": "1 Cor. iii. 9",
+   "start": "1CO.3.9",
+   "end": "1CO.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.4",
+   "at": 467,
+   "text": "1 Cor. x. 33",
+   "start": "1CO.10.33",
+   "end": "1CO.10.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.4",
+   "at": 587,
+   "text": "Rom. ix. 3",
+   "start": "ROM.9.3",
+   "end": "ROM.9.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.5",
+   "at": 43,
+   "text": "Psa. cvi. 2",
+   "start": "PSA.106.2",
+   "end": "PSA.106.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.5",
+   "at": 239,
+   "text": "Job xxxviii. 7",
+   "start": "JOB.38.7",
+   "end": "JOB.38.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.5",
+   "at": 1303,
+   "text": "Luke xv. 7",
+   "start": "LUK.15.7",
+   "end": "LUK.15.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.5",
+   "at": 1584,
+   "text": "Psa. cxiv. 4",
+   "start": "PSA.114.4",
+   "end": "PSA.114.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "PHP.1.23",
+   "end": "PHP.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.24.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "PHP.1.24",
+   "end": "PHP.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.24-25.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "PHP.1.24",
+   "end": "PHP.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.26.1",
+   "at": 0,
+   "text": "Ver. 26",
+   "start": "PHP.1.26",
+   "end": "PHP.1.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.26.1",
+   "at": 368,
+   "text": "Rom. i. 11, 12",
+   "start": "ROM.1.11",
+   "end": "ROM.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.26.1",
+   "at": 761,
+   "text": "1 Thess. ii. 19",
+   "start": "1TH.2.19",
+   "end": "1TH.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.26.1",
+   "at": 838,
+   "text": "2 Cor. i. 14",
+   "start": "2CO.1.14",
+   "end": "2CO.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.27.1",
+   "at": 0,
+   "text": "Ver. 27",
+   "start": "PHP.1.27",
+   "end": "PHP.1.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.27.1",
+   "at": 799,
+   "text": "John xvii. 11",
+   "start": "JHN.17.11",
+   "end": "JHN.17.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.27.1",
+   "at": 872,
+   "text": "Mark iii. 24",
+   "start": "MRK.3.24",
+   "end": "MRK.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.27.1",
+   "at": 1060,
+   "text": "John xiii. 35",
+   "start": "JHN.13.35",
+   "end": "JHN.13.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.27.2",
+   "at": 437,
+   "text": "Acts iv. 32",
+   "start": "ACT.4.32",
+   "end": "ACT.4.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.28.1",
+   "at": 0,
+   "text": "Ver. 28",
+   "start": "PHP.1.28",
+   "end": "PHP.1.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.29.1",
+   "at": 0,
+   "text": "Ver. 29",
+   "start": "PHP.1.29",
+   "end": "PHP.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 0,
+   "text": "Ver. 30",
+   "start": "PHP.1.30",
+   "end": "PHP.1.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 520,
+   "text": "Gal. iii. 4",
+   "start": "GAL.3.4",
+   "end": "GAL.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 771,
+   "text": "Heb. x. 32, 33",
+   "start": "HEB.10.32",
+   "end": "HEB.10.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 951,
+   "text": "1 Thess. i. 9",
+   "start": "1TH.1.9",
+   "end": "1TH.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 1072,
+   "text": "1 Thess. ii. 1",
+   "start": "1TH.2.1",
+   "end": "1TH.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 1422,
+   "text": "Heb. x. 34",
+   "start": "HEB.10.34",
+   "end": "HEB.10.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 1557,
+   "text": "Rom. xv. 26",
+   "start": "ROM.15.26",
+   "end": "ROM.15.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.3",
+   "at": 1364,
+   "text": "Wisd. xi. 23",
+   "start": "WIS.11.23",
+   "end": "WIS.11.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.3",
+   "at": 1798,
+   "text": "Ecclus. xviii. 13",
+   "start": "SIR.18.13",
+   "end": "SIR.18.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.4",
+   "at": 273,
+   "text": "1 Tim. i. 13",
+   "start": "1TI.1.13",
+   "end": "1TI.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.4",
+   "at": 456,
+   "text": "1 Cor. xv. 10",
+   "start": "1CO.15.10",
+   "end": "1CO.15.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.4",
+   "at": 650,
+   "text": "Philip. ii. 27",
+   "start": "PHP.2.27",
+   "end": "PHP.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.4",
+   "at": 958,
+   "text": "2 Cor. i. 8, 9, 10",
+   "start": "2CO.1.8",
+   "end": "2CO.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.4",
+   "at": 1073,
+   "text": "2 Tim. iv. 17, 18",
+   "start": "2TI.4.17",
+   "end": "2TI.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.4",
+   "at": 1364,
+   "text": "Luke xxii. 31, 32",
+   "start": "LUK.22.31",
+   "end": "LUK.22.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.4",
+   "at": 1529,
+   "text": "John xv. 16",
+   "start": "JHN.15.16",
+   "end": "JHN.15.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.5",
+   "at": 442,
+   "text": "Ps. viii. 4",
+   "start": "PSA.8.5",
+   "end": "PSA.8.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.5",
+   "at": 685,
+   "text": "Isa. xl. 15",
+   "start": "ISA.40.15",
+   "end": "ISA.40.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.5",
+   "at": 1017,
+   "text": "Ps. xxxvi. 7",
+   "start": "PSA.36.8",
+   "end": "PSA.36.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 152,
+   "text": "Isa. lviii. 8",
+   "start": "ISA.58.8",
+   "end": "ISA.58.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 446,
+   "text": "Gal. ii. 10",
+   "start": "GAL.2.10",
+   "end": "GAL.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 512,
+   "text": "1 Cor. xvi. 4",
+   "start": "1CO.16.4",
+   "end": "1CO.16.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 679,
+   "text": "Tit. iii. 14",
+   "start": "TIT.3.14",
+   "end": "TIT.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 755,
+   "text": "Tit. iii. 8",
+   "start": "TIT.3.8",
+   "end": "TIT.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 840,
+   "text": "Tob. xii. 9",
+   "start": "TOB.12.9",
+   "end": "TOB.12.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 912,
+   "text": "Ps. cxxx. 3",
+   "start": "PSA.130.3",
+   "end": "PSA.130.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 994,
+   "text": "Ps. cxliii. 2",
+   "start": "PSA.143.2",
+   "end": "PSA.143.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.30.6",
+   "at": 1085,
+   "text": "Prov. xx. 6",
+   "start": "PRO.20.6",
+   "end": "PRO.20.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.2.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "PHP.2.2",
+   "end": "PHP.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "PHP.2.3",
+   "end": "PHP.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.2",
+   "at": 210,
+   "text": "Philip. iv. 5",
+   "start": "PHP.4.5",
+   "end": "PHP.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.2",
+   "at": 846,
+   "text": "Ps. li. 16, 17",
+   "start": "PSA.51.18",
+   "end": "PSA.51.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.3",
+   "at": 309,
+   "text": "Ecclus. x. 9",
+   "start": "SIR.10.9",
+   "end": "SIR.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.4",
+   "at": 388,
+   "text": "Rom. iv. 2",
+   "start": "ROM.4.2",
+   "end": "ROM.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.5",
+   "at": 119,
+   "text": "Ezek. xxviii. 3",
+   "start": "EZK.28.3",
+   "end": "EZK.28.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.5",
+   "at": 699,
+   "text": "Dan. ii. 30",
+   "start": "DAN.2.30",
+   "end": "DAN.2.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.5",
+   "at": 794,
+   "text": "Dan. ii. 46",
+   "start": "DAN.2.46",
+   "end": "DAN.2.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.5",
+   "at": 1054,
+   "text": "Acts iii. 12",
+   "start": "ACT.3.12",
+   "end": "ACT.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.5",
+   "at": 1121,
+   "text": "Acts xiv. 15",
+   "start": "ACT.14.15",
+   "end": "ACT.14.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.5",
+   "at": 1356,
+   "text": "John xiv. 12",
+   "start": "JHN.14.12",
+   "end": "JHN.14.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.6",
+   "at": 564,
+   "text": "2 Sam. xvi. 1–3",
+   "start": "2SA.16.1",
+   "end": "2SA.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.6",
+   "at": 624,
+   "text": "2 Sam. xvii. 1–4",
+   "start": "2SA.17.1",
+   "end": "2SA.17.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.6",
+   "at": 762,
+   "text": "Dan. ii. 4",
+   "start": "DAN.2.4",
+   "end": "DAN.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.6",
+   "at": 1154,
+   "text": "Acts xxviii. 17",
+   "start": "ACT.28.17",
+   "end": "ACT.28.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.7",
+   "at": 175,
+   "text": "Mark vi. 18",
+   "start": "MRK.6.18",
+   "end": "MRK.6.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.7",
+   "at": 297,
+   "text": "2 Sam. xvi. 7",
+   "start": "2SA.16.7",
+   "end": "2SA.16.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.7",
+   "at": 501,
+   "text": "2 Kings ix. 31",
+   "start": "2KI.9.31",
+   "end": "2KI.9.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.7",
+   "at": 674,
+   "text": "1 Kings xviii. 18",
+   "start": "1KI.18.18",
+   "end": "1KI.18.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.7",
+   "at": 805,
+   "text": "1 Kings xviii. 21",
+   "start": "1KI.18.21",
+   "end": "1KI.18.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.7",
+   "at": 1202,
+   "text": "1 Cor. iv. 3, 4",
+   "start": "1CO.4.3",
+   "end": "1CO.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.8",
+   "at": 102,
+   "text": "John xix. 15",
+   "start": "JHN.19.15",
+   "end": "JHN.19.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.8",
+   "at": 283,
+   "text": "2 Cor. iv. 5",
+   "start": "2CO.4.5",
+   "end": "2CO.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.8",
+   "at": 352,
+   "text": "1 Sam. xxv. 10",
+   "start": "1SA.25.10",
+   "end": "1SA.25.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.8",
+   "at": 407,
+   "text": "1 Sam. xxiii. 20",
+   "start": "1SA.23.20",
+   "end": "1SA.23.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.8",
+   "at": 517,
+   "text": "1 Sam. xxvi. 5–12",
+   "start": "1SA.26.5",
+   "end": "1SA.26.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.3-4.8",
+   "at": 1518,
+   "text": "Rom. ii. 13",
+   "start": "ROM.2.13",
+   "end": "ROM.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 573,
+   "text": "Matt. v. 12",
+   "start": "MAT.5.12",
+   "end": "MAT.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 586,
+   "text": "Luke vi. 23",
+   "start": "LUK.6.23",
+   "end": "LUK.6.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 667,
+   "text": "John xv. 20",
+   "start": "JHN.15.20",
+   "end": "JHN.15.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 717,
+   "text": "Matt. xi. 29",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 810,
+   "text": "Luke vi. 36",
+   "start": "LUK.6.36",
+   "end": "LUK.6.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 1132,
+   "text": "2 Cor. viii. 9",
+   "start": "2CO.8.9",
+   "end": "2CO.8.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 1579,
+   "text": "Philip. i. 27, 28",
+   "start": "PHP.1.27",
+   "end": "PHP.1.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.2",
+   "at": 5,
+   "text": "Philip. ii. 5–7",
+   "start": "PHP.2.5",
+   "end": "PHP.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.2",
+   "at": 297,
+   "text": "Heb. iv. 12",
+   "start": "HEB.4.12",
+   "end": "HEB.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.2",
+   "at": 310,
+   "text": "Rev. i. 16",
+   "start": "REV.1.16",
+   "end": "REV.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.2",
+   "at": 137,
+   "text": "Ps. xlviii. 1",
+   "start": "PSA.48.2",
+   "end": "PSA.48.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.2",
+   "at": 279,
+   "text": "Ps. lxxxvi. 10",
+   "start": "PSA.86.10",
+   "end": "PSA.86.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.2",
+   "at": 391,
+   "text": "Ps. cxlv. 3",
+   "start": "PSA.145.3",
+   "end": "PSA.145.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.2",
+   "at": 658,
+   "text": "Tit. ii. 13",
+   "start": "TIT.2.13",
+   "end": "TIT.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.3",
+   "at": 74,
+   "text": "Isa. ix. 6",
+   "start": "ISA.9.5",
+   "end": "ISA.9.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.5",
+   "at": 896,
+   "text": "Matt. xxv. 34, 35",
+   "start": "MAT.25.34",
+   "end": "MAT.25.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.5",
+   "at": 1514,
+   "text": "Eph. iv. 28",
+   "start": "EPH.4.28",
+   "end": "EPH.4.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.6",
+   "at": 481,
+   "text": "Matt. v. 45",
+   "start": "MAT.5.45",
+   "end": "MAT.5.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.6",
+   "at": 609,
+   "text": "Matt. xi. 29",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.6",
+   "at": 706,
+   "text": "John xiii. 14",
+   "start": "JHN.13.14",
+   "end": "JHN.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.7",
+   "at": 117,
+   "text": "Philip. ii. 3",
+   "start": "PHP.2.3",
+   "end": "PHP.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.7",
+   "at": 500,
+   "text": "Heb. xiii. 17",
+   "start": "HEB.13.17",
+   "end": "HEB.13.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7-8.8",
+   "at": 1561,
+   "text": "Ex. iii. 14",
+   "start": "EXO.3.14",
+   "end": "EXO.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.7.1",
+   "at": 389,
+   "text": "John i. 14",
+   "start": "JHN.1.14",
+   "end": "JHN.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.8.2",
+   "at": 410,
+   "text": "John xiii. 12",
+   "start": "JHN.13.12",
+   "end": "JHN.13.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.8.7",
+   "at": 1343,
+   "text": "Deut. xxi. 23",
+   "start": "DEU.21.23",
+   "end": "DEU.21.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.8.7",
+   "at": 1358,
+   "text": "Gal. iii. 13",
+   "start": "GAL.3.13",
+   "end": "GAL.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.8.8",
+   "at": 806,
+   "text": "Luke xxiii. 40",
+   "start": "LUK.23.40",
+   "end": "LUK.23.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.9-11.1",
+   "at": 0,
+   "text": "Ver. 9–11",
+   "start": "PHP.2.9",
+   "end": "PHP.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.12-13.2",
+   "at": 1357,
+   "text": "1 Cor. ix. 27",
+   "start": "1CO.9.27",
+   "end": "1CO.9.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.12-13.3",
+   "at": 595,
+   "text": "Heb. iv. 12",
+   "start": "HEB.4.12",
+   "end": "HEB.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.12-13.4",
+   "at": 81,
+   "text": "Ps. ii. 11",
+   "start": "PSA.2.11",
+   "end": "PSA.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.12-13.5",
+   "at": 965,
+   "text": "Prov. xviii. 3",
+   "start": "PRO.18.3",
+   "end": "PRO.18.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.1",
+   "at": 1182,
+   "text": "Luke xvi. 23",
+   "start": "LUK.16.23",
+   "end": "LUK.16.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.1",
+   "at": 1642,
+   "text": "Heb. xii. 16",
+   "start": "HEB.12.16",
+   "end": "HEB.12.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.1",
+   "at": 1724,
+   "text": "Heb. x. 38",
+   "start": "HEB.10.38",
+   "end": "HEB.10.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.2",
+   "at": 236,
+   "text": "2 Cor. xii. 21",
+   "start": "2CO.12.21",
+   "end": "2CO.12.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.4",
+   "at": 567,
+   "text": "Job ii. 9",
+   "start": "JOB.2.9",
+   "end": "JOB.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.4",
+   "at": 1848,
+   "text": "Job ii. 9",
+   "start": "JOB.2.9",
+   "end": "JOB.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.5",
+   "at": 926,
+   "text": "Job vii. 5",
+   "start": "JOB.7.5",
+   "end": "JOB.7.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.5",
+   "at": 1531,
+   "text": "Job vi. 7",
+   "start": "JOB.6.7",
+   "end": "JOB.6.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.6",
+   "at": 5,
+   "text": "Job vii. 14, 4",
+   "start": "JOB.7.14",
+   "end": "JOB.7.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.6",
+   "at": 381,
+   "text": "Job xi. 6",
+   "start": "JOB.11.6",
+   "end": "JOB.11.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.6",
+   "at": 541,
+   "text": "Job xxx. 1",
+   "start": "JOB.30.1",
+   "end": "JOB.30.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.7",
+   "at": 678,
+   "text": "Ps. lxix. 20",
+   "start": "PSA.69.21",
+   "end": "PSA.69.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.14-18.7",
+   "at": 823,
+   "text": "Job xvi. 2",
+   "start": "JOB.16.2",
+   "end": "JOB.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.19-21.1",
+   "at": 399,
+   "text": "Philip. i. 12, 13",
+   "start": "PHP.1.12",
+   "end": "PHP.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.19-21.1",
+   "at": 500,
+   "text": "Philip. ii. 17",
+   "start": "PHP.2.17",
+   "end": "PHP.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.19-21.1",
+   "at": 1009,
+   "text": "Philip. ii. 25",
+   "start": "PHP.2.25",
+   "end": "PHP.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.19-21.2",
+   "at": 374,
+   "text": "1 Thess. ii. 17",
+   "start": "1TH.2.17",
+   "end": "1TH.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.19-21.2",
+   "at": 1330,
+   "text": "2 Cor. i. 23",
+   "start": "2CO.1.23",
+   "end": "2CO.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.19-21.3",
+   "at": 237,
+   "text": "Philip. ii. 20",
+   "start": "PHP.2.20",
+   "end": "PHP.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.19-21.3",
+   "at": 776,
+   "text": "Philip. ii. 21",
+   "start": "PHP.2.21",
+   "end": "PHP.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.22.1",
+   "at": 0,
+   "text": "Ver. 22",
+   "start": "PHP.2.22",
+   "end": "PHP.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.22.1",
+   "at": 519,
+   "text": "1 Cor. xvi. 10",
+   "start": "1CO.16.10",
+   "end": "1CO.16.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "PHP.2.23",
+   "end": "PHP.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.24.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "PHP.2.24",
+   "end": "PHP.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.25.1",
+   "at": 0,
+   "text": "Ver. 25",
+   "start": "PHP.2.25",
+   "end": "PHP.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.25.1",
+   "at": 829,
+   "text": "Ver. 25",
+   "start": "PHP.2.25",
+   "end": "PHP.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.26-27.1",
+   "at": 0,
+   "text": "Ver. 26, 27",
+   "start": "PHP.2.26",
+   "end": "PHP.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.26-27.2",
+   "at": 1194,
+   "text": "1 Cor. xi. 30",
+   "start": "1CO.11.30",
+   "end": "1CO.11.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.28.1",
+   "at": 0,
+   "text": "Ver. 28",
+   "start": "PHP.2.28",
+   "end": "PHP.2.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.28.1",
+   "at": 880,
+   "text": "2 Cor. xi. 29",
+   "start": "2CO.11.29",
+   "end": "2CO.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.29.1",
+   "at": 0,
+   "text": "Ver. 29",
+   "start": "PHP.2.29",
+   "end": "PHP.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.30.1",
+   "at": 0,
+   "text": "Ver. 30",
+   "start": "PHP.2.30",
+   "end": "PHP.2.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.1-6.2",
+   "at": 46,
+   "text": "Gal. iv. 19",
+   "start": "GAL.4.19",
+   "end": "GAL.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.1-6.5",
+   "at": 328,
+   "text": "Jerem. iv. 4",
+   "start": "JER.4.4",
+   "end": "JER.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.1-6.5",
+   "at": 637,
+   "text": "Rom. ii. 28, 29",
+   "start": "ROM.2.28",
+   "end": "ROM.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.1-6.5",
+   "at": 1557,
+   "text": "v. 4",
+   "start": "PHP.3.4",
+   "end": "PHP.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.1-6.6",
+   "at": 852,
+   "text": "Gal. i. 13",
+   "start": "GAL.1.13",
+   "end": "GAL.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.1-6.6",
+   "at": 952,
+   "text": "v. 4",
+   "start": "PHP.3.4",
+   "end": "PHP.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.1",
+   "at": 1188,
+   "text": "2 Tim. ii. 12",
+   "start": "2TI.2.12",
+   "end": "2TI.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.2",
+   "at": 746,
+   "text": "Col. i. 24",
+   "start": "COL.1.24",
+   "end": "COL.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.3",
+   "at": 322,
+   "text": "2 Cor. iv. 10",
+   "start": "2CO.4.10",
+   "end": "2CO.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.3",
+   "at": 895,
+   "text": "Rom. vi. 4, 5",
+   "start": "ROM.6.4",
+   "end": "ROM.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.3",
+   "at": 1614,
+   "text": "1 Cor. xv. 51",
+   "start": "1CO.15.51",
+   "end": "1CO.15.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.4",
+   "at": 1042,
+   "text": "1 Cor. x. 12",
+   "start": "1CO.10.12",
+   "end": "1CO.10.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.12.1",
+   "at": 0,
+   "text": "Ver. 12",
+   "start": "PHP.3.12",
+   "end": "PHP.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.12.1",
+   "at": 554,
+   "text": "2 Cor. iv. 10",
+   "start": "2CO.4.10",
+   "end": "2CO.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.12.2",
+   "at": 989,
+   "text": "Ps. cxxxix. 7",
+   "start": "PSA.139.7",
+   "end": "PSA.139.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.12.2",
+   "at": 1169,
+   "text": "Ps. lxxiii. 27",
+   "start": "PSA.73.27",
+   "end": "PSA.73.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.12.2",
+   "at": 1255,
+   "text": "Isa. lix. 2",
+   "start": "ISA.59.2",
+   "end": "ISA.59.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.12.2",
+   "at": 1535,
+   "text": "Prov. xxviii. 1",
+   "start": "PRO.28.1",
+   "end": "PRO.28.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.13-14.1",
+   "at": 1164,
+   "text": "2 Tim. iv. 7",
+   "start": "2TI.4.7",
+   "end": "2TI.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.13-14.3",
+   "at": 275,
+   "text": "Philip. iii. 20",
+   "start": "PHP.3.20",
+   "end": "PHP.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "PHP.3.15",
+   "end": "PHP.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.16.1",
+   "at": 0,
+   "text": "Ver. 16",
+   "start": "PHP.3.16",
+   "end": "PHP.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.1",
+   "at": 0,
+   "text": "Ver. 17",
+   "start": "PHP.3.17",
+   "end": "PHP.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.2",
+   "at": 1139,
+   "text": "Isa. liv. 13",
+   "start": "ISA.54.13",
+   "end": "ISA.54.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.2",
+   "at": 1307,
+   "text": "Jer. xxxi. 34",
+   "start": "JER.31.34",
+   "end": "JER.31.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.2",
+   "at": 1511,
+   "text": "Matt. xi. 29",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.4",
+   "at": 781,
+   "text": "1 Tim. v. 23",
+   "start": "1TI.5.23",
+   "end": "1TI.5.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.4",
+   "at": 1868,
+   "text": "2 Cor. vi. 8",
+   "start": "2CO.6.8",
+   "end": "2CO.6.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.5",
+   "at": 345,
+   "text": "Philip. iv. 12",
+   "start": "PHP.4.12",
+   "end": "PHP.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.17.5",
+   "at": 361,
+   "text": "Acts xxviii. 30",
+   "start": "ACT.28.30",
+   "end": "ACT.28.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.18-21.2",
+   "at": 1237,
+   "text": "Gal. vi. 14",
+   "start": "GAL.6.14",
+   "end": "GAL.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.18-21.3",
+   "at": 476,
+   "text": "Matt. xvi. 24",
+   "start": "MAT.16.24",
+   "end": "MAT.16.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.18-21.4",
+   "at": 1471,
+   "text": "1 Cor. xv. 32",
+   "start": "1CO.15.32",
+   "end": "1CO.15.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.1.1",
+   "at": 0,
+   "text": "Chap. iv. ver. 1",
+   "start": "PHP.4.1",
+   "end": "PHP.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.2-3.1",
+   "at": 0,
+   "text": "Ver. 2, 3",
+   "start": "PHP.4.2",
+   "end": "PHP.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.2-3.1",
+   "at": 621,
+   "text": "Luke x. 20",
+   "start": "LUK.10.20",
+   "end": "LUK.10.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.2-3.1",
+   "at": 1121,
+   "text": "Rom. xvi. 1",
+   "start": "ROM.16.1",
+   "end": "ROM.16.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.2-3.2",
+   "at": 385,
+   "text": "1 Cor. xvi. 15",
+   "start": "1CO.16.15",
+   "end": "1CO.16.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.2-3.2",
+   "at": 1222,
+   "text": "1 Thess. iv. 17",
+   "start": "1TH.4.17",
+   "end": "1TH.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.4.1",
+   "at": 432,
+   "text": "Matt. v. 4",
+   "start": "MAT.5.4",
+   "end": "MAT.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.4.1",
+   "at": 444,
+   "text": "Luke vi. 25",
+   "start": "LUK.6.25",
+   "end": "LUK.6.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.4.1",
+   "at": 1197,
+   "text": "Philip. i. 29",
+   "start": "PHP.1.29",
+   "end": "PHP.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.4.1",
+   "at": 1830,
+   "text": "Acts v. 41",
+   "start": "ACT.5.41",
+   "end": "ACT.5.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.5-7.1",
+   "at": 160,
+   "text": "Philip. iii. 19",
+   "start": "PHP.3.19",
+   "end": "PHP.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.5-7.1",
+   "at": 1369,
+   "text": "Matt. xxviii. 20",
+   "start": "MAT.28.20",
+   "end": "MAT.28.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.5-7.3",
+   "at": 460,
+   "text": "John xiv. 27",
+   "start": "JHN.14.27",
+   "end": "JHN.14.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "PHP.4.8",
+   "end": "PHP.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.9.1",
+   "at": 1077,
+   "text": "Philip. iii. 17",
+   "start": "PHP.3.17",
+   "end": "PHP.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.1",
+   "at": 1403,
+   "text": "Acts xx. 35",
+   "start": "ACT.20.35",
+   "end": "ACT.20.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.3",
+   "at": 95,
+   "text": "Acts xx. 25, 34",
+   "start": "ACT.20.25",
+   "end": "ACT.20.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.3",
+   "at": 95,
+   "text": "Acts xx. 25, 34",
+   "start": "ACT.20.34",
+   "end": "ACT.20.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.3",
+   "at": 326,
+   "text": "1 Cor. ix. 15",
+   "start": "1CO.9.15",
+   "end": "1CO.9.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.3",
+   "at": 601,
+   "text": "2 Cor. xi. 12",
+   "start": "2CO.11.12",
+   "end": "2CO.11.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.3",
+   "at": 835,
+   "text": "2 Cor. xi. 10",
+   "start": "2CO.11.10",
+   "end": "2CO.11.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.3",
+   "at": 1024,
+   "text": "2 Cor. xi. 8",
+   "start": "2CO.11.8",
+   "end": "2CO.11.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.11-14.1",
+   "at": 380,
+   "text": "2 Cor. i. 13",
+   "start": "2CO.1.13",
+   "end": "2CO.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.11-14.2",
+   "at": 171,
+   "text": "Deut. xxxii. 15",
+   "start": "DEU.32.15",
+   "end": "DEU.32.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.11-14.3",
+   "at": 5,
+   "text": "Philip. i. 7",
+   "start": "PHP.1.7",
+   "end": "PHP.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.11-14.3",
+   "at": 187,
+   "text": "Philip. i. 29",
+   "start": "PHP.1.29",
+   "end": "PHP.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "PHP.4.15",
+   "end": "PHP.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.15.1",
+   "at": 1132,
+   "text": "1 Cor. ix. 11",
+   "start": "1CO.9.11",
+   "end": "1CO.9.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.15.1",
+   "at": 1213,
+   "text": "2 Cor. viii. 14",
+   "start": "2CO.8.14",
+   "end": "2CO.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.16.1",
+   "at": 0,
+   "text": "Ver. 16",
+   "start": "PHP.4.16",
+   "end": "PHP.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.17.1",
+   "at": 0,
+   "text": "Ver. 17",
+   "start": "PHP.4.17",
+   "end": "PHP.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.18.1",
+   "at": 0,
+   "text": "Ver. 18",
+   "start": "PHP.4.18",
+   "end": "PHP.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.18.1",
+   "at": 1161,
+   "text": "Gen. viii. 21",
+   "start": "GEN.8.21",
+   "end": "GEN.8.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.18.2",
+   "at": 326,
+   "text": "Ps. l. 13",
+   "start": "PSA.50.13",
+   "end": "PSA.50.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.19.1",
+   "at": 0,
+   "text": "Ver. 19",
+   "start": "PHP.4.19",
+   "end": "PHP.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.19.1",
+   "at": 1223,
+   "text": "2 Cor. ix. 10",
+   "start": "2CO.9.10",
+   "end": "2CO.9.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.19.2",
+   "at": 445,
+   "text": "Matt. vi. 11",
+   "start": "MAT.6.11",
+   "end": "MAT.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.19.2",
+   "at": 924,
+   "text": "Acts iv. 33",
+   "start": "ACT.4.33",
+   "end": "ACT.4.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.20.1",
+   "at": 0,
+   "text": "Ver. 20",
+   "start": "PHP.4.20",
+   "end": "PHP.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.21.1",
+   "at": 0,
+   "text": "Ver. 21",
+   "start": "PHP.4.21",
+   "end": "PHP.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.1",
+   "at": 0,
+   "text": "Ver. 22, 23",
+   "start": "PHP.4.22",
+   "end": "PHP.4.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 211,
+   "text": "Ps. cxix. 71",
+   "start": "PSA.119.71",
+   "end": "PSA.119.71",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 324,
+   "text": "Lam. iii. 27",
+   "start": "LAM.3.27",
+   "end": "LAM.3.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 402,
+   "text": "Ps. xciv. 12",
+   "start": "PSA.94.12",
+   "end": "PSA.94.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 483,
+   "text": "Prov. iii. 11",
+   "start": "PRO.3.11",
+   "end": "PRO.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 576,
+   "text": "Ecclus. xi. 1",
+   "start": "SIR.11.1",
+   "end": "SIR.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 696,
+   "text": "John xvi. 33",
+   "start": "JHN.16.33",
+   "end": "JHN.16.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 780,
+   "text": "John. xvi. 20",
+   "start": "JHN.16.20",
+   "end": "JHN.16.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.22-23.2",
+   "at": 844,
+   "text": "Matt. vii. 14",
+   "start": "MAT.7.14",
+   "end": "MAT.7.14",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}
