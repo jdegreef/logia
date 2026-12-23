@@ -2,11 +2,11 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 70948,
-   "marked": 65931,
-   "right": 62690,
-   "caught": 63926,
-   "precision": 0.884,
+   "found": 72941,
+   "marked": 67921,
+   "right": 64562,
+   "caught": 65906,
+   "precision": 0.885,
    "recall": 0.97
   },
   "works": {
@@ -306,6 +306,14 @@
     "precision": 0.94,
     "recall": 0.974
    },
+   "henry-song": {
+    "found": 581,
+    "marked": 561,
+    "right": 553,
+    "caught": 555,
+    "precision": 0.952,
+    "recall": 0.989
+   },
    "jfb-1corinthians": {
     "found": 1982,
     "marked": 1966,
@@ -409,6 +417,14 @@
     "caught": 2273,
     "precision": 0.718,
     "recall": 0.998
+   },
+   "jfb-song": {
+    "found": 1412,
+    "marked": 1429,
+    "right": 1319,
+    "caught": 1425,
+    "precision": 0.934,
+    "recall": 0.997
    },
    "ryle-matthew": {
     "found": 335,
