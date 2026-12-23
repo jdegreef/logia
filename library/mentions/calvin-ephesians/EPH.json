@@ -1,0 +1,41 @@
+{
+ "work": "calvin-ephesians",
+ "book": "EPH",
+ "mentions": [
+  {
+   "in": "calvin-ephesians.EPH.1.3.3",
+   "at": 53,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-ephesians.EPH.3.18.1",
+   "at": 513,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-ephesians.EPH.4.11.5",
+   "at": 245,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-ephesians.EPH.4.11.5",
+   "at": 260,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-ephesians.EPH.5.27.1",
+   "at": 1293,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  }
+ ]
+}

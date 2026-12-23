@@ -792,6 +792,12 @@ services:
         source: /reynolds/*
         destination: /commentators/reynolds/
       - type: redirect
+        source: /rosewell/*
+        destination: /commentators/rosewell/
+      - type: redirect
+        source: /samuel-rosewell/*
+        destination: /commentators/rosewell/
+      - type: redirect
         source: /j-c-ryle/*
         destination: /commentators/ryle/
       - type: redirect

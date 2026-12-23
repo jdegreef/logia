@@ -1,0 +1,4200 @@
+{
+ "work": "chrysostom-ephesians",
+ "book": "EPH",
+ "citations": [
+  {
+   "in": "chrysostom-ephesians.EPH.1.1.1",
+   "at": 638,
+   "text": "Eph. v. 22",
+   "start": "EPH.5.22",
+   "end": "EPH.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.1.1",
+   "at": 694,
+   "text": "Eph. vi. 1",
+   "start": "EPH.6.1",
+   "end": "EPH.6.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.1.1",
+   "at": 754,
+   "text": "Eph. vi. 5",
+   "start": "EPH.6.5",
+   "end": "EPH.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "EPH.1.3",
+   "end": "EPH.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.2",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "EPH.1.3",
+   "end": "EPH.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.2",
+   "at": 289,
+   "text": "Deut. vii. 13",
+   "start": "DEU.7.13",
+   "end": "DEU.7.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.2",
+   "at": 359,
+   "text": "Deut. xxviii. 4",
+   "start": "DEU.28.4",
+   "end": "DEU.28.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.2",
+   "at": 782,
+   "text": "Rom. viii. 32",
+   "start": "ROM.8.32",
+   "end": "ROM.8.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.2",
+   "at": 1059,
+   "text": "John xvi. 33",
+   "start": "JHN.16.33",
+   "end": "JHN.16.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 160,
+   "text": "Isa. i. 19",
+   "start": "ISA.1.19",
+   "end": "ISA.1.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 217,
+   "text": "Ex. iii. 8",
+   "start": "EXO.3.8",
+   "end": "EXO.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 264,
+   "text": "Deut. vii. 13",
+   "start": "DEU.7.13",
+   "end": "DEU.7.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 445,
+   "text": "John xiv. 23",
+   "start": "JHN.14.23",
+   "end": "JHN.14.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 722,
+   "text": "Mat. vii. 24, 25",
+   "start": "MAT.7.24",
+   "end": "MAT.7.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 1017,
+   "text": "Mat. x. 32, 33",
+   "start": "MAT.10.32",
+   "end": "MAT.10.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 1099,
+   "text": "Mat. v. 8",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 1194,
+   "text": "Mat. v. 3",
+   "start": "MAT.5.3",
+   "end": "MAT.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 1316,
+   "text": "Mat. v. 11, 12",
+   "start": "MAT.5.11",
+   "end": "MAT.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 1537,
+   "text": "Philip. iii. 20",
+   "start": "PHP.3.20",
+   "end": "PHP.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 1663,
+   "text": "Col. iii. 3",
+   "start": "COL.3.3",
+   "end": "COL.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "EPH.1.4",
+   "end": "EPH.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.4.1",
+   "at": 477,
+   "text": "Mat. xxv. 34",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.4.1",
+   "at": 556,
+   "text": "John xvii. 24",
+   "start": "JHN.17.24",
+   "end": "JHN.17.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.4.2",
+   "at": 464,
+   "text": "Deut. xiv. 2",
+   "start": "DEU.14.2",
+   "end": "DEU.14.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.4.2",
+   "at": 1304,
+   "text": "Ps. xviii. 24",
+   "start": "PSA.18.25",
+   "end": "PSA.18.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.4.4",
+   "at": 0,
+   "text": "Ver. 4, 5",
+   "start": "EPH.1.4",
+   "end": "EPH.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.4.4",
+   "at": 460,
+   "text": "Rom. v. 11",
+   "start": "ROM.5.11",
+   "end": "ROM.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "EPH.1.5",
+   "end": "EPH.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.5.1",
+   "at": 604,
+   "text": "1 Cor. vii. 7",
+   "start": "1CO.7.7",
+   "end": "1CO.7.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.5.1",
+   "at": 689,
+   "text": "1 Tim. v. 14",
+   "start": "1TI.5.14",
+   "end": "1TI.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "EPH.1.6",
+   "end": "EPH.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.6.2",
+   "at": 1071,
+   "text": "Ps. xlv. 11",
+   "start": "PSA.45.12",
+   "end": "PSA.45.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.6.4",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "EPH.1.6",
+   "end": "EPH.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "EPH.1.7",
+   "end": "EPH.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.7.2",
+   "at": 0,
+   "text": "Ver. 7, 8",
+   "start": "EPH.1.7",
+   "end": "EPH.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.8.1",
+   "at": 0,
+   "text": "Ver. 8, 9",
+   "start": "EPH.1.8",
+   "end": "EPH.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.10.1",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "EPH.1.10",
+   "end": "EPH.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.11.1",
+   "at": 489,
+   "text": "Rom. xi. 33",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.11.1",
+   "at": 1409,
+   "text": "Rom. viii. 28–30",
+   "start": "ROM.8.28",
+   "end": "ROM.8.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.11.2",
+   "at": 872,
+   "text": "Mat. xv. 24",
+   "start": "MAT.15.24",
+   "end": "MAT.15.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.11.2",
+   "at": 1006,
+   "text": "Mat. x. 5",
+   "start": "MAT.10.5",
+   "end": "MAT.10.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.11.2",
+   "at": 1224,
+   "text": "Acts xiii. 46",
+   "start": "ACT.13.46",
+   "end": "ACT.13.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.12.1",
+   "at": 0,
+   "text": "Ver. 12, 13",
+   "start": "EPH.1.12",
+   "end": "EPH.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.12.1",
+   "at": 570,
+   "text": "Heb. i. 1",
+   "start": "HEB.1.1",
+   "end": "HEB.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "EPH.1.14",
+   "end": "EPH.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.2",
+   "at": 208,
+   "text": "Joel ii. 28",
+   "start": "JOL.3.1",
+   "end": "JOL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.2",
+   "at": 454,
+   "text": "Acts i. 8",
+   "start": "ACT.1.8",
+   "end": "ACT.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.2",
+   "at": 701,
+   "text": "Heb. vi. 18",
+   "start": "HEB.6.18",
+   "end": "HEB.6.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.2",
+   "at": 1012,
+   "text": "2 Cor. i. 22",
+   "start": "2CO.1.22",
+   "end": "2CO.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.4",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "EPH.1.14",
+   "end": "EPH.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.5",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "EPH.1.14",
+   "end": "EPH.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.5",
+   "at": 542,
+   "text": "Ps. cix. 21",
+   "start": "PSA.109.21",
+   "end": "PSA.109.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.5",
+   "at": 615,
+   "text": "Isa. xlviii. 11",
+   "start": "ISA.48.11",
+   "end": "ISA.48.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.17-20.1",
+   "at": 751,
+   "text": "1 Cor. i. 25",
+   "start": "1CO.1.25",
+   "end": "1CO.1.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.1",
+   "at": 0,
+   "text": "Ver. 21, 22",
+   "start": "EPH.1.21",
+   "end": "EPH.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.1",
+   "at": 814,
+   "text": "2 Cor. i. 3",
+   "start": "2CO.1.3",
+   "end": "2CO.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.1",
+   "at": 899,
+   "text": "Ps. xviii. 1",
+   "start": "PSA.18.2",
+   "end": "PSA.18.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.1",
+   "at": 1159,
+   "text": "Acts vii. 2",
+   "start": "ACT.7.2",
+   "end": "ACT.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.2",
+   "at": 214,
+   "text": "1 Cor. ii. 14",
+   "start": "1CO.2.14",
+   "end": "1CO.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.3",
+   "at": 439,
+   "text": "John xi. 43",
+   "start": "JHN.11.43",
+   "end": "JHN.11.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.3",
+   "at": 511,
+   "text": "Acts ix. 40",
+   "start": "ACT.9.40",
+   "end": "ACT.9.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.3",
+   "at": 727,
+   "text": "1 Thess. iv. 15",
+   "start": "1TH.4.15",
+   "end": "1TH.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.3",
+   "at": 834,
+   "text": "1 Cor. xv. 52",
+   "start": "1CO.15.52",
+   "end": "1CO.15.52",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.3",
+   "at": 1030,
+   "text": "Matt. xxiii. 37",
+   "start": "MAT.23.37",
+   "end": "MAT.23.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.1-2.2",
+   "at": 986,
+   "text": "1 Cor. vi. 9",
+   "start": "1CO.6.9",
+   "end": "1CO.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.1-2.3",
+   "at": 1015,
+   "text": "Eph. vi. 12",
+   "start": "EPH.6.12",
+   "end": "EPH.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.1-2.3",
+   "at": 1139,
+   "text": "Gal. i. 4",
+   "start": "GAL.1.4",
+   "end": "GAL.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "EPH.2.4",
+   "end": "EPH.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.4.1",
+   "at": 154,
+   "text": "Ps. lxix. 17",
+   "start": "PSA.69.18",
+   "end": "PSA.69.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.4.1",
+   "at": 253,
+   "text": "Ps. li. 1",
+   "start": "PSA.51.3",
+   "end": "PSA.51.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.4.1",
+   "at": 266,
+   "text": "Ver. 4",
+   "start": "EPH.2.4",
+   "end": "EPH.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "EPH.2.5",
+   "end": "EPH.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.5.1",
+   "at": 386,
+   "text": "Eph. i. 19",
+   "start": "EPH.1.19",
+   "end": "EPH.1.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.6.1",
+   "at": 509,
+   "text": "Gen. xxxvii. 9, 10",
+   "start": "GEN.37.9",
+   "end": "GEN.37.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.6.1",
+   "at": 919,
+   "text": "2 Tim. ii. 12",
+   "start": "2TI.2.12",
+   "end": "2TI.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "EPH.2.7",
+   "end": "EPH.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.7.1",
+   "at": 1198,
+   "text": "Matt. xix. 28",
+   "start": "MAT.19.28",
+   "end": "MAT.19.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.7.1",
+   "at": 1361,
+   "text": "Matt. xx. 23",
+   "start": "MAT.20.23",
+   "end": "MAT.20.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.7.2",
+   "at": 160,
+   "text": "John. xii. 26",
+   "start": "JHN.12.26",
+   "end": "JHN.12.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "EPH.2.8",
+   "end": "EPH.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.8.1",
+   "at": 586,
+   "text": "Rom. x. 14",
+   "start": "ROM.10.14",
+   "end": "ROM.10.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.9.1",
+   "at": 0,
+   "text": "Ver. 9",
+   "start": "EPH.2.9",
+   "end": "EPH.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.1",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "EPH.2.10",
+   "end": "EPH.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.2",
+   "at": 725,
+   "text": "Matt. xxviii. 19",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.2",
+   "at": 861,
+   "text": "Matt. v. 19",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.2",
+   "at": 1454,
+   "text": "Matt. xxv. 42",
+   "start": "MAT.25.42",
+   "end": "MAT.25.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.3",
+   "at": 784,
+   "text": "Matt. v. 22",
+   "start": "MAT.5.22",
+   "end": "MAT.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.4",
+   "at": 1075,
+   "text": "Ecclus. v. 6",
+   "start": "SIR.5.6",
+   "end": "SIR.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.4",
+   "at": 1797,
+   "text": "Rom. ii. 4",
+   "start": "ROM.2.4",
+   "end": "ROM.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.5",
+   "at": 1311,
+   "text": "Rom. ii. 4",
+   "start": "ROM.2.4",
+   "end": "ROM.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.6",
+   "at": 220,
+   "text": "Matt. xxv. 41",
+   "start": "MAT.25.41",
+   "end": "MAT.25.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.11-12.2",
+   "at": 1669,
+   "text": "Matt. v. 10–12",
+   "start": "MAT.5.10",
+   "end": "MAT.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.11-12.3",
+   "at": 491,
+   "text": "Gen. xvii. 8",
+   "start": "GEN.17.8",
+   "end": "GEN.17.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.13.1",
+   "at": 0,
+   "text": "Ver. 13–15",
+   "start": "EPH.2.13",
+   "end": "EPH.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.14.1",
+   "at": 470,
+   "text": "Rom. xv. 9",
+   "start": "ROM.15.9",
+   "end": "ROM.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.1",
+   "at": 559,
+   "text": "Isa. lix. 2",
+   "start": "ISA.59.2",
+   "end": "ISA.59.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.1",
+   "at": 808,
+   "text": "Rom. iv. 15",
+   "start": "ROM.4.15",
+   "end": "ROM.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.1",
+   "at": 1376,
+   "text": "Isa. v. 2",
+   "start": "ISA.5.2",
+   "end": "ISA.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.1",
+   "at": 1489,
+   "text": "Ps. lxxx. 12",
+   "start": "PSA.80.13",
+   "end": "PSA.80.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.1",
+   "at": 1620,
+   "text": "Isa. v. 5",
+   "start": "ISA.5.5",
+   "end": "ISA.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.1",
+   "at": 1682,
+   "text": "Isa. viii. 20",
+   "start": "ISA.8.20",
+   "end": "ISA.8.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.2",
+   "at": 1388,
+   "text": "Matt. v. 22",
+   "start": "MAT.5.22",
+   "end": "MAT.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.15.2",
+   "at": 1499,
+   "text": "Rom. x. 6–9",
+   "start": "ROM.10.6",
+   "end": "ROM.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.16.1",
+   "at": 0,
+   "text": "Ver. 16",
+   "start": "EPH.2.16",
+   "end": "EPH.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.16.1",
+   "at": 1368,
+   "text": "Rom. viii. 6",
+   "start": "ROM.8.6",
+   "end": "ROM.8.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.16.2",
+   "at": 565,
+   "text": "1 Cor. ii. 14",
+   "start": "1CO.2.14",
+   "end": "1CO.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.2",
+   "at": 163,
+   "text": "John xiv. 27",
+   "start": "JHN.14.27",
+   "end": "JHN.14.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.2",
+   "at": 237,
+   "text": "John xvi. 33",
+   "start": "JHN.16.33",
+   "end": "JHN.16.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.2",
+   "at": 317,
+   "text": "John xiv. 14",
+   "start": "JHN.14.14",
+   "end": "JHN.14.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.2",
+   "at": 373,
+   "text": "John xvi. 27",
+   "start": "JHN.16.27",
+   "end": "JHN.16.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.2",
+   "at": 1235,
+   "text": "Heb. xi. 14",
+   "start": "HEB.11.14",
+   "end": "HEB.11.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.2",
+   "at": 1428,
+   "text": "John viii. 35",
+   "start": "JHN.8.35",
+   "end": "JHN.8.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.20-22.1",
+   "at": 1296,
+   "text": "Eph. ii. 15",
+   "start": "EPH.2.15",
+   "end": "EPH.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.20-22.2",
+   "at": 253,
+   "text": "1 Cor. iii. 11",
+   "start": "1CO.3.11",
+   "end": "1CO.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.20-22.2",
+   "at": 1219,
+   "text": "John xiv. 6",
+   "start": "JHN.14.6",
+   "end": "JHN.14.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.20-22.2",
+   "at": 1524,
+   "text": "1 Cor. iii. 10, 11",
+   "start": "1CO.3.10",
+   "end": "1CO.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.20-22.2",
+   "at": 1831,
+   "text": "John xv. 1",
+   "start": "JHN.15.1",
+   "end": "JHN.15.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.1.1",
+   "at": 0,
+   "text": "Chap. iii. ver. 1",
+   "start": "EPH.3.1",
+   "end": "EPH.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.2.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "EPH.3.2",
+   "end": "EPH.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.2.1",
+   "at": 308,
+   "text": "Acts ix. 15",
+   "start": "ACT.9.15",
+   "end": "ACT.9.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.2.1",
+   "at": 436,
+   "text": "Gal. i. 12",
+   "start": "GAL.1.12",
+   "end": "GAL.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.2.1",
+   "at": 632,
+   "text": "Acts xxii. 21",
+   "start": "ACT.22.21",
+   "end": "ACT.22.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.3.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "EPH.3.3",
+   "end": "EPH.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "EPH.3.4",
+   "end": "EPH.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.4.1",
+   "at": 222,
+   "text": "Heb. v. 11",
+   "start": "HEB.5.11",
+   "end": "HEB.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.4.1",
+   "at": 257,
+   "text": "1 Cor. iii. 2",
+   "start": "1CO.3.2",
+   "end": "1CO.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.4.1",
+   "at": 606,
+   "text": "Ps. cxlvii. 20",
+   "start": "PSA.147.20",
+   "end": "PSA.147.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "EPH.3.5",
+   "end": "EPH.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.5.1",
+   "at": 356,
+   "text": "John v. 46",
+   "start": "JHN.5.46",
+   "end": "JHN.5.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.5.1",
+   "at": 506,
+   "text": "John v. 39",
+   "start": "JHN.5.39",
+   "end": "JHN.5.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.5.1",
+   "at": 1059,
+   "text": "Acts x. 47",
+   "start": "ACT.10.47",
+   "end": "ACT.10.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "EPH.3.6",
+   "end": "EPH.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "EPH.3.7",
+   "end": "EPH.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 519,
+   "text": "2 Cor. vi. 3",
+   "start": "2CO.6.3",
+   "end": "2CO.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 649,
+   "text": "1 Thes. ii. 3, 5",
+   "start": "1TH.2.3",
+   "end": "1TH.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 828,
+   "text": "2 Cor. viii. 21",
+   "start": "2CO.8.21",
+   "end": "2CO.8.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 962,
+   "text": "1 Cor. xv. 31",
+   "start": "1CO.15.31",
+   "end": "1CO.15.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 1086,
+   "text": "Rom. viii. 35",
+   "start": "ROM.8.35",
+   "end": "ROM.8.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 1225,
+   "text": "2 Cor. vi. 4, 5",
+   "start": "2CO.6.4",
+   "end": "2CO.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 1412,
+   "text": "1 Cor. ix. 20",
+   "start": "1CO.9.20",
+   "end": "1CO.9.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.2",
+   "at": 1454,
+   "text": "Acts. xxi. 24–26",
+   "start": "ACT.21.24",
+   "end": "ACT.21.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.3",
+   "at": 107,
+   "text": "Rom. xv. 18",
+   "start": "ROM.15.18",
+   "end": "ROM.15.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.3",
+   "at": 213,
+   "text": "2 Cor. xii. 13",
+   "start": "2CO.12.13",
+   "end": "2CO.12.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.3",
+   "at": 320,
+   "text": "2 Cor. xii. 11",
+   "start": "2CO.12.11",
+   "end": "2CO.12.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.3",
+   "at": 1324,
+   "text": "Mat. vi. 23",
+   "start": "MAT.6.23",
+   "end": "MAT.6.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.3",
+   "at": 1535,
+   "text": "Mat. x. 38",
+   "start": "MAT.10.38",
+   "end": "MAT.10.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.3",
+   "at": 1613,
+   "text": "John x. 11",
+   "start": "JHN.10.11",
+   "end": "JHN.10.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.3",
+   "at": 1777,
+   "text": "Col. iv. 6",
+   "start": "COL.4.6",
+   "end": "COL.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.4",
+   "at": 1306,
+   "text": "Philip. i. 29",
+   "start": "PHP.1.29",
+   "end": "PHP.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.4",
+   "at": 1480,
+   "text": "1 Thes. ii. 14",
+   "start": "1TH.2.14",
+   "end": "1TH.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.4",
+   "at": 1614,
+   "text": "Heb. x. 34",
+   "start": "HEB.10.34",
+   "end": "HEB.10.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.4",
+   "at": 1716,
+   "text": "Col. iii. 3",
+   "start": "COL.3.3",
+   "end": "COL.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.5",
+   "at": 124,
+   "text": "Gal. iii. 4",
+   "start": "GAL.3.4",
+   "end": "GAL.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.5",
+   "at": 575,
+   "text": "1 Cor. vii. 11",
+   "start": "1CO.7.11",
+   "end": "1CO.7.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.5",
+   "at": 874,
+   "text": "1 Tim. v. 20",
+   "start": "1TI.5.20",
+   "end": "1TI.5.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.7",
+   "at": 416,
+   "text": "Joshua vii. 1–26",
+   "start": "JOS.7.1",
+   "end": "JOS.7.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.7.7",
+   "at": 558,
+   "text": "Isa. ii. 6",
+   "start": "ISA.2.6",
+   "end": "ISA.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.2",
+   "at": 672,
+   "text": "1 Tim. i. 13",
+   "start": "1TI.1.13",
+   "end": "1TI.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.2",
+   "at": 813,
+   "text": "1 Cor. xv. 8",
+   "start": "1CO.15.8",
+   "end": "1CO.15.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.2",
+   "at": 1224,
+   "text": "1 Cor. xv. 9",
+   "start": "1CO.15.9",
+   "end": "1CO.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.3",
+   "at": 901,
+   "text": "Matt. i. 21",
+   "start": "MAT.1.21",
+   "end": "MAT.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.9-10.1",
+   "at": 212,
+   "text": "Deut. xxxii. 8, 9",
+   "start": "DEU.32.8",
+   "end": "DEU.32.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.9-10.1",
+   "at": 292,
+   "text": "Dan. x. 13",
+   "start": "DAN.10.13",
+   "end": "DAN.10.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.9-10.1",
+   "at": 577,
+   "text": "Matt. i. 21",
+   "start": "MAT.1.21",
+   "end": "MAT.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.9-10.1",
+   "at": 1288,
+   "text": "John i. 30",
+   "start": "JHN.1.30",
+   "end": "JHN.1.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.12.1",
+   "at": 0,
+   "text": "Ver. 12",
+   "start": "EPH.3.12",
+   "end": "EPH.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.13.1",
+   "at": 0,
+   "text": "Ver. 13",
+   "start": "EPH.3.13",
+   "end": "EPH.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.13.1",
+   "at": 489,
+   "text": "Hos. vi. 5",
+   "start": "HOS.6.5",
+   "end": "HOS.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.13.1",
+   "at": 710,
+   "text": "1 Thes. iii. 3",
+   "start": "1TH.3.3",
+   "end": "1TH.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.14-15.1",
+   "at": 0,
+   "text": "Ver. 14, 15",
+   "start": "EPH.3.14",
+   "end": "EPH.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.16-17.1",
+   "at": 0,
+   "text": "Ver. 16, 17",
+   "start": "EPH.3.16",
+   "end": "EPH.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.18.1",
+   "at": 0,
+   "text": "Ver. 18, 19",
+   "start": "EPH.3.18",
+   "end": "EPH.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.18.1",
+   "at": 1745,
+   "text": "John xiv. 23",
+   "start": "JHN.14.23",
+   "end": "JHN.14.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.20.1",
+   "at": 0,
+   "text": "Ver. 20",
+   "start": "EPH.3.20",
+   "end": "EPH.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.21.1",
+   "at": 0,
+   "text": "Ver. 21",
+   "start": "EPH.3.21",
+   "end": "EPH.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.21.1",
+   "at": 925,
+   "text": "1 Sam. x. 21",
+   "start": "1SA.10.21",
+   "end": "1SA.10.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.1",
+   "at": 1501,
+   "text": "1 Thess. iii. 8",
+   "start": "1TH.3.8",
+   "end": "1TH.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.2",
+   "at": 235,
+   "text": "Philemon 9",
+   "start": "PHM.1.9",
+   "end": "PHM.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.2",
+   "at": 1380,
+   "text": "Matt. xx. 21",
+   "start": "MAT.20.21",
+   "end": "MAT.20.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.3",
+   "at": 646,
+   "text": "Acts v. 11",
+   "start": "ACT.5.11",
+   "end": "ACT.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.4",
+   "at": 74,
+   "text": "2 Cor. xii. 4",
+   "start": "2CO.12.4",
+   "end": "2CO.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.4",
+   "at": 307,
+   "text": "2 Cor. xii. 2",
+   "start": "2CO.12.2",
+   "end": "2CO.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.5",
+   "at": 233,
+   "text": "Philip. ii. 7",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.5",
+   "at": 421,
+   "text": "John xvii. 1",
+   "start": "JHN.17.1",
+   "end": "JHN.17.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 358,
+   "text": "Gal. vi. 17",
+   "start": "GAL.6.17",
+   "end": "GAL.6.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 737,
+   "text": "Acts xvi. 23",
+   "start": "ACT.16.23",
+   "end": "ACT.16.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 816,
+   "text": "Acts xvi. 25",
+   "start": "ACT.16.25",
+   "end": "ACT.16.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 923,
+   "text": "Acts xiv. 19",
+   "start": "ACT.14.19",
+   "end": "ACT.14.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 1096,
+   "text": "Mat. v. 11",
+   "start": "MAT.5.11",
+   "end": "MAT.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 1324,
+   "text": "Matt. v. 11",
+   "start": "MAT.5.11",
+   "end": "MAT.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 1566,
+   "text": "2 Tim. iv. 8",
+   "start": "2TI.4.8",
+   "end": "2TI.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.6",
+   "at": 1911,
+   "text": "Col. i. 24",
+   "start": "COL.1.24",
+   "end": "COL.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.7",
+   "at": 119,
+   "text": "Acts xii. 6",
+   "start": "ACT.12.6",
+   "end": "ACT.12.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.7",
+   "at": 962,
+   "text": "Philip. i. 23, 24",
+   "start": "PHP.1.23",
+   "end": "PHP.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.7",
+   "at": 1292,
+   "text": "Philip. i. 29",
+   "start": "PHP.1.29",
+   "end": "PHP.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.9",
+   "at": 122,
+   "text": "Acts xvi. 26",
+   "start": "ACT.16.26",
+   "end": "ACT.16.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.9",
+   "at": 658,
+   "text": "Acts xvi. 29",
+   "start": "ACT.16.29",
+   "end": "ACT.16.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.11",
+   "at": 530,
+   "text": "Rom. viii. 38, 39",
+   "start": "ROM.8.38",
+   "end": "ROM.8.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.12",
+   "at": 507,
+   "text": "Acts xvi. 28",
+   "start": "ACT.16.28",
+   "end": "ACT.16.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.14",
+   "at": 1334,
+   "text": "Matt. ix. 3–6",
+   "start": "MAT.9.3",
+   "end": "MAT.9.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.15",
+   "at": 178,
+   "text": "Luke xix. 22",
+   "start": "LUK.19.22",
+   "end": "LUK.19.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.15",
+   "at": 759,
+   "text": "Matt. ix. 6",
+   "start": "MAT.9.6",
+   "end": "MAT.9.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.18",
+   "at": 419,
+   "text": "Acts xvi. 29–31",
+   "start": "ACT.16.29",
+   "end": "ACT.16.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.18",
+   "at": 1147,
+   "text": "Acts xvi. 32, 33",
+   "start": "ACT.16.32",
+   "end": "ACT.16.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.19",
+   "at": 275,
+   "text": "Philem. x",
+   "start": "PHM.1.10",
+   "end": "PHM.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.20",
+   "at": 796,
+   "text": "Luke xv. 7",
+   "start": "LUK.15.7",
+   "end": "LUK.15.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.20",
+   "at": 908,
+   "text": "Matt. xviii. 20",
+   "start": "MAT.18.20",
+   "end": "MAT.18.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.21",
+   "at": 856,
+   "text": "Acts xii. 7",
+   "start": "ACT.12.7",
+   "end": "ACT.12.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.21",
+   "at": 1657,
+   "text": "Acts xii. 8–10",
+   "start": "ACT.12.8",
+   "end": "ACT.12.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.22",
+   "at": 1290,
+   "text": "Acts xii. 18–19",
+   "start": "ACT.12.18",
+   "end": "ACT.12.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.2",
+   "at": 357,
+   "text": "Acts xxvi. 29",
+   "start": "ACT.26.29",
+   "end": "ACT.26.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.2",
+   "at": 650,
+   "text": "2 Cor. xii. 9",
+   "start": "2CO.12.9",
+   "end": "2CO.12.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.2",
+   "at": 879,
+   "text": "1 Cor. iii. 2",
+   "start": "1CO.3.2",
+   "end": "1CO.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.2",
+   "at": 1150,
+   "text": "Heb. xiii. 3",
+   "start": "HEB.13.3",
+   "end": "HEB.13.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.3",
+   "at": 468,
+   "text": "2 Kings vi. 8–12",
+   "start": "2KI.6.8",
+   "end": "2KI.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.4",
+   "at": 69,
+   "text": "2 Kings vi. 13",
+   "start": "2KI.6.13",
+   "end": "2KI.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.4",
+   "at": 922,
+   "text": "2 Kings vi. 16, 17",
+   "start": "2KI.6.16",
+   "end": "2KI.6.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.4",
+   "at": 1347,
+   "text": "Ps. xxxiv. 7",
+   "start": "PSA.34.8",
+   "end": "PSA.34.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.4",
+   "at": 1457,
+   "text": "Ps. xci. 2",
+   "start": "PSA.91.2",
+   "end": "PSA.91.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.5",
+   "at": 141,
+   "text": "Acts xviii. 9, 10",
+   "start": "ACT.18.9",
+   "end": "ACT.18.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.5",
+   "at": 322,
+   "text": "Acts xxiii. 11",
+   "start": "ACT.23.11",
+   "end": "ACT.23.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.5",
+   "at": 1333,
+   "text": "Ps. cv. 18",
+   "start": "PSA.105.18",
+   "end": "PSA.105.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.6",
+   "at": 294,
+   "text": "Matt. xxii. 13",
+   "start": "MAT.22.13",
+   "end": "MAT.22.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.6",
+   "at": 781,
+   "text": "Eph. ii. 6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.6",
+   "at": 1536,
+   "text": "1 Cor. iv. 7",
+   "start": "1CO.4.7",
+   "end": "1CO.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.7",
+   "at": 378,
+   "text": "Matt. v. 3",
+   "start": "MAT.5.3",
+   "end": "MAT.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.8",
+   "at": 937,
+   "text": "1 Cor. iii. 3",
+   "start": "1CO.3.3",
+   "end": "1CO.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.4.1",
+   "at": 384,
+   "text": "ch. v. 2",
+   "start": "EPH.5.2",
+   "end": "EPH.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.4.1",
+   "at": 548,
+   "text": "Philip. ii. 5, 6",
+   "start": "PHP.2.5",
+   "end": "PHP.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.4-11.1",
+   "at": 1630,
+   "text": "Eph. ii. 6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "EPH.4.5",
+   "end": "EPH.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.1",
+   "at": 396,
+   "text": "John viii. 56",
+   "start": "JHN.8.56",
+   "end": "JHN.8.56",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.1",
+   "at": 511,
+   "text": "John v. 46",
+   "start": "JHN.5.46",
+   "end": "JHN.5.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.2",
+   "at": 472,
+   "text": "Isa. lix. 7",
+   "start": "ISA.59.7",
+   "end": "ISA.59.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.3",
+   "at": 990,
+   "text": "Acts xvi. 16, 17",
+   "start": "ACT.16.16",
+   "end": "ACT.16.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.3",
+   "at": 1160,
+   "text": "Rom. xvi. 20",
+   "start": "ROM.16.20",
+   "end": "ROM.16.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.4",
+   "at": 671,
+   "text": "Philip. iii. 20",
+   "start": "PHP.3.20",
+   "end": "PHP.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.6",
+   "at": 1523,
+   "text": "Gal. ii. 9",
+   "start": "GAL.2.9",
+   "end": "GAL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.8",
+   "at": 271,
+   "text": "Isa. xliii. 26",
+   "start": "ISA.43.26",
+   "end": "ISA.43.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.8",
+   "at": 1298,
+   "text": "Jonah iii. 4",
+   "start": "JON.3.4",
+   "end": "JON.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "EPH.4.8",
+   "end": "EPH.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.8.1",
+   "at": 248,
+   "text": "Ps. lxviii. 18",
+   "start": "PSA.68.19",
+   "end": "PSA.68.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.9.1",
+   "at": 0,
+   "text": "Ver. 9, 10",
+   "start": "EPH.4.9",
+   "end": "EPH.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.9.1",
+   "at": 367,
+   "text": "Philip. ii. 5–8",
+   "start": "PHP.2.5",
+   "end": "PHP.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.9.1",
+   "at": 716,
+   "text": "Philip. ii. 8, 9",
+   "start": "PHP.2.8",
+   "end": "PHP.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.9.1",
+   "at": 1087,
+   "text": "Ps. cxliii. 7",
+   "start": "PSA.143.7",
+   "end": "PSA.143.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.11.1",
+   "at": 0,
+   "text": "Ver. 11, 12",
+   "start": "EPH.4.11",
+   "end": "EPH.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.11.1",
+   "at": 302,
+   "text": "Philip. ii. 9",
+   "start": "PHP.2.9",
+   "end": "PHP.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.12.1",
+   "at": 196,
+   "text": "1 Cor. ix. 16",
+   "start": "1CO.9.16",
+   "end": "1CO.9.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.12.1",
+   "at": 1066,
+   "text": "1 Cor. xii. 18",
+   "start": "1CO.12.18",
+   "end": "1CO.12.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.13.1",
+   "at": 0,
+   "text": "Ver. 13",
+   "start": "EPH.4.13",
+   "end": "EPH.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.13.2",
+   "at": 881,
+   "text": "1 Cor. xiii. 11",
+   "start": "1CO.13.11",
+   "end": "1CO.13.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.13.2",
+   "at": 1101,
+   "text": "1 Cor. xiii. 9, 12",
+   "start": "1CO.13.9",
+   "end": "1CO.13.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.13.2",
+   "at": 1101,
+   "text": "1 Cor. xiii. 9, 12",
+   "start": "1CO.13.12",
+   "end": "1CO.13.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.13.2",
+   "at": 1328,
+   "text": "Heb. v. 14",
+   "start": "HEB.5.14",
+   "end": "HEB.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "EPH.4.14",
+   "end": "EPH.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.15-16.1",
+   "at": 0,
+   "text": "Ver. 15, 16",
+   "start": "EPH.4.15",
+   "end": "EPH.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.1",
+   "at": 1145,
+   "text": "1 Thess. iv. 5",
+   "start": "1TH.4.5",
+   "end": "1TH.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.2",
+   "at": 201,
+   "text": "Eccles. i. 2",
+   "start": "ECC.1.2",
+   "end": "ECC.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.2",
+   "at": 612,
+   "text": "Gen. i. 31",
+   "start": "GEN.1.31",
+   "end": "GEN.1.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.2",
+   "at": 898,
+   "text": "Eccles. ii. 4–8",
+   "start": "ECC.2.4",
+   "end": "ECC.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.2",
+   "at": 973,
+   "text": "Eccles. xii. 8",
+   "start": "ECC.12.8",
+   "end": "ECC.12.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.2",
+   "at": 1088,
+   "text": "Ps. xxxix. 6",
+   "start": "PSA.39.7",
+   "end": "PSA.39.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.3",
+   "at": 737,
+   "text": "1 Cor. xv. 32",
+   "start": "1CO.15.32",
+   "end": "1CO.15.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17.9",
+   "at": 1124,
+   "text": "Ps. liii. 5",
+   "start": "PSA.53.6",
+   "end": "PSA.53.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17-19.2",
+   "at": 70,
+   "text": "Rom. i. 28",
+   "start": "ROM.1.28",
+   "end": "ROM.1.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17-19.2",
+   "at": 559,
+   "text": "John iii. 20",
+   "start": "JHN.3.20",
+   "end": "JHN.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17-19.2",
+   "at": 887,
+   "text": "ver. 19",
+   "start": "EPH.4.19",
+   "end": "EPH.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17-19.2",
+   "at": 1699,
+   "text": "Ps. xxxvi. 1",
+   "start": "PSA.36.2",
+   "end": "PSA.36.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.17-19.3",
+   "at": 5,
+   "text": "Ps. xiv. 1",
+   "start": "PSA.14.1",
+   "end": "PSA.14.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.20.1",
+   "at": 0,
+   "text": "Ver. 20, 21",
+   "start": "EPH.4.20",
+   "end": "EPH.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.21.1",
+   "at": 241,
+   "text": "2 Thess. i. 6",
+   "start": "2TH.1.6",
+   "end": "2TH.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.22.1",
+   "at": 0,
+   "text": "Ver. 22",
+   "start": "EPH.4.22",
+   "end": "EPH.4.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.22.1",
+   "at": 309,
+   "text": "Tit. i. 16",
+   "start": "TIT.1.16",
+   "end": "TIT.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.22.2",
+   "at": 259,
+   "text": "Ps. cxlvi. 4",
+   "start": "PSA.146.4",
+   "end": "PSA.146.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.22.3",
+   "at": 436,
+   "text": "Rom. vii. 23",
+   "start": "ROM.7.23",
+   "end": "ROM.7.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "EPH.4.23",
+   "end": "EPH.4.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.24.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "EPH.4.24",
+   "end": "EPH.4.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.24.2",
+   "at": 372,
+   "text": "Matt. v. 20",
+   "start": "MAT.5.20",
+   "end": "MAT.5.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.24.3",
+   "at": 130,
+   "text": "Isa. lxi. 10",
+   "start": "ISA.61.10",
+   "end": "ISA.61.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.24.3",
+   "at": 487,
+   "text": "Ps. cix. 18",
+   "start": "PSA.109.18",
+   "end": "PSA.109.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.24.3",
+   "at": 566,
+   "text": "Ps. civ. 2",
+   "start": "PSA.104.2",
+   "end": "PSA.104.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.25.1",
+   "at": 1016,
+   "text": "Ps. xii. 2",
+   "start": "PSA.12.3",
+   "end": "PSA.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.28.1",
+   "at": 0,
+   "text": "Ver. 28",
+   "start": "EPH.4.28",
+   "end": "EPH.4.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.29.1",
+   "at": 0,
+   "text": "Ver. 29",
+   "start": "EPH.4.29",
+   "end": "EPH.4.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.29.1",
+   "at": 1268,
+   "text": "Ps. xii. 3",
+   "start": "PSA.12.4",
+   "end": "PSA.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.29.2",
+   "at": 1353,
+   "text": "Cant. i. 3",
+   "start": "SNG.1.3",
+   "end": "SNG.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.30.1",
+   "at": 0,
+   "text": "Ver. 30",
+   "start": "EPH.4.30",
+   "end": "EPH.4.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.30.1",
+   "at": 259,
+   "text": "1 Thess. iv. 8",
+   "start": "1TH.4.8",
+   "end": "1TH.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.30.4",
+   "at": 1196,
+   "text": "Matt. v. 22",
+   "start": "MAT.5.22",
+   "end": "MAT.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31.4",
+   "at": 1099,
+   "text": "2 Sam. xv. 6",
+   "start": "2SA.15.6",
+   "end": "2SA.15.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31.4",
+   "at": 1540,
+   "text": "Prov. x. 9",
+   "start": "PRO.10.9",
+   "end": "PRO.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31.5",
+   "at": 611,
+   "text": "1 Cor. iii. 18",
+   "start": "1CO.3.18",
+   "end": "1CO.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31.5",
+   "at": 785,
+   "text": "Acts ii. 46, 47",
+   "start": "ACT.2.46",
+   "end": "ACT.2.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31.5",
+   "at": 1420,
+   "text": "Wisd. i. 4",
+   "start": "WIS.1.4",
+   "end": "WIS.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31.11",
+   "at": 288,
+   "text": "1 Cor. xi. 5–15",
+   "start": "1CO.11.5",
+   "end": "1CO.11.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31.11",
+   "at": 1440,
+   "text": "Matt. vii. 2",
+   "start": "MAT.7.2",
+   "end": "MAT.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.31-32.2",
+   "at": 697,
+   "text": "Matt. xxv. 34",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.32.1",
+   "at": 659,
+   "text": "Matt. vi. 14",
+   "start": "MAT.6.14",
+   "end": "MAT.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.32.1",
+   "at": 732,
+   "text": "Matt. vi. 15",
+   "start": "MAT.6.15",
+   "end": "MAT.6.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.32.1",
+   "at": 1308,
+   "text": "Matt. v. 45",
+   "start": "MAT.5.45",
+   "end": "MAT.5.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.2.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "EPH.5.2",
+   "end": "EPH.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.3.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "EPH.5.3",
+   "end": "EPH.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.3.1",
+   "at": 306,
+   "text": "Ex. xx. 13",
+   "start": "EXO.20.13",
+   "end": "EXO.20.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.3.1",
+   "at": 392,
+   "text": "Ex. xx. 14",
+   "start": "EXO.20.14",
+   "end": "EXO.20.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "EPH.5.4",
+   "end": "EPH.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.1",
+   "at": 432,
+   "text": "1 Cor. v. 1",
+   "start": "1CO.5.1",
+   "end": "1CO.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.2",
+   "at": 375,
+   "text": "1 Pet. v. 8",
+   "start": "1PE.5.8",
+   "end": "1PE.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.2",
+   "at": 948,
+   "text": "Acts xx. 31",
+   "start": "ACT.20.31",
+   "end": "ACT.20.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.2",
+   "at": 1285,
+   "text": "2 Cor. ii. 4",
+   "start": "2CO.2.4",
+   "end": "2CO.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.2",
+   "at": 1388,
+   "text": "2 Cor. xi. 29",
+   "start": "2CO.11.29",
+   "end": "2CO.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.2",
+   "at": 1569,
+   "text": "2 Cor. v. 4",
+   "start": "2CO.5.4",
+   "end": "2CO.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.4.3",
+   "at": 1070,
+   "text": "John xvi. 20",
+   "start": "JHN.16.20",
+   "end": "JHN.16.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.5.1",
+   "at": 400,
+   "text": "Jer. xxxviii. 4",
+   "start": "JER.38.4",
+   "end": "JER.38.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.5.1",
+   "at": 592,
+   "text": "Ezek. xiii. 19",
+   "start": "EZK.13.19",
+   "end": "EZK.13.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.7-8.1",
+   "at": 0,
+   "text": "Ver. 7, 8",
+   "start": "EPH.5.7",
+   "end": "EPH.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.7-8.1",
+   "at": 523,
+   "text": "Rom. vi. 21",
+   "start": "ROM.6.21",
+   "end": "ROM.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.7-8.1",
+   "at": 731,
+   "text": "Heb. x. 29",
+   "start": "HEB.10.29",
+   "end": "HEB.10.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.9-10.1",
+   "at": 0,
+   "text": "Ver. 9, 10",
+   "start": "EPH.5.9",
+   "end": "EPH.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.11-13.1",
+   "at": 0,
+   "text": "Ver. 11, 12, 13",
+   "start": "EPH.5.11",
+   "end": "EPH.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.11-13.1",
+   "at": 729,
+   "text": "Matt. vii. 1, 3",
+   "start": "MAT.7.1",
+   "end": "MAT.7.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.11-13.1",
+   "at": 729,
+   "text": "Matt. vii. 1, 3",
+   "start": "MAT.7.3",
+   "end": "MAT.7.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "EPH.5.14",
+   "end": "EPH.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.1",
+   "at": 620,
+   "text": "John iii. 20",
+   "start": "JHN.3.20",
+   "end": "JHN.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.1",
+   "at": 1087,
+   "text": "Matt. xxii. 32",
+   "start": "MAT.22.32",
+   "end": "MAT.22.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.2",
+   "at": 383,
+   "text": "Matt. vi. 24",
+   "start": "MAT.6.24",
+   "end": "MAT.6.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.2",
+   "at": 1187,
+   "text": "Ps. xxxiv. 8",
+   "start": "PSA.34.9",
+   "end": "PSA.34.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.5",
+   "at": 1156,
+   "text": "Ezek. xviii. 4",
+   "start": "EZK.18.4",
+   "end": "EZK.18.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.7",
+   "at": 297,
+   "text": "Rom. i. 25",
+   "start": "ROM.1.25",
+   "end": "ROM.1.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.8",
+   "at": 83,
+   "text": "Wisd. xiv. 16",
+   "start": "WIS.14.16",
+   "end": "WIS.14.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.8",
+   "at": 442,
+   "text": "Philip. iii. 19",
+   "start": "PHP.3.19",
+   "end": "PHP.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.8",
+   "at": 1272,
+   "text": "Gen. vi. 2",
+   "start": "GEN.6.2",
+   "end": "GEN.6.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.15-16.1",
+   "at": 472,
+   "text": "Matt. x. 16",
+   "start": "MAT.10.16",
+   "end": "MAT.10.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.15-16.1",
+   "at": 1217,
+   "text": "Matt. x. 37",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.15-16.1",
+   "at": 1914,
+   "text": "Rom. xiii. 7",
+   "start": "ROM.13.7",
+   "end": "ROM.13.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.15-16.3",
+   "at": 481,
+   "text": "Matt. vi. 34",
+   "start": "MAT.6.34",
+   "end": "MAT.6.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.17.1",
+   "at": 0,
+   "text": "Ver. 17, 18",
+   "start": "EPH.5.17",
+   "end": "EPH.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.17.1",
+   "at": 1109,
+   "text": "Prov. xxxi. 6",
+   "start": "PRO.31.6",
+   "end": "PRO.31.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.17.1",
+   "at": 1260,
+   "text": "Ps. civ. 15",
+   "start": "PSA.104.15",
+   "end": "PSA.104.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.18-19.1",
+   "at": 0,
+   "text": "Ver. 18, 19, 20, 21",
+   "start": "EPH.5.18",
+   "end": "EPH.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.1",
+   "at": 246,
+   "text": "Philip. iv. 6",
+   "start": "PHP.4.6",
+   "end": "PHP.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.2",
+   "at": 289,
+   "text": "Ecclus. ii. 4",
+   "start": "SIR.2.4",
+   "end": "SIR.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.3",
+   "at": 566,
+   "text": "Job i. 10, 11",
+   "start": "JOB.1.10",
+   "end": "JOB.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.3",
+   "at": 1474,
+   "text": "Matt. vii. 9, 11",
+   "start": "MAT.7.9",
+   "end": "MAT.7.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.3",
+   "at": 1474,
+   "text": "Matt. vii. 9, 11",
+   "start": "MAT.7.11",
+   "end": "MAT.7.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.3",
+   "at": 1705,
+   "text": "Isa. xlix. 15",
+   "start": "ISA.49.15",
+   "end": "ISA.49.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.4",
+   "at": 194,
+   "text": "Ps. xvi. 2",
+   "start": "PSA.16.2",
+   "end": "PSA.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.20-21.11",
+   "at": 1667,
+   "text": "1 Cor. xii. 18",
+   "start": "1CO.12.18",
+   "end": "1CO.12.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.1",
+   "at": 449,
+   "text": "Ecclus. xxv. 1",
+   "start": "SIR.25.1",
+   "end": "SIR.25.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.1",
+   "at": 575,
+   "text": "Ecclus. xl. 23",
+   "start": "SIR.40.23",
+   "end": "SIR.40.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.1",
+   "at": 768,
+   "text": "Gen. i. 27",
+   "start": "GEN.1.27",
+   "end": "GEN.1.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.1",
+   "at": 830,
+   "text": "Gal. iii. 28",
+   "start": "GAL.3.28",
+   "end": "GAL.3.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.1",
+   "at": 1286,
+   "text": "2 Sam. i. 26",
+   "start": "2SA.1.26",
+   "end": "2SA.1.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.4",
+   "at": 141,
+   "text": "Luke xiv. 26",
+   "start": "LUK.14.26",
+   "end": "LUK.14.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.4",
+   "at": 836,
+   "text": "Rom. xiii. 2",
+   "start": "ROM.13.2",
+   "end": "ROM.13.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.23-24.1",
+   "at": 0,
+   "text": "Ver. 23, 24",
+   "start": "EPH.5.23",
+   "end": "EPH.5.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.25.1",
+   "at": 0,
+   "text": "Ver. 25",
+   "start": "EPH.5.25",
+   "end": "EPH.5.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26.1",
+   "at": 0,
+   "text": "Ver. 26",
+   "start": "EPH.5.26",
+   "end": "EPH.5.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26.1",
+   "at": 563,
+   "text": "Eph. v. 8",
+   "start": "EPH.5.8",
+   "end": "EPH.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26.1",
+   "at": 719,
+   "text": "Tit. iii. 3",
+   "start": "TIT.3.3",
+   "end": "TIT.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26.1",
+   "at": 1155,
+   "text": "Rom. v. 7",
+   "start": "ROM.5.7",
+   "end": "ROM.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26.1",
+   "at": 1237,
+   "text": "Rom. v. 8",
+   "start": "ROM.5.8",
+   "end": "ROM.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26-27.1",
+   "at": 0,
+   "text": "Ver. 26, 27",
+   "start": "EPH.5.26",
+   "end": "EPH.5.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26-27.1",
+   "at": 434,
+   "text": "Matt. xxviii. 19",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.26-27.1",
+   "at": 1039,
+   "text": "Ecclus. xi. 3",
+   "start": "SIR.11.3",
+   "end": "SIR.11.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.28.1",
+   "at": 0,
+   "text": "Ver. 28",
+   "start": "EPH.5.28",
+   "end": "EPH.5.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.29.1",
+   "at": 0,
+   "text": "Ver. 29",
+   "start": "EPH.5.29",
+   "end": "EPH.5.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.29.1",
+   "at": 227,
+   "text": "Gen. ii. 23",
+   "start": "GEN.2.23",
+   "end": "GEN.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.29.1",
+   "at": 351,
+   "text": "Gen. ii. 24",
+   "start": "GEN.2.24",
+   "end": "GEN.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.30.1",
+   "at": 0,
+   "text": "Ver. 30",
+   "start": "EPH.5.30",
+   "end": "EPH.5.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.31.1",
+   "at": 0,
+   "text": "Ver. 31",
+   "start": "EPH.5.31",
+   "end": "EPH.5.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.31.1",
+   "at": 1401,
+   "text": "1 Cor. xi. 3",
+   "start": "1CO.11.3",
+   "end": "1CO.11.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.32.1",
+   "at": 0,
+   "text": "Ver. 32",
+   "start": "EPH.5.32",
+   "end": "EPH.5.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.32.1",
+   "at": 416,
+   "text": "1 Cor. vi. 17",
+   "start": "1CO.6.17",
+   "end": "1CO.6.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.1",
+   "at": 0,
+   "text": "Ver. 33",
+   "start": "EPH.5.33",
+   "end": "EPH.5.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.2",
+   "at": 821,
+   "text": "Acts iv. 32",
+   "start": "ACT.4.32",
+   "end": "ACT.4.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.2",
+   "at": 1192,
+   "text": "Ver. 31",
+   "start": "EPH.5.31",
+   "end": "EPH.5.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.4",
+   "at": 344,
+   "text": "Gen. xviii. 11",
+   "start": "GEN.18.11",
+   "end": "GEN.18.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.4",
+   "at": 591,
+   "text": "1 Cor. vi. 17",
+   "start": "1CO.6.17",
+   "end": "1CO.6.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.4",
+   "at": 1243,
+   "text": "Ps. xlv. 10, 11",
+   "start": "PSA.45.11",
+   "end": "PSA.45.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.4",
+   "at": 1334,
+   "text": "John xvi. 28",
+   "start": "JHN.16.28",
+   "end": "JHN.16.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.5",
+   "at": 283,
+   "text": "ver. 23",
+   "start": "EPH.5.23",
+   "end": "EPH.5.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.5",
+   "at": 1029,
+   "text": "1 Cor. vii. 15",
+   "start": "1CO.7.15",
+   "end": "1CO.7.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.7",
+   "at": 1591,
+   "text": "1 Cor. xiv. 35",
+   "start": "1CO.14.35",
+   "end": "1CO.14.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.8",
+   "at": 95,
+   "text": "Gen. xiv. 14",
+   "start": "GEN.14.14",
+   "end": "GEN.14.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.8",
+   "at": 370,
+   "text": "Gen. xviii. 12",
+   "start": "GEN.18.12",
+   "end": "GEN.18.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.8",
+   "at": 826,
+   "text": "Gen. xxiv. 1–67",
+   "start": "GEN.24.1",
+   "end": "GEN.24.67",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "EPH.6.4",
+   "end": "EPH.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.4.2",
+   "at": 1340,
+   "text": "1 Sam. i. 24",
+   "start": "1SA.1.24",
+   "end": "1SA.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.4.9",
+   "at": 968,
+   "text": "1 Cor. vii. 26",
+   "start": "1CO.7.26",
+   "end": "1CO.7.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.5-7.3",
+   "at": 1284,
+   "text": "Matt. v. 39",
+   "start": "MAT.5.39",
+   "end": "MAT.5.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.5-7.4",
+   "at": 95,
+   "text": "Gal. i. 10",
+   "start": "GAL.1.10",
+   "end": "GAL.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.5-7.4",
+   "at": 882,
+   "text": "2 Cor. iv. 5",
+   "start": "2CO.4.5",
+   "end": "2CO.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.9.1",
+   "at": 0,
+   "text": "Ver. 9",
+   "start": "EPH.6.9",
+   "end": "EPH.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.9.1",
+   "at": 749,
+   "text": "Matt. vii. 2",
+   "start": "MAT.7.2",
+   "end": "MAT.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.9.1",
+   "at": 848,
+   "text": "Matt. xviii. 32",
+   "start": "MAT.18.32",
+   "end": "MAT.18.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.10.1",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "EPH.6.10",
+   "end": "EPH.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.11.1",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "EPH.6.11",
+   "end": "EPH.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.12.1",
+   "at": 0,
+   "text": "Ver. 12",
+   "start": "EPH.6.12",
+   "end": "EPH.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.12.1",
+   "at": 1476,
+   "text": "Eph. v. 8",
+   "start": "EPH.5.8",
+   "end": "EPH.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.12.2",
+   "at": 235,
+   "text": "John xvii. 16",
+   "start": "JHN.17.16",
+   "end": "JHN.17.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.12.2",
+   "at": 428,
+   "text": "John vii. 7",
+   "start": "JHN.7.7",
+   "end": "JHN.7.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.13.1",
+   "at": 0,
+   "text": "Ver. 13",
+   "start": "EPH.6.13",
+   "end": "EPH.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.13.1",
+   "at": 234,
+   "text": "Gal. i. 4",
+   "start": "GAL.1.4",
+   "end": "GAL.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.1",
+   "at": 1102,
+   "text": "1 Cor. xvi. 13",
+   "start": "1CO.16.13",
+   "end": "1CO.16.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.1",
+   "at": 1160,
+   "text": "Philip. iv. 1",
+   "start": "PHP.4.1",
+   "end": "PHP.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.1",
+   "at": 1249,
+   "text": "1 Cor. x. 12",
+   "start": "1CO.10.12",
+   "end": "1CO.10.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.1",
+   "at": 1326,
+   "text": "Eph. vi. 13",
+   "start": "EPH.6.13",
+   "end": "EPH.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.5",
+   "at": 1377,
+   "text": "Luke xii. 35",
+   "start": "LUK.12.35",
+   "end": "LUK.12.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.5",
+   "at": 1512,
+   "text": "Ex. xii. 11",
+   "start": "EXO.12.11",
+   "end": "EXO.12.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.6",
+   "at": 1467,
+   "text": "1 Cor. v. 7",
+   "start": "1CO.5.7",
+   "end": "1CO.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.7",
+   "at": 130,
+   "text": "Gal. iv. 26",
+   "start": "GAL.4.26",
+   "end": "GAL.4.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.7",
+   "at": 579,
+   "text": "Philip. iii. 20",
+   "start": "PHP.3.20",
+   "end": "PHP.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.7",
+   "at": 734,
+   "text": "Ps. cviii. 1",
+   "start": "PSA.108.2",
+   "end": "PSA.108.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.7",
+   "at": 1076,
+   "text": "Job xxxviii. 3",
+   "start": "JOB.38.3",
+   "end": "JOB.38.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.7",
+   "at": 1219,
+   "text": "Ezek. ix. 11",
+   "start": "EZK.9.11",
+   "end": "EZK.9.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.7",
+   "at": 1300,
+   "text": "Rev. xv. 6",
+   "start": "REV.15.6",
+   "end": "REV.15.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.8",
+   "at": 687,
+   "text": "Rev. xx. 9",
+   "start": "REV.20.9",
+   "end": "REV.20.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.8",
+   "at": 927,
+   "text": "Deut. viii. 15",
+   "start": "DEU.8.15",
+   "end": "DEU.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.8",
+   "at": 996,
+   "text": "Jer. ii. 6",
+   "start": "JER.2.6",
+   "end": "JER.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.8",
+   "at": 1225,
+   "text": "Matt. iii. 7",
+   "start": "MAT.3.7",
+   "end": "MAT.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.9",
+   "at": 1145,
+   "text": "Matt. v. 6",
+   "start": "MAT.5.6",
+   "end": "MAT.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.15.1",
+   "at": 656,
+   "text": "Ps. x. 17",
+   "start": "PSA.10.17",
+   "end": "PSA.10.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.16.1",
+   "at": 322,
+   "text": "Matt. xvii. 20",
+   "start": "MAT.17.20",
+   "end": "MAT.17.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.18-20.1",
+   "at": 0,
+   "text": "Ver. 18, 19, 20",
+   "start": "EPH.6.18",
+   "end": "EPH.6.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.18-20.1",
+   "at": 591,
+   "text": "Heb. iv. 12",
+   "start": "HEB.4.12",
+   "end": "HEB.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.18-20.1",
+   "at": 941,
+   "text": "Matt. vi. 7",
+   "start": "MAT.6.7",
+   "end": "MAT.6.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.18-20.1",
+   "at": 1573,
+   "text": "Matt. x. 19",
+   "start": "MAT.10.19",
+   "end": "MAT.10.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.18-20.2",
+   "at": 120,
+   "text": "Acts xii. 5",
+   "start": "ACT.12.5",
+   "end": "ACT.12.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.21.1",
+   "at": 0,
+   "text": "Ver. 21",
+   "start": "EPH.6.21",
+   "end": "EPH.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.1",
+   "at": 0,
+   "text": "Ver. 22",
+   "start": "EPH.6.22",
+   "end": "EPH.6.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.1",
+   "at": 516,
+   "text": "Ps. cix. 19",
+   "start": "PSA.109.19",
+   "end": "PSA.109.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.1",
+   "at": 622,
+   "text": "Isa. lix. 17",
+   "start": "ISA.59.17",
+   "end": "ISA.59.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.1",
+   "at": 860,
+   "text": "Prov. xxviii. 1",
+   "start": "PRO.28.1",
+   "end": "PRO.28.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.1",
+   "at": 1123,
+   "text": "Isa. lii. 7",
+   "start": "ISA.52.7",
+   "end": "ISA.52.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.2",
+   "at": 143,
+   "text": "Matt. iii. 3",
+   "start": "MAT.3.3",
+   "end": "MAT.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.2",
+   "at": 433,
+   "text": "Eph. v. 15",
+   "start": "EPH.5.15",
+   "end": "EPH.5.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.2",
+   "at": 1493,
+   "text": "Heb. xi. 6",
+   "start": "HEB.11.6",
+   "end": "HEB.11.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.3",
+   "at": 845,
+   "text": "Rom. viii. 18",
+   "start": "ROM.8.18",
+   "end": "ROM.8.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.4",
+   "at": 1232,
+   "text": "2 Cor. x. 5",
+   "start": "2CO.10.5",
+   "end": "2CO.10.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.4",
+   "at": 1583,
+   "text": "Isa. xxvii. 1",
+   "start": "ISA.27.1",
+   "end": "ISA.27.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.5",
+   "at": 490,
+   "text": "1 Thess. v. 17",
+   "start": "1TH.5.17",
+   "end": "1TH.5.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.5",
+   "at": 583,
+   "text": "Luke xviii. 1–7",
+   "start": "LUK.18.1",
+   "end": "LUK.18.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.5",
+   "at": 709,
+   "text": "Luke xi. 5–8",
+   "start": "LUK.11.5",
+   "end": "LUK.11.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.5",
+   "at": 772,
+   "text": "Mark vii. 25–30",
+   "start": "MRK.7.25",
+   "end": "MRK.7.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.6",
+   "at": 486,
+   "text": "Matt. xv. 27",
+   "start": "MAT.15.27",
+   "end": "MAT.15.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.6",
+   "at": 699,
+   "text": "Luke xviii. 1–7",
+   "start": "LUK.18.1",
+   "end": "LUK.18.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.6",
+   "at": 886,
+   "text": "Luke xi. 5–8",
+   "start": "LUK.11.5",
+   "end": "LUK.11.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.7",
+   "at": 122,
+   "text": "1 Sam. i. 11",
+   "start": "1SA.1.11",
+   "end": "1SA.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.7",
+   "at": 238,
+   "text": "1 Sam. i. 9",
+   "start": "1SA.1.9",
+   "end": "1SA.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.7",
+   "at": 936,
+   "text": "1 Sam. i. 10",
+   "start": "1SA.1.10",
+   "end": "1SA.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.7",
+   "at": 1464,
+   "text": "1 Sam. i. 11",
+   "start": "1SA.1.11",
+   "end": "1SA.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.8",
+   "at": 114,
+   "text": "1 Sam. i. 13",
+   "start": "1SA.1.13",
+   "end": "1SA.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.8",
+   "at": 793,
+   "text": "ver. 5, 6",
+   "start": "1SA.1.5",
+   "end": "1SA.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.8",
+   "at": 973,
+   "text": "ver. 8",
+   "start": "1SA.1.8",
+   "end": "1SA.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.9",
+   "at": 111,
+   "text": "Ver. 13",
+   "start": "1SA.1.13",
+   "end": "1SA.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.9",
+   "at": 303,
+   "text": "Ver. 16",
+   "start": "1SA.1.16",
+   "end": "1SA.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.9",
+   "at": 579,
+   "text": "2 Cor. vii. 10",
+   "start": "2CO.7.10",
+   "end": "2CO.7.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.9",
+   "at": 1001,
+   "text": "Gen. xxv. 21",
+   "start": "GEN.25.21",
+   "end": "GEN.25.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "EPH.6.23",
+   "end": "EPH.6.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.24.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "EPH.6.24",
+   "end": "EPH.6.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.24.2",
+   "at": 489,
+   "text": "2 Cor. xi. 3",
+   "start": "2CO.11.3",
+   "end": "2CO.11.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.24.2",
+   "at": 1847,
+   "text": "Gen. vi. 12",
+   "start": "GEN.6.12",
+   "end": "GEN.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.24.2",
+   "at": 1902,
+   "text": "Ex. xviii. 18",
+   "start": "EXO.18.18",
+   "end": "EXO.18.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.24.2",
+   "at": 1956,
+   "text": "2 Tim. iii. 8",
+   "start": "2TI.3.8",
+   "end": "2TI.3.8",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}
