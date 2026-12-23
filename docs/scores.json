@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 66262,
-   "marked": 61678,
-   "right": 58582,
-   "caught": 59724,
+   "found": 70948,
+   "marked": 65931,
+   "right": 62690,
+   "caught": 63926,
    "precision": 0.884,
-   "recall": 0.968
+   "recall": 0.97
   },
   "works": {
    "augustine": {
@@ -250,6 +250,14 @@
     "precision": 0.945,
     "recall": 0.985
    },
+   "henry-job": {
+    "found": 2370,
+    "marked": 2272,
+    "right": 2232,
+    "caught": 2231,
+    "precision": 0.942,
+    "recall": 0.982
+   },
    "henry-luke": {
     "found": 1741,
     "marked": 1682,
@@ -353,6 +361,14 @@
     "caught": 5904,
     "precision": 0.881,
     "recall": 0.996
+   },
+   "jfb-job": {
+    "found": 2316,
+    "marked": 1981,
+    "right": 1876,
+    "caught": 1971,
+    "precision": 0.81,
+    "recall": 0.995
    },
    "jfb-luke": {
     "found": 1075,

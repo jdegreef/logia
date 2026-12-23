@@ -1,0 +1,27 @@
+{
+ "work": "jfb-job",
+ "book": "JOB",
+ "mentions": [
+  {
+   "in": "jfb-job.JOB.4.21.1",
+   "at": 627,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-job.JOB.19.27.1",
+   "at": 136,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-job.JOB.33.24.1",
+   "at": 758,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  }
+ ]
+}
