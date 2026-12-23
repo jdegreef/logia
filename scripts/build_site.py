@@ -588,7 +588,7 @@ class Library:
         return out
 
     def parallels_on(self, book, chapter, verse):
-        """Wesley's lists of parallel places on a verse: [{author, links}]."""
+        """The lists of parallel places on a verse (Wesley's, and JFB's in brackets): [{author, links}]."""
         out = []
         for p in self.parallels.get((book, chapter, verse), []):
             out.append({"author": self.author_of(p["work"])["name"],
