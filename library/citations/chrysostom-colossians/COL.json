@@ -1,0 +1,2364 @@
+{
+ "work": "chrysostom-colossians",
+ "book": "COL",
+ "citations": [
+  {
+   "in": "chrysostom-colossians.COL.1.1.1",
+   "at": 583,
+   "text": "Col. iv. 3, 4",
+   "start": "COL.4.3",
+   "end": "COL.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.1",
+   "at": 907,
+   "text": "ver. 9",
+   "start": "PHM.1.9",
+   "end": "PHM.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.1",
+   "at": 1050,
+   "text": "Col. iv. 9",
+   "start": "COL.4.9",
+   "end": "COL.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.1",
+   "at": 1255,
+   "text": "Col. i. 23",
+   "start": "COL.1.23",
+   "end": "COL.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.1",
+   "at": 1486,
+   "text": "2 Tim. iv. 6",
+   "start": "2TI.4.6",
+   "end": "2TI.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 341,
+   "text": "Ver. 10",
+   "start": "PHM.1.10",
+   "end": "PHM.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 566,
+   "text": "Ver. 2",
+   "start": "PHM.1.2",
+   "end": "PHM.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 610,
+   "text": "Col. iv. 17",
+   "start": "COL.4.17",
+   "end": "COL.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 953,
+   "text": "Col. ii. 1, 5",
+   "start": "COL.2.1",
+   "end": "COL.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 953,
+   "text": "Col. ii. 1, 5",
+   "start": "COL.2.5",
+   "end": "COL.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 1373,
+   "text": "1 Cor. v. 3",
+   "start": "1CO.5.3",
+   "end": "1CO.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 1492,
+   "text": "1 Cor. iv. 19",
+   "start": "1CO.4.19",
+   "end": "1CO.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 1592,
+   "text": "Philip. ii. 12",
+   "start": "PHP.2.12",
+   "end": "PHP.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 1608,
+   "text": "Gal. iv. 18",
+   "start": "GAL.4.18",
+   "end": "GAL.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.3",
+   "at": 623,
+   "text": "Col. iv. 16",
+   "start": "COL.4.16",
+   "end": "COL.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.3.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "COL.1.3",
+   "end": "COL.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "COL.1.4",
+   "end": "COL.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.4.1",
+   "at": 269,
+   "text": "Matt. i. 21",
+   "start": "MAT.1.21",
+   "end": "MAT.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.4.1",
+   "at": 285,
+   "text": "Ver. 4",
+   "start": "COL.1.4",
+   "end": "COL.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "COL.1.5",
+   "end": "COL.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "COL.1.6",
+   "end": "COL.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.7-8.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "COL.1.7",
+   "end": "COL.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.7-8.3",
+   "at": 141,
+   "text": "Rom. ix. 3",
+   "start": "ROM.9.3",
+   "end": "ROM.9.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.7-8.3",
+   "at": 336,
+   "text": "Philip. i. 23, 24",
+   "start": "PHP.1.23",
+   "end": "PHP.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.7-8.3",
+   "at": 525,
+   "text": "1 Thess. ii. 17",
+   "start": "1TH.2.17",
+   "end": "1TH.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.7-8.3",
+   "at": 1582,
+   "text": "Ex. xvii. 4",
+   "start": "EXO.17.4",
+   "end": "EXO.17.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.9-11.2",
+   "at": 555,
+   "text": "ver. 11",
+   "start": "COL.1.11",
+   "end": "COL.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.9-11.4",
+   "at": 1191,
+   "text": "Gal. i. 6",
+   "start": "GAL.1.6",
+   "end": "GAL.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.9-11.6",
+   "at": 785,
+   "text": "ver. 12",
+   "start": "COL.1.12",
+   "end": "COL.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.9-11.6",
+   "at": 1035,
+   "text": "ver. 5",
+   "start": "COL.1.5",
+   "end": "COL.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.9-11.7",
+   "at": 354,
+   "text": "Job i. 21",
+   "start": "JOB.1.21",
+   "end": "JOB.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.12.1",
+   "at": 1222,
+   "text": "Luke xvii. 10",
+   "start": "LUK.17.10",
+   "end": "LUK.17.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.13-14.1",
+   "at": 0,
+   "text": "Ver. 13",
+   "start": "COL.1.13",
+   "end": "COL.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "COL.1.15",
+   "end": "COL.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15.4",
+   "at": 311,
+   "text": "Jer. xxi. 11",
+   "start": "JER.21.11",
+   "end": "JER.21.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15.4",
+   "at": 325,
+   "text": "xxvii. 12",
+   "start": "JER.27.12",
+   "end": "JER.27.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15.4",
+   "at": 584,
+   "text": "Isa. v. 18, 19",
+   "start": "ISA.5.18",
+   "end": "ISA.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15.5",
+   "at": 1406,
+   "text": "1 Cor. xv. 32",
+   "start": "1CO.15.32",
+   "end": "1CO.15.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15-16.3",
+   "at": 299,
+   "text": "Heb. ii. 17",
+   "start": "HEB.2.17",
+   "end": "HEB.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15-16.3",
+   "at": 1027,
+   "text": "Col. i. 18",
+   "start": "COL.1.18",
+   "end": "COL.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15-16.3",
+   "at": 1039,
+   "text": "Rom. viii. 29",
+   "start": "ROM.8.29",
+   "end": "ROM.8.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15-16.4",
+   "at": 1459,
+   "text": "1 Cor. iii. 10",
+   "start": "1CO.3.10",
+   "end": "1CO.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.18.2",
+   "at": 0,
+   "text": "Ver. 18",
+   "start": "COL.1.18",
+   "end": "COL.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.18.2",
+   "at": 450,
+   "text": "1 Cor. xv. 45",
+   "start": "1CO.15.45",
+   "end": "1CO.15.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.1",
+   "at": 0,
+   "text": "Ver. 19, 20",
+   "start": "COL.1.19",
+   "end": "COL.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.2",
+   "at": 266,
+   "text": "2 Cor. v. 18",
+   "start": "2CO.5.18",
+   "end": "2CO.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.3",
+   "at": 403,
+   "text": "Matt. vi. 10",
+   "start": "MAT.6.10",
+   "end": "MAT.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.3",
+   "at": 649,
+   "text": "Eph. i. 10",
+   "start": "EPH.1.10",
+   "end": "EPH.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.3",
+   "at": 1073,
+   "text": "2 Cor. xii. 2",
+   "start": "2CO.12.2",
+   "end": "2CO.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 477,
+   "text": "Ex. xxiii. 20",
+   "start": "EXO.23.20",
+   "end": "EXO.23.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 561,
+   "text": "2 Sam. xxiv. 16",
+   "start": "2SA.24.16",
+   "end": "2SA.24.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 629,
+   "text": "Gen. xix. 13",
+   "start": "GEN.19.13",
+   "end": "GEN.19.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 1066,
+   "text": "Eph. ii. 14",
+   "start": "EPH.2.14",
+   "end": "EPH.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 1079,
+   "text": "Deut. xxxii. 8",
+   "start": "DEU.32.8",
+   "end": "DEU.32.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 1471,
+   "text": "Matt. xviii. 10",
+   "start": "MAT.18.10",
+   "end": "MAT.18.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 1684,
+   "text": "Gen. xlviii. 15, 16",
+   "start": "GEN.48.15",
+   "end": "GEN.48.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.21.1",
+   "at": 416,
+   "text": "v. 13",
+   "start": "COL.1.13",
+   "end": "COL.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.22.1",
+   "at": 467,
+   "text": "ver. 12",
+   "start": "COL.1.12",
+   "end": "COL.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "COL.1.23",
+   "end": "COL.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.23.1",
+   "at": 1409,
+   "text": "ver. 6",
+   "start": "COL.1.6",
+   "end": "COL.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "COL.1.24",
+   "end": "COL.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.2",
+   "at": 663,
+   "text": "2 Cor. v. 20",
+   "start": "2CO.5.20",
+   "end": "2CO.5.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.2",
+   "at": 1276,
+   "text": "Rom. viii. 34",
+   "start": "ROM.8.34",
+   "end": "ROM.8.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.6",
+   "at": 1066,
+   "text": "Heb. x. 1",
+   "start": "HEB.10.1",
+   "end": "HEB.10.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.7",
+   "at": 458,
+   "text": "Ex. xvi. 3",
+   "start": "EXO.16.3",
+   "end": "EXO.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.7",
+   "at": 553,
+   "text": "Ex. xxxii. 19",
+   "start": "EXO.32.19",
+   "end": "EXO.32.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.8",
+   "at": 554,
+   "text": "Deut. xxxii. 15",
+   "start": "DEU.32.15",
+   "end": "DEU.32.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.8",
+   "at": 1138,
+   "text": "Ex. xxiv. 7",
+   "start": "EXO.24.7",
+   "end": "EXO.24.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.9",
+   "at": 196,
+   "text": "Lev. xxiv. 20",
+   "start": "LEV.24.20",
+   "end": "LEV.24.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.9",
+   "at": 1129,
+   "text": "Ex. xxiii. 22",
+   "start": "EXO.23.22",
+   "end": "EXO.23.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.10",
+   "at": 103,
+   "text": "Ex. xvi. 3",
+   "start": "EXO.16.3",
+   "end": "EXO.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.10",
+   "at": 115,
+   "text": "Num. xi. 4, 5",
+   "start": "NUM.11.4",
+   "end": "NUM.11.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.24-25.10",
+   "at": 460,
+   "text": "Deut. xxiii. 13",
+   "start": "DEU.23.14",
+   "end": "DEU.23.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.1",
+   "at": 786,
+   "text": "Eph. iii. 5, 9, 10",
+   "start": "EPH.3.5",
+   "end": "EPH.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.1",
+   "at": 786,
+   "text": "Eph. iii. 5, 9, 10",
+   "start": "EPH.3.9",
+   "end": "EPH.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.1",
+   "at": 1219,
+   "text": "Eph. iii. 9",
+   "start": "EPH.3.9",
+   "end": "EPH.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.1",
+   "at": 1314,
+   "text": "Ps. xc. 2",
+   "start": "PSA.90.2",
+   "end": "PSA.90.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.2",
+   "at": 897,
+   "text": "Rom. xv. 9",
+   "start": "ROM.15.9",
+   "end": "ROM.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.27-29.2",
+   "at": 19,
+   "text": "Ver. 29",
+   "start": "COL.1.29",
+   "end": "COL.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.27-29.2",
+   "at": 528,
+   "text": "Ver. 1",
+   "start": "COL.1.1",
+   "end": "COL.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.27-29.2",
+   "at": 762,
+   "text": "Chap. ii. v. 1",
+   "start": "COL.2.1",
+   "end": "COL.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.2-3.1",
+   "at": 0,
+   "text": "Ver. 2, 3",
+   "start": "COL.2.2",
+   "end": "COL.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "COL.2.4",
+   "end": "COL.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "COL.2.5",
+   "end": "COL.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.5.4",
+   "at": 893,
+   "text": "1 Tim. ii. 4",
+   "start": "1TI.2.4",
+   "end": "1TI.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.5.4",
+   "at": 1096,
+   "text": "Ps. cxv. 3",
+   "start": "PSA.115.3",
+   "end": "PSA.115.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.5.4",
+   "at": 1192,
+   "text": "Matt. viii. 2",
+   "start": "MAT.8.2",
+   "end": "MAT.8.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.5.6",
+   "at": 912,
+   "text": "Gen. vii. 7",
+   "start": "GEN.7.7",
+   "end": "GEN.7.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.5.7",
+   "at": 188,
+   "text": "Gen. xxviii. 13",
+   "start": "GEN.28.13",
+   "end": "GEN.28.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "COL.2.8",
+   "end": "COL.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.8.2",
+   "at": 291,
+   "text": "Jer. xx. 7",
+   "start": "JER.20.7",
+   "end": "JER.20.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.8.2",
+   "at": 806,
+   "text": "Gal. iv. 9",
+   "start": "GAL.4.9",
+   "end": "GAL.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.8.2",
+   "at": 1365,
+   "text": "Isa. i. 2",
+   "start": "ISA.1.2",
+   "end": "ISA.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.8.2",
+   "at": 1503,
+   "text": "Mic. vi. 3",
+   "start": "MIC.6.3",
+   "end": "MIC.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.8.2",
+   "at": 1595,
+   "text": "Ps. lxxxi. 7",
+   "start": "PSA.81.8",
+   "end": "PSA.81.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.8.2",
+   "at": 1667,
+   "text": "Ps. lxxxi. 10",
+   "start": "PSA.81.11",
+   "end": "PSA.81.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.1",
+   "at": 0,
+   "text": "Ver. 9, 10",
+   "start": "COL.2.9",
+   "end": "COL.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.1",
+   "at": 802,
+   "text": "Eph. i. 23",
+   "start": "EPH.1.23",
+   "end": "EPH.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.1",
+   "at": 1234,
+   "text": "Ps. xxiv. 1",
+   "start": "PSA.24.1",
+   "end": "PSA.24.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.1",
+   "at": 1322,
+   "text": "Rom. xi. 25",
+   "start": "ROM.11.25",
+   "end": "ROM.11.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.2",
+   "at": 135,
+   "text": "Eph. ii. 6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.2",
+   "at": 200,
+   "text": "2 Tim. ii. 12",
+   "start": "2TI.2.12",
+   "end": "2TI.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.2",
+   "at": 282,
+   "text": "Rom. viii. 32",
+   "start": "ROM.8.32",
+   "end": "ROM.8.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.2",
+   "at": 408,
+   "text": "Eph. iii. 6",
+   "start": "EPH.3.6",
+   "end": "EPH.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.9-10.2",
+   "at": 678,
+   "text": "Rom. ii. 29",
+   "start": "ROM.2.29",
+   "end": "ROM.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.11.1",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "COL.2.11",
+   "end": "COL.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.11.1",
+   "at": 515,
+   "text": "Col. i. 13, 21",
+   "start": "COL.1.13",
+   "end": "COL.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.11.1",
+   "at": 515,
+   "text": "Col. i. 13, 21",
+   "start": "COL.1.21",
+   "end": "COL.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.12.1",
+   "at": 0,
+   "text": "Ver. 12",
+   "start": "COL.2.12",
+   "end": "COL.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.1",
+   "at": 0,
+   "text": "Ver. 13, 14, 15",
+   "start": "COL.2.13",
+   "end": "COL.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.2",
+   "at": 431,
+   "text": "Ex. xxiv. 3",
+   "start": "EXO.24.3",
+   "end": "EXO.24.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.2",
+   "at": 659,
+   "text": "Gen. ii. 17",
+   "start": "GEN.2.17",
+   "end": "GEN.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.3",
+   "at": 686,
+   "text": "John xix. 6",
+   "start": "JHN.19.6",
+   "end": "JHN.19.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.3",
+   "at": 834,
+   "text": "Matt. xxvii. 40",
+   "start": "MAT.27.40",
+   "end": "MAT.27.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.3",
+   "at": 1738,
+   "text": "Matt. xxvi. 63, 64",
+   "start": "MAT.26.63",
+   "end": "MAT.26.64",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.4",
+   "at": 110,
+   "text": "Acts v. 28",
+   "start": "ACT.5.28",
+   "end": "ACT.5.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.5",
+   "at": 608,
+   "text": "Gen. ii. 17",
+   "start": "GEN.2.17",
+   "end": "GEN.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.5",
+   "at": 1347,
+   "text": "Lev. viii. 23, 24",
+   "start": "LEV.8.23",
+   "end": "LEV.8.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.6",
+   "at": 49,
+   "text": "Gen. ii. 7",
+   "start": "GEN.2.7",
+   "end": "GEN.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.6",
+   "at": 711,
+   "text": "Luke x. 19",
+   "start": "LUK.10.19",
+   "end": "LUK.10.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.6",
+   "at": 794,
+   "text": "Gen. i. 26",
+   "start": "GEN.1.26",
+   "end": "GEN.1.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.6",
+   "at": 903,
+   "text": "John i. 12, 13",
+   "start": "JHN.1.12",
+   "end": "JHN.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.7",
+   "at": 553,
+   "text": "Luke x. 19",
+   "start": "LUK.10.19",
+   "end": "LUK.10.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.7",
+   "at": 719,
+   "text": "Gen. iii. 24",
+   "start": "GEN.3.24",
+   "end": "GEN.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.16-19.2",
+   "at": 119,
+   "text": "ver. 8",
+   "start": "COL.2.8",
+   "end": "COL.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.16-19.2",
+   "at": 227,
+   "text": "ver. 4",
+   "start": "COL.2.4",
+   "end": "COL.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.16-19.3",
+   "at": 599,
+   "text": "Gal. v. 3",
+   "start": "GAL.5.3",
+   "end": "GAL.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.16-19.3",
+   "at": 670,
+   "text": "Gal. ii. 17",
+   "start": "GAL.2.17",
+   "end": "GAL.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.16-19.3",
+   "at": 1343,
+   "text": "c. i. 20",
+   "start": "COL.1.20",
+   "end": "COL.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.16-19.3",
+   "at": 1427,
+   "text": "1 Pet. ii. 21",
+   "start": "1PE.2.21",
+   "end": "1PE.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.16-19.3",
+   "at": 1622,
+   "text": "Eph. ii. 4",
+   "start": "EPH.2.4",
+   "end": "EPH.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.20.1",
+   "at": 0,
+   "text": "Ver. 20",
+   "start": "COL.2.20",
+   "end": "COL.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.21-22.1",
+   "at": 0,
+   "text": "Ver. 21, 22",
+   "start": "COL.2.21",
+   "end": "COL.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "COL.2.23",
+   "end": "COL.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.1.1",
+   "at": 0,
+   "text": "Chap. iii. ver. 1",
+   "start": "COL.3.1",
+   "end": "COL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.2-4.1",
+   "at": 0,
+   "text": "Ver. 2, 3, 4",
+   "start": "COL.3.2",
+   "end": "COL.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.2-4.3",
+   "at": 596,
+   "text": "1 Cor. xv. 47",
+   "start": "1CO.15.47",
+   "end": "1CO.15.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.5-6.2",
+   "at": 255,
+   "text": "Rom. vi. 4",
+   "start": "ROM.6.4",
+   "end": "ROM.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "COL.3.8",
+   "end": "COL.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.8.1",
+   "at": 130,
+   "text": "Ver. 8, 9",
+   "start": "COL.3.8",
+   "end": "COL.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.9-10.1",
+   "at": 0,
+   "text": "Ver. 9, 10",
+   "start": "COL.3.9",
+   "end": "COL.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.11.1",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "COL.3.11",
+   "end": "COL.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.12-13.1",
+   "at": 0,
+   "text": "Ver. 12",
+   "start": "COL.3.12",
+   "end": "COL.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "COL.3.14",
+   "end": "COL.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "COL.3.15",
+   "end": "COL.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.1",
+   "at": 989,
+   "text": "Matt. vi. 25",
+   "start": "MAT.6.25",
+   "end": "MAT.6.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.3",
+   "at": 377,
+   "text": "Ps. xiv. 1",
+   "start": "PSA.14.1",
+   "end": "PSA.14.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.3",
+   "at": 470,
+   "text": "Ps. xxxviii. 5",
+   "start": "PSA.38.6",
+   "end": "PSA.38.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.5",
+   "at": 99,
+   "text": "Isa. xlvi. 3, 4",
+   "start": "ISA.46.3",
+   "end": "ISA.46.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.6",
+   "at": 1194,
+   "text": "Ps. i. 1",
+   "start": "PSA.1.1",
+   "end": "PSA.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.6",
+   "at": 1261,
+   "text": "Ps. xxvi. 4",
+   "start": "PSA.26.4",
+   "end": "PSA.26.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.6",
+   "at": 1379,
+   "text": "Ps. xv. 4",
+   "start": "PSA.15.4",
+   "end": "PSA.15.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.7",
+   "at": 407,
+   "text": "Ecclus. xv. 9",
+   "start": "SIR.15.9",
+   "end": "SIR.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.7",
+   "at": 519,
+   "text": "Ps. ci. 6, 7",
+   "start": "PSA.101.6",
+   "end": "PSA.101.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.7",
+   "at": 696,
+   "text": "Ps. ci. 6",
+   "start": "PSA.101.6",
+   "end": "PSA.101.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 129,
+   "text": "Ps. cxix. 165",
+   "start": "PSA.119.165",
+   "end": "PSA.119.165",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 336,
+   "text": "Ps. xxxviii. 7",
+   "start": "PSA.38.8",
+   "end": "PSA.38.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 467,
+   "text": "Ps. lxxiii. 27",
+   "start": "PSA.73.27",
+   "end": "PSA.73.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 641,
+   "text": "Ps. lxxviii. 30",
+   "start": "PSA.78.30",
+   "end": "PSA.78.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 766,
+   "text": "Ps. lxii. 10",
+   "start": "PSA.62.11",
+   "end": "PSA.62.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 882,
+   "text": "Ps. xlix. 17",
+   "start": "PSA.49.18",
+   "end": "PSA.49.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 983,
+   "text": "Ps. xxxvii. 1",
+   "start": "PSA.37.1",
+   "end": "PSA.37.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 1162,
+   "text": "Ps. xxxvii. 35",
+   "start": "PSA.37.35",
+   "end": "PSA.37.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 1342,
+   "text": "Ps. cxliv. 15",
+   "start": "PSA.144.15",
+   "end": "PSA.144.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 1507,
+   "text": "Ps. lxii. 12",
+   "start": "PSA.62.13",
+   "end": "PSA.62.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 1648,
+   "text": "Ps. vii. 11",
+   "start": "PSA.7.12",
+   "end": "PSA.7.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.8",
+   "at": 1741,
+   "text": "Ps. cxxxi. 1",
+   "start": "PSA.131.1",
+   "end": "PSA.131.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.9",
+   "at": 229,
+   "text": "Prov. iii. 34",
+   "start": "PRO.3.34",
+   "end": "PRO.3.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.9",
+   "at": 326,
+   "text": "Ps. lxxiii. 7",
+   "start": "PSA.73.7",
+   "end": "PSA.73.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.9",
+   "at": 543,
+   "text": "Ps. cxii. 9",
+   "start": "PSA.112.9",
+   "end": "PSA.112.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.9",
+   "at": 692,
+   "text": "Ps. cxii. 5",
+   "start": "PSA.112.5",
+   "end": "PSA.112.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.9",
+   "at": 886,
+   "text": "Ps. ci. 5",
+   "start": "PSA.101.5",
+   "end": "PSA.101.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.9",
+   "at": 1582,
+   "text": "Ex. xiv. 15",
+   "start": "EXO.14.15",
+   "end": "EXO.14.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.17.1",
+   "at": 0,
+   "text": "Ver. 17",
+   "start": "COL.3.17",
+   "end": "COL.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.17.1",
+   "at": 1523,
+   "text": "Gen. xliii. 14",
+   "start": "GEN.43.14",
+   "end": "GEN.43.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 736,
+   "text": "Chap. iv. 1",
+   "start": "COL.4.1",
+   "end": "COL.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 1724,
+   "text": "Ver. 18",
+   "start": "COL.3.18",
+   "end": "COL.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.19.1",
+   "at": 0,
+   "text": "Ver. 19",
+   "start": "COL.3.19",
+   "end": "COL.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.20.1",
+   "at": 0,
+   "text": "Ver. 20",
+   "start": "COL.3.20",
+   "end": "COL.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.21.1",
+   "at": 0,
+   "text": "Ver. 21",
+   "start": "COL.3.21",
+   "end": "COL.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.21.1",
+   "at": 575,
+   "text": "Ps. ciii. 13",
+   "start": "PSA.103.13",
+   "end": "PSA.103.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.21.1",
+   "at": 751,
+   "text": "Matt. vii. 9",
+   "start": "MAT.7.9",
+   "end": "MAT.7.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.22.1",
+   "at": 912,
+   "text": "Ps. liii. 6",
+   "start": "PSA.53.7",
+   "end": "PSA.53.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "COL.3.23",
+   "end": "COL.3.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.24.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "COL.3.24",
+   "end": "COL.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.25.1",
+   "at": 0,
+   "text": "Ver. 25",
+   "start": "COL.3.25",
+   "end": "COL.3.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.25.1",
+   "at": 489,
+   "text": "Eph. vi. 9",
+   "start": "EPH.6.9",
+   "end": "EPH.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.1.1",
+   "at": 0,
+   "text": "Chap. iv. 1",
+   "start": "COL.4.1",
+   "end": "COL.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.1.1",
+   "at": 403,
+   "text": "Eph. vi. 9",
+   "start": "EPH.6.9",
+   "end": "EPH.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.1.1",
+   "at": 549,
+   "text": "Matt. vii. 2",
+   "start": "MAT.7.2",
+   "end": "MAT.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.2.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "COL.4.2",
+   "end": "COL.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "COL.4.3",
+   "end": "COL.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.1",
+   "at": 722,
+   "text": "Ver. 4",
+   "start": "COL.4.4",
+   "end": "COL.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.1",
+   "at": 1112,
+   "text": "Matt. x. 19",
+   "start": "MAT.10.19",
+   "end": "MAT.10.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.2",
+   "at": 884,
+   "text": "Philip. i. 14",
+   "start": "PHP.1.14",
+   "end": "PHP.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.2",
+   "at": 996,
+   "text": "2 Cor. xii. 10",
+   "start": "2CO.12.10",
+   "end": "2CO.12.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.2",
+   "at": 1074,
+   "text": "2 Tim. ii. 9",
+   "start": "2TI.2.9",
+   "end": "2TI.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.2",
+   "at": 1276,
+   "text": "2 Cor. xii. 4",
+   "start": "2CO.12.4",
+   "end": "2CO.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.3",
+   "at": 1139,
+   "text": "Rom. i. 16",
+   "start": "ROM.1.16",
+   "end": "ROM.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.4",
+   "at": 400,
+   "text": "Acts iv. 13",
+   "start": "ACT.4.13",
+   "end": "ACT.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.4",
+   "at": 663,
+   "text": "Philip. i. 14",
+   "start": "PHP.1.14",
+   "end": "PHP.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.7",
+   "at": 1247,
+   "text": "Gal. iii. 27",
+   "start": "GAL.3.27",
+   "end": "GAL.3.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.7",
+   "at": 1358,
+   "text": "Rom. xiii. 14",
+   "start": "ROM.13.14",
+   "end": "ROM.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.3-4.9",
+   "at": 1475,
+   "text": "Gal. iii. 27",
+   "start": "GAL.3.27",
+   "end": "GAL.3.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.5.1",
+   "at": 386,
+   "text": "Matt. x. 16",
+   "start": "MAT.10.16",
+   "end": "MAT.10.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.5.2",
+   "at": 491,
+   "text": "Rom. xiii. 7",
+   "start": "ROM.13.7",
+   "end": "ROM.13.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.5.2",
+   "at": 1187,
+   "text": "Acts xxvi. 2, 3",
+   "start": "ACT.26.2",
+   "end": "ACT.26.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.5.2",
+   "at": 1416,
+   "text": "Acts v. 29",
+   "start": "ACT.5.29",
+   "end": "ACT.5.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "COL.4.7",
+   "end": "COL.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "COL.4.8",
+   "end": "COL.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.8.1",
+   "at": 352,
+   "text": "1 Thess. iii. 1, 2",
+   "start": "1TH.3.1",
+   "end": "1TH.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.8.1",
+   "at": 515,
+   "text": "Eph. vi. 21, 22",
+   "start": "EPH.6.21",
+   "end": "EPH.6.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.9.1",
+   "at": 0,
+   "text": "Ver. 9",
+   "start": "COL.4.9",
+   "end": "COL.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.9.1",
+   "at": 357,
+   "text": "Philem. 13, 14",
+   "start": "PHM.1.13",
+   "end": "PHM.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.9.2",
+   "at": 0,
+   "text": "Ver. 9",
+   "start": "COL.4.9",
+   "end": "COL.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.9.3",
+   "at": 0,
+   "text": "Ver. 9",
+   "start": "COL.4.9",
+   "end": "COL.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.9.3",
+   "at": 178,
+   "text": "2 Cor. iv. 5",
+   "start": "2CO.4.5",
+   "end": "2CO.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.10.1",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "COL.4.10",
+   "end": "COL.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.10.2",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "COL.4.10",
+   "end": "COL.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.1",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "COL.4.11",
+   "end": "COL.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.1",
+   "at": 821,
+   "text": "Ver. 5",
+   "start": "COL.4.5",
+   "end": "COL.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.2",
+   "at": 184,
+   "text": "1 Tim. iii. 7",
+   "start": "1TI.3.7",
+   "end": "1TI.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.2",
+   "at": 272,
+   "text": "1 Cor. v. 12",
+   "start": "1CO.5.12",
+   "end": "1CO.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.4",
+   "at": 1489,
+   "text": "Acts xvii. 22",
+   "start": "ACT.17.22",
+   "end": "ACT.17.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.5",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "COL.4.11",
+   "end": "COL.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.5",
+   "at": 540,
+   "text": "Heb. xiii. 3",
+   "start": "HEB.13.3",
+   "end": "HEB.13.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.11.6",
+   "at": 451,
+   "text": "Rom. xii. 15",
+   "start": "ROM.12.15",
+   "end": "ROM.12.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.12-13.1",
+   "at": 492,
+   "text": "Col. i. 8",
+   "start": "COL.1.8",
+   "end": "COL.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "COL.4.14",
+   "end": "COL.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.14-15.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "COL.4.14",
+   "end": "COL.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "COL.4.15",
+   "end": "COL.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.17.1",
+   "at": 0,
+   "text": "Ver. 17",
+   "start": "COL.4.17",
+   "end": "COL.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.1",
+   "at": 0,
+   "text": "Ver. 18",
+   "start": "COL.4.18",
+   "end": "COL.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.1",
+   "at": 719,
+   "text": "Col. i. 23",
+   "start": "COL.1.23",
+   "end": "COL.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.1",
+   "at": 819,
+   "text": "Col. i. 7",
+   "start": "COL.1.7",
+   "end": "COL.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.2",
+   "at": 497,
+   "text": "Philip. iii. 2",
+   "start": "PHP.3.2",
+   "end": "PHP.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.2",
+   "at": 581,
+   "text": "Col. ii. 8",
+   "start": "COL.2.8",
+   "end": "COL.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.2",
+   "at": 684,
+   "text": "1 Cor. viii. 9",
+   "start": "1CO.8.9",
+   "end": "1CO.8.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.2",
+   "at": 1053,
+   "text": "1 Cor. ix. 17",
+   "start": "1CO.9.17",
+   "end": "1CO.9.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.3",
+   "at": 357,
+   "text": "Acts v. 41",
+   "start": "ACT.5.41",
+   "end": "ACT.5.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.4",
+   "at": 502,
+   "text": "Acts xx. 31",
+   "start": "ACT.20.31",
+   "end": "ACT.20.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.4",
+   "at": 1290,
+   "text": "Acts xx. 31",
+   "start": "ACT.20.31",
+   "end": "ACT.20.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.6",
+   "at": 221,
+   "text": "Matt. v. 4",
+   "start": "MAT.5.4",
+   "end": "MAT.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.6",
+   "at": 233,
+   "text": "Luke vi. 21",
+   "start": "LUK.6.21",
+   "end": "LUK.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.6",
+   "at": 354,
+   "text": "Isa. xxii. 4",
+   "start": "ISA.22.4",
+   "end": "ISA.22.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.6",
+   "at": 458,
+   "text": "Jer. ix. 1",
+   "start": "JER.8.23",
+   "end": "JER.8.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.6",
+   "at": 1334,
+   "text": "Luke xxiii. 28",
+   "start": "LUK.23.28",
+   "end": "LUK.23.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.6",
+   "at": 1629,
+   "text": "1 Cor. ix. 1",
+   "start": "1CO.9.1",
+   "end": "1CO.9.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.7",
+   "at": 175,
+   "text": "John xx. 29",
+   "start": "JHN.20.29",
+   "end": "JHN.20.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.7",
+   "at": 307,
+   "text": "Philip. i. 23, 24",
+   "start": "PHP.1.23",
+   "end": "PHP.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.7",
+   "at": 697,
+   "text": "Rom. ix. 3",
+   "start": "ROM.9.3",
+   "end": "ROM.9.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.7",
+   "at": 808,
+   "text": "Acts xx. 31",
+   "start": "ACT.20.31",
+   "end": "ACT.20.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.8",
+   "at": 616,
+   "text": "2 Tim. i. 4",
+   "start": "2TI.1.4",
+   "end": "2TI.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.8",
+   "at": 975,
+   "text": "Ps. vi. 8",
+   "start": "PSA.6.9",
+   "end": "PSA.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.11",
+   "at": 342,
+   "text": "Gen. xxiv. 65",
+   "start": "GEN.24.65",
+   "end": "GEN.24.65",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.13",
+   "at": 233,
+   "text": "Eph. v. 32",
+   "start": "EPH.5.32",
+   "end": "EPH.5.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.14",
+   "at": 322,
+   "text": "Gen. i. 27",
+   "start": "GEN.1.27",
+   "end": "GEN.1.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.15",
+   "at": 70,
+   "text": "Gen. ii. 18",
+   "start": "GEN.2.18",
+   "end": "GEN.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.15",
+   "at": 190,
+   "text": "Gen. ii. 24",
+   "start": "GEN.2.24",
+   "end": "GEN.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.15",
+   "at": 726,
+   "text": "Mal. ii. 15",
+   "start": "MAL.2.15",
+   "end": "MAL.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.16",
+   "at": 126,
+   "text": "Gen. ii. 2",
+   "start": "GEN.2.2",
+   "end": "GEN.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.16",
+   "at": 703,
+   "text": "Heb. xiii. 4",
+   "start": "HEB.13.4",
+   "end": "HEB.13.4",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

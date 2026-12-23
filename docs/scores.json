@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 76022,
-   "marked": 71102,
-   "right": 67429,
-   "caught": 68901,
-   "precision": 0.887,
-   "recall": 0.969
+   "found": 77290,
+   "marked": 72415,
+   "right": 68613,
+   "caught": 70128,
+   "precision": 0.888,
+   "recall": 0.968
   },
   "works": {
    "augustine": {
@@ -49,6 +49,14 @@
     "caught": 593,
     "precision": 0.893,
     "recall": 0.998
+   },
+   "calvin-colossians": {
+    "found": 87,
+    "marked": 81,
+    "right": 77,
+    "caught": 77,
+    "precision": 0.885,
+    "recall": 0.951
    },
    "calvin-ephesians": {
     "found": 165,
@@ -178,6 +186,14 @@
     "precision": 0.923,
     "recall": 0.943
    },
+   "chrysostom-colossians": {
+    "found": 215,
+    "marked": 262,
+    "right": 203,
+    "caught": 203,
+    "precision": 0.944,
+    "recall": 0.775
+   },
    "chrysostom-ephesians": {
     "found": 392,
     "marked": 466,
@@ -249,6 +265,14 @@
     "caught": 2347,
     "precision": 0.938,
     "recall": 0.986
+   },
+   "henry-colossians": {
+    "found": 257,
+    "marked": 240,
+    "right": 233,
+    "caught": 233,
+    "precision": 0.907,
+    "recall": 0.971
    },
    "henry-ecclesiastes": {
     "found": 557,
@@ -385,6 +409,14 @@
     "caught": 997,
     "precision": 0.849,
     "recall": 0.991
+   },
+   "jfb-colossians": {
+    "found": 695,
+    "marked": 716,
+    "right": 657,
+    "caught": 700,
+    "precision": 0.945,
+    "recall": 0.978
    },
    "jfb-ecclesiastes": {
     "found": 953,
@@ -528,6 +560,14 @@
     "right": 53,
     "caught": 52,
     "precision": 0.333,
+    "recall": 1.0
+   },
+   "wesley-colossians": {
+    "found": 14,
+    "marked": 14,
+    "right": 14,
+    "caught": 14,
+    "precision": 1.0,
     "recall": 1.0
    },
    "wesley-ephesians": {

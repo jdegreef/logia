@@ -314,6 +314,13 @@
    "no_voice_at": [],
    "one_voice_at": []
   },
+  "COL": {
+   "verses": 95,
+   "no_voice": 0,
+   "one_voice": 0,
+   "no_voice_at": [],
+   "one_voice_at": []
+  },
   "HEB": {
    "verses": 303,
    "no_voice": 0,
@@ -331,8 +338,8 @@
  },
  "lectionary": {
   "readings": 1124,
-  "in_logia": 867,
-  "share": 0.771,
+  "in_logia": 874,
+  "share": 0.778,
   "books_to_add": [
    {
     "book": "Jeremiah",
@@ -381,10 +388,6 @@
    {
     "book": "Ezekiel",
     "readings": 8
-   },
-   {
-    "book": "Colossians",
-    "readings": 7
    },
    {
     "book": "1 Thessalonians",
