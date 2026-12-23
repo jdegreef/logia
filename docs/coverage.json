@@ -300,6 +300,13 @@
     "GAL.5.20"
    ]
   },
+  "EPH": {
+   "verses": 155,
+   "no_voice": 0,
+   "one_voice": 0,
+   "no_voice_at": [],
+   "one_voice_at": []
+  },
   "HEB": {
    "verses": 303,
    "no_voice": 0,
@@ -317,16 +324,12 @@
  },
  "lectionary": {
   "readings": 1124,
-  "in_logia": 831,
-  "share": 0.739,
+  "in_logia": 851,
+  "share": 0.757,
   "books_to_add": [
    {
     "book": "Jeremiah",
     "readings": 26
-   },
-   {
-    "book": "Ephesians",
-    "readings": 20
    },
    {
     "book": "Exodus",

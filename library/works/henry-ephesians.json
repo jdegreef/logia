@@ -1,0 +1,18 @@
+{
+ "id": "henry-ephesians",
+ "author": "rosewell",
+ "title": "Commentary on the Whole Bible, Volume VI (Acts to Revelation): Ephesians, by Samuel Rosewell",
+ "divisions": "verse",
+ "edition": "Matthew Henry, Exposition of the Old and New Testaments (1706-1721), the exposition of Ephesians written by Samuel Rosewell after Henry's death; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1721,
+ "full_text_url": "https://www.ccel.org/ccel/henry/mhc6.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1722 (Samuel Rosewell (d. 1722); death year from Wikidata Q7412513)"
+ },
+ "source_kind": "digital",
+ "notes": "Matthew Henry died in 1714, having reached the end of Acts; the exposition of the Epistles was completed by other ministers, and Ephesians, as the CCEL edition's own heading says, was 'Completed by Samuel Rosewell'. The work is therefore Rosewell's (library/authors/rosewell.json). Chapters 1–6 are CCEL mhc6 Eph.ii–Eph.vii; the introduction (Eph.i) and each chapter's opening outline are not included. Every paragraph of exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each of the exposition's points is placed on the verse it names near its start ('(v. 7)', 'v. 11-15'), and a point naming no verse goes on its section (CCEL's 'Bible:Eph.1.3-Eph.1.14'), as in henry-1corinthians. The script is scripts/extract/ephesians/build_henry.py.",
+ "status": "ai_draft"
+}

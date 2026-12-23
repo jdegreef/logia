@@ -1,0 +1,21 @@
+{
+ "id": "chrysostom-ephesians",
+ "author": "chrysostom",
+ "title": "Homilies on the Epistle of St. Paul the Apostle to the Ephesians",
+ "divisions": [
+  "Homily",
+  "Section"
+ ],
+ "edition": "The Oxford Translation (Library of the Fathers), revised with additional notes by Gross Alexander; Nicene and Post-Nicene Fathers, Series 1, Vol. 13 (1889)",
+ "original_language": "Greek",
+ "translation": "The Oxford translation for the Library of the Fathers, revised with additional notes by the Rev. Gross Alexander; Nicene and Post-Nicene Fathers, Series 1, Vol. 13 (1889)",
+ "published": 1889,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/npnf113.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years); the Oxford translator is still to name, and Gross Alexander died in 1915"
+ },
+ "source_kind": "digital",
+ "notes": "Homilies I-XXIV are CCEL npnf113 sections iii.iv.ii-iii.iv.xxv; the Argument (iii.iv.i) before them is not included. Each homily opens on the verses of its heading ('Chapter I. Verses 1–2', 'Ephesians iv. 4–7') and runs to the verse before the next homily's heading, or to the last verse its own heading names where that is further on (Homilies VIII and IX both open on 4:1, and Homily VIII's heading names 4:1-2). A paragraph that opens with a verse mark ('Ver. 5.'), after its section number, opens an entry on that verse. A paragraph that opens with a quotation of a later verse of the homily's passage, matched against the King James text Henry prints, also opens an entry on that verse; any other paragraph stays on the verse before it. An entry runs to the verse before the next one further on, or covers its own verse alone when the next entry goes back. Every paragraph of a homily's exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each homily's closing exhortation is left out, from the first sentence that exhorts the hearers ('Let us then...'; not 'let us see', 'let us proceed' and the like) after the last placed paragraph and past the first two fifths of the homily; in Homily VI no such sentence was found and the whole homily is kept. The whole homilies are in library/texts/. The translator's footnotes are left out. The script is scripts/extract/ephesians/build_chrys.py.",
+ "status": "ai_draft"
+}
