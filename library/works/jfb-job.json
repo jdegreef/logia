@@ -1,0 +1,18 @@
+{
+ "id": "jfb-job",
+ "author": "fausset",
+ "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: Job",
+ "divisions": "verse",
+ "edition": "Robert Jamieson, A. R. Fausset and David Brown, Commentary Critical and Explanatory on the Whole Bible (1871); Job is Fausset's; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1871,
+ "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1910 (A. R. Fausset (d. 1910); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "Job 1-42 are CCEL jfb x.xviii ii-xliii, a page a chapter (scripts/extract/job/build_jfb.py). Every note is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '5, 6.' or '4-7.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a chapter or section ('Job 1:1-5.') is on the verses it names. Notes on the same verses are kept together in entries of up to about 350 words. Fausset numbers the verses as English Bibles do; each entry is set on the Open Word Bible's verses, which follow the Hebrew (English 41:1-8 is 40:25-32, and 41:9 is 41:1). The chapter headings, the capital-letter headings over the parts of the poem ('SECOND SERIES.') and the introduction to the book are left out.",
+ "status": "ai_draft"
+}
