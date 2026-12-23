@@ -1,0 +1,18 @@
+{
+ "id": "jfb-song",
+ "author": "fausset",
+ "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: Song of Solomon",
+ "divisions": "verse",
+ "edition": "Robert Jamieson, A. R. Fausset and David Brown, Commentary Critical and Explanatory on the Whole Bible (1871); the Song of Solomon is Fausset's; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1871,
+ "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1910 (A. R. Fausset (d. 1910); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "The Song of Solomon 1-8 is CCEL jfb x.xxii ii-ix, a page a chapter (scripts/extract/song/build_jfb.py). Every note is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '5, 6.' or '4-7.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a chapter or section ('So 2:1-17.') is on the verses it names. Notes on the same verses are kept together in entries of up to about 350 words. Fausset numbers the verses as English Bibles do; each entry is set on the Open Word Bible's verses, which follow the Hebrew (English 6:13 is 7:1, and 7:1 is 7:2). The chapter headings and the introduction to the book are left out.",
+ "status": "ai_draft"
+}

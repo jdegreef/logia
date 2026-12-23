@@ -218,28 +218,12 @@
   },
   "SNG": {
    "verses": 117,
-   "no_voice": 85,
-   "one_voice": 32,
-   "no_voice_at": [
-    "SNG.1.12-13",
-    "SNG.2.3",
-    "SNG.2.6",
-    "SNG.2.11",
-    "SNG.3.4-11",
-    "SNG.4.1-16",
-    "SNG.5.1-16",
-    "SNG.6.1-12",
-    "SNG.7.1-14",
-    "SNG.8.1-14"
-   ],
+   "no_voice": 0,
+   "one_voice": 2,
+   "no_voice_at": [],
    "one_voice_at": [
-    "SNG.1.1-11",
-    "SNG.1.14-17",
-    "SNG.2.1-2",
-    "SNG.2.4-5",
-    "SNG.2.7-10",
-    "SNG.2.12-17",
-    "SNG.3.1-3"
+    "SNG.6.7",
+    "SNG.7.1"
    ]
   },
   "ISA": {
