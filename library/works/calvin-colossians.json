@@ -1,0 +1,18 @@
+{
+ "id": "calvin-colossians",
+ "author": "calvin",
+ "title": "Commentaries on the Epistle of Paul to the Colossians",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, translated from the original Latin and collated with the French version by John Pringle, Edinburgh, 1851 (Philippians, Colossians and Thessalonians in one volume); CCEL edition",
+ "original_language": "Latin",
+ "translation": "Translated from the original Latin and collated with the French version by the Rev. John Pringle for the Calvin Translation Society (1851)",
+ "published": 1851,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom42.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), John Pringle's (the translator, of Elgin) among them"
+ },
+ "source_kind": "digital",
+ "notes": "Colossians 1–4 are CCEL calcom42 v.ii to v.v, a page a section (scripts/extract/colossians/build_calvin.py); the Argument (v.i) is not included, nor are Philippians and Thessalonians, which share the volume. Every comment paragraph is kept, in the order printed: each of Calvin's lemmas (the verse number or the italic words he comments on) opens an entry, with the paragraphs after it; a lemma's comment longer than about 350 words goes on in the next entry. The verse text CCEL prints at the head of each section, in English and Latin, is left out. Headings are Calvin's lemmas.",
+ "status": "ai_draft"
+}
