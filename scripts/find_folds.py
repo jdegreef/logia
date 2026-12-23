@@ -10,7 +10,9 @@ Some sources print things the extractors copied as excerpts of their own:
 - in the Catena, a Father's name printed on a line of its own ("Bede:"), which
   opens the quotation in the next excerpt ("speaker");
 - in Wesley's Notes, a verse that only lists parallel places ("13. Mark i, 9;
-  Luke iii, 21"), which the site lists with the cross-references ("refs").
+  Luke iii, 21"), and in JFB one that only lists them in brackets ("15-18.
+  (Compare Ps 115:4-8)."), which the site lists with the cross-references
+  ("refs").
 
 The excerpts themselves are not changed: their words and ids stay as copied,
 and this file only says how they are shown. It is read from the excerpts by
@@ -38,11 +40,13 @@ HEAD_REF = re.compile(r"^" + SPAN + r"\.(?: [A-Z][^\n]{0,80})?$")
 # "Almsgiving (Mt 6:2-4)." / "Introduction (Mt 13:1-3)."
 HEAD_TITLE = re.compile(r"^[A-Z][^\n()]{0,50} \(" + SPAN + r"[^)\n]*\)\.?$")
 # "13-16. (See on Mt 10:2-4.)" / "10. (See on Ec 1:13)." / "Salt, &c.—(See on ...)"
-SEE = re.compile(r"^(?:\d+(?:(?:, |-)\d+)*\. )?(?:[^—\n.()]{1,60}—)?\((?:Also )?[Ss]ee (?:on )?[^()\n]+\)\.?$")
+SEE = re.compile(r"^(?:\d+(?:(?:, |-)\d+)*\. )?(?:(?:[^—\n.()]|&c\.){1,60}—)?\((?:Also )?[Ss]ee (?:on )?[^()\n]+\)\.?$")
 # "Bede:" / "Gloss., non occ.:" / "Cyril"
 SPEAKER = re.compile(r"^[A-Z][A-Za-z\-]*\.?(?:,? [A-Za-z][A-Za-z.]*){0,3}:?$")
-# "13. Mark i, 9; Luke iii, 21" / "6. Prov. xxiv, 12": a verse number, then only references.
-VERSE_NO = re.compile(r"^\d+(?:, \d+)?\. ")
+# "13. Mark i, 9; Luke iii, 21" / "6. Prov. xxiv, 12": a verse number, then only references;
+# in JFB they stand in brackets, "15-18. (Compare Ps 115:4-8)."
+VERSE_NO = re.compile(r"^\d+(?:(?:, |-)\d+)*\. ")
+REFS_WRAP = re.compile(r"^\((?:[Cc]ompare )?(.*)\)\.?$|^(?:[Cc]ompare )(.*)$", re.S)
 
 
 def load(path):
@@ -108,8 +112,13 @@ def find():
             if name_only and nxt and nxt["start"] == en["start"]:
                 folds[en["id"]] = {"kind": "speaker", "into": nxt["id"]}
                 continue
-            if work.startswith("wesley") and VERSE_NO.match(text):
+            if VERSE_NO.match(text) and (work.startswith("wesley") or work.startswith("jfb")):
                 rest = text[VERSE_NO.match(text).end():]
+                w = REFS_WRAP.match(rest) if work.startswith("jfb") else None
+                if work.startswith("jfb"):
+                    if not w:
+                        continue
+                    rest = w[1] if w[1] is not None else w[2]
                 refs = find_refs.full_refs(rest)
                 left = rest
                 for at, end, *_ in reversed(refs):
@@ -122,7 +131,8 @@ def find():
 def render(folds):
     data = {"about": "How the site shows the excerpts that are not commentary of their own (scripts/find_folds.py): "
                      "a heading over the next note, a pointer with the notes it points to, a Catena Father's name "
-                     "joined to his quotation, or Wesley's list of parallel places shown with the cross-references. "
+                     "joined to his quotation, or a list of parallel places (Wesley's, or JFB's in brackets) "
+                     "shown with the cross-references. "
                      "The excerpts are unchanged.",
             "folds": folds}
     return json.dumps(data, ensure_ascii=False, indent=1, sort_keys=True) + "\n"

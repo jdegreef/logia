@@ -1,5 +1,5 @@
 {
- "about": "How the site shows the excerpts that are not commentary of their own (scripts/find_folds.py): a heading over the next note, a pointer with the notes it points to, a Catena Father's name joined to his quotation, or Wesley's list of parallel places shown with the cross-references. The excerpts are unchanged.",
+ "about": "How the site shows the excerpts that are not commentary of their own (scripts/find_folds.py): a heading over the next note, a pointer with the notes it points to, a Catena Father's name joined to his quotation, or a list of parallel places (Wesley's, or JFB's in brackets) shown with the cross-references. The excerpts are unchanged.",
  "folds": {
   "catena-matthew.MAT.16.18.4": {
    "into": "catena-matthew.MAT.16.18.5",
@@ -25,6 +25,23 @@
    "into": "catena-matthew.MAT.27.42.3",
    "kind": "speaker"
   },
+  "jfb-1corinthians.1CO.10.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "1CO.10.33",
+     "1CO.10.33"
+    ],
+    [
+     "1CO.13.5",
+     "1CO.13.5"
+    ],
+    [
+     "ROM.15.1",
+     "ROM.15.2"
+    ]
+   ]
+  },
   "jfb-1corinthians.1CO.14.1-25.1": {
    "heading": "1Co 14:1-25. Superiority of Prophecy over Tongues.",
    "into": "jfb-1corinthians.1CO.14.1.1",
@@ -49,6 +66,12 @@
    "heading": "Ac 1:12-26. Return of the Eleven to Jerusalem—Proceedings in the Upper Room till Pentecost.",
    "into": "jfb-acts.ACT.1.12-14.1",
    "kind": "heading"
+  },
+  "jfb-acts.ACT.10.5.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.9.11.1"
+   ]
   },
   "jfb-acts.ACT.14.26.1": {
    "kind": "see",
@@ -96,10 +119,29 @@
     "jfb-acts.ACT.16.37.1"
    ]
   },
+  "jfb-acts.ACT.22.4.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.9.1-25.1",
+    "jfb-acts.ACT.9.1.1",
+    "jfb-acts.ACT.9.2.1",
+    "jfb-acts.ACT.9.5.1",
+    "jfb-acts.ACT.9.6.1",
+    "jfb-acts.ACT.9.7.1"
+   ]
+  },
   "jfb-acts.ACT.22.9-11.1": {
    "kind": "see",
    "notes": [
     "jfb-acts.ACT.9.7.1"
+   ]
+  },
+  "jfb-acts.ACT.26.26.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.26.1-32.1",
+    "jfb-acts.ACT.26.1-3.1",
+    "jfb-acts.ACT.26.3.1"
    ]
   },
   "jfb-acts.ACT.26.9-15.1": {
@@ -130,6 +172,13 @@
    "notes": [
     "jfb-mark.MRK.13.11.1",
     "jfb-luke.LUK.21.5-38.1"
+   ]
+  },
+  "jfb-acts.ACT.5.29-30.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-acts.ACT.2.22-28.1",
+    "jfb-acts.ACT.3.13.1"
    ]
   },
   "jfb-acts.ACT.6.1-7.1": {
@@ -199,6 +248,19 @@
    "into": "jfb-ecclesiastes.ECC.5.1.1",
    "kind": "heading"
   },
+  "jfb-ecclesiastes.ECC.5.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.23.21",
+     "DEU.23.21"
+    ],
+    [
+     "DEU.23.23",
+     "DEU.23.23"
+    ]
+   ]
+  },
   "jfb-ecclesiastes.ECC.6.1-12.1": {
    "heading": "Ec 6:1-12.",
    "into": "jfb-ecclesiastes.ECC.6.1.1",
@@ -209,6 +271,15 @@
    "into": "jfb-ecclesiastes.ECC.7.1.1",
    "kind": "heading"
   },
+  "jfb-ecclesiastes.ECC.7.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "1KI.2.44",
+     "1KI.2.44"
+    ]
+   ]
+  },
   "jfb-ecclesiastes.ECC.8.1-17.1": {
    "heading": "Ec 8:1-17.",
    "into": "jfb-ecclesiastes.ECC.8.1.1",
@@ -218,6 +289,27 @@
    "heading": "Ec 9:1-18.",
    "into": "jfb-ecclesiastes.ECC.9.1.1",
    "kind": "heading"
+  },
+  "jfb-ephesians.EPH.1.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ROM.1.7",
+     "ROM.1.7"
+    ],
+    [
+     "1CO.1.3",
+     "1CO.1.3"
+    ],
+    [
+     "2CO.1.2",
+     "2CO.1.2"
+    ],
+    [
+     "GAL.1.3",
+     "GAL.1.3"
+    ]
+   ]
   },
   "jfb-genesis.GEN.2.5-6.1": {
    "kind": "see",
@@ -240,6 +332,15 @@
    "into": "jfb-isaiah.ISA.10.1.1",
    "kind": "heading"
   },
+  "jfb-isaiah.ISA.13.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.137.8",
+     "PSA.137.9"
+    ]
+   ]
+  },
   "jfb-isaiah.ISA.14.1-3.1": {
    "heading": "Isa 14:1-3. The Certainty of Deliverance from Babylon.",
    "into": "jfb-isaiah.ISA.14.1.1",
@@ -249,6 +350,15 @@
    "heading": "Isa 14:21-23. God's Determination to Destroy Babylon.",
    "into": "jfb-isaiah.ISA.14.21.1",
    "kind": "heading"
+  },
+  "jfb-isaiah.ISA.14.27.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DAN.4.35",
+     "DAN.4.35"
+    ]
+   ]
   },
   "jfb-isaiah.ISA.16.1-14.1": {
    "heading": "Isa 16:1-14. Continuation of the Prophecy as to Moab.",
@@ -266,6 +376,21 @@
    "into": "jfb-isaiah.ISA.2.1.1",
    "kind": "heading"
   },
+  "jfb-isaiah.ISA.22.4.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-isaiah.ISA.1.8.1"
+   ]
+  },
+  "jfb-isaiah.ISA.24.8.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "REV.18.22",
+     "REV.18.22"
+    ]
+   ]
+  },
   "jfb-isaiah.ISA.28.14.1": {
    "kind": "see",
    "notes": [
@@ -276,6 +401,15 @@
    "heading": "Isa 3:1-26.",
    "into": "jfb-isaiah.ISA.3.1.1",
    "kind": "heading"
+  },
+  "jfb-isaiah.ISA.30.5.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JER.2.36",
+     "JER.2.36"
+    ]
+   ]
   },
   "jfb-isaiah.ISA.31.1-9.1": {
    "heading": "Isa 31:1-9. The Chief Strength of the Egyptian Armies Lay in Their Cavalry.",
@@ -303,6 +437,28 @@
    "into": "jfb-isaiah.ISA.39.1.1",
    "kind": "heading"
   },
+  "jfb-isaiah.ISA.40.25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.40.18",
+     "ISA.40.18"
+    ]
+   ]
+  },
+  "jfb-isaiah.ISA.41.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.33.26",
+     "DEU.33.26"
+    ],
+    [
+     "DEU.33.29",
+     "DEU.33.29"
+    ]
+   ]
+  },
   "jfb-isaiah.ISA.44.1-28.1": {
    "heading": "Isa 44:1-28. Continuation of the Previous Chapter.",
    "into": "jfb-isaiah.ISA.44.1-5.1",
@@ -313,12 +469,42 @@
    "into": "jfb-isaiah.ISA.45.1-7.1",
    "kind": "heading"
   },
+  "jfb-isaiah.ISA.46.5.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.40.18",
+     "ISA.40.18"
+    ],
+    [
+     "ISA.40.25",
+     "ISA.40.25"
+    ]
+   ]
+  },
   "jfb-isaiah.ISA.48.5.1": {
    "kind": "see",
    "notes": [
     "jfb-isaiah.ISA.48.1-22.1",
     "jfb-isaiah.ISA.48.1.1",
     "jfb-isaiah.ISA.48.3.1"
+   ]
+  },
+  "jfb-isaiah.ISA.49.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.44.21",
+     "ISA.44.21"
+    ],
+    [
+     "PSA.103.13",
+     "PSA.103.13"
+    ],
+    [
+     "MAT.7.11",
+     "MAT.7.11"
+    ]
    ]
   },
   "jfb-isaiah.ISA.5.8-23.1": {
@@ -349,15 +535,51 @@
     "jfb-isaiah.ISA.62.8.1"
    ]
   },
+  "jfb-isaiah.ISA.66.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.65.17",
+     "ISA.65.17"
+    ],
+    [
+     "2PE.3.13",
+     "2PE.3.13"
+    ],
+    [
+     "REV.21.1",
+     "REV.21.1"
+    ]
+   ]
+  },
   "jfb-isaiah.ISA.7.21-25.1": {
    "heading": "Isa 7:21-25. The Coming Desolate State of the Land Owing to the Assyrians and Egyptians.",
    "into": "jfb-isaiah.ISA.7.21.1",
    "kind": "heading"
   },
+  "jfb-isaiah.ISA.7.7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.8.10",
+     "ISA.8.10"
+    ],
+    [
+     "PRO.21.30",
+     "PRO.21.30"
+    ]
+   ]
+  },
   "jfb-isaiah.ISA.9.1-6.1": {
    "heading": "Isa 9:1-7. Continuation of the Prophecy in the Eighth Chapter.",
    "into": "jfb-isaiah.ISA.9.1.1",
    "kind": "heading"
+  },
+  "jfb-isaiah.ISA.9.15.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-isaiah.ISA.3.12.1"
+   ]
   },
   "jfb-job.JOB.1.1-5.1": {
    "heading": "Job 1:1-5. The Holiness of Job, His Wealth, &c.",
@@ -383,6 +605,24 @@
    "heading": "Job 11:1-20. First Speech of Zophar.",
    "into": "jfb-job.JOB.11.2.1",
    "kind": "heading"
+  },
+  "jfb-job.JOB.12.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EZK.14.9",
+     "EZK.14.9"
+    ]
+   ]
+  },
+  "jfb-job.JOB.12.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DAN.2.22",
+     "DAN.2.22"
+    ]
+   ]
   },
   "jfb-job.JOB.13.1-28.1": {
    "heading": "Job 13:1-28. Job's Reply to Zophar Continued.",
@@ -410,6 +650,15 @@
    "heading": "Job 16:1-22. Job's Reply.",
    "into": "jfb-job.JOB.16.2.1",
    "kind": "heading"
+  },
+  "jfb-job.JOB.16.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JOB.13.4",
+     "JOB.13.4"
+    ]
+   ]
   },
   "jfb-job.JOB.17.1-16.1": {
    "heading": "Job 17:1-16. Job's Answer Continued.",
@@ -441,10 +690,28 @@
    "into": "jfb-job.JOB.20.2.1",
    "kind": "heading"
   },
+  "jfb-job.JOB.20.8.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.73.20",
+     "PSA.73.20"
+    ]
+   ]
+  },
   "jfb-job.JOB.21.1-34.1": {
    "heading": "Job 21:1-34. Job's Answer.",
    "into": "jfb-job.JOB.21.2.1",
    "kind": "heading"
+  },
+  "jfb-job.JOB.21.26.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ECC.9.2",
+     "ECC.9.2"
+    ]
+   ]
   },
   "jfb-job.JOB.22.1-30.1": {
    "heading": "Job 22:1-30. As Before, Eliphaz Begins.",
@@ -461,6 +728,23 @@
    "into": "jfb-job.JOB.24.1.1",
    "kind": "heading"
   },
+  "jfb-job.JOB.25.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JOB.4.17",
+     "JOB.4.18"
+    ],
+    [
+     "JOB.14.4",
+     "JOB.14.4"
+    ],
+    [
+     "JOB.15.14",
+     "JOB.15.14"
+    ]
+   ]
+  },
   "jfb-job.JOB.26.1-14.1": {
    "heading": "Job 26:1-14. Job's Reply.",
    "into": "jfb-job.JOB.26.2-3.1",
@@ -470,6 +754,32 @@
    "kind": "see",
    "notes": [
     "jfb-job.JOB.27.11-23.1"
+   ]
+  },
+  "jfb-job.JOB.27.21.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JOB.21.18",
+     "JOB.21.18"
+    ],
+    [
+     "JOB.15.2",
+     "JOB.15.2"
+    ],
+    [
+     "PSA.58.9",
+     "PSA.58.9"
+    ]
+   ]
+  },
+  "jfb-job.JOB.27.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.66.18",
+     "PSA.66.18"
+    ]
    ]
   },
   "jfb-job.JOB.29.1-25.1": {
@@ -507,6 +817,27 @@
    "into": "jfb-job.JOB.34.1.1",
    "kind": "heading"
   },
+  "jfb-job.JOB.34.19.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ACT.10.34",
+     "ACT.10.34"
+    ],
+    [
+     "2CH.19.7",
+     "2CH.19.7"
+    ],
+    [
+     "PRO.22.2",
+     "PRO.22.2"
+    ],
+    [
+     "JOB.31.15",
+     "JOB.31.15"
+    ]
+   ]
+  },
   "jfb-job.JOB.34.3.1": {
    "kind": "see",
    "notes": [
@@ -519,15 +850,54 @@
    "into": "jfb-job.JOB.35.2.1",
    "kind": "heading"
   },
+  "jfb-job.JOB.35.7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.16.2",
+     "PSA.16.2"
+    ],
+    [
+     "PRO.9.12",
+     "PRO.9.12"
+    ],
+    [
+     "LUK.17.10",
+     "LUK.17.10"
+    ]
+   ]
+  },
   "jfb-job.JOB.36.1-33.1": {
    "heading": "Job 36:1-33.",
    "into": "jfb-job.JOB.36.1-2.1",
    "kind": "heading"
   },
+  "jfb-job.JOB.36.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JOB.33.16",
+     "JOB.33.18"
+    ],
+    [
+     "JOB.33.23",
+     "JOB.33.23"
+    ]
+   ]
+  },
   "jfb-job.JOB.37.1-24.1": {
    "heading": "Job 37:1-24.",
    "into": "jfb-job.JOB.37.1.1",
    "kind": "heading"
+  },
+  "jfb-job.JOB.37.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.111.2",
+     "PSA.111.2"
+    ]
+   ]
   },
   "jfb-job.JOB.38.1-41.1": {
    "heading": "Job 38:1-41.",
@@ -584,6 +954,19 @@
    "into": "jfb-job.JOB.9.2.1",
    "kind": "heading"
   },
+  "jfb-job.JOB.9.32.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ECC.6.10",
+     "ECC.6.10"
+    ],
+    [
+     "ISA.45.9",
+     "ISA.45.9"
+    ]
+   ]
+  },
   "jfb-luke.LUK.1.26-38.1": {
    "kind": "see",
    "notes": [
@@ -613,6 +996,12 @@
    "heading": "Lu 1:57-80. Birth and Circumcision of John—Song of Zacharias and Progress of the Child.",
    "into": "jfb-luke.LUK.1.59.1",
    "kind": "heading"
+  },
+  "jfb-luke.LUK.10.16.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.10.40.1"
+   ]
   },
   "jfb-luke.LUK.10.23-24.1": {
    "kind": "see",
@@ -677,6 +1066,12 @@
    "into": "jfb-luke.LUK.11.38.1",
    "kind": "heading"
   },
+  "jfb-luke.LUK.11.38.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.7.1-23.1"
+   ]
+  },
   "jfb-luke.LUK.11.43.1": {
    "kind": "see",
    "notes": [
@@ -721,6 +1116,13 @@
     "jfb-matthew.MAT.6.28.1"
    ]
   },
+  "jfb-luke.LUK.12.35-40.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.25.1-13.1",
+    "jfb-matthew.MAT.25.1.1"
+   ]
+  },
   "jfb-luke.LUK.12.54-59.1": {
    "heading": "Lu 12:54-59. Not Discerning the Signs of the Time.",
    "into": "jfb-luke.LUK.12.54.1",
@@ -730,6 +1132,16 @@
    "heading": "Lu 13:10-17. Woman of Eighteen Year's Infirmity Healed on the Sabbath.",
    "into": "jfb-luke.LUK.13.11.1",
    "kind": "heading"
+  },
+  "jfb-luke.LUK.13.15.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.9-21.1",
+    "jfb-matthew.MAT.12.9-14.1",
+    "jfb-matthew.MAT.12.9.1",
+    "jfb-matthew.MAT.12.11.1",
+    "jfb-luke.LUK.6.9.1"
+   ]
   },
   "jfb-luke.LUK.13.18-30.1": {
    "heading": "Lu 13:18-30. Miscellaneous Teachings.",
@@ -741,6 +1153,15 @@
    "into": "jfb-luke.LUK.13.31.1",
    "kind": "heading"
   },
+  "jfb-luke.LUK.13.34-35.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.23.37-39.1",
+    "jfb-matthew.MAT.23.37.1",
+    "jfb-matthew.MAT.23.37.2",
+    "jfb-matthew.MAT.23.39.1"
+   ]
+  },
   "jfb-luke.LUK.14.1-24.1": {
    "heading": "Lu 14:1-24. Healing of a Dropsical Man, and Manifold Teachings at a Sabbath Feast.",
    "into": "jfb-luke.LUK.14.2.1",
@@ -751,11 +1172,30 @@
    "into": "jfb-luke.LUK.14.25.1",
    "kind": "heading"
   },
+  "jfb-luke.LUK.14.26-27.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.10.34.1",
+    "jfb-matthew.MAT.10.35.1",
+    "jfb-matthew.MAT.10.36.1",
+    "jfb-mark.MRK.8.27-38.1"
+   ]
+  },
   "jfb-luke.LUK.14.3-6.1": {
    "kind": "see",
    "notes": [
     "jfb-matthew.MAT.12.11.1",
     "jfb-matthew.MAT.12.12.1"
+   ]
+  },
+  "jfb-luke.LUK.14.34-35.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.5.13-16.1",
+    "jfb-matthew.MAT.5.13-16.2",
+    "jfb-matthew.MAT.5.13-16.3",
+    "jfb-matthew.MAT.5.14.1",
+    "jfb-mark.MRK.9.50.1"
    ]
   },
   "jfb-luke.LUK.15.1-32.1": {
@@ -778,6 +1218,15 @@
    "heading": "Lu 15:8-10. II. The Lost Coin.",
    "into": "jfb-luke.LUK.15.8.1",
    "kind": "heading"
+  },
+  "jfb-luke.LUK.16.17.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.5.17-48.1",
+    "jfb-matthew.MAT.5.17-20.1",
+    "jfb-matthew.MAT.5.17.1",
+    "jfb-matthew.MAT.5.18.1"
+   ]
   },
   "jfb-luke.LUK.17.1-10.1": {
    "heading": "Lu 17:1-10. Offenses—Faith—Humility.",
@@ -809,6 +1258,14 @@
     "jfb-matthew.MAT.18.22.1"
    ]
   },
+  "jfb-luke.LUK.17.33.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.9.24.1",
+    "jfb-luke.LUK.9.26.1",
+    "jfb-luke.LUK.9.27.1"
+   ]
+  },
   "jfb-luke.LUK.18.1-8.1": {
    "heading": "Lu 18:1-8. Parable of the Importunate Widow.",
    "into": "jfb-luke.LUK.18.1-5.1",
@@ -826,6 +1283,12 @@
     "jfb-mark.MRK.10.32-34.1",
     "jfb-mark.MRK.10.32.1",
     "jfb-mark.MRK.10.33.1"
+   ]
+  },
+  "jfb-luke.LUK.18.38.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.12.23.1"
    ]
   },
   "jfb-luke.LUK.18.9-14.1": {
@@ -875,6 +1338,13 @@
     "jfb-matthew.MAT.17.24.1"
    ]
   },
+  "jfb-luke.LUK.20.46-47.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.23.5.1",
+    "jfb-luke.LUK.14.7-11.1"
+   ]
+  },
   "jfb-luke.LUK.21.1-4.1": {
    "heading": "Lu 21:1-4. The Widow's Two Mites.",
    "into": "jfb-luke.LUK.21.1.1",
@@ -905,10 +1375,31 @@
    "into": "jfb-luke.LUK.22.1-2.1",
    "kind": "heading"
   },
+  "jfb-luke.LUK.22.10-13.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.19.29-38.1",
+    "jfb-luke.LUK.19.30.1",
+    "jfb-luke.LUK.19.31.1"
+   ]
+  },
+  "jfb-luke.LUK.22.30.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.22.7-38.1",
+    "jfb-luke.LUK.18.28-30.1"
+   ]
+  },
   "jfb-luke.LUK.22.39-46.1": {
    "heading": "Lu 22:39-46. Agony in the Garden.",
    "into": "jfb-luke.LUK.22.39.1",
    "kind": "heading"
+  },
+  "jfb-luke.LUK.22.6.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.26.1-16.1"
+   ]
   },
   "jfb-luke.LUK.22.61.1": {
    "kind": "see",
@@ -1029,6 +1520,12 @@
     "jfb-mark.MRK.6.17.1"
    ]
   },
+  "jfb-luke.LUK.3.20.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.3.12.1"
+   ]
+  },
   "jfb-luke.LUK.3.23-38.1": {
    "heading": "Lu 3:23-38. Genealogy of Jesus.",
    "into": "jfb-luke.LUK.3.23.1",
@@ -1048,6 +1545,13 @@
    "into": "jfb-luke.LUK.4.33.1",
    "kind": "heading"
   },
+  "jfb-luke.LUK.4.33.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.8.28-34.1",
+    "jfb-mark.MRK.3.1-12.1"
+   ]
+  },
   "jfb-luke.LUK.4.38-41.1": {
    "kind": "see",
    "notes": [
@@ -1061,6 +1565,12 @@
     "jfb-matthew.MAT.8.2.2",
     "jfb-matthew.MAT.8.3.1",
     "jfb-matthew.MAT.8.4.1"
+   ]
+  },
+  "jfb-luke.LUK.5.15.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-mark.MRK.1.40-45.1"
    ]
   },
   "jfb-luke.LUK.5.17-26.1": {
@@ -1167,6 +1677,18 @@
    "heading": "Lu 7:36-50. Christ's Feet Washed with Tears.",
    "into": "jfb-luke.LUK.7.37-38.1",
    "kind": "heading"
+  },
+  "jfb-luke.LUK.8.16.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-matthew.MAT.5.15.1"
+   ]
+  },
+  "jfb-luke.LUK.8.17.1": {
+   "kind": "see",
+   "notes": [
+    "jfb-luke.LUK.12.2.1"
+   ]
   },
   "jfb-luke.LUK.8.19-21.1": {
    "kind": "see",
@@ -1715,6 +2237,19 @@
    "into": "jfb-matthew.MAT.9.9.2",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.10.27.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.9.11",
+     "PRO.9.11"
+    ],
+    [
+     "PSA.55.23",
+     "PSA.55.23"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.11.1-31.1": {
    "heading": "Pr 11:1-31.",
    "into": "jfb-proverbs.PRO.11.1.1",
@@ -1730,6 +2265,49 @@
    "into": "jfb-proverbs.PRO.13.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.13.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.6.1",
+     "PRO.6.5"
+    ],
+    [
+     "PRO.10.1",
+     "PRO.10.1"
+    ],
+    [
+     "PRO.10.17",
+     "PRO.10.17"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.13.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.10.17",
+     "PRO.10.17"
+    ],
+    [
+     "PRO.12.1",
+     "PRO.12.1"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.13.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.12.11",
+     "PRO.12.11"
+    ],
+    [
+     "PRO.12.27",
+     "PRO.12.27"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.14.1-35.1": {
    "heading": "Pr 14:1-35.",
    "into": "jfb-proverbs.PRO.14.1.1",
@@ -1740,10 +2318,76 @@
    "into": "jfb-proverbs.PRO.15.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.15.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.14.29",
+     "PRO.14.29"
+    ],
+    [
+     "PRO.16.32",
+     "PRO.16.32"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.15.20.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.10.1",
+     "PRO.10.1"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.16.1-33.1": {
    "heading": "Pr 16:1-33.",
    "into": "jfb-proverbs.PRO.16.1.1",
    "kind": "heading"
+  },
+  "jfb-proverbs.PRO.16.16.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.3.16",
+     "PRO.3.16"
+    ],
+    [
+     "PRO.4.5",
+     "PRO.4.5"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.16.25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.14.2",
+     "PRO.14.2"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.16.5.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.3.32",
+     "PRO.3.32"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.16.8.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.15.6",
+     "PRO.15.6"
+    ],
+    [
+     "PRO.15.16",
+     "PRO.15.17"
+    ]
+   ]
   },
   "jfb-proverbs.PRO.17.1-28.1": {
    "heading": "Pr 17:1-28.",
@@ -1755,65 +2399,427 @@
    "into": "jfb-proverbs.PRO.18.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.18.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.15.33",
+     "PRO.15.33"
+    ],
+    [
+     "PRO.16.18",
+     "PRO.16.18"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.18.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.1.5",
+     "PRO.1.5"
+    ],
+    [
+     "PRO.1.15",
+     "PRO.1.15"
+    ],
+    [
+     "PRO.1.31",
+     "PRO.1.31"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.19.1-29.1": {
    "heading": "Pr 19:1-29.",
    "into": "jfb-proverbs.PRO.19.1.1",
    "kind": "heading"
+  },
+  "jfb-proverbs.PRO.2.21-22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.37.3",
+     "PSA.37.3"
+    ],
+    [
+     "PSA.37.9",
+     "PSA.37.9"
+    ],
+    [
+     "PSA.37.22",
+     "PSA.37.22"
+    ],
+    [
+     "PSA.37.27",
+     "PSA.37.27"
+    ]
+   ]
   },
   "jfb-proverbs.PRO.20.1-30.1": {
    "heading": "Pr 20:1-30.",
    "into": "jfb-proverbs.PRO.20.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.20.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.27.14",
+     "PSA.27.14"
+    ],
+    [
+     "ROM.12.17",
+     "ROM.12.19"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.20.23.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.20.10",
+     "PRO.20.10"
+    ],
+    [
+     "PRO.11.1",
+     "PRO.11.1"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.20.28.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.3.3",
+     "PRO.3.3"
+    ],
+    [
+     "PRO.16.6",
+     "PRO.16.6"
+    ],
+    [
+     "PRO.16.12",
+     "PRO.16.12"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.21.1-31.1": {
    "heading": "Pr 21:1-31.",
    "into": "jfb-proverbs.PRO.21.1.1",
    "kind": "heading"
+  },
+  "jfb-proverbs.PRO.21.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.14.2",
+     "PRO.14.2"
+    ],
+    [
+     "PRO.16.2",
+     "PRO.16.25"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.21.23.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.13.2",
+     "PRO.13.3"
+    ],
+    [
+     "JAS.3.6",
+     "JAS.3.10"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.21.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.50.7",
+     "PSA.50.15"
+    ],
+    [
+     "ISA.1.11",
+     "ISA.1.11"
+    ],
+    [
+     "ISA.1.17",
+     "ISA.1.17"
+    ]
+   ]
   },
   "jfb-proverbs.PRO.22.1-29.1": {
    "heading": "Pr 22:1-29.",
    "into": "jfb-proverbs.PRO.22.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.22.24-25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.2.12",
+     "PRO.2.15"
+    ],
+    [
+     "PRO.4.14",
+     "PRO.4.14"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.22.26-27.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.6.1",
+     "PRO.6.1"
+    ],
+    [
+     "PRO.17.18",
+     "PRO.17.18"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.23.1-35.1": {
    "heading": "Pr 23:1-35.",
    "into": "jfb-proverbs.PRO.23.1.1",
    "kind": "heading"
+  },
+  "jfb-proverbs.PRO.23.10-11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.22.22",
+     "PRO.22.23"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.23.24-25.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.10.1",
+     "PRO.10.1"
+    ],
+    [
+     "PRO.17.21",
+     "PRO.17.21"
+    ],
+    [
+     "PRO.17.25",
+     "PRO.17.25"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.24.1-2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.23.3",
+     "PRO.23.3"
+    ],
+    [
+     "PRO.23.17",
+     "PRO.23.17"
+    ],
+    [
+     "PSA.37.1",
+     "PSA.37.1"
+    ]
+   ]
   },
   "jfb-proverbs.PRO.24.1-34.1": {
    "heading": "Pr 24:1-34.",
    "into": "jfb-proverbs.PRO.24.1-2.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.24.19-20.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.37.1",
+     "PSA.37.1"
+    ],
+    [
+     "PSA.37.38",
+     "PSA.37.38"
+    ],
+    [
+     "PSA.18.28",
+     "PSA.18.28"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.25.1-28.1": {
    "heading": "Pr 25:1-28.",
    "into": "jfb-proverbs.PRO.25.1.1",
    "kind": "heading"
+  },
+  "jfb-proverbs.PRO.25.24.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.21.9",
+     "PRO.21.9"
+    ],
+    [
+     "PRO.21.19",
+     "PRO.21.19"
+    ]
+   ]
   },
   "jfb-proverbs.PRO.26.1-28.1": {
    "heading": "Pr 26:1-28.",
    "into": "jfb-proverbs.PRO.26.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.26.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.22.13",
+     "PRO.22.13"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.26.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.6.10",
+     "PRO.6.10"
+    ],
+    [
+     "PRO.24.33",
+     "PRO.24.33"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.26.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.19.24",
+     "PRO.19.24"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.26.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.18.8",
+     "PRO.18.8"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.27.1-27.1": {
    "heading": "Pr 27:1-27.",
    "into": "jfb-proverbs.PRO.27.1.1",
    "kind": "heading"
+  },
+  "jfb-proverbs.PRO.27.12-13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.20.16",
+     "PRO.20.16"
+    ],
+    [
+     "PRO.22.3",
+     "PRO.22.3"
+    ]
+   ]
   },
   "jfb-proverbs.PRO.28.1-28.1": {
    "heading": "Pr 28:1-28.",
    "into": "jfb-proverbs.PRO.28.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.28.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.26.27",
+     "PRO.26.27"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.29.1-27.1": {
    "heading": "Pr 29:1-27.",
    "into": "jfb-proverbs.PRO.29.1.1",
    "kind": "heading"
   },
+  "jfb-proverbs.PRO.29.15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.13.24",
+     "PRO.13.24"
+    ],
+    [
+     "PRO.23.13",
+     "PRO.23.13"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.29.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.4.6",
+     "PRO.4.7"
+    ],
+    [
+     "PRO.10.1",
+     "PRO.10.1"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.3.9-10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.11.25",
+     "PRO.11.25"
+    ],
+    [
+     "EXO.23.19",
+     "EXO.23.19"
+    ],
+    [
+     "DEU.18.4",
+     "DEU.18.4"
+    ],
+    [
+     "ISA.32.8",
+     "ISA.32.8"
+    ],
+    [
+     "2CO.9.13",
+     "2CO.9.13"
+    ]
+   ]
+  },
   "jfb-proverbs.PRO.30.1-33.1": {
    "heading": "Pr 30:1-33.",
    "into": "jfb-proverbs.PRO.30.1.1",
    "kind": "heading"
+  },
+  "jfb-proverbs.PRO.30.5.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.12.6",
+     "PSA.12.6"
+    ],
+    [
+     "PSA.119.140",
+     "PSA.119.140"
+    ]
+   ]
   },
   "jfb-proverbs.PRO.31.1-31.1": {
    "heading": "Pr 31:1-31.",
@@ -1827,10 +2833,171 @@
     "jfb-proverbs.PRO.30.1.1"
    ]
   },
+  "jfb-proverbs.PRO.4.10.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.2.1",
+     "PRO.2.1"
+    ],
+    [
+     "PRO.3.2",
+     "PRO.3.2"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.4.20-22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.4.10",
+     "PRO.4.10"
+    ],
+    [
+     "PRO.4.13",
+     "PRO.4.13"
+    ],
+    [
+     "PRO.3.8",
+     "PRO.3.8"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.6.20-23.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.1.8",
+     "PRO.1.8"
+    ],
+    [
+     "PRO.3.3",
+     "PRO.3.3"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.8.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.3.14",
+     "PRO.3.15"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.8.19.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.8.11",
+     "PRO.8.11"
+    ],
+    [
+     "PRO.3.16",
+     "PRO.3.16"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.8.35.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "LUK.13.23",
+     "LUK.13.24"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.9.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.3.16",
+     "PRO.3.18"
+    ],
+    [
+     "PRO.4.10",
+     "PRO.4.10"
+    ]
+   ]
+  },
+  "jfb-proverbs.PRO.9.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PRO.2.18",
+     "PRO.2.19"
+    ],
+    [
+     "PRO.7.27",
+     "PRO.7.27"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.105.38.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EXO.12.33",
+     "EXO.12.33"
+    ],
+    [
+     "DEU.11.25",
+     "DEU.11.25"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.109.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.35.7",
+     "PSA.35.7"
+    ],
+    [
+     "PSA.69.4",
+     "PSA.69.4"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.115.4-7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "ISA.40.18",
+     "ISA.40.20"
+    ],
+    [
+     "ISA.44.9",
+     "ISA.44.20"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.119.139.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.69.9",
+     "PSA.69.9"
+    ]
+   ]
+  },
   "jfb-psalms.PSA.119.156.1": {
    "kind": "see",
    "notes": [
     "jfb-psalms.PSA.119.149.1"
+   ]
+  },
+  "jfb-psalms.PSA.119.157.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.119.86",
+     "PSA.119.87"
+    ],
+    [
+     "PSA.119.95",
+     "PSA.119.95"
+    ]
    ]
   },
   "jfb-psalms.PSA.121.1-8.1": {
@@ -1843,6 +3010,41 @@
    "into": "jfb-psalms.PSA.123.1.1",
    "kind": "heading"
   },
+  "jfb-psalms.PSA.124.4-5.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.18.4",
+     "PSA.18.4"
+    ],
+    [
+     "PSA.18.16",
+     "PSA.18.16"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.125.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.7.10",
+     "PSA.7.10"
+    ],
+    [
+     "PSA.84.11",
+     "PSA.84.11"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.128.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.1.1",
+     "PSA.1.1"
+    ]
+   ]
+  },
   "jfb-psalms.PSA.130.1-8.1": {
    "heading": "Ps 130:1-8. The penitent sinner's hope is in God's mercy only.",
    "into": "jfb-psalms.PSA.130.1-2.1",
@@ -1853,15 +3055,387 @@
    "into": "jfb-psalms.PSA.133.1-2.1",
    "kind": "heading"
   },
+  "jfb-psalms.PSA.135.15-18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.115.4",
+     "PSA.115.8"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.140.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.9.4",
+     "PSA.9.4"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.140.7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.5.1",
+     "PSA.5.12"
+    ],
+    [
+     "PSA.16.2",
+     "PSA.16.2"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.142.6.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.31.14",
+     "PSA.31.14"
+    ],
+    [
+     "PSA.62.7",
+     "PSA.62.7"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.142.7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.17.1",
+     "PSA.17.1"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.143.11.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.23.3",
+     "PSA.23.3"
+    ],
+    [
+     "PSA.119.156",
+     "PSA.119.156"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.143.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.31.15",
+     "PSA.31.20"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.145.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DAN.4.3",
+     "DAN.4.3"
+    ],
+    [
+     "DAN.4.34",
+     "DAN.4.34"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.145.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.37.17",
+     "PSA.37.17"
+    ],
+    [
+     "PSA.54.4",
+     "PSA.54.4"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.145.18-19.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.34.7",
+     "PSA.34.7"
+    ],
+    [
+     "PSA.34.10",
+     "PSA.34.10"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.147.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.92.1",
+     "PSA.92.1"
+    ],
+    [
+     "PSA.135.3",
+     "PSA.135.3"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.147.2.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.107.3",
+     "PSA.107.3"
+    ],
+    [
+     "ISA.11.12",
+     "ISA.11.12"
+    ]
+   ]
+  },
   "jfb-psalms.PSA.148.1-14.1": {
    "heading": "Ps 148:1-14. The scope of this Psalm is the same as that of the preceding.",
    "into": "jfb-psalms.PSA.148.1.1",
    "kind": "heading"
   },
+  "jfb-psalms.PSA.149.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.96.1",
+     "PSA.96.1"
+    ]
+   ]
+  },
   "jfb-psalms.PSA.20.4.1": {
    "kind": "see",
    "notes": [
     "jfb-psalms.PSA.3.2.1"
+   ]
+  },
+  "jfb-psalms.PSA.35.18.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.22.22",
+     "PSA.22.22"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.40.14.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.22.19",
+     "PSA.22.19"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.44.14-15.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "DEU.28.37",
+     "DEU.28.37"
+    ],
+    [
+     "PSA.79.4",
+     "PSA.79.4"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.54.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.4.1",
+     "PSA.4.1"
+    ],
+    [
+     "PSA.5.1",
+     "PSA.5.1"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.57.7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.7.15",
+     "PSA.7.15"
+    ],
+    [
+     "PSA.9.15",
+     "PSA.9.16"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.59.3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.5.5",
+     "PSA.5.5"
+    ],
+    [
+     "PSA.6.8",
+     "PSA.6.8"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.59.9.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.2.4",
+     "PSA.2.4"
+    ],
+    [
+     "PSA.37.13",
+     "PSA.37.13"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.62.6-7.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.62.1",
+     "PSA.62.2"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.71.1-3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.30.1",
+     "PSA.30.3"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.71.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.22.19",
+     "PSA.22.19"
+    ],
+    [
+     "PSA.40.4",
+     "PSA.40.4"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.71.13.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.35.4",
+     "PSA.35.4"
+    ],
+    [
+     "PSA.40.14",
+     "PSA.40.14"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.78.22.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "HEB.8.8",
+     "HEB.8.9"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.78.23-29.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "EXO.16.11",
+     "EXO.16.15"
+    ],
+    [
+     "NUM.11.4",
+     "NUM.11.9"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.78.65.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.22.16",
+     "PSA.22.16"
+    ],
+    [
+     "ISA.42.13",
+     "ISA.42.13"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.79.1.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.74.2",
+     "PSA.74.7"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.79.2-3.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "JER.15.3",
+     "JER.15.3"
+    ],
+    [
+     "JER.16.4",
+     "JER.16.4"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.79.4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.44.13",
+     "PSA.44.13"
+    ],
+    [
+     "JER.42.18",
+     "JER.42.18"
+    ],
+    [
+     "LAM.2.15",
+     "LAM.2.15"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.85.3-4.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.32.1",
+     "PSA.32.5"
+    ]
+   ]
+  },
+  "jfb-psalms.PSA.9.12.1": {
+   "kind": "refs",
+   "refs": [
+    [
+     "PSA.2.6",
+     "PSA.2.6"
+    ],
+    [
+     "PSA.3.4",
+     "PSA.3.4"
+    ]
    ]
   },
   "jfb-revelation.REV.12.1-17.1": {
