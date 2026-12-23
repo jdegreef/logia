@@ -906,7 +906,19 @@ def bible_file(book, chapter):
     """A chapter's Bible file, read once while the pages near it are built
     (the build reads each chapter's file for its reader, verse pages, search
     records and others' links to it). Read only: callers don't change it."""
-    return load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json"))
+    bible = load(os.path.join(ROOT, "bible", "owb", "en", f"{book}.{chapter}.json"))
+    if bible.get("source") == "hbo":
+        for words in bible["words"].values():
+            for w in words:
+                w["gloss"] = hebrew_gloss(w.get("gloss"))
+    return bible
+
+
+def hebrew_gloss(gloss):
+    """A Hebrew word's gloss as a reader says it. MACULA joins the English of
+    one Hebrew word with dots ("he.said", "[the].land"); the imported file
+    keeps them, and the pages show spaces ("he said", "[the] land")."""
+    return re.sub(r"(?<=\S)\.(?=\S)", " ", gloss or "")
 
 
 @functools.lru_cache(maxsize=None)

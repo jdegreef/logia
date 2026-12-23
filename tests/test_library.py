@@ -119,6 +119,23 @@ class PageStyles(unittest.TestCase):
         self.assertFalse(build_site.uses_page_css('<div class="lg-tiled lg-trail">', ("logia.js",)))
 
 
+class HebrewGlosses(unittest.TestCase):
+    """MACULA's dotted Hebrew glosses ("do.not") show with spaces."""
+
+    def test_dots_between_words_become_spaces(self):
+        self.assertEqual(build_site.hebrew_gloss("he.said"), "he said")
+        self.assertEqual(build_site.hebrew_gloss("[the].land"), "[the] land")
+        self.assertEqual(build_site.hebrew_gloss("I.have.taken.hold."), "I have taken hold.")
+        self.assertEqual(build_site.hebrew_gloss(None), "")
+
+    def test_psalm_23_reads_without_dots(self):
+        glosses = [w["gloss"] for ws in build_site.bible_file("PSA", 23)["words"].values() for w in ws]
+        self.assertIn("a psalm", glosses)
+        self.assertFalse([g for g in glosses if re.search(r"\S\.\S", g)])
+        greek = [w["gloss"] for ws in build_site.bible_file("JHN", 3)["words"].values() for w in ws]
+        self.assertIn("God", greek)
+
+
 class SundaySheetAndFeed(unittest.TestCase):
     def test_the_feed_holds_the_sundays_near_today(self):
         import datetime

@@ -12,8 +12,10 @@ services:
     # shallow clone. Render's clone may have no "origin" to fetch from (the
     # live sitemaps had no dates), so the public repository is named too.
     # A block scalar, so the ": " in the echo below is not read as YAML.
+    # Render's Python is a virtualenv, which refuses a --user install, so
+    # Pagefind goes into it, with --user only where pip refuses that.
     buildCommand: >-
-      (git fetch --unshallow --quiet || git fetch --unshallow --quiet https://github.com/jdegreef/logia.git || echo "History not fetched: no dates in the sitemaps") && (python3 -m pip install --quiet --user 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2' || echo "Pagefind not installed: no word search in this build") && python3 scripts/build_site.py
+      (git fetch --unshallow --quiet || git fetch --unshallow --quiet https://github.com/jdegreef/logia.git || echo "History not fetched: no dates in the sitemaps") && (python3 -m pip install --quiet 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2' || python3 -m pip install --quiet --user 'pagefind[bin]==1.5.2' 'pagefind-bin==1.5.2' || echo "Pagefind not installed: no word search in this build") && python3 scripts/build_site.py
     staticPublishPath: site
     pullRequestPreviewsEnabled: true
     # Deploy main only once CI (.github/workflows/ci.yml) passes.
