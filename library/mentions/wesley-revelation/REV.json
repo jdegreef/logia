@@ -1,0 +1,34 @@
+{
+ "work": "wesley-revelation",
+ "book": "REV",
+ "mentions": [
+  {
+   "in": "wesley-revelation.REV.2.24.1",
+   "at": 335,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.12.6.1",
+   "at": 908,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.13.1.3",
+   "at": 1395,
+   "text": "Pope Gregory",
+   "author": "gregory",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.13.1.6",
+   "at": 1855,
+   "text": "Bellarmin",
+   "author": "bellarmine",
+   "status": "detected"
+  }
+ ]
+}

@@ -1,0 +1,510 @@
+{
+ "work": "jfb-revelation",
+ "book": "REV",
+ "mentions": [
+  {
+   "in": "jfb-revelation.REV.1.1.2",
+   "at": 252,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.1.1.2",
+   "at": 1444,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.1.9.1",
+   "at": 905,
+   "text": "Chrysostom",
+   "author": "chrysostom",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.1.9.1",
+   "at": 1971,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.1.10.2",
+   "at": 1428,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.1.11.1",
+   "at": 312,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.1.20.1",
+   "at": 393,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.2.11.1",
+   "at": 667,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.2.14.1",
+   "at": 237,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.3.1",
+   "at": 934,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.3.2",
+   "at": 525,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.7.2",
+   "at": 1637,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.7.2",
+   "at": 1719,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.8.1",
+   "at": 298,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.8.1",
+   "at": 646,
+   "text": "Aquinas",
+   "author": "aquinas",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.12.1",
+   "at": 1237,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.12.2",
+   "at": 933,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.19.1",
+   "at": 262,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.3.19.1",
+   "at": 683,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.4.8.1",
+   "at": 1586,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.5.4.1",
+   "at": 101,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.5.5.1",
+   "at": 395,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.5.5.1",
+   "at": 1537,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.5.6.1",
+   "at": 619,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.5.10.1",
+   "at": 217,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.5.10.1",
+   "at": 669,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.5.10.2",
+   "at": 1383,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.6.11.1",
+   "at": 1032,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.6.15.1",
+   "at": 100,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.7.5-8.1",
+   "at": 893,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.8.11.1",
+   "at": 110,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.9.21.1",
+   "at": 642,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.11.1.1",
+   "at": 540,
+   "text": "Aquinas",
+   "author": "aquinas",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.11.3.2",
+   "at": 188,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.11.8.1",
+   "at": 1215,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.11.8.2",
+   "at": 18,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.11.10.1",
+   "at": 997,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.11.15.1",
+   "at": 386,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.12.5.1",
+   "at": 256,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.13.16.1",
+   "at": 827,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.13.18.1",
+   "at": 498,
+   "text": "Aquinas",
+   "author": "aquinas",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.1.1",
+   "at": 26,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.2.1",
+   "at": 156,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.3.1",
+   "at": 170,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.5.1",
+   "at": 46,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.5.1",
+   "at": 194,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.5.1",
+   "at": 642,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.6.1",
+   "at": 418,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.6.1",
+   "at": 1215,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.10.1",
+   "at": 789,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.14.20.1",
+   "at": 842,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.16.1-21.1",
+   "at": 378,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.17.8.2",
+   "at": 396,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.18.7.1",
+   "at": 469,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.18.7.1",
+   "at": 883,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.18.8.1",
+   "at": 590,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.18.24.1",
+   "at": 402,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.18.24.1",
+   "at": 501,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.19.1.1",
+   "at": 1123,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.19.12.1",
+   "at": 1129,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.19.14.1",
+   "at": 320,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.19.15.1",
+   "at": 815,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.20.2.1",
+   "at": 156,
+   "text": "Aquinas",
+   "author": "aquinas",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.20.5.1",
+   "at": 243,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.20.5.2",
+   "at": 1263,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.20.13.1",
+   "at": 309,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.21.2.1",
+   "at": 1080,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.21.16.1",
+   "at": 141,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.22.6.1",
+   "at": 621,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.22.8.1",
+   "at": 923,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.22.13.1",
+   "at": 74,
+   "text": "Origen",
+   "author": "origen",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-revelation.REV.22.17.1",
+   "at": 729,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  }
+ ]
+}

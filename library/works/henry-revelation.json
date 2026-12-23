@@ -1,0 +1,18 @@
+{
+ "id": "henry-revelation",
+ "author": "tong",
+ "title": "Commentary on the Whole Bible, Volume VI (Acts to Revelation): Revelation, by William Tong",
+ "divisions": "verse",
+ "edition": "Matthew Henry, Exposition of the Old and New Testaments (1706-1721), the exposition of Revelation completed by William Tong; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1721,
+ "full_text_url": "https://www.ccel.org/ccel/henry/mhc6.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1727 (William Tong (d. 1727); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "Revelation 1-22 are CCEL mhc6 Rev.ii-Rev.xxiii; CCEL heads the book 'Revelation Completed by William Tong'. The introduction (Rev.i) and each chapter's opening outline are not included. Every paragraph of exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each of the exposition's points is placed on the verse it names near its start ('(v. 7)', 'v. 11-15'), and a point naming no verse goes on its section (CCEL's 'Bible:Rev.1.1-Rev.1.2'), as in henry-philippians. A short lead-in ('Here observe,') goes with the paragraph after it. The script is scripts/extract/revelation/build_henry.py.",
+ "status": "ai_draft"
+}

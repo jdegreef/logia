@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 77290,
-   "marked": 72415,
-   "right": 68613,
-   "caught": 70128,
-   "precision": 0.888,
-   "recall": 0.968
+   "found": 79638,
+   "marked": 74807,
+   "right": 70813,
+   "caught": 72488,
+   "precision": 0.889,
+   "recall": 0.969
   },
   "works": {
    "augustine": {
@@ -370,6 +370,14 @@
     "precision": 0.934,
     "recall": 0.982
    },
+   "henry-revelation": {
+    "found": 241,
+    "marked": 233,
+    "right": 226,
+    "caught": 226,
+    "precision": 0.938,
+    "recall": 0.97
+   },
    "henry-romans": {
     "found": 1478,
     "marked": 1427,
@@ -514,6 +522,14 @@
     "precision": 0.718,
     "recall": 0.998
    },
+   "jfb-revelation": {
+    "found": 1984,
+    "marked": 2069,
+    "right": 1885,
+    "caught": 2045,
+    "precision": 0.95,
+    "recall": 0.988
+   },
    "jfb-song": {
     "found": 1412,
     "marked": 1429,
@@ -601,6 +617,14 @@
     "caught": 15,
     "precision": 0.789,
     "recall": 1.0
+   },
+   "wesley-revelation": {
+    "found": 123,
+    "marked": 90,
+    "right": 89,
+    "caught": 89,
+    "precision": 0.724,
+    "recall": 0.989
    },
    "wesley-romans": {
     "found": 183,

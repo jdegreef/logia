@@ -1,0 +1,18 @@
+{
+ "id": "victorinus-revelation",
+ "author": "victorinus",
+ "title": "Commentary on the Apocalypse of the Blessed John",
+ "divisions": "verse",
+ "edition": "Ante-Nicene Fathers, Vol. 7, ed. Alexander Roberts and James Donaldson, American edition revised by A. Cleveland Coxe (1886)",
+ "original_language": "Latin",
+ "translation": "Translated by the Rev. Robert Ernest Wallis; Ante-Nicene Fathers, Vol. 7 (1886)",
+ "published": 1886,
+ "full_text_url": "https://www.ccel.org/ccel/schaff/anf07.vi.ii.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of the translator, Robert Ernest Wallis, and of the editors (life + 70 years)"
+ },
+ "source_kind": "digital",
+ "notes": "The commentary is CCEL anf07.vi.ii.i-xix, a page a chapter or more; the General Notes by the American editor (vi.ii.xx) are not included. Each page opens with the chapter it is from; the last page covers chapters 21 and 22, and its one lemma, 16, is on chapter 21. A paragraph that opens with a numbered lemma ('2. “I know thy works...”]', '1–6.') opens an entry on those verses; an unnumbered lemma and any other paragraph stay with the entry before them, and paragraphs before a page's first lemma are on verse 1 of its chapter. The editor notes that in the thirteenth chapter the Edinburgh edition follows manuscripts that bring in matter from the seventeenth; the lemmas are placed by the verse numbers printed. Entries are of up to about 350 words; a paragraph cut between entries is marked with ' ...'. The translator's footnotes are left out. The script is scripts/extract/revelation/build_victorinus.py.",
+ "status": "ai_draft"
+}

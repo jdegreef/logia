@@ -822,6 +822,12 @@ services:
         source: /william-tong/*
         destination: /commentators/tong/
       - type: redirect
+        source: /victorinus/*
+        destination: /commentators/victorinus/
+      - type: redirect
+        source: /victorinus-of-pettau/*
+        destination: /commentators/victorinus/
+      - type: redirect
         source: /john-wesley/*
         destination: /commentators/wesley/
       - type: redirect
