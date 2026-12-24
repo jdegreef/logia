@@ -1,0 +1,18 @@
+{
+ "id": "rossetti-revelation",
+ "author": "rossetti",
+ "title": "The Face of the Deep: A Devotional Commentary on the Apocalypse",
+ "divisions": "verse",
+ "edition": "The Face of the Deep: A Devotional Commentary on the Apocalypse. Second edition. London: Society for Promoting Christian Knowledge; New York: E. & J. B. Young & Co., 1893 (first published 1892); archive.org scan \"thefaceofthedeep00rossuoft\" (University of Toronto), djvu OCR text",
+ "original_language": "English",
+ "translation": null,
+ "published": 1893,
+ "full_text_url": "https://archive.org/details/thefaceofthedeep00rossuoft",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: the author died in 1894 (Christina Rossetti, Wikidata Q236596); no editor or translator is named"
+ },
+ "source_kind": "scan",
+ "notes": "Not on CCEL. Each of the 22 chapters prints the KJV text of one or more verses, numbered, and then her comment on them, in prose, prayers and poems of her own. The comment is kept whole, paragraph by paragraph in the order printed, in entries of up to about 350 words on the verses printed above it; a paragraph cut between entries is marked with ' ...'. The KJV text, running heads, page numbers and printer's signatures are left out. The poems' lines are joined like prose, since an excerpt has no line breaks. The prefatory note, and the closing note and two poems after 22:21 ('For Each', 'For All'), are not on a verse and are left out. This scan's OCR lost the hyphens of words broken at a line end; the two pieces are joined where the joined word occurs elsewhere in the scan at least as often as the two pieces stand side by side, and otherwise left apart ('sacri ficing'). Other OCR errors are kept as they read (stray '•' and '«'). The script is scripts/extract/revelation/build_rossetti.py.",
+ "status": "ai_draft"
+}

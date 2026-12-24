@@ -804,6 +804,12 @@ services:
         source: /samuel-rosewell/*
         destination: /commentators/rosewell/
       - type: redirect
+        source: /christina-g-rossetti/*
+        destination: /commentators/rossetti/
+      - type: redirect
+        source: /rossetti/*
+        destination: /commentators/rossetti/
+      - type: redirect
         source: /j-c-ryle/*
         destination: /commentators/ryle/
       - type: redirect
