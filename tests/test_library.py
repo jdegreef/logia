@@ -922,7 +922,7 @@ class Site(unittest.TestCase):
         text = self.read(os.path.join("1ti", "1", "index.html"))
         data = json.loads(re.search(r'id="chapter-data">(.*?)</script>', text, re.S)[1])
         self.assertEqual(data["commentaries"], [])
-        self.assertEqual(data["verses"][-1], 24)
+        self.assertEqual(data["verses"][-1], 20)
 
     def test_the_whole_bible_is_here(self):
         lib = build_site.Library()
@@ -1058,7 +1058,7 @@ class Site(unittest.TestCase):
         text = self.read("jhn/3/index.html")
         self.assertIn('class="lg-in-order"', text)
         self.assertIn('href="/works/westcott/jhn/3/"', text)
-        self.assertNotIn('class="lg-in-order"', self.read("2co/8/index.html"))
+        self.assertNotIn('class="lg-in-order"', self.read("1ti/2/index.html"))
 
     def test_pages_carry_a_share_card_and_data_for_search_engines(self):
         home = self.read("index.html")
@@ -1547,7 +1547,7 @@ class Site(unittest.TestCase):
 
     def test_pages_with_only_the_bible_text_stay_out_of_search(self):
         sitemap = self.sitemap()
-        for page in ("exo/1/index.html", "exo/index.html", "2co/1/index.html"):
+        for page in ("num/1/index.html", "num/index.html", "1ti/1/index.html"):
             self.assertIn('<meta name="robots" content="noindex">', self.read(page), page)
             self.assertNotIn(f"<loc>https://logia.faith/{page[:-len('index.html')]}</loc>", sitemap)
         for page in ("jhn/3/index.html", "jhn/index.html", "rom/8/index.html", "jhn/3/16/index.html"):
