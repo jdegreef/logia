@@ -1,0 +1,18 @@
+{
+ "id": "henry-1thessalonians",
+ "author": "mayo",
+ "title": "Commentary on the Whole Bible, Volume VI (Acts to Revelation): 1 Thessalonians, by Daniel Mayo",
+ "divisions": "verse",
+ "edition": "Matthew Henry, Exposition of the Old and New Testaments (1706-1721), the exposition of 1 Thessalonians written by Daniel Mayo after Henry's death; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1721,
+ "full_text_url": "https://www.ccel.org/ccel/henry/mhc6.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: Daniel Mayo (d. 1733); death year from library catalogues (VIAF 3901228)"
+ },
+ "source_kind": "digital",
+ "notes": "Matthew Henry died in 1714, having reached the end of Acts; the exposition of the Epistles was completed by other ministers, and 1 Thessalonians, as the CCEL edition's own heading says, was 'Completed by Daniel Mayo'. The work is therefore Mayo's (library/authors/mayo.json). Chapters 1–5 are CCEL mhc6 iTh.ii–iTh.vi; the introduction (iTh.i) and each chapter's opening outline are not included. Every paragraph of exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each of the exposition's points is placed on the verse it names near its start ('(v. 7)', 'v. 11-15'); a main point (I., II.) that names none is on the whole section of verses it stands under, and any other paragraph that names none on the verse of the paragraph before it. A short lead-in ('Here observe,') goes with the paragraph after it. The script is scripts/extract/nine/build_henry.py.",
+ "status": "ai_draft"
+}

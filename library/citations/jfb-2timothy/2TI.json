@@ -1,0 +1,4236 @@
+{
+ "work": "jfb-2timothy",
+ "book": "2TI",
+ "citations": [
+  {
+   "in": "jfb-2timothy.2TI.1.1.1",
+   "at": 268,
+   "text": "Tit 1:1",
+   "start": "TIT.1.1",
+   "end": "TIT.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.1.1",
+   "at": 277,
+   "text": "2",
+   "start": "TIT.1.2",
+   "end": "TIT.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.1.1",
+   "at": 323,
+   "text": "2Ti 1:10",
+   "start": "2TI.1.10",
+   "end": "2TI.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.1.1",
+   "at": 333,
+   "text": "2Ti 2:8",
+   "start": "2TI.2.8",
+   "end": "2TI.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.2.1",
+   "at": 28,
+   "text": "1Ti 1:2",
+   "start": "1TI.1.2",
+   "end": "1TI.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.2.1",
+   "at": 41,
+   "text": "Tit 1:4",
+   "start": "TIT.1.4",
+   "end": "TIT.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.2.1",
+   "at": 405,
+   "text": "2Ti 1:6",
+   "start": "2TI.1.6",
+   "end": "2TI.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 93,
+   "text": "Ro 1:9",
+   "start": "ROM.1.9",
+   "end": "ROM.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 405,
+   "text": "Ro 9:5",
+   "start": "ROM.9.5",
+   "end": "ROM.9.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 662,
+   "text": "Ac 23:1",
+   "start": "ACT.23.1",
+   "end": "ACT.23.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 671,
+   "text": "24:14",
+   "start": "ACT.24.14",
+   "end": "ACT.24.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 678,
+   "text": "26:6",
+   "start": "ACT.26.6",
+   "end": "ACT.26.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 684,
+   "text": "7",
+   "start": "ACT.26.7",
+   "end": "ACT.26.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 687,
+   "text": "28:20",
+   "start": "ACT.28.20",
+   "end": "ACT.28.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 992,
+   "text": "Mal 4:6",
+   "start": "MAL.3.24",
+   "end": "MAL.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1001,
+   "text": "Lu 1:17",
+   "start": "LUK.1.17",
+   "end": "LUK.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1010,
+   "text": "Ro 11:23",
+   "start": "ROM.11.23",
+   "end": "ROM.11.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1020,
+   "text": "24",
+   "start": "ROM.11.24",
+   "end": "ROM.11.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1024,
+   "text": "28",
+   "start": "ROM.11.28",
+   "end": "ROM.11.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1266,
+   "text": "Phm 4",
+   "start": "PHM.1.4",
+   "end": "PHM.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1407,
+   "text": "2Ti 1:5",
+   "start": "2TI.1.5",
+   "end": "2TI.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1436,
+   "text": "Ro 1:8",
+   "start": "ROM.1.8",
+   "end": "ROM.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.3.1",
+   "at": 1444,
+   "text": "9",
+   "start": "ROM.1.9",
+   "end": "ROM.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.4.1",
+   "at": 106,
+   "text": "Ac 20:37",
+   "start": "ACT.20.37",
+   "end": "ACT.20.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.5.1",
+   "at": 556,
+   "text": "Joh 14:23",
+   "start": "JHN.14.23",
+   "end": "JHN.14.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.5.1",
+   "at": 798,
+   "text": "Ac 16:1",
+   "start": "ACT.16.1",
+   "end": "ACT.16.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.5.1",
+   "at": 858,
+   "text": "2Ti 3:15",
+   "start": "2TI.3.15",
+   "end": "2TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.5.1",
+   "at": 868,
+   "text": "1Co 7:14",
+   "start": "1CO.7.14",
+   "end": "1CO.7.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.5.1",
+   "at": 939,
+   "text": "Ac 14:6",
+   "start": "ACT.14.6",
+   "end": "ACT.14.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.5.1",
+   "at": 1014,
+   "text": "Ac 16:1",
+   "start": "ACT.16.1",
+   "end": "ACT.16.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.6.1",
+   "at": 273,
+   "text": "1Th 5:19",
+   "start": "1TH.5.19",
+   "end": "1TH.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.6.1",
+   "at": 472,
+   "text": "2Ti 2:22",
+   "start": "2TI.2.22",
+   "end": "2TI.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.6.1",
+   "at": 682,
+   "text": "1Ti 4:14",
+   "start": "1TI.4.14",
+   "end": "1TI.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.6.1",
+   "at": 748,
+   "text": "2Ti 1:7",
+   "start": "2TI.1.7",
+   "end": "2TI.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.6.1",
+   "at": 792,
+   "text": "1Ti 4:14",
+   "start": "1TI.4.14",
+   "end": "1TI.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 399,
+   "text": "2Ti 1:8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 479,
+   "text": "Lu 24:49",
+   "start": "LUK.24.49",
+   "end": "LUK.24.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 489,
+   "text": "Ac 1:8",
+   "start": "ACT.1.8",
+   "end": "ACT.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 505,
+   "text": "Ac 6:6",
+   "start": "ACT.6.6",
+   "end": "ACT.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 557,
+   "text": "2Ti 1:8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 640,
+   "text": "Ro 8:15",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 889,
+   "text": "1Jo 4:18",
+   "start": "1JN.4.18",
+   "end": "1JN.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1008,
+   "text": "2Ti 1:8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1055,
+   "text": "Eph 4:15",
+   "start": "EPH.4.15",
+   "end": "EPH.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1295,
+   "text": "2Ti 2:22",
+   "start": "2TI.2.22",
+   "end": "2TI.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1305,
+   "text": "1Ti 4:12",
+   "start": "1TI.4.12",
+   "end": "1TI.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1315,
+   "text": "Tit 2:4",
+   "start": "TIT.2.4",
+   "end": "TIT.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1324,
+   "text": "6",
+   "start": "TIT.2.6",
+   "end": "TIT.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1350,
+   "text": "2Ti 2:4",
+   "start": "2TI.2.4",
+   "end": "2TI.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.7.1",
+   "at": 1410,
+   "text": "Lu 8:14",
+   "start": "LUK.8.14",
+   "end": "LUK.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 526,
+   "text": "2Ti 1:7",
+   "start": "2TI.1.7",
+   "end": "2TI.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 682,
+   "text": "2Ti 1:8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 717,
+   "text": "2Ti 1:7",
+   "start": "2TI.1.7",
+   "end": "2TI.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 790,
+   "text": "2Ti 1:12",
+   "start": "2TI.1.12",
+   "end": "2TI.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 818,
+   "text": "2Ti 1:16",
+   "start": "2TI.1.16",
+   "end": "2TI.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 946,
+   "text": "2Ti 1:15",
+   "start": "2TI.1.15",
+   "end": "2TI.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 1224,
+   "text": "1Ti 6:12",
+   "start": "1TI.6.12",
+   "end": "1TI.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 1234,
+   "text": "13",
+   "start": "1TI.6.13",
+   "end": "1TI.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 1434,
+   "text": "Eph 4:1",
+   "start": "EPH.4.1",
+   "end": "EPH.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.1",
+   "at": 1721,
+   "text": "2Ti 2:3-5",
+   "start": "2TI.2.3",
+   "end": "2TI.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.8.2",
+   "at": 71,
+   "text": "2Ti 1:9",
+   "start": "2TI.1.9",
+   "end": "2TI.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 43,
+   "text": "Ga 1:6",
+   "start": "GAL.1.6",
+   "end": "GAL.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 301,
+   "text": "Ro 8:28-30",
+   "start": "ROM.8.28",
+   "end": "ROM.8.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 367,
+   "text": "Heb 3:1",
+   "start": "HEB.3.1",
+   "end": "HEB.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 481,
+   "text": "Eph 1:18",
+   "start": "EPH.1.18",
+   "end": "EPH.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 491,
+   "text": "4:1",
+   "start": "EPH.4.1",
+   "end": "EPH.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 725,
+   "text": "Ro 9:11",
+   "start": "ROM.9.11",
+   "end": "ROM.9.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 734,
+   "text": "Eph 2:8",
+   "start": "EPH.2.8",
+   "end": "EPH.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 743,
+   "text": "9",
+   "start": "EPH.2.9",
+   "end": "EPH.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 1182,
+   "text": "Eph 1:4",
+   "start": "EPH.1.4",
+   "end": "EPH.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 1191,
+   "text": "3:11",
+   "start": "EPH.3.11",
+   "end": "EPH.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.9.1",
+   "at": 1318,
+   "text": "1Co 2:7",
+   "start": "1CO.2.7",
+   "end": "1CO.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 123,
+   "text": "2Ti 1:9",
+   "start": "2TI.1.9",
+   "end": "2TI.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 132,
+   "text": "Col 1:16",
+   "start": "COL.1.16",
+   "end": "COL.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 142,
+   "text": "Tit 1:2",
+   "start": "TIT.1.2",
+   "end": "TIT.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 151,
+   "text": "3",
+   "start": "TIT.1.3",
+   "end": "TIT.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 474,
+   "text": "Joh 11:26",
+   "start": "JHN.11.26",
+   "end": "JHN.11.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 485,
+   "text": "Ro 8:2",
+   "start": "ROM.8.2",
+   "end": "ROM.8.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 493,
+   "text": "38",
+   "start": "ROM.8.38",
+   "end": "ROM.8.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 497,
+   "text": "1Co 15:26",
+   "start": "1CO.15.26",
+   "end": "1CO.15.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 508,
+   "text": "55",
+   "start": "1CO.15.55",
+   "end": "1CO.15.55",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 512,
+   "text": "Heb 2:14",
+   "start": "HEB.2.14",
+   "end": "HEB.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 613,
+   "text": "Re 20:14",
+   "start": "REV.20.14",
+   "end": "REV.20.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 1017,
+   "text": "Ro 8:11",
+   "start": "ROM.8.11",
+   "end": "ROM.8.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 1527,
+   "text": "Ac 17:18",
+   "start": "ACT.17.18",
+   "end": "ACT.17.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 1537,
+   "text": "32",
+   "start": "ACT.17.32",
+   "end": "ACT.17.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.10.1",
+   "at": 1695,
+   "text": "Re 1:18",
+   "start": "REV.1.18",
+   "end": "REV.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.11.1",
+   "at": 146,
+   "text": "1Ti 2:7",
+   "start": "1TI.2.7",
+   "end": "1TI.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.11.1",
+   "at": 208,
+   "text": "2Ti 1:12",
+   "start": "2TI.1.12",
+   "end": "2TI.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 82,
+   "text": "2Ti 1:10",
+   "start": "2TI.1.10",
+   "end": "2TI.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 92,
+   "text": "11",
+   "start": "2TI.1.11",
+   "end": "2TI.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 252,
+   "text": "2Ti 1:8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 261,
+   "text": "15",
+   "start": "2TI.1.15",
+   "end": "2TI.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 301,
+   "text": "2Ti 1:8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 412,
+   "text": "Joh 10:14",
+   "start": "JHN.10.14",
+   "end": "JHN.10.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 423,
+   "text": "17:25",
+   "start": "JHN.17.25",
+   "end": "JHN.17.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 488,
+   "text": "2Ti 2:13",
+   "start": "2TI.2.13",
+   "end": "2TI.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 747,
+   "text": "Ro 8:38",
+   "start": "ROM.8.38",
+   "end": "ROM.8.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 938,
+   "text": "1Th 5:23",
+   "start": "1TH.5.23",
+   "end": "1TH.5.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 948,
+   "text": "1Pe 4:19",
+   "start": "1PE.4.19",
+   "end": "1PE.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 987,
+   "text": "Lu 23:46",
+   "start": "LUK.23.46",
+   "end": "LUK.23.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 1159,
+   "text": "2Ti 1:13",
+   "start": "2TI.1.13",
+   "end": "2TI.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 1169,
+   "text": "14",
+   "start": "2TI.1.14",
+   "end": "2TI.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 1197,
+   "text": "2Ti 2:2",
+   "start": "2TI.2.2",
+   "end": "2TI.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.12.1",
+   "at": 1367,
+   "text": "2Ti 1:18",
+   "start": "2TI.1.18",
+   "end": "2TI.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.13.1",
+   "at": 376,
+   "text": "1Ti 1:16",
+   "start": "1TI.1.16",
+   "end": "1TI.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.14.1",
+   "at": 133,
+   "text": "2Ti 1:13",
+   "start": "2TI.1.13",
+   "end": "2TI.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.14.1",
+   "at": 143,
+   "text": "2Ti 2:2",
+   "start": "2TI.2.2",
+   "end": "2TI.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.15.1",
+   "at": 237,
+   "text": "2Ti 4:16",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.15.1",
+   "at": 544,
+   "text": "2Ti 4:21",
+   "start": "2TI.4.21",
+   "end": "2TI.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.16.1",
+   "at": 186,
+   "text": "2Ti 4:19",
+   "start": "2TI.4.19",
+   "end": "2TI.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.18.1",
+   "at": 48,
+   "text": "2Ti 1:16",
+   "start": "2TI.1.16",
+   "end": "2TI.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.18.1",
+   "at": 137,
+   "text": "Mt 25:45",
+   "start": "MAT.25.45",
+   "end": "MAT.25.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.1.18.1",
+   "at": 253,
+   "text": "2Th 3:5",
+   "start": "2TH.3.5",
+   "end": "2TH.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.1.1",
+   "at": 40,
+   "text": "2Ti 1:8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.1.1",
+   "at": 49,
+   "text": "12",
+   "start": "2TI.1.12",
+   "end": "2TI.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.1.1",
+   "at": 79,
+   "text": "2Ti 1:16-18",
+   "start": "2TI.1.16",
+   "end": "2TI.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.1.1",
+   "at": 136,
+   "text": "2Ti 1:15",
+   "start": "2TI.1.15",
+   "end": "2TI.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.1.1",
+   "at": 398,
+   "text": "2Ti 1:7",
+   "start": "2TI.1.7",
+   "end": "2TI.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.2.1",
+   "at": 181,
+   "text": "1Ti 4:14",
+   "start": "1TI.4.14",
+   "end": "1TI.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.2.1",
+   "at": 191,
+   "text": "6:12",
+   "start": "1TI.6.12",
+   "end": "1TI.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.2.1",
+   "at": 230,
+   "text": "2Ti 1:14",
+   "start": "2TI.1.14",
+   "end": "2TI.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.2.1",
+   "at": 474,
+   "text": "2Ti 2:3-13",
+   "start": "2TI.2.3",
+   "end": "2TI.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.4.1",
+   "at": 256,
+   "text": "Ac 18:3",
+   "start": "ACT.18.3",
+   "end": "ACT.18.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.8.1",
+   "at": 218,
+   "text": "2Ti 2:11",
+   "start": "2TI.2.11",
+   "end": "2TI.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.8.1",
+   "at": 462,
+   "text": "2Ti 2:18",
+   "start": "2TI.2.18",
+   "end": "2TI.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.8.1",
+   "at": 598,
+   "text": "2Ti 2:3",
+   "start": "2TI.2.3",
+   "end": "2TI.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.8.1",
+   "at": 704,
+   "text": "1Ti 1:4",
+   "start": "1TI.1.4",
+   "end": "1TI.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.8.1",
+   "at": 862,
+   "text": "Ro 1:3",
+   "start": "ROM.1.3",
+   "end": "ROM.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.9.1",
+   "at": 140,
+   "text": "2Ti 1:16",
+   "start": "2TI.1.16",
+   "end": "2TI.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.9.1",
+   "at": 226,
+   "text": "2Ti 4:17",
+   "start": "2TI.4.17",
+   "end": "2TI.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.9.1",
+   "at": 236,
+   "text": "Ac 28:31",
+   "start": "ACT.28.31",
+   "end": "ACT.28.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.9.1",
+   "at": 437,
+   "text": "Php 1:18",
+   "start": "PHP.1.18",
+   "end": "PHP.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.10.1",
+   "at": 110,
+   "text": "2Ti 2:9",
+   "start": "2TI.2.9",
+   "end": "2TI.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.10.1",
+   "at": 341,
+   "text": "Col 1:24",
+   "start": "COL.1.24",
+   "end": "COL.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.10.1",
+   "at": 533,
+   "text": "2Ti 2:12",
+   "start": "2TI.2.12",
+   "end": "2TI.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.10.1",
+   "at": 586,
+   "text": "Ac 2:47",
+   "start": "ACT.2.47",
+   "end": "ACT.2.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.10.1",
+   "at": 595,
+   "text": "Ro 8:21-24",
+   "start": "ROM.8.21",
+   "end": "ROM.8.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.10.1",
+   "at": 607,
+   "text": "30",
+   "start": "ROM.8.30",
+   "end": "ROM.8.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.10.1",
+   "at": 611,
+   "text": "Heb 9:28",
+   "start": "HEB.9.28",
+   "end": "HEB.9.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 204,
+   "text": "Ro 6:3",
+   "start": "ROM.6.3",
+   "end": "ROM.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 212,
+   "text": "4",
+   "start": "ROM.6.4",
+   "end": "ROM.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 215,
+   "text": "8",
+   "start": "ROM.6.8",
+   "end": "ROM.6.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 218,
+   "text": "Col 2:12",
+   "start": "COL.2.12",
+   "end": "COL.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 297,
+   "text": "2Ti 2:11-13",
+   "start": "2TI.2.11",
+   "end": "2TI.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 421,
+   "text": "1Ti 3:16",
+   "start": "1TI.3.16",
+   "end": "1TI.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 535,
+   "text": "1Co 14:26",
+   "start": "1CO.14.26",
+   "end": "1CO.14.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 636,
+   "text": "1Ti 1:15",
+   "start": "1TI.1.15",
+   "end": "1TI.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 646,
+   "text": "3:1",
+   "start": "1TI.3.1",
+   "end": "1TI.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 651,
+   "text": "4:9",
+   "start": "1TI.4.9",
+   "end": "1TI.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.11.1",
+   "at": 656,
+   "text": "Tit 3:8",
+   "start": "TIT.3.8",
+   "end": "TIT.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 50,
+   "text": "2Ti 2:10",
+   "start": "2TI.2.10",
+   "end": "2TI.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 87,
+   "text": "Ro 8:17",
+   "start": "ROM.8.17",
+   "end": "ROM.8.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 214,
+   "text": "1Co 6:2",
+   "start": "1CO.6.2",
+   "end": "1CO.6.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 272,
+   "text": "Ro 5:17",
+   "start": "ROM.5.17",
+   "end": "ROM.5.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 281,
+   "text": "Re 3:21",
+   "start": "REV.3.21",
+   "end": "REV.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 290,
+   "text": "5:10",
+   "start": "REV.5.10",
+   "end": "REV.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 296,
+   "text": "20:4",
+   "start": "REV.20.4",
+   "end": "REV.20.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 302,
+   "text": "5",
+   "start": "REV.20.5",
+   "end": "REV.20.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 365,
+   "text": "2Ti 2:12",
+   "start": "2TI.2.12",
+   "end": "2TI.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 452,
+   "text": "Ro 10:9",
+   "start": "ROM.10.9",
+   "end": "ROM.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.12.1",
+   "at": 461,
+   "text": "10",
+   "start": "ROM.10.10",
+   "end": "ROM.10.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.13.1",
+   "at": 88,
+   "text": "De 7:9",
+   "start": "DEU.7.9",
+   "end": "DEU.7.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.13.1",
+   "at": 96,
+   "text": "10",
+   "start": "DEU.7.10",
+   "end": "DEU.7.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.13.1",
+   "at": 335,
+   "text": "Ro 3:3",
+   "start": "ROM.3.3",
+   "end": "ROM.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.13.1",
+   "at": 445,
+   "text": "Heb 6:18",
+   "start": "HEB.6.18",
+   "end": "HEB.6.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 44,
+   "text": "Tit 3:1",
+   "start": "TIT.3.1",
+   "end": "TIT.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 132,
+   "text": "1Ti 5:21",
+   "start": "1TI.5.21",
+   "end": "1TI.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 243,
+   "text": "2Ti 2:23",
+   "start": "2TI.2.23",
+   "end": "2TI.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 253,
+   "text": "24",
+   "start": "2TI.2.24",
+   "end": "2TI.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 257,
+   "text": "1Ti 6:4",
+   "start": "1TI.6.4",
+   "end": "1TI.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 309,
+   "text": "2Ti 2:17",
+   "start": "2TI.2.17",
+   "end": "2TI.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 319,
+   "text": "18",
+   "start": "2TI.2.18",
+   "end": "2TI.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 323,
+   "text": "Ac 18:15",
+   "start": "ACT.18.15",
+   "end": "ACT.18.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.14.1",
+   "at": 734,
+   "text": "2Ti 2:21",
+   "start": "2TI.2.21",
+   "end": "2TI.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 79,
+   "text": "Ro 12:1",
+   "start": "ROM.12.1",
+   "end": "ROM.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 153,
+   "text": "2Ti 2:14",
+   "start": "2TI.2.14",
+   "end": "2TI.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 215,
+   "text": "Tit 1:16",
+   "start": "TIT.1.16",
+   "end": "TIT.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 247,
+   "text": "Mt 20:1",
+   "start": "MAT.20.1",
+   "end": "MAT.20.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 313,
+   "text": "Php 1:20",
+   "start": "PHP.1.20",
+   "end": "PHP.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 354,
+   "text": "2Co 11:13",
+   "start": "2CO.11.13",
+   "end": "2CO.11.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 537,
+   "text": "1Co 4:1",
+   "start": "1CO.4.1",
+   "end": "1CO.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 620,
+   "text": "Lu 12:42",
+   "start": "LUK.12.42",
+   "end": "LUK.12.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 647,
+   "text": "Pr 3:6",
+   "start": "PRO.3.6",
+   "end": "PRO.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 655,
+   "text": "11:5",
+   "start": "PRO.11.5",
+   "end": "PRO.11.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 931,
+   "text": "1Ti 1:3",
+   "start": "1TI.1.3",
+   "end": "1TI.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 1009,
+   "text": "2Ti 2:16",
+   "start": "2TI.2.16",
+   "end": "2TI.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.15.1",
+   "at": 1077,
+   "text": "2Co 2:17",
+   "start": "2CO.2.17",
+   "end": "2CO.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.16.1",
+   "at": 97,
+   "text": "2Ti 2:15",
+   "start": "2TI.2.15",
+   "end": "2TI.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.16.1",
+   "at": 169,
+   "text": "Tit 3:9",
+   "start": "TIT.3.9",
+   "end": "TIT.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.17.1",
+   "at": 288,
+   "text": "1Ti 1:20",
+   "start": "1TI.1.20",
+   "end": "1TI.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.18.1",
+   "at": 39,
+   "text": "1Ti 6:21",
+   "start": "1TI.6.21",
+   "end": "1TI.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.18.1",
+   "at": 173,
+   "text": "2Pe 3:16",
+   "start": "2PE.3.16",
+   "end": "2PE.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.18.1",
+   "at": 201,
+   "text": "Ro 6:4",
+   "start": "ROM.6.4",
+   "end": "ROM.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.18.1",
+   "at": 209,
+   "text": "Eph 2:6",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.18.1",
+   "at": 218,
+   "text": "Col 2:12",
+   "start": "COL.2.12",
+   "end": "COL.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.18.1",
+   "at": 356,
+   "text": "1Co 15:12",
+   "start": "1CO.15.12",
+   "end": "1CO.15.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.18.1",
+   "at": 694,
+   "text": "2Ti 2:19",
+   "start": "2TI.2.19",
+   "end": "2TI.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 243,
+   "text": "1Ti 3:15",
+   "start": "1TI.3.15",
+   "end": "1TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 302,
+   "text": "1Co 3:11",
+   "start": "1CO.3.11",
+   "end": "1CO.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 424,
+   "text": "2Ti 2:18",
+   "start": "2TI.2.18",
+   "end": "2TI.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 453,
+   "text": "2Ti 2:20",
+   "start": "2TI.2.20",
+   "end": "2TI.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 571,
+   "text": "Ps 1:6",
+   "start": "PSA.1.6",
+   "end": "PSA.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 579,
+   "text": "Mt 7:23",
+   "start": "MAT.7.23",
+   "end": "MAT.7.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 588,
+   "text": "Joh 10:14",
+   "start": "JHN.10.14",
+   "end": "JHN.10.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 599,
+   "text": "1Co 8:3",
+   "start": "1CO.8.3",
+   "end": "1CO.8.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 690,
+   "text": "Mt 24:24",
+   "start": "MAT.24.24",
+   "end": "MAT.24.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 700,
+   "text": "Joh 10:28",
+   "start": "JHN.10.28",
+   "end": "JHN.10.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 711,
+   "text": "Ro 8:38",
+   "start": "ROM.8.38",
+   "end": "ROM.8.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 720,
+   "text": "39",
+   "start": "ROM.8.39",
+   "end": "ROM.8.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 724,
+   "text": "1Jo 2:19",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 927,
+   "text": "2Ti 2:18",
+   "start": "2TI.2.18",
+   "end": "2TI.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 1006,
+   "text": "2Ti 2:13",
+   "start": "2TI.2.13",
+   "end": "2TI.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 1173,
+   "text": "Re 21:14",
+   "start": "REV.21.14",
+   "end": "REV.21.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 1260,
+   "text": "Eph 2:20",
+   "start": "EPH.2.20",
+   "end": "EPH.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 1498,
+   "text": "Nu 16:5",
+   "start": "NUM.16.5",
+   "end": "NUM.16.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 1660,
+   "text": "Ps 20:7",
+   "start": "PSA.20.8",
+   "end": "PSA.20.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.1",
+   "at": 1695,
+   "text": "Jer 20:9",
+   "start": "JER.20.9",
+   "end": "JER.20.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.2",
+   "at": 15,
+   "text": "Isa 52:11",
+   "start": "ISA.52.11",
+   "end": "ISA.52.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.2",
+   "at": 71,
+   "text": "Nu 16:5",
+   "start": "NUM.16.5",
+   "end": "NUM.16.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.2",
+   "at": 80,
+   "text": "26",
+   "start": "NUM.16.26",
+   "end": "NUM.16.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.2",
+   "at": 296,
+   "text": "De 29:29",
+   "start": "DEU.29.28",
+   "end": "DEU.29.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.19.2",
+   "at": 306,
+   "text": "Lu 13:23-27",
+   "start": "LUK.13.23",
+   "end": "LUK.13.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.20.1",
+   "at": 71,
+   "text": "1Ti 3:15",
+   "start": "1TI.3.15",
+   "end": "1TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.20.1",
+   "at": 200,
+   "text": "Mt 13:47-49",
+   "start": "MAT.13.47",
+   "end": "MAT.13.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.20.1",
+   "at": 761,
+   "text": "Mt 20:16",
+   "start": "MAT.20.16",
+   "end": "MAT.20.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.20.1",
+   "at": 887,
+   "text": "1Co 3:12-15",
+   "start": "1CO.3.12",
+   "end": "1CO.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.20.1",
+   "at": 900,
+   "text": "15:47",
+   "start": "1CO.15.47",
+   "end": "1CO.15.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.20.1",
+   "at": 961,
+   "text": "Pr 16:4",
+   "start": "PRO.16.4",
+   "end": "PRO.16.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.21.1",
+   "at": 446,
+   "text": "2Ti 3:17",
+   "start": "2TI.3.17",
+   "end": "2TI.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.21.1",
+   "at": 456,
+   "text": "Tit 3:1",
+   "start": "TIT.3.1",
+   "end": "TIT.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 75,
+   "text": "Ge 39:12",
+   "start": "GEN.39.12",
+   "end": "GEN.39.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 152,
+   "text": "1Ti 5:23",
+   "start": "1TI.5.23",
+   "end": "1TI.5.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 294,
+   "text": "1Jo 2:14-16",
+   "start": "1JN.2.14",
+   "end": "1JN.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 507,
+   "text": "2Ti 2:21",
+   "start": "2TI.2.21",
+   "end": "2TI.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 548,
+   "text": "1Ti 4:12",
+   "start": "1TI.4.12",
+   "end": "1TI.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 628,
+   "text": "2Ti 2:19",
+   "start": "2TI.2.19",
+   "end": "2TI.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 646,
+   "text": "1Ti 6:11",
+   "start": "1TI.6.11",
+   "end": "1TI.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 758,
+   "text": "1Ti 1:5",
+   "start": "1TI.1.5",
+   "end": "1TI.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 767,
+   "text": "Eph 6:5",
+   "start": "EPH.6.5",
+   "end": "EPH.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 776,
+   "text": "Col 3:22",
+   "start": "COL.3.22",
+   "end": "COL.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 1029,
+   "text": "2Ti 3:5",
+   "start": "2TI.3.5",
+   "end": "2TI.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 1038,
+   "text": "8",
+   "start": "2TI.3.8",
+   "end": "2TI.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 1041,
+   "text": "Tit 1:15",
+   "start": "TIT.1.15",
+   "end": "TIT.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.22.1",
+   "at": 1051,
+   "text": "16",
+   "start": "TIT.1.16",
+   "end": "TIT.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.23.1",
+   "at": 5,
+   "text": "Tit 3:9",
+   "start": "TIT.3.9",
+   "end": "TIT.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.23.1",
+   "at": 109,
+   "text": "Pr 5:23",
+   "start": "PRO.5.23",
+   "end": "PRO.5.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.23.1",
+   "at": 168,
+   "text": "2Ti 2:25",
+   "start": "2TI.2.25",
+   "end": "2TI.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.23.1",
+   "at": 206,
+   "text": "2Ti 3:15",
+   "start": "2TI.3.15",
+   "end": "2TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.24.1",
+   "at": 157,
+   "text": "Jude 3",
+   "start": "JUD.1.3",
+   "end": "JUD.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.24.1",
+   "at": 165,
+   "text": "Mt 12:19",
+   "start": "MAT.12.19",
+   "end": "MAT.12.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.25.1",
+   "at": 150,
+   "text": "2Ti 2:23",
+   "start": "2TI.2.23",
+   "end": "2TI.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.25.1",
+   "at": 160,
+   "text": "1Ti 1:20",
+   "start": "1TI.1.20",
+   "end": "1TI.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.25.1",
+   "at": 420,
+   "text": "1Ti 2:4",
+   "start": "1TI.2.4",
+   "end": "1TI.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.25.1",
+   "at": 459,
+   "text": "2Ti 3:8",
+   "start": "2TI.3.8",
+   "end": "2TI.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.25.1",
+   "at": 623,
+   "text": "Joh 7:17",
+   "start": "JHN.7.17",
+   "end": "JHN.7.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 157,
+   "text": "Eph 6:11",
+   "start": "EPH.6.11",
+   "end": "EPH.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 193,
+   "text": "1Ti 3:7",
+   "start": "1TI.3.7",
+   "end": "1TI.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 202,
+   "text": "6:9",
+   "start": "1TI.6.9",
+   "end": "1TI.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 492,
+   "text": "Lu 5:10",
+   "start": "LUK.5.10",
+   "end": "LUK.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 784,
+   "text": "2Ti 2:24",
+   "start": "2TI.2.24",
+   "end": "2TI.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 838,
+   "text": "2Ti 2:24",
+   "start": "2TI.2.24",
+   "end": "2TI.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 858,
+   "text": "2Ti 2:25",
+   "start": "2TI.2.25",
+   "end": "2TI.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 1106,
+   "text": "2Co 10:5",
+   "start": "2CO.10.5",
+   "end": "2CO.10.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 1163,
+   "text": "2Ti 2:25",
+   "start": "2TI.2.25",
+   "end": "2TI.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.2.26.1",
+   "at": 1310,
+   "text": "Ac 22:14",
+   "start": "ACT.22.14",
+   "end": "ACT.22.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.1.1",
+   "at": 67,
+   "text": "2Pe 3:3",
+   "start": "2PE.3.3",
+   "end": "2PE.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.1.1",
+   "at": 76,
+   "text": "Jude 18",
+   "start": "JUD.1.18",
+   "end": "JUD.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.1.1",
+   "at": 106,
+   "text": "1Ti 4:1",
+   "start": "1TI.4.1",
+   "end": "1TI.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.2.1",
+   "at": 56,
+   "text": "Ro 1:29",
+   "start": "ROM.1.29",
+   "end": "ROM.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.2.1",
+   "at": 249,
+   "text": "Re 13:1",
+   "start": "REV.13.1",
+   "end": "REV.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.2.1",
+   "at": 258,
+   "text": "11",
+   "start": "REV.13.11",
+   "end": "REV.13.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.2.1",
+   "at": 262,
+   "text": "12",
+   "start": "REV.13.12",
+   "end": "REV.13.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.2.1",
+   "at": 377,
+   "text": "Col 3:5",
+   "start": "COL.3.5",
+   "end": "COL.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.2.1",
+   "at": 418,
+   "text": "1Ti 6:10",
+   "start": "1TI.6.10",
+   "end": "1TI.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.3.1",
+   "at": 55,
+   "text": "Ro 1:31",
+   "start": "ROM.1.31",
+   "end": "ROM.1.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.3.1",
+   "at": 106,
+   "text": "1Ti 3:11",
+   "start": "1TI.3.11",
+   "end": "1TI.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.3.1",
+   "at": 116,
+   "text": "Tit 2:3",
+   "start": "TIT.2.3",
+   "end": "TIT.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.6.1",
+   "at": 59,
+   "text": "2Ti 3:5",
+   "start": "2TI.3.5",
+   "end": "2TI.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.6.1",
+   "at": 111,
+   "text": "Isa 1:4",
+   "start": "ISA.1.4",
+   "end": "ISA.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.6.1",
+   "at": 349,
+   "text": "1Ti 1:19",
+   "start": "1TI.1.19",
+   "end": "1TI.1.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 224,
+   "text": "Ex 7:11",
+   "start": "EXO.7.11",
+   "end": "EXO.7.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 233,
+   "text": "22",
+   "start": "EXO.7.22",
+   "end": "EXO.7.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 700,
+   "text": "Ac 13:8",
+   "start": "ACT.13.8",
+   "end": "ACT.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 858,
+   "text": "Mt 24:24",
+   "start": "MAT.24.24",
+   "end": "MAT.24.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 868,
+   "text": "2Th 2:9",
+   "start": "2TH.2.9",
+   "end": "2TH.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 877,
+   "text": "Re 13:14",
+   "start": "REV.13.14",
+   "end": "REV.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 887,
+   "text": "15",
+   "start": "REV.13.15",
+   "end": "REV.13.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.8.1",
+   "at": 935,
+   "text": "Ro 1:28",
+   "start": "ROM.1.28",
+   "end": "ROM.1.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.9.1",
+   "at": 52,
+   "text": "2Ti 2:16",
+   "start": "2TI.2.16",
+   "end": "2TI.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.9.1",
+   "at": 232,
+   "text": "Job 38:11",
+   "start": "JOB.38.11",
+   "end": "JOB.38.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.9.1",
+   "at": 243,
+   "text": "Re 11:7",
+   "start": "REV.11.7",
+   "end": "REV.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.9.1",
+   "at": 252,
+   "text": "11",
+   "start": "REV.11.11",
+   "end": "REV.11.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.9.1",
+   "at": 302,
+   "text": "2Ti 3:13",
+   "start": "2TI.3.13",
+   "end": "2TI.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.9.1",
+   "at": 623,
+   "text": "1Co 4:5",
+   "start": "1CO.4.5",
+   "end": "1CO.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.1",
+   "at": 159,
+   "text": "Lu 1:3",
+   "start": "LUK.1.3",
+   "end": "LUK.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.1",
+   "at": 452,
+   "text": "Ac 13:50",
+   "start": "ACT.13.50",
+   "end": "ACT.13.50",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.1",
+   "at": 462,
+   "text": "14:5",
+   "start": "ACT.14.5",
+   "end": "ACT.14.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.1",
+   "at": 468,
+   "text": "19",
+   "start": "ACT.14.19",
+   "end": "ACT.14.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.1",
+   "at": 504,
+   "text": "Ac 16:1-3",
+   "start": "ACT.16.1",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.1",
+   "at": 578,
+   "text": "Ac 16:1-3",
+   "start": "ACT.16.1",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.2",
+   "at": 80,
+   "text": "Ac 11:23",
+   "start": "ACT.11.23",
+   "end": "ACT.11.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.2",
+   "at": 453,
+   "text": "2Ti 4:2",
+   "start": "2TI.4.2",
+   "end": "2TI.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.2",
+   "at": 462,
+   "text": "2Co 6:6",
+   "start": "2CO.6.6",
+   "end": "2CO.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.2",
+   "at": 471,
+   "text": "Ga 5:22",
+   "start": "GAL.5.22",
+   "end": "GAL.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.2",
+   "at": 480,
+   "text": "Eph 4:2",
+   "start": "EPH.4.2",
+   "end": "EPH.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.2",
+   "at": 489,
+   "text": "Col 3:12",
+   "start": "COL.3.12",
+   "end": "COL.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.10.2",
+   "at": 603,
+   "text": "2Ti 3:11",
+   "start": "2TI.3.11",
+   "end": "2TI.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 79,
+   "text": "Ac 13:14",
+   "start": "ACT.13.14",
+   "end": "ACT.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 89,
+   "text": "50",
+   "start": "ACT.13.50",
+   "end": "ACT.13.50",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 93,
+   "text": "51",
+   "start": "ACT.13.51",
+   "end": "ACT.13.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 108,
+   "text": "Ac 14:1-5",
+   "start": "ACT.14.1",
+   "end": "ACT.14.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 129,
+   "text": "Ac 14:6",
+   "start": "ACT.14.6",
+   "end": "ACT.14.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 138,
+   "text": "19",
+   "start": "ACT.14.19",
+   "end": "ACT.14.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 198,
+   "text": "2Ti 4:17",
+   "start": "2TI.4.17",
+   "end": "2TI.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 208,
+   "text": "Ps 34:17",
+   "start": "PSA.34.18",
+   "end": "PSA.34.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.11.1",
+   "at": 218,
+   "text": "2Co 1:10",
+   "start": "2CO.1.10",
+   "end": "2CO.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.12.1",
+   "at": 357,
+   "text": "Lu 14:28",
+   "start": "LUK.14.28",
+   "end": "LUK.14.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.12.1",
+   "at": 367,
+   "text": "33",
+   "start": "LUK.14.33",
+   "end": "LUK.14.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.12.1",
+   "at": 463,
+   "text": "Ga 2:20",
+   "start": "GAL.2.20",
+   "end": "GAL.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.12.1",
+   "at": 472,
+   "text": "Php 1:21",
+   "start": "PHP.1.21",
+   "end": "PHP.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.12.1",
+   "at": 810,
+   "text": "Ga 5:11",
+   "start": "GAL.5.11",
+   "end": "GAL.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.13.1",
+   "at": 234,
+   "text": "2Ti 3:12",
+   "start": "2TI.3.12",
+   "end": "2TI.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.13.1",
+   "at": 314,
+   "text": "Ac 19:19",
+   "start": "ACT.19.19",
+   "end": "ACT.19.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.13.1",
+   "at": 577,
+   "text": "Re 13:15",
+   "start": "REV.13.15",
+   "end": "REV.13.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.13.1",
+   "at": 587,
+   "text": "18:23",
+   "start": "REV.18.23",
+   "end": "REV.18.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.13.1",
+   "at": 594,
+   "text": "22:15",
+   "start": "REV.22.15",
+   "end": "REV.22.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.13.1",
+   "at": 668,
+   "text": "2Ti 3:9",
+   "start": "2TI.3.9",
+   "end": "2TI.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.14.1",
+   "at": 66,
+   "text": "2Ti 3:10",
+   "start": "2TI.3.10",
+   "end": "2TI.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.14.1",
+   "at": 125,
+   "text": "2Ti 1:5",
+   "start": "2TI.1.5",
+   "end": "2TI.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.14.1",
+   "at": 134,
+   "text": "2:2",
+   "start": "2TI.2.2",
+   "end": "2TI.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.14.1",
+   "at": 168,
+   "text": "2Ti 3:15",
+   "start": "2TI.3.15",
+   "end": "2TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.15.1",
+   "at": 251,
+   "text": "2Ti 1:5",
+   "start": "2TI.1.5",
+   "end": "2TI.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.15.1",
+   "at": 260,
+   "text": "Ac 16:1-3",
+   "start": "ACT.16.1",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.15.1",
+   "at": 461,
+   "text": "2Ti 3:9",
+   "start": "2TI.3.9",
+   "end": "2TI.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.1",
+   "at": 266,
+   "text": "Eph 3:15",
+   "start": "EPH.3.15",
+   "end": "EPH.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.1",
+   "at": 276,
+   "text": "2:21",
+   "start": "EPH.2.21",
+   "end": "EPH.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.1",
+   "at": 1215,
+   "text": "2Ti 3:15",
+   "start": "2TI.3.15",
+   "end": "2TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.1",
+   "at": 1873,
+   "text": "2Ti 3:15",
+   "start": "2TI.3.15",
+   "end": "2TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 297,
+   "text": "Heb 4:13",
+   "start": "HEB.4.13",
+   "end": "HEB.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 418,
+   "text": "1Ti 4:4",
+   "start": "1TI.4.4",
+   "end": "1TI.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 723,
+   "text": "2Sa 23:1",
+   "start": "2SA.23.1",
+   "end": "2SA.23.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 733,
+   "text": "Ac 4:25",
+   "start": "ACT.4.25",
+   "end": "ACT.4.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 742,
+   "text": "2Pe 1:21",
+   "start": "2PE.1.21",
+   "end": "2PE.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 941,
+   "text": "1Co 2:13",
+   "start": "1CO.2.13",
+   "end": "1CO.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 1398,
+   "text": "Joh 10:34",
+   "start": "JHN.10.34",
+   "end": "JHN.10.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 1409,
+   "text": "35",
+   "start": "JHN.10.35",
+   "end": "JHN.10.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 1636,
+   "text": "1Pe 1:10",
+   "start": "1PE.1.10",
+   "end": "1PE.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 1646,
+   "text": "11",
+   "start": "1PE.1.11",
+   "end": "1PE.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.2",
+   "at": 1650,
+   "text": "12",
+   "start": "1PE.1.12",
+   "end": "1PE.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 931,
+   "text": "1Ti 1:7",
+   "start": "1TI.1.7",
+   "end": "1TI.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 940,
+   "text": "8",
+   "start": "1TI.1.8",
+   "end": "1TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1084,
+   "text": "Ro 1:17",
+   "start": "ROM.1.17",
+   "end": "ROM.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1240,
+   "text": "Ga 3:6",
+   "start": "GAL.3.6",
+   "end": "GAL.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1248,
+   "text": "13",
+   "start": "GAL.3.13",
+   "end": "GAL.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1252,
+   "text": "16",
+   "start": "GAL.3.16",
+   "end": "GAL.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1445,
+   "text": "1Co 10:1-10",
+   "start": "1CO.10.1",
+   "end": "1CO.10.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1533,
+   "text": "2Ti 2:25",
+   "start": "2TI.2.25",
+   "end": "2TI.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1543,
+   "text": "Eph 6:4",
+   "start": "EPH.6.4",
+   "end": "EPH.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1552,
+   "text": "Heb 12:5",
+   "start": "HEB.12.5",
+   "end": "HEB.12.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1562,
+   "text": "11",
+   "start": "HEB.12.11",
+   "end": "HEB.12.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1675,
+   "text": "1Co 5:13",
+   "start": "1CO.5.13",
+   "end": "1CO.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.16.3",
+   "at": 1882,
+   "text": "2Ti 3:17",
+   "start": "2TI.3.17",
+   "end": "2TI.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.17.1",
+   "at": 23,
+   "text": "1Ti 6:11",
+   "start": "1TI.6.11",
+   "end": "1TI.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.17.1",
+   "at": 216,
+   "text": "2Ti 4:2",
+   "start": "2TI.4.2",
+   "end": "2TI.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.3.17.1",
+   "at": 229,
+   "text": "2Ti 3:16",
+   "start": "2TI.3.16",
+   "end": "2TI.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 199,
+   "text": "Ac 10:42",
+   "start": "ACT.10.42",
+   "end": "ACT.10.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 234,
+   "text": "1Pe 4:5",
+   "start": "1PE.4.5",
+   "end": "1PE.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 574,
+   "text": "Lu 22:18",
+   "start": "LUK.22.18",
+   "end": "LUK.22.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 584,
+   "text": "30",
+   "start": "LUK.22.30",
+   "end": "LUK.22.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 588,
+   "text": "Re 1:7",
+   "start": "REV.1.7",
+   "end": "REV.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 596,
+   "text": "11:15",
+   "start": "REV.11.15",
+   "end": "REV.11.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 603,
+   "text": "19:6",
+   "start": "REV.19.6",
+   "end": "REV.19.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 693,
+   "text": "Ps 110:2",
+   "start": "PSA.110.2",
+   "end": "PSA.110.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.1.1",
+   "at": 703,
+   "text": "Heb 10:13",
+   "start": "HEB.10.13",
+   "end": "HEB.10.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 189,
+   "text": "Ac 17:2",
+   "start": "ACT.17.2",
+   "end": "ACT.17.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 198,
+   "text": "18",
+   "start": "ACT.17.18",
+   "end": "ACT.17.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 202,
+   "text": "18:4",
+   "start": "ACT.18.4",
+   "end": "ACT.18.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 208,
+   "text": "19",
+   "start": "ACT.18.19",
+   "end": "ACT.18.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 841,
+   "text": "Lu 4:17-22",
+   "start": "LUK.4.17",
+   "end": "LUK.4.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 853,
+   "text": "Ac 13:15",
+   "start": "ACT.13.15",
+   "end": "ACT.13.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 863,
+   "text": "16",
+   "start": "ACT.13.16",
+   "end": "ACT.13.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 1499,
+   "text": "Ac 20:31",
+   "start": "ACT.20.31",
+   "end": "ACT.20.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 1843,
+   "text": "2Ti 2:24",
+   "start": "2TI.2.24",
+   "end": "2TI.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 1853,
+   "text": "25",
+   "start": "2TI.2.25",
+   "end": "2TI.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 1857,
+   "text": "3:10",
+   "start": "2TI.3.10",
+   "end": "2TI.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 1886,
+   "text": "2Ti 2:24",
+   "start": "2TI.2.24",
+   "end": "2TI.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.2.1",
+   "at": 1961,
+   "text": "2Ti 3:16",
+   "start": "2TI.3.16",
+   "end": "2TI.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.3.1",
+   "at": 73,
+   "text": "1Ti 1:10",
+   "start": "1TI.1.10",
+   "end": "1TI.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.3.1",
+   "at": 597,
+   "text": "Ex 32:1",
+   "start": "EXO.32.1",
+   "end": "EXO.32.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.3.1",
+   "at": 785,
+   "text": "1Ki 12:31",
+   "start": "1KI.12.31",
+   "end": "1KI.12.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.3.1",
+   "at": 796,
+   "text": "Ho 4:9",
+   "start": "HOS.4.9",
+   "end": "HOS.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.3.1",
+   "at": 865,
+   "text": "Ac 17:19-21",
+   "start": "ACT.17.19",
+   "end": "ACT.17.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.4.1",
+   "at": 89,
+   "text": "1Ti 1:6",
+   "start": "1TI.1.6",
+   "end": "1TI.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.4.1",
+   "at": 203,
+   "text": "Jer 2:19",
+   "start": "JER.2.19",
+   "end": "JER.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.5.1",
+   "at": 383,
+   "text": "Tit 2:7",
+   "start": "TIT.2.7",
+   "end": "TIT.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.5.1",
+   "at": 570,
+   "text": "Ac 12:25",
+   "start": "ACT.12.25",
+   "end": "ACT.12.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.5.1",
+   "at": 580,
+   "text": "Ro 15:19",
+   "start": "ROM.15.19",
+   "end": "ROM.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.6.1",
+   "at": 205,
+   "text": "Php 2:17",
+   "start": "PHP.2.17",
+   "end": "PHP.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.6.1",
+   "at": 417,
+   "text": "2Pe 1:14",
+   "start": "2PE.1.14",
+   "end": "2PE.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.6.1",
+   "at": 478,
+   "text": "Php 1:23",
+   "start": "PHP.1.23",
+   "end": "PHP.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.7.1",
+   "at": 152,
+   "text": "1Ti 6:12",
+   "start": "1TI.6.12",
+   "end": "1TI.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.7.1",
+   "at": 171,
+   "text": "1Co 9:24",
+   "start": "1CO.9.24",
+   "end": "1CO.9.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.7.1",
+   "at": 186,
+   "text": "Heb 12:1",
+   "start": "HEB.12.1",
+   "end": "HEB.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.7.1",
+   "at": 196,
+   "text": "2",
+   "start": "HEB.12.2",
+   "end": "HEB.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.7.1",
+   "at": 290,
+   "text": "2Ti 1:14",
+   "start": "2TI.1.14",
+   "end": "2TI.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 413,
+   "text": "1Pe 5:4",
+   "start": "1PE.5.4",
+   "end": "1PE.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 422,
+   "text": "Re 2:10",
+   "start": "REV.2.10",
+   "end": "REV.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 659,
+   "text": "Re 22:11",
+   "start": "REV.22.11",
+   "end": "REV.22.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 678,
+   "text": "Ex 39:30",
+   "start": "EXO.39.30",
+   "end": "EXO.39.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1104,
+   "text": "Ac 17:31",
+   "start": "ACT.17.31",
+   "end": "ACT.17.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1114,
+   "text": "2Co 5:10",
+   "start": "2CO.5.10",
+   "end": "2CO.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1124,
+   "text": "2Th 1:6",
+   "start": "2TH.1.6",
+   "end": "2TH.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1133,
+   "text": "7",
+   "start": "2TH.1.7",
+   "end": "2TH.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1175,
+   "text": "2Ti 1:12",
+   "start": "2TI.1.12",
+   "end": "2TI.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1439,
+   "text": "Mt 25:40",
+   "start": "MAT.25.40",
+   "end": "MAT.25.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1944,
+   "text": "Heb 9:28",
+   "start": "HEB.9.28",
+   "end": "HEB.9.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.8.1",
+   "at": 1981,
+   "text": "2Ti 4:10",
+   "start": "2TI.4.10",
+   "end": "2TI.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.9.1",
+   "at": 14,
+   "text": "2Ti 1:4",
+   "start": "2TI.1.4",
+   "end": "2TI.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.9.1",
+   "at": 23,
+   "text": "8",
+   "start": "2TI.1.8",
+   "end": "2TI.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 69,
+   "text": "Col 4:14",
+   "start": "COL.4.14",
+   "end": "COL.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 79,
+   "text": "Phm 24",
+   "start": "PHM.1.24",
+   "end": "PHM.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 235,
+   "text": "Mt 13:20",
+   "start": "MAT.13.20",
+   "end": "MAT.13.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 245,
+   "text": "21",
+   "start": "MAT.13.21",
+   "end": "MAT.13.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 249,
+   "text": "22",
+   "start": "MAT.13.22",
+   "end": "MAT.13.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 511,
+   "text": "Tit 1:5",
+   "start": "TIT.1.5",
+   "end": "TIT.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 626,
+   "text": "Tit 3:12",
+   "start": "TIT.3.12",
+   "end": "TIT.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.10.1",
+   "at": 1191,
+   "text": "2Ti 4:21",
+   "start": "2TI.4.21",
+   "end": "2TI.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.11.1",
+   "at": 42,
+   "text": "Ac 20:13",
+   "start": "ACT.20.13",
+   "end": "ACT.20.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.11.1",
+   "at": 52,
+   "text": "14",
+   "start": "ACT.20.14",
+   "end": "ACT.20.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.11.1",
+   "at": 139,
+   "text": "Col 4:10",
+   "start": "COL.4.10",
+   "end": "COL.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.11.1",
+   "at": 515,
+   "text": "Ac 15:37-40",
+   "start": "ACT.15.37",
+   "end": "ACT.15.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.11.1",
+   "at": 528,
+   "text": "13:5",
+   "start": "ACT.13.5",
+   "end": "ACT.13.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.11.1",
+   "at": 534,
+   "text": "13",
+   "start": "ACT.13.13",
+   "end": "ACT.13.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.11.1",
+   "at": 848,
+   "text": "Phm 24",
+   "start": "PHM.1.24",
+   "end": "PHM.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.12.1",
+   "at": 185,
+   "text": "Tit 3:12",
+   "start": "TIT.3.12",
+   "end": "TIT.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.13.1",
+   "at": 626,
+   "text": "Joh 19:2",
+   "start": "JHN.19.2",
+   "end": "JHN.19.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.14.1",
+   "at": 95,
+   "text": "1Ti 1:20",
+   "start": "1TI.1.20",
+   "end": "1TI.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.14.1",
+   "at": 435,
+   "text": "Ac 19:33",
+   "start": "ACT.19.33",
+   "end": "ACT.19.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.14.1",
+   "at": 445,
+   "text": "34",
+   "start": "ACT.19.34",
+   "end": "ACT.19.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.14.1",
+   "at": 579,
+   "text": "2Ti 4:16",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.16.1",
+   "at": 220,
+   "text": "Php 1:1",
+   "start": "PHP.1.1",
+   "end": "PHP.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.16.1",
+   "at": 229,
+   "text": "7",
+   "start": "PHP.1.7",
+   "end": "PHP.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 107,
+   "text": "2Ti 4:16",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 345,
+   "text": "2Ti 4:5",
+   "start": "2TI.4.5",
+   "end": "2TI.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 680,
+   "text": "Lu 22:31",
+   "start": "LUK.22.31",
+   "end": "LUK.22.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 690,
+   "text": "1Pe 5:8",
+   "start": "1PE.5.8",
+   "end": "1PE.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 740,
+   "text": "2Ti 2:26",
+   "start": "2TI.2.26",
+   "end": "2TI.2.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 750,
+   "text": "Ps 22:21",
+   "start": "PSA.22.22",
+   "end": "PSA.22.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 760,
+   "text": "2Pe 2:9",
+   "start": "2PE.2.9",
+   "end": "2PE.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 770,
+   "text": "2Ti 4:18",
+   "start": "2TI.4.18",
+   "end": "2TI.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.17.1",
+   "at": 1059,
+   "text": "2Ti 4:6-8",
+   "start": "2TI.4.6",
+   "end": "2TI.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.18.1",
+   "at": 135,
+   "text": "Ps 22:21",
+   "start": "PSA.22.22",
+   "end": "PSA.22.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.18.1",
+   "at": 208,
+   "text": "Php 3:20",
+   "start": "PHP.3.20",
+   "end": "PHP.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.18.1",
+   "at": 218,
+   "text": "1Th 1:10",
+   "start": "1TH.1.10",
+   "end": "1TH.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.19.1",
+   "at": 23,
+   "text": "Ac 18:2",
+   "start": "ACT.18.2",
+   "end": "ACT.18.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.19.1",
+   "at": 32,
+   "text": "3",
+   "start": "ACT.18.3",
+   "end": "ACT.18.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.19.1",
+   "at": 35,
+   "text": "Ro 16:3",
+   "start": "ROM.16.3",
+   "end": "ROM.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.19.1",
+   "at": 44,
+   "text": "4",
+   "start": "ROM.16.4",
+   "end": "ROM.16.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.19.1",
+   "at": 47,
+   "text": "1Co 16:19",
+   "start": "1CO.16.19",
+   "end": "1CO.16.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 100,
+   "text": "Ac 19:22",
+   "start": "ACT.19.22",
+   "end": "ACT.19.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 142,
+   "text": "Ro 16:23",
+   "start": "ROM.16.23",
+   "end": "ROM.16.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 368,
+   "text": "Ro 16:23",
+   "start": "ROM.16.23",
+   "end": "ROM.16.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 456,
+   "text": "Ac 20:4",
+   "start": "ACT.20.4",
+   "end": "ACT.20.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 465,
+   "text": "Ac 21:29",
+   "start": "ACT.21.29",
+   "end": "ACT.21.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 1054,
+   "text": "2Ti 4:19",
+   "start": "2TI.4.19",
+   "end": "2TI.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 1136,
+   "text": "2Ti 1:18",
+   "start": "2TI.1.18",
+   "end": "2TI.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.20.1",
+   "at": 1190,
+   "text": "Ac 19:12",
+   "start": "ACT.19.12",
+   "end": "ACT.19.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.21.1",
+   "at": 160,
+   "text": "2Ti 4:13",
+   "start": "2TI.4.13",
+   "end": "2TI.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2timothy.2TI.4.21.1",
+   "at": 1169,
+   "text": "Ro 16:13",
+   "start": "ROM.16.13",
+   "end": "ROM.16.13",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

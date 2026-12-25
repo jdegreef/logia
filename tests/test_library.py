@@ -918,8 +918,8 @@ class Site(unittest.TestCase):
             self.assertIn(key, data["ui"])
 
     def test_a_chapter_without_commentary_still_reads(self):
-        # The library covers John; 2 Corinthians has no commentary yet.
-        text = self.read(os.path.join("2co", "1", "index.html"))
+        # The library covers John; 1 Timothy has no commentary yet.
+        text = self.read(os.path.join("1ti", "1", "index.html"))
         data = json.loads(re.search(r'id="chapter-data">(.*?)</script>', text, re.S)[1])
         self.assertEqual(data["commentaries"], [])
         self.assertEqual(data["verses"][-1], 24)
@@ -1241,8 +1241,8 @@ class Site(unittest.TestCase):
         for book, chapter, verse in lib.voices_on:
             path = os.path.join(build_site.SITE, book.lower(), str(chapter), str(verse), "index.html")
             self.assertTrue(os.path.isfile(path), (book, chapter, verse))
-        # 2 Corinthians has no commentary, so no verse pages.
-        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "2co", "1", "1")))
+        # 1 Timothy has no commentary, so no verse pages.
+        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "1ti", "1", "1")))
         sitemap = self.sitemap()
         self.assertIn("<loc>https://logia.faith/jhn/3/16/</loc>", sitemap)
         verse_locs = re.findall(r"<loc>https://logia\.faith/jhn/\d+/\d+/</loc>", sitemap)
@@ -1541,7 +1541,7 @@ class Site(unittest.TestCase):
         text = self.read(os.path.join("jhn", "3", "index.html"))
         self.assertIn('href="/jhn/3/16/"', text)
         self.assertIn('id="vpage"', text)
-        self.assertNotIn('id="by-verse"', self.read(os.path.join("2co", "1", "index.html")))
+        self.assertNotIn('id="by-verse"', self.read(os.path.join("1ti", "1", "index.html")))
 
     # --- Search engines and answer engines ---
 

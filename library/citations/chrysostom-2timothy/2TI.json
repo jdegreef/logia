@@ -1,0 +1,1401 @@
+{
+ "work": "chrysostom-2timothy",
+ "book": "2TI",
+ "citations": [
+  {
+   "in": "chrysostom-2timothy.2TI.1.1.1",
+   "at": 337,
+   "text": "1 Tim. iii. 14",
+   "start": "1TI.3.14",
+   "end": "1TI.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.1.1",
+   "at": 1234,
+   "text": "2 Tim. iv. 9, 13",
+   "start": "2TI.4.9",
+   "end": "2TI.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.1.1",
+   "at": 1234,
+   "text": "2 Tim. iv. 9, 13",
+   "start": "2TI.4.13",
+   "end": "2TI.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.1.1",
+   "at": 1428,
+   "text": "2 Tim. iv. 6, 16",
+   "start": "2TI.4.6",
+   "end": "2TI.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.1.1",
+   "at": 1428,
+   "text": "2 Tim. iv. 6, 16",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.2.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "2TI.1.2",
+   "end": "2TI.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.2.1",
+   "at": 376,
+   "text": "Gal. iv. 19",
+   "start": "GAL.4.19",
+   "end": "GAL.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.2.2",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "2TI.1.2",
+   "end": "2TI.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.2.2",
+   "at": 813,
+   "text": "2 Tim. i. 4",
+   "start": "2TI.1.4",
+   "end": "2TI.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.3-4.1",
+   "at": 0,
+   "text": "Ver. 3, 4",
+   "start": "2TI.1.3",
+   "end": "2TI.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.3-4.1",
+   "at": 809,
+   "text": "1 Tim. i. 13",
+   "start": "1TI.1.13",
+   "end": "1TI.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.3-4.1",
+   "at": 1460,
+   "text": "Acts xxii. 14, 15",
+   "start": "ACT.22.14",
+   "end": "ACT.22.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "2TI.1.5",
+   "end": "2TI.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.5.1",
+   "at": 212,
+   "text": "Acts xvi. 1, 3",
+   "start": "ACT.16.1",
+   "end": "ACT.16.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.5.1",
+   "at": 212,
+   "text": "Acts xvi. 1, 3",
+   "start": "ACT.16.3",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "2TI.1.6",
+   "end": "2TI.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.6.1",
+   "at": 964,
+   "text": "1 Thess. v. 19",
+   "start": "1TH.5.19",
+   "end": "1TH.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "2TI.1.7",
+   "end": "2TI.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.7.1",
+   "at": 331,
+   "text": "Ex. xv. 16",
+   "start": "EXO.15.16",
+   "end": "EXO.15.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.8.2",
+   "at": 1104,
+   "text": "Gal. vi. 14",
+   "start": "GAL.6.14",
+   "end": "GAL.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.9.1",
+   "at": 681,
+   "text": "Eph. iii. 20",
+   "start": "EPH.3.20",
+   "end": "EPH.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.10.1",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "2TI.1.10",
+   "end": "2TI.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.11.1",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "2TI.1.11",
+   "end": "2TI.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.1",
+   "at": 0,
+   "text": "Ver. 12",
+   "start": "2TI.1.12",
+   "end": "2TI.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.1",
+   "at": 1010,
+   "text": "Acts xx. 32",
+   "start": "ACT.20.32",
+   "end": "ACT.20.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.2",
+   "at": 266,
+   "text": "1 Thess. iii. 8",
+   "start": "1TH.3.8",
+   "end": "1TH.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.2",
+   "at": 687,
+   "text": "Heb. xiii. 17",
+   "start": "HEB.13.17",
+   "end": "HEB.13.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.3",
+   "at": 630,
+   "text": "1 Sam. ii. 27",
+   "start": "1SA.2.27",
+   "end": "1SA.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.3",
+   "at": 773,
+   "text": "1 Sam. viii. 7",
+   "start": "1SA.8.7",
+   "end": "1SA.8.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.3",
+   "at": 1081,
+   "text": "Matt. x. 40",
+   "start": "MAT.10.40",
+   "end": "MAT.10.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.3",
+   "at": 1123,
+   "text": "Ecclus. vii. 31",
+   "start": "SIR.7.31",
+   "end": "SIR.7.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.3",
+   "at": 1572,
+   "text": "Matt. x. 41",
+   "start": "MAT.10.41",
+   "end": "MAT.10.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.4",
+   "at": 167,
+   "text": "Matt. xxiii. 2, 3",
+   "start": "MAT.23.2",
+   "end": "MAT.23.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.4",
+   "at": 1226,
+   "text": "Matt. vii. 22, 23",
+   "start": "MAT.7.22",
+   "end": "MAT.7.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.4",
+   "at": 1280,
+   "text": "Ps. vi. 8",
+   "start": "PSA.6.9",
+   "end": "PSA.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.4",
+   "at": 1650,
+   "text": "1 Cor. iv. 3",
+   "start": "1CO.4.3",
+   "end": "1CO.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.12.4",
+   "at": 1712,
+   "text": "Rom. xiv. 10",
+   "start": "ROM.14.10",
+   "end": "ROM.14.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.13.1",
+   "at": 838,
+   "text": "2 Thess. ii. 15",
+   "start": "2TH.2.15",
+   "end": "2TH.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.14-17.1",
+   "at": 724,
+   "text": "Ps. cxxvii. 1",
+   "start": "PSA.127.1",
+   "end": "PSA.127.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.1",
+   "at": 1035,
+   "text": "Philip. iv. 14, 16",
+   "start": "PHP.4.14",
+   "end": "PHP.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.1",
+   "at": 1035,
+   "text": "Philip. iv. 14, 16",
+   "start": "PHP.4.16",
+   "end": "PHP.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.1",
+   "at": 1361,
+   "text": "Philip. ii. 30",
+   "start": "PHP.2.30",
+   "end": "PHP.2.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.2",
+   "at": 1245,
+   "text": "1 Cor. viii. 6",
+   "start": "1CO.8.6",
+   "end": "1CO.8.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.2",
+   "at": 1465,
+   "text": "Ps. cx. 1",
+   "start": "PSA.110.1",
+   "end": "PSA.110.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.2",
+   "at": 1531,
+   "text": "Ps. xvi. 2",
+   "start": "PSA.16.2",
+   "end": "PSA.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.2",
+   "at": 1589,
+   "text": "Gen. xix. 24",
+   "start": "GEN.19.24",
+   "end": "GEN.19.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.3",
+   "at": 463,
+   "text": "Matt. vii. 23",
+   "start": "MAT.7.23",
+   "end": "MAT.7.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.3",
+   "at": 585,
+   "text": "Matt. xxv. 40",
+   "start": "MAT.25.40",
+   "end": "MAT.25.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.3",
+   "at": 674,
+   "text": "Luke xvi. 16",
+   "start": "LUK.16.16",
+   "end": "LUK.16.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.3",
+   "at": 875,
+   "text": "Matt. xxii. 13",
+   "start": "MAT.22.13",
+   "end": "MAT.22.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.3",
+   "at": 1044,
+   "text": "2 Cor. i. 3",
+   "start": "2CO.1.3",
+   "end": "2CO.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.3",
+   "at": 1210,
+   "text": "Ez. xviii. 24; xxxiii. 11",
+   "start": "EZK.18.24",
+   "end": "EZK.18.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.5",
+   "at": 1119,
+   "text": "Ps. xlviii. 10",
+   "start": "PSA.48.11",
+   "end": "PSA.48.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.5",
+   "at": 1190,
+   "text": "Ps. xxxvi. 6",
+   "start": "PSA.36.7",
+   "end": "PSA.36.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.5",
+   "at": 1274,
+   "text": "Ps. vii. 11",
+   "start": "PSA.7.12",
+   "end": "PSA.7.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.1.18.5",
+   "at": 1550,
+   "text": "Rom. ii. 5",
+   "start": "ROM.2.5",
+   "end": "ROM.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.1-2.3",
+   "at": 421,
+   "text": "Eph. vi. 12",
+   "start": "EPH.6.12",
+   "end": "EPH.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.1-2.3",
+   "at": 1042,
+   "text": "Rom. x. 17",
+   "start": "ROM.10.17",
+   "end": "ROM.10.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.8.1",
+   "at": 0,
+   "text": "Ver. 8, 9",
+   "start": "2TI.2.8",
+   "end": "2TI.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.8.1",
+   "at": 1040,
+   "text": "Gal. i. 6",
+   "start": "GAL.1.6",
+   "end": "GAL.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.10.1",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "2TI.2.10",
+   "end": "2TI.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.11-12.2",
+   "at": 74,
+   "text": "2 Cor. iv. 10",
+   "start": "2CO.4.10",
+   "end": "2CO.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.11-12.2",
+   "at": 144,
+   "text": "Rom. vi. 4",
+   "start": "ROM.6.4",
+   "end": "ROM.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.11-12.2",
+   "at": 268,
+   "text": "Rom. vi. 5, 6",
+   "start": "ROM.6.5",
+   "end": "ROM.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.11-12.2",
+   "at": 1581,
+   "text": "Matt. x. 33",
+   "start": "MAT.10.33",
+   "end": "MAT.10.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "2TI.2.15",
+   "end": "2TI.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.16.1",
+   "at": 0,
+   "text": "Ver. 16",
+   "start": "2TI.2.16",
+   "end": "2TI.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.17.1",
+   "at": 0,
+   "text": "Ver. 17",
+   "start": "2TI.2.17",
+   "end": "2TI.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.18.1",
+   "at": 0,
+   "text": "Ver. 18",
+   "start": "2TI.2.18",
+   "end": "2TI.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.19.1",
+   "at": 0,
+   "text": "Ver. 19",
+   "start": "2TI.2.19",
+   "end": "2TI.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.20.2",
+   "at": 541,
+   "text": "Eph. v. 27",
+   "start": "EPH.5.27",
+   "end": "EPH.5.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.22.1",
+   "at": 0,
+   "text": "Ver. 22",
+   "start": "2TI.2.22",
+   "end": "2TI.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.23.1",
+   "at": 0,
+   "text": "Ver. 23",
+   "start": "2TI.2.23",
+   "end": "2TI.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.23.1",
+   "at": 434,
+   "text": "1 Tim. iv. 13, 16",
+   "start": "1TI.4.13",
+   "end": "1TI.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.23.1",
+   "at": 434,
+   "text": "1 Tim. iv. 13, 16",
+   "start": "1TI.4.16",
+   "end": "1TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.24.1",
+   "at": 0,
+   "text": "Ver. 24",
+   "start": "2TI.2.24",
+   "end": "2TI.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.24.1",
+   "at": 342,
+   "text": "Tit. ii. 15",
+   "start": "TIT.2.15",
+   "end": "TIT.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.24.1",
+   "at": 400,
+   "text": "1 Tim. iv. 12",
+   "start": "1TI.4.12",
+   "end": "1TI.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.24.1",
+   "at": 452,
+   "text": "Tit. i. 13",
+   "start": "TIT.1.13",
+   "end": "TIT.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.24.2",
+   "at": 151,
+   "text": "Tit. iii. 10",
+   "start": "TIT.3.10",
+   "end": "TIT.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.25.1",
+   "at": 0,
+   "text": "Ver. 25",
+   "start": "2TI.2.25",
+   "end": "2TI.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.2.26.1",
+   "at": 0,
+   "text": "Ver. 26",
+   "start": "2TI.2.26",
+   "end": "2TI.2.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.1.1",
+   "at": 806,
+   "text": "1 Tim. iv. 1, 2",
+   "start": "1TI.4.1",
+   "end": "1TI.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.1-2.1",
+   "at": 696,
+   "text": "Gen. iii. 5",
+   "start": "GEN.3.5",
+   "end": "GEN.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.2-7.1",
+   "at": 1227,
+   "text": "Gen. iv. 9",
+   "start": "GEN.4.9",
+   "end": "GEN.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.2-7.1",
+   "at": 1365,
+   "text": "Rom. ix. 13",
+   "start": "ROM.9.13",
+   "end": "ROM.9.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.2-7.1",
+   "at": 1378,
+   "text": "Mal. i. 2, 3",
+   "start": "MAL.1.2",
+   "end": "MAL.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.2-7.1",
+   "at": 1469,
+   "text": "Heb. xii. 16",
+   "start": "HEB.12.16",
+   "end": "HEB.12.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "2TI.3.5",
+   "end": "2TI.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.5.1",
+   "at": 191,
+   "text": "Rom. ii. 20",
+   "start": "ROM.2.20",
+   "end": "ROM.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.5.1",
+   "at": 634,
+   "text": "1 Cor. xi. 7",
+   "start": "1CO.11.7",
+   "end": "1CO.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.5.1",
+   "at": 699,
+   "text": "Ps. xxxix. 9",
+   "start": "PSA.39.10",
+   "end": "PSA.39.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.5.1",
+   "at": 857,
+   "text": "Gen. xlix. 9",
+   "start": "GEN.49.9",
+   "end": "GEN.49.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.5.1",
+   "at": 949,
+   "text": "Ps. xxii. 13",
+   "start": "PSA.22.14",
+   "end": "PSA.22.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "2TI.3.6",
+   "end": "2TI.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "2TI.3.7",
+   "end": "2TI.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "2TI.3.8",
+   "end": "2TI.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.9.1",
+   "at": 0,
+   "text": "Ver. 9",
+   "start": "2TI.3.9",
+   "end": "2TI.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.9.1",
+   "at": 226,
+   "text": "2 Tim. ii. 16",
+   "start": "2TI.2.16",
+   "end": "2TI.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.10.1",
+   "at": 0,
+   "text": "Ver. 10",
+   "start": "2TI.3.10",
+   "end": "2TI.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.11.1",
+   "at": 0,
+   "text": "Ver. 11",
+   "start": "2TI.3.11",
+   "end": "2TI.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.12.1",
+   "at": 0,
+   "text": "Ver. 12",
+   "start": "2TI.3.12",
+   "end": "2TI.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.12.1",
+   "at": 512,
+   "text": "John xvi. 33",
+   "start": "JHN.16.33",
+   "end": "JHN.16.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.12.1",
+   "at": 602,
+   "text": "Job vii. 1",
+   "start": "JOB.7.1",
+   "end": "JOB.7.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.13.1",
+   "at": 0,
+   "text": "Ver. 13",
+   "start": "2TI.3.13",
+   "end": "2TI.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "2TI.3.14",
+   "end": "2TI.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.14.1",
+   "at": 389,
+   "text": "Ps. xxxvii. 1",
+   "start": "PSA.37.1",
+   "end": "PSA.37.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.14.1",
+   "at": 791,
+   "text": "Gen. xxi. 12",
+   "start": "GEN.21.12",
+   "end": "GEN.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.14.2",
+   "at": 407,
+   "text": "Acts xx. 31",
+   "start": "ACT.20.31",
+   "end": "ACT.20.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.14.2",
+   "at": 468,
+   "text": "1 Cor. xi. 28",
+   "start": "1CO.11.28",
+   "end": "1CO.11.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.14.2",
+   "at": 1593,
+   "text": "Job xl. 3",
+   "start": "JOB.40.3",
+   "end": "JOB.40.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.15.3",
+   "at": 726,
+   "text": "Matt. vi. 5",
+   "start": "MAT.6.5",
+   "end": "MAT.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.15.3",
+   "at": 1381,
+   "text": "Rom. ii. 19, 20",
+   "start": "ROM.2.19",
+   "end": "ROM.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.3.16.1",
+   "at": 1376,
+   "text": "2 Tim. iv. 6",
+   "start": "2TI.4.6",
+   "end": "2TI.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.1.1",
+   "at": 0,
+   "text": "Chap. iv. 1",
+   "start": "2TI.4.1",
+   "end": "2TI.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.1.1",
+   "at": 358,
+   "text": "1 Tim. vi. 13",
+   "start": "1TI.6.13",
+   "end": "1TI.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.2.1",
+   "at": 0,
+   "text": "Ver. 2",
+   "start": "2TI.4.2",
+   "end": "2TI.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.3.1",
+   "at": 0,
+   "text": "Ver. 3",
+   "start": "2TI.4.3",
+   "end": "2TI.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.4.1",
+   "at": 0,
+   "text": "Ver. 4",
+   "start": "2TI.4.4",
+   "end": "2TI.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.4.1",
+   "at": 354,
+   "text": "Matt. x. 17",
+   "start": "MAT.10.17",
+   "end": "MAT.10.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.4.1",
+   "at": 515,
+   "text": "Acts xx. 29",
+   "start": "ACT.20.29",
+   "end": "ACT.20.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.5.1",
+   "at": 0,
+   "text": "Ver. 5",
+   "start": "2TI.4.5",
+   "end": "2TI.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.6.1",
+   "at": 0,
+   "text": "Ver. 6",
+   "start": "2TI.4.6",
+   "end": "2TI.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.7.1",
+   "at": 0,
+   "text": "Ver. 7",
+   "start": "2TI.4.7",
+   "end": "2TI.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.7.1",
+   "at": 1434,
+   "text": "1 Thess. ii. 17",
+   "start": "1TH.2.17",
+   "end": "1TH.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.7.1",
+   "at": 1691,
+   "text": "2 Tim. i. 4",
+   "start": "2TI.1.4",
+   "end": "2TI.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.7.3",
+   "at": 735,
+   "text": "Rom. xv. 19",
+   "start": "ROM.15.19",
+   "end": "ROM.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.8.1",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "2TI.4.8",
+   "end": "2TI.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.8.2",
+   "at": 0,
+   "text": "Ver. 8",
+   "start": "2TI.4.8",
+   "end": "2TI.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.8.2",
+   "at": 1031,
+   "text": "John xiv. 23",
+   "start": "JHN.14.23",
+   "end": "JHN.14.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.14.1",
+   "at": 0,
+   "text": "Ver. 14",
+   "start": "2TI.4.14",
+   "end": "2TI.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.14.1",
+   "at": 887,
+   "text": "2 Tim. iii. 11",
+   "start": "2TI.3.11",
+   "end": "2TI.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.15.1",
+   "at": 0,
+   "text": "Ver. 15",
+   "start": "2TI.4.15",
+   "end": "2TI.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.16.1",
+   "at": 0,
+   "text": "Ver. 16",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.17.1",
+   "at": 0,
+   "text": "Ver. 17",
+   "start": "2TI.4.17",
+   "end": "2TI.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.18.1",
+   "at": 0,
+   "text": "Ver. 18",
+   "start": "2TI.4.18",
+   "end": "2TI.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.18.1",
+   "at": 818,
+   "text": "Heb. xii. 4",
+   "start": "HEB.12.4",
+   "end": "HEB.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.18.1",
+   "at": 1396,
+   "text": "John xii. 25",
+   "start": "JHN.12.25",
+   "end": "JHN.12.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.19.1",
+   "at": 0,
+   "text": "Ver. 19",
+   "start": "2TI.4.19",
+   "end": "2TI.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.19.1",
+   "at": 191,
+   "text": "2 Tim. i. 18",
+   "start": "2TI.1.18",
+   "end": "2TI.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.20.1",
+   "at": 0,
+   "text": "Ver. 20",
+   "start": "2TI.4.20",
+   "end": "2TI.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.20.2",
+   "at": 207,
+   "text": "Ex. xxxii. 1",
+   "start": "EXO.32.1",
+   "end": "EXO.32.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.20.2",
+   "at": 706,
+   "text": "Acts xiv. 14, 15",
+   "start": "ACT.14.14",
+   "end": "ACT.14.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.20.2",
+   "at": 991,
+   "text": "Acts iii. 12",
+   "start": "ACT.3.12",
+   "end": "ACT.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.20.2",
+   "at": 1129,
+   "text": "2 Cor. xii. 7",
+   "start": "2CO.12.7",
+   "end": "2CO.12.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.20.2",
+   "at": 1756,
+   "text": "2 Cor. iv. 7",
+   "start": "2CO.4.7",
+   "end": "2CO.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.20.3",
+   "at": 298,
+   "text": "Philip. ii. 27",
+   "start": "PHP.2.27",
+   "end": "PHP.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.21.1",
+   "at": 759,
+   "text": "1 Tim. iii. 15",
+   "start": "1TI.3.15",
+   "end": "1TI.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.21.2",
+   "at": 1001,
+   "text": "2 Cor. viii. 18",
+   "start": "2CO.8.18",
+   "end": "2CO.8.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.21.3",
+   "at": 750,
+   "text": "Acts xx. 34, 35",
+   "start": "ACT.20.34",
+   "end": "ACT.20.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.21.4",
+   "at": 0,
+   "text": "Ver. 21",
+   "start": "2TI.4.21",
+   "end": "2TI.4.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.21.4",
+   "at": 1445,
+   "text": "Heb. xii. 14",
+   "start": "HEB.12.14",
+   "end": "HEB.12.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.22.1",
+   "at": 0,
+   "text": "Ver. 22",
+   "start": "2TI.4.22",
+   "end": "2TI.4.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.22.2",
+   "at": 1137,
+   "text": "Matt. xviii. 18",
+   "start": "MAT.18.18",
+   "end": "MAT.18.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-2timothy.2TI.4.22.2",
+   "at": 1329,
+   "text": "John xiv. 12",
+   "start": "JHN.14.12",
+   "end": "JHN.14.12",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "calvin-james",
+ "author": "calvin",
+ "title": "Commentaries on the Catholic Epistles: James",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, translated and edited by John Owen, Edinburgh, 1855 (his preface is dated Thrussington, September 29, 1855); CCEL edition",
+ "original_language": "Latin",
+ "translation": "Translated and edited by the Rev. John Owen for the Calvin Translation Society (1855)",
+ "published": 1855,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom45.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1867 (John Calvin (d. 1564), John Owen (d. 1867); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "James 1–5 are CCEL calcom45 vi.ii to vi.vi, a page a printed section; the translator's preface, the dedication and Calvin's argument (vi.i) are not included. Every comment paragraph is kept, in the order printed: each of Calvin's lemmas (the verse number or the italic words he comments on) opens an entry, with the paragraphs after it; a lemma's comment longer than about 350 words goes on in the next entry. The verse text CCEL prints in a table at the head of each section, in English and Latin, and the line that closes the book are left out. Headings are Calvin's lemmas. The script is scripts/extract/nine/build_calvin.py.",
+ "status": "ai_draft"
+}

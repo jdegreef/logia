@@ -1,0 +1,8358 @@
+{
+ "work": "henry-2chronicles",
+ "book": "2CH",
+ "citations": [
+  {
+   "in": "henry-2chronicles.2CH.1.1.1",
+   "at": 40,
+   "text": "v. 1",
+   "start": "2CH.1.1",
+   "end": "2CH.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.1-12.1",
+   "at": 667,
+   "text": "v. 2, 3",
+   "start": "2CH.1.2",
+   "end": "2CH.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.1",
+   "at": 52,
+   "text": "v. 6",
+   "start": "2CH.1.6",
+   "end": "2CH.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.1",
+   "at": 303,
+   "text": "1 Chron. xxvii. 29, 31",
+   "start": "1CH.27.29",
+   "end": "1CH.27.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.1",
+   "at": 303,
+   "text": "1 Chron. xxvii. 29, 31",
+   "start": "1CH.27.31",
+   "end": "1CH.27.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.1",
+   "at": 397,
+   "text": "v. 4",
+   "start": "2CH.1.4",
+   "end": "2CH.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.1",
+   "at": 433,
+   "text": "v. 5",
+   "start": "2CH.1.5",
+   "end": "2CH.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.2",
+   "at": 79,
+   "text": "1 Kings iii. 5",
+   "start": "1KI.3.5",
+   "end": "1KI.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.2",
+   "at": 1087,
+   "text": "Prov. ii. 6",
+   "start": "PRO.2.6",
+   "end": "PRO.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.2",
+   "at": 1295,
+   "text": "v. 8",
+   "start": "2CH.1.8",
+   "end": "2CH.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.3",
+   "at": 425,
+   "text": "v. 9",
+   "start": "2CH.1.9",
+   "end": "2CH.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.6.3",
+   "at": 670,
+   "text": "2 Sam. vii. 13-15",
+   "start": "2SA.7.13",
+   "end": "2SA.7.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.11-12.1",
+   "at": 49,
+   "text": "v. 11, 12",
+   "start": "2CH.1.11",
+   "end": "2CH.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.11-12.1",
+   "at": 339,
+   "text": "James i. 5",
+   "start": "JAS.1.5",
+   "end": "JAS.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.13.1",
+   "at": 52,
+   "text": "v. 13",
+   "start": "2CH.1.13",
+   "end": "2CH.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.13.1",
+   "at": 552,
+   "text": "v. 14",
+   "start": "2CH.1.14",
+   "end": "2CH.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.13.1",
+   "at": 691,
+   "text": "Deut. xvii. 16",
+   "start": "DEU.17.16",
+   "end": "DEU.17.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.13.1",
+   "at": 1002,
+   "text": "v. 15",
+   "start": "2CH.1.15",
+   "end": "2CH.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.13.1",
+   "at": 1362,
+   "text": "v. 16, 17",
+   "start": "2CH.1.16",
+   "end": "2CH.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.13.1",
+   "at": 1393,
+   "text": "1 Kings x. 28, 29",
+   "start": "1KI.10.28",
+   "end": "1KI.10.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.13.1",
+   "at": 1854,
+   "text": "Prov. xxxi. 24",
+   "start": "PRO.31.24",
+   "end": "PRO.31.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.1.18.1",
+   "at": 58,
+   "text": "v. 1",
+   "start": "2CH.1.18",
+   "end": "2CH.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.1-9.2",
+   "at": 168,
+   "text": "1 Kings v. 2",
+   "start": "1KI.5.16",
+   "end": "1KI.5.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.1-9.2",
+   "at": 457,
+   "text": "v. 3",
+   "start": "2CH.2.2",
+   "end": "2CH.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.1-9.2",
+   "at": 747,
+   "text": "v. 4",
+   "start": "2CH.2.3",
+   "end": "2CH.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.1-9.3",
+   "at": 190,
+   "text": "Acts xvii. 24",
+   "start": "ACT.17.24",
+   "end": "ACT.17.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.6.1",
+   "at": 135,
+   "text": "v. 7",
+   "start": "2CH.2.6",
+   "end": "2CH.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.6.1",
+   "at": 230,
+   "text": "1 Chron. xxii. 15",
+   "start": "1CH.22.15",
+   "end": "1CH.22.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.6.1",
+   "at": 580,
+   "text": "v. 8",
+   "start": "2CH.2.7",
+   "end": "2CH.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.6.1",
+   "at": 624,
+   "text": "v. 8, 9",
+   "start": "2CH.2.7",
+   "end": "2CH.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.9.1",
+   "at": 57,
+   "text": "v. 10",
+   "start": "2CH.2.9",
+   "end": "2CH.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.1",
+   "at": 287,
+   "text": "v. 11",
+   "start": "2CH.2.10",
+   "end": "2CH.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.1",
+   "at": 541,
+   "text": "2 Sam. xii. 24",
+   "start": "2SA.12.24",
+   "end": "2SA.12.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.1",
+   "at": 856,
+   "text": "v. 12",
+   "start": "2CH.2.11",
+   "end": "2CH.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.2",
+   "at": 279,
+   "text": "v. 14",
+   "start": "2CH.2.13",
+   "end": "2CH.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.2",
+   "at": 333,
+   "text": "1 Kings vii. 14",
+   "start": "1KI.7.14",
+   "end": "1KI.7.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.2",
+   "at": 533,
+   "text": "Ezra vi.",
+   "start": "EZR.6.1",
+   "end": "EZR.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.2",
+   "at": 837,
+   "text": "v. 15, 16",
+   "start": "2CH.2.14",
+   "end": "2CH.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.3",
+   "at": 470,
+   "text": "v. 17",
+   "start": "2CH.2.16",
+   "end": "2CH.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.3",
+   "at": 1016,
+   "text": "v. 2",
+   "start": "2CH.2.1",
+   "end": "2CH.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.2.10-17.3",
+   "at": 1032,
+   "text": "v. 18",
+   "start": "2CH.2.17",
+   "end": "2CH.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.1-9.1",
+   "at": 149,
+   "text": "1 Chron. xxii. 1",
+   "start": "1CH.22.1",
+   "end": "1CH.22.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.1-9.1",
+   "at": 414,
+   "text": "Ps. cxxii. 4, 5",
+   "start": "PSA.122.4",
+   "end": "PSA.122.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.1-9.1",
+   "at": 552,
+   "text": "Gen. xxii. 2",
+   "start": "GEN.22.2",
+   "end": "GEN.22.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.1-9.1",
+   "at": 887,
+   "text": "1 Chron. xxi. 18, 26",
+   "start": "1CH.21.18",
+   "end": "1CH.21.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.1-9.1",
+   "at": 887,
+   "text": "1 Chron. xxi. 18, 26",
+   "start": "1CH.21.26",
+   "end": "1CH.21.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.2.1",
+   "at": 77,
+   "text": "v. 2",
+   "start": "2CH.3.2",
+   "end": "2CH.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.3.1",
+   "at": 60,
+   "text": "v. 3",
+   "start": "2CH.3.3",
+   "end": "2CH.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.3.1",
+   "at": 556,
+   "text": "Eccl. iii. 14",
+   "start": "ECC.3.14",
+   "end": "ECC.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.4.1",
+   "at": 113,
+   "text": "v. 4",
+   "start": "2CH.3.4",
+   "end": "2CH.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.4.1",
+   "at": 136,
+   "text": "v. 5",
+   "start": "2CH.3.5",
+   "end": "2CH.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.4.1",
+   "at": 213,
+   "text": "v. 6",
+   "start": "2CH.3.6",
+   "end": "2CH.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.4.1",
+   "at": 302,
+   "text": "v. 7",
+   "start": "2CH.3.7",
+   "end": "2CH.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.4.1",
+   "at": 390,
+   "text": "v. 8",
+   "start": "2CH.3.8",
+   "end": "2CH.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.4.1",
+   "at": 743,
+   "text": "1 Chron. xxix. 2, 8",
+   "start": "1CH.29.2",
+   "end": "1CH.29.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.4.1",
+   "at": 743,
+   "text": "1 Chron. xxix. 2, 8",
+   "start": "1CH.29.8",
+   "end": "1CH.29.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 583,
+   "text": "v. 10",
+   "start": "2CH.3.10",
+   "end": "2CH.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 739,
+   "text": "v. 12, 13",
+   "start": "2CH.3.12",
+   "end": "2CH.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 802,
+   "text": "v. 8",
+   "start": "2CH.3.8",
+   "end": "2CH.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 882,
+   "text": "v. 13",
+   "start": "2CH.3.13",
+   "end": "2CH.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 1215,
+   "text": "Heb. xii. 22",
+   "start": "HEB.12.22",
+   "end": "HEB.12.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 1437,
+   "text": "1 Cor. xi. 10",
+   "start": "1CO.11.10",
+   "end": "1CO.11.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 1456,
+   "text": "Isa. vi. 2",
+   "start": "ISA.6.2",
+   "end": "ISA.6.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.1",
+   "at": 1536,
+   "text": "v. 14",
+   "start": "2CH.3.14",
+   "end": "2CH.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.2",
+   "at": 416,
+   "text": "v. 15",
+   "start": "2CH.3.15",
+   "end": "2CH.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.3.10-17.2",
+   "at": 464,
+   "text": "1 Kings vii. 15",
+   "start": "1KI.7.15",
+   "end": "1KI.7.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.1.1",
+   "at": 31,
+   "text": "v. 1",
+   "start": "2CH.4.1",
+   "end": "2CH.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.1.1",
+   "at": 1836,
+   "text": "Exod. xx. 26",
+   "start": "EXO.20.26",
+   "end": "EXO.20.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.1-10.2",
+   "at": 322,
+   "text": "v. 7",
+   "start": "2CH.4.7",
+   "end": "2CH.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.1-10.2",
+   "at": 669,
+   "text": "Rev. i. 20",
+   "start": "REV.1.20",
+   "end": "REV.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.1-10.2",
+   "at": 837,
+   "text": "v. 8",
+   "start": "2CH.4.8",
+   "end": "2CH.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.1-10.2",
+   "at": 883,
+   "text": "v. 19",
+   "start": "2CH.4.19",
+   "end": "2CH.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.1-10.2",
+   "at": 1195,
+   "text": "v. 19",
+   "start": "2CH.4.19",
+   "end": "2CH.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.2-6.1",
+   "at": 105,
+   "text": "v. 2, 6",
+   "start": "2CH.4.2",
+   "end": "2CH.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.2-6.1",
+   "at": 277,
+   "text": "v. 5",
+   "start": "2CH.4.5",
+   "end": "2CH.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.2-6.1",
+   "at": 333,
+   "text": "1 Kings vii. 26",
+   "start": "1KI.7.26",
+   "end": "1KI.7.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.2-6.1",
+   "at": 466,
+   "text": "1 John i. 7",
+   "start": "1JN.1.7",
+   "end": "1JN.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.2-6.1",
+   "at": 558,
+   "text": "Rev. i. 5, 6",
+   "start": "REV.1.5",
+   "end": "REV.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.2-6.1",
+   "at": 822,
+   "text": "Heb. ix. 14",
+   "start": "HEB.9.14",
+   "end": "HEB.9.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.2-6.1",
+   "at": 1139,
+   "text": "Jam. iv. 8",
+   "start": "JAS.4.8",
+   "end": "JAS.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.6.1",
+   "at": 109,
+   "text": "v. 6",
+   "start": "2CH.4.6",
+   "end": "2CH.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.9.1",
+   "at": 52,
+   "text": "v. 9",
+   "start": "2CH.4.9",
+   "end": "2CH.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.11-22.1",
+   "at": 101,
+   "text": "1 Kings vii. 13",
+   "start": "1KI.7.13",
+   "end": "1KI.7.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.11-22.1",
+   "at": 253,
+   "text": "v. 11",
+   "start": "2CH.4.11",
+   "end": "2CH.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.11-22.1",
+   "at": 331,
+   "text": "v. 16",
+   "start": "2CH.4.16",
+   "end": "2CH.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.4.11-22.1",
+   "at": 726,
+   "text": "v. 18",
+   "start": "2CH.4.18",
+   "end": "2CH.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.1",
+   "at": 29,
+   "text": "1 Kings viii. 2",
+   "start": "1KI.8.2",
+   "end": "1KI.8.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.1",
+   "at": 225,
+   "text": "v. 1",
+   "start": "2CH.5.1",
+   "end": "2CH.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.1",
+   "at": 405,
+   "text": "Matt. xxiii. 17",
+   "start": "MAT.23.17",
+   "end": "MAT.23.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.1",
+   "at": 838,
+   "text": "ch. iv. 18",
+   "start": "2CH.4.18",
+   "end": "2CH.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 171,
+   "text": "v. 2-4",
+   "start": "2CH.5.2",
+   "end": "2CH.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 210,
+   "text": "v. 7",
+   "start": "2CH.5.7",
+   "end": "2CH.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 329,
+   "text": "v. 7, 8",
+   "start": "2CH.5.7",
+   "end": "2CH.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 368,
+   "text": "v. 9",
+   "start": "2CH.5.9",
+   "end": "2CH.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 610,
+   "text": "Ps. cxxxvii. 7",
+   "start": "PSA.137.7",
+   "end": "PSA.137.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 1077,
+   "text": "Matt. xxiii. 38",
+   "start": "MAT.23.38",
+   "end": "MAT.23.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 1195,
+   "text": "v. 5",
+   "start": "2CH.5.5",
+   "end": "2CH.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 1558,
+   "text": "v. 3",
+   "start": "2CH.5.3",
+   "end": "2CH.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.1-10.2",
+   "at": 1611,
+   "text": "v. 6",
+   "start": "2CH.5.6",
+   "end": "2CH.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.11-14.1",
+   "at": 444,
+   "text": "2 Cor. iii. 8-10",
+   "start": "2CO.3.8",
+   "end": "2CO.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.11.1",
+   "at": 87,
+   "text": "v. 11",
+   "start": "2CH.5.11",
+   "end": "2CH.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.11.1",
+   "at": 455,
+   "text": "v. 11",
+   "start": "2CH.5.11",
+   "end": "2CH.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.11.1",
+   "at": 998,
+   "text": "Ps. lxix. 31",
+   "start": "PSA.69.32",
+   "end": "PSA.69.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.11.1",
+   "at": 1279,
+   "text": "v. 12",
+   "start": "2CH.5.12",
+   "end": "2CH.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.11.1",
+   "at": 1514,
+   "text": "Acts ii. 1-4",
+   "start": "ACT.2.1",
+   "end": "ACT.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.11.2",
+   "at": 128,
+   "text": "Ps. cxxxvi.",
+   "start": "PSA.136.1",
+   "end": "PSA.136.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.13.1",
+   "at": 69,
+   "text": "v. 13",
+   "start": "2CH.5.13",
+   "end": "2CH.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.13.1",
+   "at": 296,
+   "text": "Exod. xl. 34",
+   "start": "EXO.40.34",
+   "end": "EXO.40.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.13.1",
+   "at": 530,
+   "text": "Job xxvi. 9",
+   "start": "JOB.26.9",
+   "end": "JOB.26.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.13.1",
+   "at": 831,
+   "text": "Luke ix. 34",
+   "start": "LUK.9.34",
+   "end": "LUK.9.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.5.14.1",
+   "at": 108,
+   "text": "v. 14",
+   "start": "2CH.5.14",
+   "end": "2CH.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.1",
+   "at": 581,
+   "text": "v. 10",
+   "start": "2CH.6.10",
+   "end": "2CH.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.1",
+   "at": 626,
+   "text": "v. 2",
+   "start": "2CH.6.2",
+   "end": "2CH.6.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.1",
+   "at": 685,
+   "text": "v. 1",
+   "start": "2CH.6.1",
+   "end": "2CH.6.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.1",
+   "at": 965,
+   "text": "v. 6",
+   "start": "2CH.6.6",
+   "end": "2CH.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.1",
+   "at": 1492,
+   "text": "v. 7",
+   "start": "2CH.6.7",
+   "end": "2CH.6.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.1",
+   "at": 1575,
+   "text": "v. 8",
+   "start": "2CH.6.8",
+   "end": "2CH.6.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.1",
+   "at": 1684,
+   "text": "John iv. 37, 38",
+   "start": "JHN.4.37",
+   "end": "JHN.4.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.1-11.2",
+   "at": 357,
+   "text": "v. 9, 10",
+   "start": "2CH.6.9",
+   "end": "2CH.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.1",
+   "at": 473,
+   "text": "1 Kings viii.",
+   "start": "1KI.8.12",
+   "end": "1KI.8.53",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.2",
+   "at": 215,
+   "text": "v. 14",
+   "start": "2CH.6.14",
+   "end": "2CH.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.2",
+   "at": 709,
+   "text": "v. 14",
+   "start": "2CH.6.14",
+   "end": "2CH.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.2",
+   "at": 895,
+   "text": "v. 18",
+   "start": "2CH.6.18",
+   "end": "2CH.6.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.2",
+   "at": 1082,
+   "text": "v. 30",
+   "start": "2CH.6.30",
+   "end": "2CH.6.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.2",
+   "at": 1468,
+   "text": "v. 36",
+   "start": "2CH.6.36",
+   "end": "2CH.6.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.3",
+   "at": 264,
+   "text": "v. 22",
+   "start": "2CH.6.22",
+   "end": "2CH.6.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.3",
+   "at": 989,
+   "text": "v. 24, 26, 28",
+   "start": "2CH.6.24",
+   "end": "2CH.6.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.4",
+   "at": 165,
+   "text": "v. 20",
+   "start": "2CH.6.20",
+   "end": "2CH.6.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.4",
+   "at": 709,
+   "text": "v. 21",
+   "start": "2CH.6.21",
+   "end": "2CH.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.4",
+   "at": 1378,
+   "text": "v. 23, 30",
+   "start": "2CH.6.23",
+   "end": "2CH.6.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.4",
+   "at": 1600,
+   "text": "v. 25, 27, 38, 39",
+   "start": "2CH.6.25",
+   "end": "2CH.6.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 89,
+   "text": "v. 33",
+   "start": "2CH.6.33",
+   "end": "2CH.6.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 215,
+   "text": "Lev. xxiv. 22",
+   "start": "LEV.24.22",
+   "end": "LEV.24.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 347,
+   "text": "v. 35",
+   "start": "2CH.6.35",
+   "end": "2CH.6.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 388,
+   "text": "v. 39",
+   "start": "2CH.6.39",
+   "end": "2CH.6.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 664,
+   "text": "v. 41, 42",
+   "start": "2CH.6.41",
+   "end": "2CH.6.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 970,
+   "text": "Ps. cxxxii. 8-10",
+   "start": "PSA.132.8",
+   "end": "PSA.132.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 999,
+   "text": "v. 41",
+   "start": "2CH.6.41",
+   "end": "2CH.6.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 1634,
+   "text": "Ps. lxv. 4",
+   "start": "PSA.65.5",
+   "end": "PSA.65.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.5",
+   "at": 1743,
+   "text": "v. 42",
+   "start": "2CH.6.42",
+   "end": "2CH.6.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.6",
+   "at": 294,
+   "text": "Ps. cxxxii. 1, 2",
+   "start": "PSA.132.1",
+   "end": "PSA.132.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.6",
+   "at": 876,
+   "text": "Isa. xlii. 1",
+   "start": "ISA.42.1",
+   "end": "ISA.42.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.6",
+   "at": 912,
+   "text": "Hos. iii. 5",
+   "start": "HOS.3.5",
+   "end": "HOS.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.6",
+   "at": 1258,
+   "text": "Isa. lv. 3",
+   "start": "ISA.55.3",
+   "end": "ISA.55.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.6.12-42.6",
+   "at": 1273,
+   "text": "Acts xiii. 34",
+   "start": "ACT.13.34",
+   "end": "ACT.13.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 139,
+   "text": "v. 1",
+   "start": "2CH.7.1",
+   "end": "2CH.7.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 196,
+   "text": "Lev. ix. 24",
+   "start": "LEV.9.24",
+   "end": "LEV.9.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 221,
+   "text": "Judg. vi. 21",
+   "start": "JDG.6.21",
+   "end": "JDG.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 246,
+   "text": "1 Chron. xxi. 26",
+   "start": "1CH.21.26",
+   "end": "1CH.21.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 276,
+   "text": "1 Kings xviii. 38",
+   "start": "1KI.18.38",
+   "end": "1KI.18.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 390,
+   "text": "Ps. xx. 3",
+   "start": "PSA.20.4",
+   "end": "PSA.20.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 747,
+   "text": "Exod. xxiv. 16, 17",
+   "start": "EXO.24.16",
+   "end": "EXO.24.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.1",
+   "at": 889,
+   "text": "Isa. xxxiii. 14",
+   "start": "ISA.33.14",
+   "end": "ISA.33.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.1.2",
+   "at": 806,
+   "text": "Luke xxiv. 32",
+   "start": "LUK.24.32",
+   "end": "LUK.24.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.3.1",
+   "at": 118,
+   "text": "v. 3",
+   "start": "2CH.7.3",
+   "end": "2CH.7.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.4-5.1",
+   "at": 64,
+   "text": "v. 4, 5",
+   "start": "2CH.7.4",
+   "end": "2CH.7.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.4-5.1",
+   "at": 763,
+   "text": "v. 7",
+   "start": "2CH.7.7",
+   "end": "2CH.7.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.6.1",
+   "at": 102,
+   "text": "v. 6",
+   "start": "2CH.7.6",
+   "end": "2CH.7.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.6.1",
+   "at": 239,
+   "text": "1 Chron. xvi. 7",
+   "start": "1CH.16.7",
+   "end": "1CH.16.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.11.1",
+   "at": 124,
+   "text": "v. 11",
+   "start": "2CH.7.11",
+   "end": "2CH.7.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.12-22.1",
+   "at": 211,
+   "text": "ch. i. 7",
+   "start": "2CH.1.7",
+   "end": "2CH.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.12.1",
+   "at": 106,
+   "text": "Isa. lvi. 7",
+   "start": "ISA.56.7",
+   "end": "ISA.56.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.12.1",
+   "at": 153,
+   "text": "v. 12, 16",
+   "start": "2CH.7.12",
+   "end": "2CH.7.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.13-15.1",
+   "at": 99,
+   "text": "v. 13-15",
+   "start": "2CH.7.13",
+   "end": "2CH.7.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.13-15.1",
+   "at": 147,
+   "text": "v. 13",
+   "start": "2CH.7.13",
+   "end": "2CH.7.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.13-15.1",
+   "at": 355,
+   "text": "v. 14",
+   "start": "2CH.7.14",
+   "end": "2CH.7.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.17-18.1",
+   "at": 97,
+   "text": "v. 17, 18",
+   "start": "2CH.7.17",
+   "end": "2CH.7.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.17-18.1",
+   "at": 425,
+   "text": "v. 19",
+   "start": "2CH.7.19",
+   "end": "2CH.7.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.17-18.1",
+   "at": 636,
+   "text": "v. 20",
+   "start": "2CH.7.20",
+   "end": "2CH.7.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.17-18.1",
+   "at": 1065,
+   "text": "Jer. vii. 4",
+   "start": "JER.7.4",
+   "end": "JER.7.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.7.17-18.1",
+   "at": 1253,
+   "text": "Lam. i. 9",
+   "start": "LAM.1.9",
+   "end": "LAM.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.1-11.1",
+   "at": 12,
+   "text": "1 Kings ix. 10-24",
+   "start": "1KI.9.10",
+   "end": "1KI.9.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.1-11.2",
+   "at": 188,
+   "text": "v. 6",
+   "start": "2CH.8.6",
+   "end": "2CH.8.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.1-11.3",
+   "at": 200,
+   "text": "v. 11",
+   "start": "2CH.8.11",
+   "end": "2CH.8.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.12-18.1",
+   "at": 431,
+   "text": "v. 12, 13",
+   "start": "2CH.8.12",
+   "end": "2CH.8.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.12-18.1",
+   "at": 1292,
+   "text": "v. 14",
+   "start": "2CH.8.14",
+   "end": "2CH.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.12-18.1",
+   "at": 1620,
+   "text": "v. 15",
+   "start": "2CH.8.15",
+   "end": "2CH.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.12-18.1",
+   "at": 1798,
+   "text": "v. 16",
+   "start": "2CH.8.16",
+   "end": "2CH.8.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.12-18.2",
+   "at": 258,
+   "text": "v. 17",
+   "start": "2CH.8.17",
+   "end": "2CH.8.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.8.12-18.2",
+   "at": 467,
+   "text": "v. 18",
+   "start": "2CH.8.18",
+   "end": "2CH.8.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.1-12.1",
+   "at": 153,
+   "text": "Matt. xii. 42",
+   "start": "MAT.12.42",
+   "end": "MAT.12.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.1-12.1",
+   "at": 261,
+   "text": "1 Sam. ii. 30",
+   "start": "1SA.2.30",
+   "end": "1SA.2.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.1-12.2",
+   "at": 79,
+   "text": "Ps. xlii. 4",
+   "start": "PSA.42.5",
+   "end": "PSA.42.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.1-12.2",
+   "at": 597,
+   "text": "Ezra ii. 55",
+   "start": "EZR.2.55",
+   "end": "EZR.2.55",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.1-12.2",
+   "at": 610,
+   "text": "Neh. vii. 57",
+   "start": "NEH.7.57",
+   "end": "NEH.7.57",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.1-12.2",
+   "at": 920,
+   "text": "v. 8",
+   "start": "2CH.9.8",
+   "end": "2CH.9.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.1-12.2",
+   "at": 1520,
+   "text": "v. 9, 12",
+   "start": "2CH.9.9",
+   "end": "2CH.9.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.1",
+   "at": 1030,
+   "text": "ch. i. 12",
+   "start": "2CH.1.12",
+   "end": "2CH.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.1",
+   "at": 1296,
+   "text": "v. 15, 16",
+   "start": "2CH.9.15",
+   "end": "2CH.9.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.1",
+   "at": 1344,
+   "text": "v. 17-19",
+   "start": "2CH.9.17",
+   "end": "2CH.9.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.1",
+   "at": 1690,
+   "text": "Matt. vi. 29",
+   "start": "MAT.6.29",
+   "end": "MAT.6.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.2",
+   "at": 270,
+   "text": "v. 13, 14-21",
+   "start": "2CH.9.13",
+   "end": "2CH.9.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.2",
+   "at": 456,
+   "text": "v. 14",
+   "start": "2CH.9.14",
+   "end": "2CH.9.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.2",
+   "at": 734,
+   "text": "v. 24, 28",
+   "start": "2CH.9.24",
+   "end": "2CH.9.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.2",
+   "at": 939,
+   "text": "Matt. ii. 11",
+   "start": "MAT.2.11",
+   "end": "MAT.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.2",
+   "at": 1010,
+   "text": "Ps. lxxvi. 11",
+   "start": "PSA.76.12",
+   "end": "PSA.76.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.2",
+   "at": 1025,
+   "text": "Rom. xii. 1",
+   "start": "ROM.12.1",
+   "end": "ROM.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.2",
+   "at": 1124,
+   "text": "v. 23",
+   "start": "2CH.9.23",
+   "end": "2CH.9.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.3",
+   "at": 168,
+   "text": "Eccles. ii. 19",
+   "start": "ECC.2.19",
+   "end": "ECC.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.3",
+   "at": 267,
+   "text": "v. 29-31",
+   "start": "2CH.9.29",
+   "end": "2CH.9.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.9.13-31.3",
+   "at": 1425,
+   "text": "Ezek. xxxiii. 16",
+   "start": "EZK.33.16",
+   "end": "EZK.33.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.10.1-11.2",
+   "at": 678,
+   "text": "Job xxxi. 13",
+   "start": "JOB.31.13",
+   "end": "JOB.31.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.10.1-11.2",
+   "at": 1174,
+   "text": "v. 7",
+   "start": "2CH.10.7",
+   "end": "2CH.10.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.10.12-19.1",
+   "at": 677,
+   "text": "v. 15",
+   "start": "2CH.10.15",
+   "end": "2CH.10.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.1-12.1",
+   "at": 125,
+   "text": "2 Sam. xx. 1, 2",
+   "start": "2SA.20.1",
+   "end": "2SA.20.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.1-12.1",
+   "at": 491,
+   "text": "v. 1",
+   "start": "2CH.11.1",
+   "end": "2CH.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.1-12.1",
+   "at": 1323,
+   "text": "v. 3",
+   "start": "2CH.11.3",
+   "end": "2CH.11.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.1-12.2",
+   "at": 880,
+   "text": "v. 11, 12",
+   "start": "2CH.11.11",
+   "end": "2CH.11.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.13-23.1",
+   "at": 531,
+   "text": "v. 14",
+   "start": "2CH.11.14",
+   "end": "2CH.11.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.13-23.1",
+   "at": 724,
+   "text": "v. 15",
+   "start": "2CH.11.15",
+   "end": "2CH.11.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.13-23.1",
+   "at": 739,
+   "text": "1 Kings xii. 31",
+   "start": "1KI.12.31",
+   "end": "1KI.12.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.14.1",
+   "at": 54,
+   "text": "v. 14",
+   "start": "2CH.11.14",
+   "end": "2CH.11.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.14.2",
+   "at": 37,
+   "text": "v. 14",
+   "start": "2CH.11.14",
+   "end": "2CH.11.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.14.2",
+   "at": 82,
+   "text": "v. 13",
+   "start": "2CH.11.13",
+   "end": "2CH.11.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.14.3",
+   "at": 430,
+   "text": "v. 16",
+   "start": "2CH.11.16",
+   "end": "2CH.11.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.17.1",
+   "at": 43,
+   "text": "v. 17",
+   "start": "2CH.11.17",
+   "end": "2CH.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.17.1",
+   "at": 287,
+   "text": "Zech. xii. 5",
+   "start": "ZEC.12.5",
+   "end": "ZEC.12.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.23.1",
+   "at": 111,
+   "text": "v. 23",
+   "start": "2CH.11.23",
+   "end": "2CH.11.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.23.1",
+   "at": 362,
+   "text": "v. 18",
+   "start": "2CH.11.18",
+   "end": "2CH.11.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.23.1",
+   "at": 435,
+   "text": "v. 20",
+   "start": "2CH.11.20",
+   "end": "2CH.11.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.23.1",
+   "at": 769,
+   "text": "v. 19, 20",
+   "start": "2CH.11.19",
+   "end": "2CH.11.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.11.23.1",
+   "at": 911,
+   "text": "v. 23",
+   "start": "2CH.11.23",
+   "end": "2CH.11.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.1.1",
+   "at": 124,
+   "text": "v. 1",
+   "start": "2CH.12.1",
+   "end": "2CH.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.1.1",
+   "at": 206,
+   "text": "ch. xi. 17",
+   "start": "2CH.11.17",
+   "end": "2CH.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.1-12.2",
+   "at": 348,
+   "text": "v. 2, 3, 4",
+   "start": "2CH.12.2",
+   "end": "2CH.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.1-12.3",
+   "at": 247,
+   "text": "v. 6",
+   "start": "2CH.12.6",
+   "end": "2CH.12.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.1-12.3",
+   "at": 1340,
+   "text": "v. 7, 12",
+   "start": "2CH.12.7",
+   "end": "2CH.12.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.1-12.4",
+   "at": 347,
+   "text": "v. 12",
+   "start": "2CH.12.12",
+   "end": "2CH.12.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.1-12.4",
+   "at": 861,
+   "text": "v. 4",
+   "start": "2CH.12.4",
+   "end": "2CH.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.5.1",
+   "at": 126,
+   "text": "v. 5",
+   "start": "2CH.12.5",
+   "end": "2CH.12.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.5.1",
+   "at": 406,
+   "text": "ch. xi. 2",
+   "start": "2CH.11.2",
+   "end": "2CH.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.8.1",
+   "at": 23,
+   "text": "v. 8",
+   "start": "2CH.12.8",
+   "end": "2CH.12.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.8.1",
+   "at": 392,
+   "text": "v. 1",
+   "start": "2CH.12.1",
+   "end": "2CH.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.8.1",
+   "at": 793,
+   "text": "Deut. xxviii. 47, 48",
+   "start": "DEU.28.47",
+   "end": "DEU.28.48",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.8.1",
+   "at": 903,
+   "text": "Hos. ii. 7",
+   "start": "HOS.2.9",
+   "end": "HOS.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.8.1",
+   "at": 951,
+   "text": "Ezek. xx. 24, 25",
+   "start": "EZK.20.24",
+   "end": "EZK.20.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.8.2",
+   "at": 210,
+   "text": "v. 9",
+   "start": "2CH.12.9",
+   "end": "2CH.12.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.8.2",
+   "at": 503,
+   "text": "v. 9-11",
+   "start": "2CH.12.9",
+   "end": "2CH.12.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.13-16.1",
+   "at": 200,
+   "text": "v. 13",
+   "start": "2CH.12.13",
+   "end": "2CH.12.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.13-16.1",
+   "at": 726,
+   "text": "v. 15",
+   "start": "2CH.12.15",
+   "end": "2CH.12.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.13-16.1",
+   "at": 850,
+   "text": "v. 1",
+   "start": "2CH.12.1",
+   "end": "2CH.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.12.13-16.1",
+   "at": 928,
+   "text": "v. 14",
+   "start": "2CH.12.14",
+   "end": "2CH.12.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.1-12.1",
+   "at": 61,
+   "text": "ch. xi. 20",
+   "start": "2CH.11.20",
+   "end": "2CH.11.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.1-12.1",
+   "at": 210,
+   "text": "2 Sam. xiv. 27",
+   "start": "2SA.14.27",
+   "end": "2SA.14.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.1-12.1",
+   "at": 486,
+   "text": "ch. xi. 4",
+   "start": "2CH.11.4",
+   "end": "2CH.11.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.1-12.2",
+   "at": 338,
+   "text": "v. 8",
+   "start": "2CH.13.8",
+   "end": "2CH.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.3.1",
+   "at": 60,
+   "text": "v. 3",
+   "start": "2CH.13.3",
+   "end": "2CH.13.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.1",
+   "at": 152,
+   "text": "v. 5",
+   "start": "2CH.13.5",
+   "end": "2CH.13.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.1",
+   "at": 1003,
+   "text": "v. 6",
+   "start": "2CH.13.6",
+   "end": "2CH.13.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.1",
+   "at": 1032,
+   "text": "1 Kings xi. 28",
+   "start": "1KI.11.28",
+   "end": "1KI.11.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.1",
+   "at": 1498,
+   "text": "Judg. xi. 3",
+   "start": "JDG.11.3",
+   "end": "JDG.11.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.2",
+   "at": 654,
+   "text": "1 Kings xv. 3",
+   "start": "1KI.15.3",
+   "end": "1KI.15.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.2",
+   "at": 874,
+   "text": "ch. xiv. 3, 5",
+   "start": "2CH.14.2",
+   "end": "2CH.14.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.3",
+   "at": 49,
+   "text": "v. 8",
+   "start": "2CH.13.8",
+   "end": "2CH.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.3",
+   "at": 254,
+   "text": "v. 9",
+   "start": "2CH.13.9",
+   "end": "2CH.13.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.3",
+   "at": 839,
+   "text": "v. 10",
+   "start": "2CH.13.10",
+   "end": "2CH.13.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.3",
+   "at": 1071,
+   "text": "v. 10, 11",
+   "start": "2CH.13.10",
+   "end": "2CH.13.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.5.4",
+   "at": 308,
+   "text": "Num. x. 9",
+   "start": "NUM.10.9",
+   "end": "NUM.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.1",
+   "at": 1184,
+   "text": "Ps. cxx. 7",
+   "start": "PSA.120.7",
+   "end": "PSA.120.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.2",
+   "at": 326,
+   "text": "v. 14",
+   "start": "2CH.13.14",
+   "end": "2CH.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.2",
+   "at": 705,
+   "text": "v. 18",
+   "start": "2CH.13.18",
+   "end": "2CH.13.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.2",
+   "at": 823,
+   "text": "1 John v. 4",
+   "start": "1JN.5.4",
+   "end": "1JN.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.3",
+   "at": 337,
+   "text": "v. 17",
+   "start": "2CH.13.17",
+   "end": "2CH.13.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.3",
+   "at": 1044,
+   "text": "v. 18",
+   "start": "2CH.13.18",
+   "end": "2CH.13.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.3",
+   "at": 1153,
+   "text": "v. 19",
+   "start": "2CH.13.19",
+   "end": "2CH.13.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.3",
+   "at": 1347,
+   "text": "Hos. viii. 5",
+   "start": "HOS.8.5",
+   "end": "HOS.8.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.3",
+   "at": 1403,
+   "text": "2 Kings x. 29",
+   "start": "2KI.10.29",
+   "end": "2KI.10.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.4",
+   "at": 207,
+   "text": "v. 20",
+   "start": "2CH.13.20",
+   "end": "2CH.13.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.4",
+   "at": 733,
+   "text": "v. 21",
+   "start": "2CH.13.21",
+   "end": "2CH.13.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.13-22.4",
+   "at": 932,
+   "text": "v. 22",
+   "start": "2CH.13.22",
+   "end": "2CH.13.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.13.23.1",
+   "at": 137,
+   "text": "v. 1",
+   "start": "2CH.13.23",
+   "end": "2CH.13.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.1",
+   "at": 406,
+   "text": "ch. xiii. 10",
+   "start": "2CH.13.10",
+   "end": "2CH.13.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.1",
+   "at": 573,
+   "text": "v. 3, 5",
+   "start": "2CH.14.2",
+   "end": "2CH.14.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.1",
+   "at": 946,
+   "text": "v. 4",
+   "start": "2CH.14.3",
+   "end": "2CH.14.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.1",
+   "at": 1209,
+   "text": "v. 5",
+   "start": "2CH.14.4",
+   "end": "2CH.14.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.2",
+   "at": 166,
+   "text": "Job xxxiv. 29",
+   "start": "JOB.34.29",
+   "end": "JOB.34.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.2",
+   "at": 294,
+   "text": "John xiv. 27",
+   "start": "JHN.14.27",
+   "end": "JHN.14.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.2",
+   "at": 841,
+   "text": "Hag. ii. 18, 19",
+   "start": "HAG.2.18",
+   "end": "HAG.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.2",
+   "at": 858,
+   "text": "Mal. iii. 10",
+   "start": "MAL.3.10",
+   "end": "MAL.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.2",
+   "at": 1430,
+   "text": "Acts ix. 31",
+   "start": "ACT.9.31",
+   "end": "ACT.9.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.3",
+   "at": 80,
+   "text": "v. 7",
+   "start": "2CH.14.6",
+   "end": "2CH.14.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.3",
+   "at": 476,
+   "text": "v. 8",
+   "start": "2CH.14.7",
+   "end": "2CH.14.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.3",
+   "at": 658,
+   "text": "Ps. lxviii. 27",
+   "start": "PSA.68.28",
+   "end": "PSA.68.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1-7.3",
+   "at": 1078,
+   "text": "1 Kings x. 16, 17",
+   "start": "1KI.10.16",
+   "end": "1KI.10.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.1.1",
+   "at": 37,
+   "text": "v. 2",
+   "start": "2CH.14.1",
+   "end": "2CH.14.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.8-9.1",
+   "at": 114,
+   "text": "v. 9, 10",
+   "start": "2CH.14.8",
+   "end": "2CH.14.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.10.1",
+   "at": 103,
+   "text": "v. 11",
+   "start": "2CH.14.10",
+   "end": "2CH.14.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.10.1",
+   "at": 480,
+   "text": "1 Sam. xiv. 6",
+   "start": "1SA.14.6",
+   "end": "1SA.14.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.10.1",
+   "at": 562,
+   "text": "Ps. xxi. 13",
+   "start": "PSA.21.14",
+   "end": "PSA.21.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.11.1",
+   "at": 120,
+   "text": "v. 12",
+   "start": "2CH.14.11",
+   "end": "2CH.14.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.11.1",
+   "at": 819,
+   "text": "v. 14",
+   "start": "2CH.14.13",
+   "end": "2CH.14.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.14.11.1",
+   "at": 1106,
+   "text": "v. 15",
+   "start": "2CH.14.14",
+   "end": "2CH.14.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.1",
+   "at": 872,
+   "text": "v. 1",
+   "start": "2CH.15.1",
+   "end": "2CH.15.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.2",
+   "at": 858,
+   "text": "Heb. xi. 6",
+   "start": "HEB.11.6",
+   "end": "HEB.11.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.3",
+   "at": 305,
+   "text": "v. 3",
+   "start": "2CH.15.3",
+   "end": "2CH.15.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.3",
+   "at": 403,
+   "text": "v. 5, 6",
+   "start": "2CH.15.5",
+   "end": "2CH.15.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.3",
+   "at": 493,
+   "text": "v. 4",
+   "start": "2CH.15.4",
+   "end": "2CH.15.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.3",
+   "at": 834,
+   "text": "v. 3",
+   "start": "2CH.15.3",
+   "end": "2CH.15.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.3",
+   "at": 1035,
+   "text": "v. 6",
+   "start": "2CH.15.6",
+   "end": "2CH.15.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.1-7.4",
+   "at": 39,
+   "text": "v. 5",
+   "start": "2CH.15.5",
+   "end": "2CH.15.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.7.1",
+   "at": 93,
+   "text": "v. 7",
+   "start": "2CH.15.7",
+   "end": "2CH.15.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.1",
+   "at": 577,
+   "text": "1 Pet. iv. 3",
+   "start": "1PE.4.3",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.2",
+   "at": 371,
+   "text": "Ps. cx. 3",
+   "start": "PSA.110.3",
+   "end": "PSA.110.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.3",
+   "at": 368,
+   "text": "Deut. xvii. 2",
+   "start": "DEU.17.2",
+   "end": "DEU.17.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.3",
+   "at": 503,
+   "text": "v. 8",
+   "start": "2CH.15.8",
+   "end": "2CH.15.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.4",
+   "at": 358,
+   "text": "v. 14, 15",
+   "start": "2CH.15.14",
+   "end": "2CH.15.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.5",
+   "at": 158,
+   "text": "v. 15",
+   "start": "2CH.15.15",
+   "end": "2CH.15.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.5",
+   "at": 214,
+   "text": "v. 19",
+   "start": "2CH.15.19",
+   "end": "2CH.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.5",
+   "at": 326,
+   "text": "1 Kings xv. 16",
+   "start": "1KI.15.16",
+   "end": "1KI.15.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.5",
+   "at": 545,
+   "text": "v. 16",
+   "start": "2CH.15.16",
+   "end": "2CH.15.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.5",
+   "at": 723,
+   "text": "Deut. xxxiii. 9",
+   "start": "DEU.33.9",
+   "end": "DEU.33.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.5",
+   "at": 1034,
+   "text": "v. 12, 13",
+   "start": "2CH.15.12",
+   "end": "2CH.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.8-19.6",
+   "at": 109,
+   "text": "ch. xiv. 3, 5",
+   "start": "2CH.15.3",
+   "end": "2CH.15.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.9.1",
+   "at": 51,
+   "text": "v. 9",
+   "start": "2CH.15.9",
+   "end": "2CH.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.9.1",
+   "at": 552,
+   "text": "Zech. viii. 23",
+   "start": "ZEC.8.23",
+   "end": "ZEC.8.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.9.1",
+   "at": 902,
+   "text": "v. 9",
+   "start": "2CH.15.9",
+   "end": "2CH.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.9.1",
+   "at": 925,
+   "text": "v. 10",
+   "start": "2CH.15.10",
+   "end": "2CH.15.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.11.1",
+   "at": 90,
+   "text": "v. 11",
+   "start": "2CH.15.11",
+   "end": "2CH.15.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.11.1",
+   "at": 143,
+   "text": "ch. vii. 5",
+   "start": "2CH.7.5",
+   "end": "2CH.7.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.15.11.1",
+   "at": 595,
+   "text": "v. 18",
+   "start": "2CH.15.18",
+   "end": "2CH.15.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.1",
+   "at": 137,
+   "text": "1 Kings xvi. 8",
+   "start": "1KI.16.8",
+   "end": "1KI.16.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.1",
+   "at": 484,
+   "text": "ch. xv. 19",
+   "start": "2CH.15.19",
+   "end": "2CH.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.1",
+   "at": 689,
+   "text": "ch. xv. 10",
+   "start": "2CH.15.10",
+   "end": "2CH.15.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.1",
+   "at": 765,
+   "text": "v. 9",
+   "start": "2CH.16.9",
+   "end": "2CH.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.1",
+   "at": 880,
+   "text": "ch. xv. 19",
+   "start": "2CH.15.19",
+   "end": "2CH.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.1",
+   "at": 973,
+   "text": "1 Kings xv. 17",
+   "start": "1KI.15.17",
+   "end": "1KI.15.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.1",
+   "at": 1169,
+   "text": "v. 3",
+   "start": "2CH.16.3",
+   "end": "2CH.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.2",
+   "at": 417,
+   "text": "v. 2",
+   "start": "2CH.16.2",
+   "end": "2CH.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.1-6.2",
+   "at": 914,
+   "text": "v. 4",
+   "start": "2CH.16.4",
+   "end": "2CH.16.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.7-14.1",
+   "at": 203,
+   "text": "1 Kings xvi. 1",
+   "start": "1KI.16.1",
+   "end": "1KI.16.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.7-14.1",
+   "at": 219,
+   "text": "2 Chron. xix. 2",
+   "start": "2CH.19.2",
+   "end": "2CH.19.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.7-14.1",
+   "at": 468,
+   "text": "v. 7",
+   "start": "2CH.16.7",
+   "end": "2CH.16.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.7-14.1",
+   "at": 1010,
+   "text": "v. 9",
+   "start": "2CH.16.9",
+   "end": "2CH.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.7.1",
+   "at": 128,
+   "text": "v. 7",
+   "start": "2CH.16.7",
+   "end": "2CH.16.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.7.1",
+   "at": 349,
+   "text": "v. 9",
+   "start": "2CH.16.9",
+   "end": "2CH.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.7-14.2",
+   "at": 282,
+   "text": "v. 10",
+   "start": "2CH.16.10",
+   "end": "2CH.16.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.8.1",
+   "at": 41,
+   "text": "v. 8",
+   "start": "2CH.16.8",
+   "end": "2CH.16.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.8.1",
+   "at": 274,
+   "text": "ch. xiii. 18; xiv. 11",
+   "start": "2CH.13.18",
+   "end": "2CH.13.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.9.1",
+   "at": 66,
+   "text": "v. 9",
+   "start": "2CH.16.9",
+   "end": "2CH.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.9.1",
+   "at": 969,
+   "text": "Isa. xlv. 4",
+   "start": "ISA.45.4",
+   "end": "ISA.45.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.9.1",
+   "at": 1028,
+   "text": "Eph. i. 22",
+   "start": "EPH.1.22",
+   "end": "EPH.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.12.1",
+   "at": 73,
+   "text": "v. 12",
+   "start": "2CH.16.12",
+   "end": "2CH.16.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.16.14.1",
+   "at": 86,
+   "text": "v. 14",
+   "start": "2CH.16.14",
+   "end": "2CH.16.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1.1",
+   "at": 137,
+   "text": "v. 1",
+   "start": "2CH.17.1",
+   "end": "2CH.17.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1.1",
+   "at": 1064,
+   "text": "v. 2",
+   "start": "2CH.17.2",
+   "end": "2CH.17.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 204,
+   "text": "1 Kings xv. 3, 11",
+   "start": "1KI.15.3",
+   "end": "1KI.15.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 204,
+   "text": "1 Kings xv. 3, 11",
+   "start": "1KI.15.11",
+   "end": "1KI.15.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 223,
+   "text": "2 Kings xiv. 3",
+   "start": "2KI.14.3",
+   "end": "2KI.14.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 239,
+   "text": "xvi. 2",
+   "start": "2KI.16.2",
+   "end": "2KI.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 247,
+   "text": "xviii. 3",
+   "start": "2KI.18.3",
+   "end": "2KI.18.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 525,
+   "text": "1 Kings xv. 5",
+   "start": "1KI.15.5",
+   "end": "1KI.15.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 826,
+   "text": "1 Cor. xi. 1",
+   "start": "1CO.11.1",
+   "end": "1CO.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.1",
+   "at": 1448,
+   "text": "Jer. vi. 16",
+   "start": "JER.6.16",
+   "end": "JER.6.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.2",
+   "at": 74,
+   "text": "v. 3, 4",
+   "start": "2CH.17.3",
+   "end": "2CH.17.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.2",
+   "at": 521,
+   "text": "v. 4",
+   "start": "2CH.17.4",
+   "end": "2CH.17.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.2",
+   "at": 825,
+   "text": "v. 6",
+   "start": "2CH.17.6",
+   "end": "2CH.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.2",
+   "at": 1058,
+   "text": "Ps. cxix. 32",
+   "start": "PSA.119.32",
+   "end": "PSA.119.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.2",
+   "at": 1339,
+   "text": "Gen. xxix. 1",
+   "start": "GEN.29.1",
+   "end": "GEN.29.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.2",
+   "at": 1632,
+   "text": "Eccl. xi. 4",
+   "start": "ECC.11.4",
+   "end": "ECC.11.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.3",
+   "at": 217,
+   "text": "Hab. ii. 18",
+   "start": "HAB.2.18",
+   "end": "HAB.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.3",
+   "at": 263,
+   "text": "v. 6",
+   "start": "2CH.17.6",
+   "end": "2CH.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.3",
+   "at": 394,
+   "text": "ch. xx. 33",
+   "start": "2CH.20.33",
+   "end": "2CH.20.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.3",
+   "at": 1214,
+   "text": "v. 7",
+   "start": "2CH.17.7",
+   "end": "2CH.17.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.4",
+   "at": 115,
+   "text": "v. 8, 9",
+   "start": "2CH.17.8",
+   "end": "2CH.17.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.1-9.4",
+   "at": 154,
+   "text": "Deut. xxxiii. 10",
+   "start": "DEU.33.10",
+   "end": "DEU.33.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.3.1",
+   "at": 134,
+   "text": "v. 3",
+   "start": "2CH.17.3",
+   "end": "2CH.17.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.3.1",
+   "at": 252,
+   "text": "v. 5",
+   "start": "2CH.17.5",
+   "end": "2CH.17.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.3.1",
+   "at": 494,
+   "text": "v. 5",
+   "start": "2CH.17.5",
+   "end": "2CH.17.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.1",
+   "at": 483,
+   "text": "v. 10",
+   "start": "2CH.17.10",
+   "end": "2CH.17.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.1",
+   "at": 886,
+   "text": "Gen. xxxv. 5",
+   "start": "GEN.35.5",
+   "end": "GEN.35.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.1",
+   "at": 908,
+   "text": "Exod. xxxiv. 24",
+   "start": "EXO.34.24",
+   "end": "EXO.34.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.1",
+   "at": 966,
+   "text": "v. 11",
+   "start": "2CH.17.11",
+   "end": "2CH.17.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.1",
+   "at": 1144,
+   "text": "ch. xiv. 14, 15",
+   "start": "2CH.14.13",
+   "end": "2CH.14.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.2",
+   "at": 411,
+   "text": "v. 16",
+   "start": "2CH.17.16",
+   "end": "2CH.17.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.2",
+   "at": 773,
+   "text": "1 Chron. xxvi. 26",
+   "start": "1CH.26.26",
+   "end": "1CH.26.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.2",
+   "at": 1108,
+   "text": "ch. xiii. 3",
+   "start": "2CH.13.3",
+   "end": "2CH.13.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.2",
+   "at": 1139,
+   "text": "ch. xiv. 8",
+   "start": "2CH.14.7",
+   "end": "2CH.14.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.2",
+   "at": 1481,
+   "text": "ch. xv. 19",
+   "start": "2CH.15.19",
+   "end": "2CH.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.2",
+   "at": 1900,
+   "text": "v. 19",
+   "start": "2CH.17.19",
+   "end": "2CH.17.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.10-19.3",
+   "at": 319,
+   "text": "v. 10",
+   "start": "2CH.17.10",
+   "end": "2CH.17.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.17.12.1",
+   "at": 114,
+   "text": "v. 12",
+   "start": "2CH.17.12",
+   "end": "2CH.17.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.1-3.1",
+   "at": 61,
+   "text": "ch. xvii. 5",
+   "start": "2CH.17.5",
+   "end": "2CH.17.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.1-3.2",
+   "at": 309,
+   "text": "v. 2",
+   "start": "2CH.18.2",
+   "end": "2CH.18.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.1-3.2",
+   "at": 491,
+   "text": "Ps. xxvi. 5",
+   "start": "PSA.26.5",
+   "end": "PSA.26.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.1-3.2",
+   "at": 543,
+   "text": "Ps. cxli. 4",
+   "start": "PSA.141.4",
+   "end": "PSA.141.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.1-3.2",
+   "at": 1100,
+   "text": "v. 3",
+   "start": "2CH.18.3",
+   "end": "2CH.18.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.1",
+   "at": 56,
+   "text": "1 Kings xxii.",
+   "start": "1KI.22.41",
+   "end": "1KI.22.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.1",
+   "at": 337,
+   "text": "v. 4",
+   "start": "2CH.18.4",
+   "end": "2CH.18.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.1",
+   "at": 901,
+   "text": "v. 9",
+   "start": "2CH.18.9",
+   "end": "2CH.18.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.1",
+   "at": 1015,
+   "text": "v. 7",
+   "start": "2CH.18.7",
+   "end": "2CH.18.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.2",
+   "at": 240,
+   "text": "v. 21",
+   "start": "2CH.18.21",
+   "end": "2CH.18.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.2",
+   "at": 477,
+   "text": "v. 21",
+   "start": "2CH.18.21",
+   "end": "2CH.18.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.2",
+   "at": 1017,
+   "text": "v. 27",
+   "start": "2CH.18.27",
+   "end": "2CH.18.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.4-27.2",
+   "at": 1257,
+   "text": "v. 24",
+   "start": "2CH.18.24",
+   "end": "2CH.18.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.28-34.1",
+   "at": 1199,
+   "text": "v. 31",
+   "start": "2CH.18.31",
+   "end": "2CH.18.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.18.28-34.1",
+   "at": 1537,
+   "text": "v. 33",
+   "start": "2CH.18.33",
+   "end": "2CH.18.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1.1",
+   "at": 172,
+   "text": "v. 1",
+   "start": "2CH.19.1",
+   "end": "2CH.19.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1.2",
+   "at": 547,
+   "text": "2 Tim. iii. 11, 14",
+   "start": "2TI.3.11",
+   "end": "2TI.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1.2",
+   "at": 547,
+   "text": "2 Tim. iii. 11, 14",
+   "start": "2TI.3.14",
+   "end": "2TI.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1.2",
+   "at": 948,
+   "text": "Rom. i. 30",
+   "start": "ROM.1.30",
+   "end": "ROM.1.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1.2",
+   "at": 1168,
+   "text": "Ps. cxxxix. 21, 11",
+   "start": "PSA.139.21",
+   "end": "PSA.139.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1.3",
+   "at": 249,
+   "text": "v. 3",
+   "start": "2CH.19.3",
+   "end": "2CH.19.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1-4.1",
+   "at": 278,
+   "text": "v. 4",
+   "start": "2CH.19.4",
+   "end": "2CH.19.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.1-4.1",
+   "at": 455,
+   "text": "Prov. ix. 8, 9",
+   "start": "PRO.9.8",
+   "end": "PRO.9.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5-11.1",
+   "at": 206,
+   "text": "ch. xvii. 7-9",
+   "start": "2CH.17.7",
+   "end": "2CH.17.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5.1",
+   "at": 79,
+   "text": "v. 5",
+   "start": "2CH.19.5",
+   "end": "2CH.19.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5.1",
+   "at": 278,
+   "text": "v. 6",
+   "start": "2CH.19.6",
+   "end": "2CH.19.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5.1",
+   "at": 467,
+   "text": "v. 6",
+   "start": "2CH.19.6",
+   "end": "2CH.19.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5.1",
+   "at": 506,
+   "text": "v. 7",
+   "start": "2CH.19.7",
+   "end": "2CH.19.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5.1",
+   "at": 881,
+   "text": "Neh. v. 15",
+   "start": "NEH.5.15",
+   "end": "NEH.5.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5.1",
+   "at": 893,
+   "text": "Gen. xlii. 18",
+   "start": "GEN.42.18",
+   "end": "GEN.42.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5.1",
+   "at": 1041,
+   "text": "Job xxxi. 23",
+   "start": "JOB.31.23",
+   "end": "JOB.31.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5-11.2",
+   "at": 813,
+   "text": "v. 8",
+   "start": "2CH.19.8",
+   "end": "2CH.19.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5-11.2",
+   "at": 849,
+   "text": "v. 10",
+   "start": "2CH.19.10",
+   "end": "2CH.19.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5-11.2",
+   "at": 909,
+   "text": "Deut. xvii. 8",
+   "start": "DEU.17.8",
+   "end": "DEU.17.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.5-11.3",
+   "at": 321,
+   "text": "v. 11",
+   "start": "2CH.19.11",
+   "end": "2CH.19.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.11.1",
+   "at": 146,
+   "text": "v. 11",
+   "start": "2CH.19.11",
+   "end": "2CH.19.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.19.11.1",
+   "at": 614,
+   "text": "v. 9",
+   "start": "2CH.19.9",
+   "end": "2CH.19.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1.1",
+   "at": 105,
+   "text": "v. 1",
+   "start": "2CH.20.1",
+   "end": "2CH.20.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1.1",
+   "at": 213,
+   "text": "v. 2",
+   "start": "2CH.20.2",
+   "end": "2CH.20.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1.1",
+   "at": 722,
+   "text": "Ps. lxxxiii. 6-8",
+   "start": "PSA.83.7",
+   "end": "PSA.83.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1.1",
+   "at": 789,
+   "text": "ch. xvii. 10",
+   "start": "2CH.17.10",
+   "end": "2CH.17.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.2",
+   "at": 401,
+   "text": "ch. xix. 2",
+   "start": "2CH.19.2",
+   "end": "2CH.19.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.2",
+   "at": 712,
+   "text": "Heb. xi. 7",
+   "start": "HEB.11.7",
+   "end": "HEB.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.3",
+   "at": 113,
+   "text": "v. 4",
+   "start": "2CH.20.4",
+   "end": "2CH.20.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.3",
+   "at": 525,
+   "text": "Jonah iv. 11",
+   "start": "JON.4.11",
+   "end": "JON.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.3",
+   "at": 830,
+   "text": "ch. vii. 15",
+   "start": "2CH.7.15",
+   "end": "2CH.7.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.3",
+   "at": 1400,
+   "text": "v. 6",
+   "start": "2CH.20.6",
+   "end": "2CH.20.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 134,
+   "text": "v. 6",
+   "start": "2CH.20.6",
+   "end": "2CH.20.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 153,
+   "text": "v. 7",
+   "start": "2CH.20.7",
+   "end": "2CH.20.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 467,
+   "text": "James ii. 23",
+   "start": "JAS.2.23",
+   "end": "JAS.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 615,
+   "text": "Rom. xi. 28",
+   "start": "ROM.11.28",
+   "end": "ROM.11.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 628,
+   "text": "Deut. vii. 8, 9",
+   "start": "DEU.7.8",
+   "end": "DEU.7.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 873,
+   "text": "v. 11",
+   "start": "2CH.20.11",
+   "end": "2CH.20.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 1053,
+   "text": "v. 8",
+   "start": "2CH.20.8",
+   "end": "2CH.20.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.4",
+   "at": 1325,
+   "text": "v. 8, 9",
+   "start": "2CH.20.8",
+   "end": "2CH.20.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.5",
+   "at": 77,
+   "text": "Deut. ii. 5, 9, 19",
+   "start": "DEU.2.5",
+   "end": "DEU.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.5",
+   "at": 77,
+   "text": "Deut. ii. 5, 9, 19",
+   "start": "DEU.2.9",
+   "end": "DEU.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.5",
+   "at": 77,
+   "text": "Deut. ii. 5, 9, 19",
+   "start": "DEU.2.19",
+   "end": "DEU.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.1-13.5",
+   "at": 497,
+   "text": "v. 12",
+   "start": "2CH.20.12",
+   "end": "2CH.20.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.14-19.1",
+   "at": 393,
+   "text": "v. 14",
+   "start": "2CH.20.14",
+   "end": "2CH.20.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.14-19.1",
+   "at": 897,
+   "text": "v. 15",
+   "start": "2CH.20.15",
+   "end": "2CH.20.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.14-19.1",
+   "at": 1487,
+   "text": "v. 16, 17",
+   "start": "2CH.20.16",
+   "end": "2CH.20.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.14-19.2",
+   "at": 243,
+   "text": "v. 17",
+   "start": "2CH.20.17",
+   "end": "2CH.20.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.14-19.2",
+   "at": 290,
+   "text": "Exod. xiv. 13",
+   "start": "EXO.14.13",
+   "end": "EXO.14.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.14-19.2",
+   "at": 972,
+   "text": "v. 19",
+   "start": "2CH.20.19",
+   "end": "2CH.20.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.1",
+   "at": 329,
+   "text": "ch. xvii. 18",
+   "start": "2CH.17.18",
+   "end": "2CH.17.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.1",
+   "at": 807,
+   "text": "v. 20",
+   "start": "2CH.20.20",
+   "end": "2CH.20.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.1",
+   "at": 1245,
+   "text": "v. 21",
+   "start": "2CH.20.21",
+   "end": "2CH.20.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.2",
+   "at": 907,
+   "text": "v. 22",
+   "start": "2CH.20.22",
+   "end": "2CH.20.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.2",
+   "at": 1053,
+   "text": "Ps. lxxx. 4",
+   "start": "PSA.80.5",
+   "end": "PSA.80.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.2",
+   "at": 1443,
+   "text": "v. 23",
+   "start": "2CH.20.23",
+   "end": "2CH.20.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.3",
+   "at": 305,
+   "text": "v. 24",
+   "start": "2CH.20.24",
+   "end": "2CH.20.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.3",
+   "at": 914,
+   "text": "v. 25",
+   "start": "2CH.20.25",
+   "end": "2CH.20.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.4",
+   "at": 431,
+   "text": "v. 26",
+   "start": "2CH.20.26",
+   "end": "2CH.20.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.20-30.4",
+   "at": 891,
+   "text": "v. 27, 28",
+   "start": "2CH.20.27",
+   "end": "2CH.20.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.29.1",
+   "at": 147,
+   "text": "v. 29",
+   "start": "2CH.20.29",
+   "end": "2CH.20.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.29.1",
+   "at": 510,
+   "text": "v. 30",
+   "start": "2CH.20.30",
+   "end": "2CH.20.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.31-37.1",
+   "at": 226,
+   "text": "ch. xix. 2",
+   "start": "2CH.19.2",
+   "end": "2CH.19.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.31-37.1",
+   "at": 262,
+   "text": "v. 34",
+   "start": "2CH.20.34",
+   "end": "2CH.20.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.31-37.1",
+   "at": 571,
+   "text": "v. 33",
+   "start": "2CH.20.33",
+   "end": "2CH.20.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.31-37.1",
+   "at": 649,
+   "text": "ch. xvii. 6",
+   "start": "2CH.17.6",
+   "end": "2CH.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.31-37.2",
+   "at": 491,
+   "text": "Ezra ix. 13, 14",
+   "start": "EZR.9.13",
+   "end": "EZR.9.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.31-37.2",
+   "at": 641,
+   "text": "v. 37",
+   "start": "2CH.20.37",
+   "end": "2CH.20.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.20.31-37.2",
+   "at": 896,
+   "text": "1 Kings xxii. 49",
+   "start": "1KI.22.50",
+   "end": "1KI.22.50",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.1",
+   "at": 983,
+   "text": "ch. xvii. 7",
+   "start": "2CH.17.7",
+   "end": "2CH.17.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.1",
+   "at": 1061,
+   "text": "ch. xix. 8",
+   "start": "2CH.19.8",
+   "end": "2CH.19.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.1",
+   "at": 1280,
+   "text": "Hab. ii. 12",
+   "start": "HAB.2.12",
+   "end": "HAB.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 206,
+   "text": "v. 6",
+   "start": "2CH.21.6",
+   "end": "2CH.21.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 333,
+   "text": "v. 11",
+   "start": "2CH.21.11",
+   "end": "2CH.21.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 541,
+   "text": "Rev. ii. 20",
+   "start": "REV.2.20",
+   "end": "REV.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 1062,
+   "text": "v. 8",
+   "start": "2CH.21.8",
+   "end": "2CH.21.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 1100,
+   "text": "v. 9",
+   "start": "2CH.21.9",
+   "end": "2CH.21.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 1137,
+   "text": "v. 10",
+   "start": "2CH.21.10",
+   "end": "2CH.21.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 1209,
+   "text": "v. 10",
+   "start": "2CH.21.10",
+   "end": "2CH.21.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.2",
+   "at": 1281,
+   "text": "Josh. xii. 15",
+   "start": "JOS.12.15",
+   "end": "JOS.12.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.3",
+   "at": 173,
+   "text": "v. 7",
+   "start": "2CH.21.7",
+   "end": "2CH.21.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.3",
+   "at": 207,
+   "text": "2 Kings viii. 19-22",
+   "start": "2KI.8.19",
+   "end": "2KI.8.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.1-11.3",
+   "at": 362,
+   "text": "Ps. lxxxix. 30",
+   "start": "PSA.89.31",
+   "end": "PSA.89.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.2.1",
+   "at": 121,
+   "text": "v. 2",
+   "start": "2CH.21.2",
+   "end": "2CH.21.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.2.1",
+   "at": 144,
+   "text": "v. 13",
+   "start": "2CH.21.13",
+   "end": "2CH.21.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.2.1",
+   "at": 399,
+   "text": "v. 3",
+   "start": "2CH.21.3",
+   "end": "2CH.21.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.2.1",
+   "at": 1072,
+   "text": "Deut. xxi. 17",
+   "start": "DEU.21.17",
+   "end": "DEU.21.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.1",
+   "at": 347,
+   "text": "2 Kings iii. 11",
+   "start": "2KI.3.11",
+   "end": "2KI.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.1",
+   "at": 638,
+   "text": "1 Kings xxii. 50",
+   "start": "1KI.22.51",
+   "end": "1KI.22.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.1",
+   "at": 1123,
+   "text": "v. 12",
+   "start": "2CH.21.12",
+   "end": "2CH.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.1",
+   "at": 1515,
+   "text": "v. 12",
+   "start": "2CH.21.12",
+   "end": "2CH.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.1",
+   "at": 1725,
+   "text": "v. 13",
+   "start": "2CH.21.13",
+   "end": "2CH.21.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.2",
+   "at": 149,
+   "text": "v. 14",
+   "start": "2CH.21.14",
+   "end": "2CH.21.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.2",
+   "at": 543,
+   "text": "v. 15",
+   "start": "2CH.21.15",
+   "end": "2CH.21.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.2",
+   "at": 1007,
+   "text": "1 Kings xxi. 27",
+   "start": "1KI.21.27",
+   "end": "1KI.21.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.3",
+   "at": 586,
+   "text": "v. 17",
+   "start": "2CH.21.17",
+   "end": "2CH.21.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.3",
+   "at": 730,
+   "text": "ch. xxii. 1",
+   "start": "2CH.22.1",
+   "end": "2CH.22.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.12-20.4",
+   "at": 154,
+   "text": "Deut. xxviii. 58, 59",
+   "start": "DEU.28.58",
+   "end": "DEU.28.59",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.20.1",
+   "at": 100,
+   "text": "v. 20",
+   "start": "2CH.21.20",
+   "end": "2CH.21.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.21.20.1",
+   "at": 748,
+   "text": "v. 19",
+   "start": "2CH.21.19",
+   "end": "2CH.21.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.1",
+   "at": 152,
+   "text": "ch. xxi. 17",
+   "start": "2CH.21.17",
+   "end": "2CH.21.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.1",
+   "at": 371,
+   "text": "v. 2",
+   "start": "2CH.22.2",
+   "end": "2CH.22.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.1",
+   "at": 485,
+   "text": "2 Kings viii. 26",
+   "start": "2KI.8.26",
+   "end": "2KI.8.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.2",
+   "at": 552,
+   "text": "v. 3, 4",
+   "start": "2CH.22.3",
+   "end": "2CH.22.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.3",
+   "at": 810,
+   "text": "v. 6",
+   "start": "2CH.22.6",
+   "end": "2CH.22.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.3",
+   "at": 936,
+   "text": "v. 7-9",
+   "start": "2CH.22.7",
+   "end": "2CH.22.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.3",
+   "at": 1123,
+   "text": "Rev. xviii. 4",
+   "start": "REV.18.4",
+   "end": "REV.18.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.3",
+   "at": 1346,
+   "text": "2 Kings ix. 27, 28",
+   "start": "2KI.9.27",
+   "end": "2KI.9.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.1-9.3",
+   "at": 1477,
+   "text": "2 Kings ix. 26",
+   "start": "2KI.9.26",
+   "end": "2KI.9.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.3-4.1",
+   "at": 68,
+   "text": "v. 3, 4",
+   "start": "2CH.22.3",
+   "end": "2CH.22.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.3.1",
+   "at": 88,
+   "text": "v. 3",
+   "start": "2CH.22.3",
+   "end": "2CH.22.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.3.1",
+   "at": 143,
+   "text": "v. 4",
+   "start": "2CH.22.4",
+   "end": "2CH.22.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.10-12.1",
+   "at": 33,
+   "text": "2 Kings xi. 1",
+   "start": "2KI.11.1",
+   "end": "2KI.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.10-12.1",
+   "at": 228,
+   "text": "v. 10",
+   "start": "2CH.22.10",
+   "end": "2CH.22.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.22.10-12.1",
+   "at": 617,
+   "text": "v. 11, 12",
+   "start": "2CH.22.11",
+   "end": "2CH.22.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.1",
+   "at": 369,
+   "text": "Ps. lxxxix. 35",
+   "start": "PSA.89.36",
+   "end": "PSA.89.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.1",
+   "at": 960,
+   "text": "v. 1",
+   "start": "2CH.23.1",
+   "end": "2CH.23.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.1",
+   "at": 1048,
+   "text": "v. 2",
+   "start": "2CH.23.2",
+   "end": "2CH.23.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.1",
+   "at": 1203,
+   "text": "v. 8",
+   "start": "2CH.23.8",
+   "end": "2CH.23.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.1",
+   "at": 1365,
+   "text": "Eccl. ix. 17",
+   "start": "ECC.9.17",
+   "end": "ECC.9.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.1",
+   "at": 1591,
+   "text": "v. 3",
+   "start": "2CH.23.3",
+   "end": "2CH.23.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.2",
+   "at": 308,
+   "text": "v. 6, 7",
+   "start": "2CH.23.6",
+   "end": "2CH.23.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.2",
+   "at": 550,
+   "text": "v. 11",
+   "start": "2CH.23.11",
+   "end": "2CH.23.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.1-11.2",
+   "at": 815,
+   "text": "ch. xxiv. 20",
+   "start": "2CH.24.20",
+   "end": "2CH.24.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.12-13.1",
+   "at": 37,
+   "text": "v. 12, 13",
+   "start": "2CH.23.12",
+   "end": "2CH.23.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.12-13.1",
+   "at": 200,
+   "text": "Isa. xi. 1",
+   "start": "ISA.11.1",
+   "end": "ISA.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.12-21.1",
+   "at": 414,
+   "text": "v. 14",
+   "start": "2CH.23.14",
+   "end": "2CH.23.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.12-21.1",
+   "at": 450,
+   "text": "v. 15",
+   "start": "2CH.23.15",
+   "end": "2CH.23.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.16.1",
+   "at": 38,
+   "text": "v. 16",
+   "start": "2CH.23.16",
+   "end": "2CH.23.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.16.1",
+   "at": 143,
+   "text": "2 Kings xi. 17",
+   "start": "2KI.11.17",
+   "end": "2KI.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.17.1",
+   "at": 20,
+   "text": "v. 17",
+   "start": "2CH.23.17",
+   "end": "2CH.23.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.18-19.1",
+   "at": 31,
+   "text": "v. 18, 19",
+   "start": "2CH.23.18",
+   "end": "2CH.23.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.18-19.1",
+   "at": 675,
+   "text": "Rom. v. 11",
+   "start": "ROM.5.11",
+   "end": "ROM.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.18-19.1",
+   "at": 755,
+   "text": "v. 19",
+   "start": "2CH.23.19",
+   "end": "2CH.23.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.20.1",
+   "at": 41,
+   "text": "v. 20",
+   "start": "2CH.23.20",
+   "end": "2CH.23.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.23.20.1",
+   "at": 360,
+   "text": "v. 21",
+   "start": "2CH.23.21",
+   "end": "2CH.23.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.1-14.1",
+   "at": 65,
+   "text": "2 Kings xii. 1",
+   "start": "2KI.12.2",
+   "end": "2KI.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.1-14.1",
+   "at": 1202,
+   "text": "v. 3",
+   "start": "2CH.24.3",
+   "end": "2CH.24.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.1-14.2",
+   "at": 302,
+   "text": "v. 6",
+   "start": "2CH.24.6",
+   "end": "2CH.24.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.1-14.2",
+   "at": 1249,
+   "text": "v. 10",
+   "start": "2CH.24.10",
+   "end": "2CH.24.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.1",
+   "at": 813,
+   "text": "v. 15",
+   "start": "2CH.24.15",
+   "end": "2CH.24.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.1",
+   "at": 1618,
+   "text": "ch. xxiii. 8",
+   "start": "2CH.23.8",
+   "end": "2CH.23.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.2",
+   "at": 1107,
+   "text": "v. 17",
+   "start": "2CH.24.17",
+   "end": "2CH.24.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.3",
+   "at": 232,
+   "text": "v. 23, 24",
+   "start": "2CH.24.23",
+   "end": "2CH.24.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.3",
+   "at": 861,
+   "text": "Isa. x. 6, 7",
+   "start": "ISA.10.6",
+   "end": "ISA.10.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.3",
+   "at": 883,
+   "text": "Deut. xxxii. 30",
+   "start": "DEU.32.30",
+   "end": "DEU.32.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.3",
+   "at": 994,
+   "text": "ch. xxi. 18",
+   "start": "2CH.21.18",
+   "end": "2CH.21.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.4",
+   "at": 304,
+   "text": "v. 26",
+   "start": "2CH.24.26",
+   "end": "2CH.24.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.4",
+   "at": 767,
+   "text": "Ps. lxix. 28",
+   "start": "PSA.69.29",
+   "end": "PSA.69.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.15-27.4",
+   "at": 835,
+   "text": "v. 27",
+   "start": "2CH.24.27",
+   "end": "2CH.24.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.18.1",
+   "at": 82,
+   "text": "v. 18",
+   "start": "2CH.24.18",
+   "end": "2CH.24.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.19.1",
+   "at": 100,
+   "text": "v. 19",
+   "start": "2CH.24.19",
+   "end": "2CH.24.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.20.1",
+   "at": 64,
+   "text": "v. 20",
+   "start": "2CH.24.20",
+   "end": "2CH.24.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.20.1",
+   "at": 1189,
+   "text": "Deut. xxix. 25",
+   "start": "DEU.29.24",
+   "end": "DEU.29.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.20.1",
+   "at": 1205,
+   "text": "xxxi. 16, 17",
+   "start": "DEU.31.16",
+   "end": "DEU.31.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.21.1",
+   "at": 113,
+   "text": "v. 21",
+   "start": "2CH.24.21",
+   "end": "2CH.24.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.21.2",
+   "at": 233,
+   "text": "v. 22",
+   "start": "2CH.24.22",
+   "end": "2CH.24.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.21.2",
+   "at": 1265,
+   "text": "ch. xxxvi. 16",
+   "start": "2CH.36.16",
+   "end": "2CH.36.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.21.2",
+   "at": 1443,
+   "text": "Matt. xxiii. 35",
+   "start": "MAT.23.35",
+   "end": "MAT.23.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.24.21.2",
+   "at": 1514,
+   "text": "Rev. vi. 10",
+   "start": "REV.6.10",
+   "end": "REV.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.1-13.1",
+   "at": 242,
+   "text": "v. 2",
+   "start": "2CH.25.2",
+   "end": "2CH.25.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.3.1",
+   "at": 112,
+   "text": "v. 3",
+   "start": "2CH.25.3",
+   "end": "2CH.25.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.3.1",
+   "at": 225,
+   "text": "ch. xxiv. 25",
+   "start": "2CH.24.25",
+   "end": "2CH.24.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.5.1",
+   "at": 108,
+   "text": "v. 5",
+   "start": "2CH.25.5",
+   "end": "2CH.25.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.5.1",
+   "at": 434,
+   "text": "v. 6",
+   "start": "2CH.25.6",
+   "end": "2CH.25.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.7-8.1",
+   "at": 99,
+   "text": "v. 7, 8",
+   "start": "2CH.25.7",
+   "end": "2CH.25.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.9.1",
+   "at": 128,
+   "text": "v. 9",
+   "start": "2CH.25.9",
+   "end": "2CH.25.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.9.1",
+   "at": 1463,
+   "text": "ch. xxvii. 5",
+   "start": "2CH.27.5",
+   "end": "2CH.27.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.9.2",
+   "at": 280,
+   "text": "v. 10",
+   "start": "2CH.25.10",
+   "end": "2CH.25.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.11-12.1",
+   "at": 35,
+   "text": "v. 11, 12",
+   "start": "2CH.25.11",
+   "end": "2CH.25.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.13.1",
+   "at": 121,
+   "text": "v. 13",
+   "start": "2CH.25.13",
+   "end": "2CH.25.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.14-16.1",
+   "at": 198,
+   "text": "ch. xxviii. 23",
+   "start": "2CH.28.23",
+   "end": "2CH.28.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.14-16.1",
+   "at": 492,
+   "text": "v. 14",
+   "start": "2CH.25.14",
+   "end": "2CH.25.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.14-16.1",
+   "at": 1153,
+   "text": "v. 15",
+   "start": "2CH.25.15",
+   "end": "2CH.25.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.14-16.2",
+   "at": 211,
+   "text": "Hos. iv. 17",
+   "start": "HOS.4.17",
+   "end": "HOS.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.14-16.2",
+   "at": 342,
+   "text": "Gen. vi. 3",
+   "start": "GEN.6.3",
+   "end": "GEN.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.16.1",
+   "at": 40,
+   "text": "v. 16",
+   "start": "2CH.25.16",
+   "end": "2CH.25.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.16.1",
+   "at": 694,
+   "text": "Isa. xxx. 10",
+   "start": "ISA.30.10",
+   "end": "ISA.30.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.16.1",
+   "at": 1412,
+   "text": "v. 10",
+   "start": "2CH.25.10",
+   "end": "2CH.25.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 54,
+   "text": "2 Kings xiv. 8",
+   "start": "2KI.14.8",
+   "end": "2KI.14.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 151,
+   "text": "v. 17",
+   "start": "2CH.25.17",
+   "end": "2CH.25.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 194,
+   "text": "v. 18",
+   "start": "2CH.25.18",
+   "end": "2CH.25.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 284,
+   "text": "v. 19",
+   "start": "2CH.25.19",
+   "end": "2CH.25.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 334,
+   "text": "v. 20, 21",
+   "start": "2CH.25.20",
+   "end": "2CH.25.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 377,
+   "text": "v. 22",
+   "start": "2CH.25.22",
+   "end": "2CH.25.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 448,
+   "text": "v. 23, 24",
+   "start": "2CH.25.23",
+   "end": "2CH.25.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 540,
+   "text": "Prov. xxix. 23",
+   "start": "PRO.29.23",
+   "end": "PRO.29.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.1",
+   "at": 851,
+   "text": "Prov. xxv. 8",
+   "start": "PRO.25.8",
+   "end": "PRO.25.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.2",
+   "at": 153,
+   "text": "v. 17",
+   "start": "2CH.25.17",
+   "end": "2CH.25.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.17.2",
+   "at": 688,
+   "text": "v. 20",
+   "start": "2CH.25.20",
+   "end": "2CH.25.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.25.27.1",
+   "at": 135,
+   "text": "v. 27",
+   "start": "2CH.25.27",
+   "end": "2CH.25.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.1-15.1",
+   "at": 423,
+   "text": "v. 5",
+   "start": "2CH.26.5",
+   "end": "2CH.26.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 106,
+   "text": "v. 7",
+   "start": "2CH.26.7",
+   "end": "2CH.26.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 281,
+   "text": "v. 6",
+   "start": "2CH.26.6",
+   "end": "2CH.26.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 332,
+   "text": "v. 8",
+   "start": "2CH.26.8",
+   "end": "2CH.26.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 503,
+   "text": "v. 8",
+   "start": "2CH.26.8",
+   "end": "2CH.26.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 795,
+   "text": "v. 9",
+   "start": "2CH.26.9",
+   "end": "2CH.26.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 1176,
+   "text": "v. 10",
+   "start": "2CH.26.10",
+   "end": "2CH.26.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 1310,
+   "text": "ch. xxi. 16",
+   "start": "2CH.21.16",
+   "end": "2CH.21.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.1",
+   "at": 1484,
+   "text": "v. 10",
+   "start": "2CH.26.10",
+   "end": "2CH.26.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.2",
+   "at": 183,
+   "text": "v. 11",
+   "start": "2CH.26.11",
+   "end": "2CH.26.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.2",
+   "at": 431,
+   "text": "v. 12, 13",
+   "start": "2CH.26.12",
+   "end": "2CH.26.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.2",
+   "at": 743,
+   "text": "v. 14",
+   "start": "2CH.26.14",
+   "end": "2CH.26.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.7.2",
+   "at": 1041,
+   "text": "v. 15",
+   "start": "2CH.26.15",
+   "end": "2CH.26.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16-23.1",
+   "at": 743,
+   "text": "ch. xxiv. 18",
+   "start": "2CH.24.18",
+   "end": "2CH.24.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16-23.1",
+   "at": 802,
+   "text": "ch. xxv. 14",
+   "start": "2CH.25.14",
+   "end": "2CH.25.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16.1",
+   "at": 113,
+   "text": "v. 16",
+   "start": "2CH.26.16",
+   "end": "2CH.26.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16.1",
+   "at": 218,
+   "text": "v. 15",
+   "start": "2CH.26.15",
+   "end": "2CH.26.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16.2",
+   "at": 802,
+   "text": "1 Kings xiii. 1",
+   "start": "1KI.13.1",
+   "end": "1KI.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16-23.2",
+   "at": 710,
+   "text": "Amos i. 1",
+   "start": "AMO.1.1",
+   "end": "AMO.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16-23.2",
+   "at": 724,
+   "text": "Zech. xiv. 5",
+   "start": "ZEC.14.5",
+   "end": "ZEC.14.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16-23.3",
+   "at": 225,
+   "text": "v. 21",
+   "start": "2CH.26.21",
+   "end": "2CH.26.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.16-23.4",
+   "at": 437,
+   "text": "Num. xii. 14",
+   "start": "NUM.12.14",
+   "end": "NUM.12.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.17-18.1",
+   "at": 104,
+   "text": "v. 17, 18",
+   "start": "2CH.26.17",
+   "end": "2CH.26.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.17-18.1",
+   "at": 736,
+   "text": "Exod. xxx. 7",
+   "start": "EXO.30.7",
+   "end": "EXO.30.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.17-18.1",
+   "at": 754,
+   "text": "Deut. xxxiii. 10",
+   "start": "DEU.33.10",
+   "end": "DEU.33.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.17-18.1",
+   "at": 772,
+   "text": "1 Chron. xxiii. 13",
+   "start": "1CH.23.13",
+   "end": "1CH.23.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.17-18.1",
+   "at": 1648,
+   "text": "Num. iii. 10",
+   "start": "NUM.3.10",
+   "end": "NUM.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.17-18.1",
+   "at": 1662,
+   "text": "xviii. 7",
+   "start": "NUM.18.7",
+   "end": "NUM.18.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.17-18.2",
+   "at": 129,
+   "text": "Num. xvi. 35",
+   "start": "NUM.16.35",
+   "end": "NUM.16.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.26.19.1",
+   "at": 125,
+   "text": "v. 19",
+   "start": "2CH.26.19",
+   "end": "2CH.26.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.1",
+   "at": 74,
+   "text": "2 Kings xv. 32",
+   "start": "2KI.15.32",
+   "end": "2KI.15.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.1",
+   "at": 377,
+   "text": "v. 6",
+   "start": "2CH.27.6",
+   "end": "2CH.27.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.1",
+   "at": 1131,
+   "text": "v. 2",
+   "start": "2CH.27.2",
+   "end": "2CH.27.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.2",
+   "at": 941,
+   "text": "v. 3, 4",
+   "start": "2CH.27.3",
+   "end": "2CH.27.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.2",
+   "at": 1134,
+   "text": "ch. xx. 1",
+   "start": "2CH.20.1",
+   "end": "2CH.20.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.2",
+   "at": 1212,
+   "text": "v. 5",
+   "start": "2CH.27.5",
+   "end": "2CH.27.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.2",
+   "at": 1236,
+   "text": "v. 6",
+   "start": "2CH.27.6",
+   "end": "2CH.27.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.3",
+   "at": 282,
+   "text": "v. 8",
+   "start": "2CH.27.8",
+   "end": "2CH.27.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.27.1-9.3",
+   "at": 465,
+   "text": "v. 7",
+   "start": "2CH.27.7",
+   "end": "2CH.27.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.1-5.1",
+   "at": 466,
+   "text": "v. 1",
+   "start": "2CH.28.1",
+   "end": "2CH.28.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.1-5.1",
+   "at": 1252,
+   "text": "v. 3",
+   "start": "2CH.28.3",
+   "end": "2CH.28.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.1-5.1",
+   "at": 1676,
+   "text": "v. 5",
+   "start": "2CH.28.5",
+   "end": "2CH.28.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.1-5.2",
+   "at": 283,
+   "text": "ch. xxvii. 2",
+   "start": "2CH.27.2",
+   "end": "2CH.27.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.6-15.1",
+   "at": 644,
+   "text": "v. 6",
+   "start": "2CH.28.6",
+   "end": "2CH.28.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.6-15.1",
+   "at": 972,
+   "text": "v. 7",
+   "start": "2CH.28.7",
+   "end": "2CH.28.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.6-15.1",
+   "at": 1557,
+   "text": "v. 8",
+   "start": "2CH.28.8",
+   "end": "2CH.28.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.6-15.2",
+   "at": 810,
+   "text": "Deut. ix. 5",
+   "start": "DEU.9.5",
+   "end": "DEU.9.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.6-15.4",
+   "at": 167,
+   "text": "v. 10",
+   "start": "2CH.28.10",
+   "end": "2CH.28.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.11.1",
+   "at": 88,
+   "text": "v. 11",
+   "start": "2CH.28.11",
+   "end": "2CH.28.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.11.1",
+   "at": 454,
+   "text": "v. 12, 13",
+   "start": "2CH.28.12",
+   "end": "2CH.28.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.11.2",
+   "at": 332,
+   "text": "v. 14",
+   "start": "2CH.28.14",
+   "end": "2CH.28.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.11.2",
+   "at": 603,
+   "text": "v. 15",
+   "start": "2CH.28.15",
+   "end": "2CH.28.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.1",
+   "at": 286,
+   "text": "v. 16",
+   "start": "2CH.28.16",
+   "end": "2CH.28.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.1",
+   "at": 605,
+   "text": "v. 21",
+   "start": "2CH.28.21",
+   "end": "2CH.28.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.1",
+   "at": 1081,
+   "text": "Isa. xiv. 19",
+   "start": "ISA.14.19",
+   "end": "ISA.14.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.1",
+   "at": 1211,
+   "text": "v. 20",
+   "start": "2CH.28.20",
+   "end": "2CH.28.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.1",
+   "at": 1235,
+   "text": "v. 21",
+   "start": "2CH.28.21",
+   "end": "2CH.28.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.2",
+   "at": 219,
+   "text": "v. 22",
+   "start": "2CH.28.22",
+   "end": "2CH.28.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.2",
+   "at": 1023,
+   "text": "v. 24",
+   "start": "2CH.28.24",
+   "end": "2CH.28.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.2",
+   "at": 1271,
+   "text": "Hos. xii. 11",
+   "start": "HOS.12.12",
+   "end": "HOS.12.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.2",
+   "at": 1501,
+   "text": "v. 25",
+   "start": "2CH.28.25",
+   "end": "2CH.28.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.16-27.2",
+   "at": 1581,
+   "text": "v. 23",
+   "start": "2CH.28.23",
+   "end": "2CH.28.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.19.1",
+   "at": 128,
+   "text": "v. 19",
+   "start": "2CH.28.19",
+   "end": "2CH.28.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.19.1",
+   "at": 410,
+   "text": "Ps. cvi. 43",
+   "start": "PSA.106.43",
+   "end": "PSA.106.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.19.1",
+   "at": 669,
+   "text": "Exod. xxxii. 25",
+   "start": "EXO.32.25",
+   "end": "EXO.32.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.19.1",
+   "at": 785,
+   "text": "ch. xxv. 12",
+   "start": "2CH.25.12",
+   "end": "2CH.25.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.19.1",
+   "at": 843,
+   "text": "v. 17",
+   "start": "2CH.28.17",
+   "end": "2CH.28.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.19.1",
+   "at": 962,
+   "text": "v. 18",
+   "start": "2CH.28.18",
+   "end": "2CH.28.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.19.1",
+   "at": 1048,
+   "text": "ch. xxvi. 6",
+   "start": "2CH.26.6",
+   "end": "2CH.26.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.28.26-27.1",
+   "at": 64,
+   "text": "v. 26, 27",
+   "start": "2CH.28.26",
+   "end": "2CH.28.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.2.1",
+   "at": 67,
+   "text": "v. 2",
+   "start": "2CH.29.2",
+   "end": "2CH.29.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.3.1",
+   "at": 140,
+   "text": "v. 3",
+   "start": "2CH.29.3",
+   "end": "2CH.29.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.3.1",
+   "at": 439,
+   "text": "2 Kings xvi. 15",
+   "start": "2KI.16.15",
+   "end": "2KI.16.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.5.1",
+   "at": 106,
+   "text": "v. 5",
+   "start": "2CH.29.5",
+   "end": "2CH.29.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.5.1",
+   "at": 132,
+   "text": "v. 11",
+   "start": "2CH.29.11",
+   "end": "2CH.29.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.5.1",
+   "at": 857,
+   "text": "v. 11",
+   "start": "2CH.29.11",
+   "end": "2CH.29.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.6-7.1",
+   "at": 112,
+   "text": "v. 6, 7",
+   "start": "2CH.29.6",
+   "end": "2CH.29.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.8-9.1",
+   "at": 83,
+   "text": "v. 8, 9",
+   "start": "2CH.29.8",
+   "end": "2CH.29.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.10.1",
+   "at": 110,
+   "text": "v. 10",
+   "start": "2CH.29.10",
+   "end": "2CH.29.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.12-19.1",
+   "at": 371,
+   "text": "v. 12",
+   "start": "2CH.29.12",
+   "end": "2CH.29.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.12-19.1",
+   "at": 457,
+   "text": "v. 13, 14",
+   "start": "2CH.29.13",
+   "end": "2CH.29.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.12-19.2",
+   "at": 1352,
+   "text": "v. 17",
+   "start": "2CH.29.17",
+   "end": "2CH.29.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.18-19.1",
+   "at": 63,
+   "text": "v. 18, 19",
+   "start": "2CH.29.18",
+   "end": "2CH.29.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.1",
+   "at": 180,
+   "text": "v. 20",
+   "start": "2CH.29.20",
+   "end": "2CH.29.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.1",
+   "at": 309,
+   "text": "Ps. cxxii. 1",
+   "start": "PSA.122.1",
+   "end": "PSA.122.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 428,
+   "text": "v. 21",
+   "start": "2CH.29.21",
+   "end": "2CH.29.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 643,
+   "text": "Lev. iv. 13, 14",
+   "start": "LEV.4.13",
+   "end": "LEV.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 660,
+   "text": "Num. xv. 24, 25",
+   "start": "NUM.15.24",
+   "end": "NUM.15.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 987,
+   "text": "Lev. xvi. 15",
+   "start": "LEV.16.15",
+   "end": "LEV.16.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 1046,
+   "text": "Num. xv. 24",
+   "start": "NUM.15.24",
+   "end": "NUM.15.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 1088,
+   "text": "v. 21",
+   "start": "2CH.29.21",
+   "end": "2CH.29.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 1461,
+   "text": "v. 23",
+   "start": "2CH.29.23",
+   "end": "2CH.29.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.2",
+   "at": 1684,
+   "text": "Rom. v. 11",
+   "start": "ROM.5.11",
+   "end": "ROM.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.3",
+   "at": 316,
+   "text": "v. 22",
+   "start": "2CH.29.22",
+   "end": "2CH.29.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.3",
+   "at": 363,
+   "text": "v. 24",
+   "start": "2CH.29.24",
+   "end": "2CH.29.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.3",
+   "at": 478,
+   "text": "1 John ii. 1, 2",
+   "start": "1JN.2.1",
+   "end": "1JN.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.3",
+   "at": 585,
+   "text": "v. 27",
+   "start": "2CH.29.27",
+   "end": "2CH.29.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.3",
+   "at": 633,
+   "text": "v. 30",
+   "start": "2CH.29.30",
+   "end": "2CH.29.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.3",
+   "at": 732,
+   "text": "v. 25",
+   "start": "2CH.29.25",
+   "end": "2CH.29.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.3",
+   "at": 1246,
+   "text": "v. 28-30",
+   "start": "2CH.29.28",
+   "end": "2CH.29.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.4",
+   "at": 173,
+   "text": "v. 31",
+   "start": "2CH.29.31",
+   "end": "2CH.29.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.4",
+   "at": 1193,
+   "text": "v. 32",
+   "start": "2CH.29.32",
+   "end": "2CH.29.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.4",
+   "at": 1360,
+   "text": "v. 35",
+   "start": "2CH.29.35",
+   "end": "2CH.29.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.20-36.4",
+   "at": 1416,
+   "text": "v. 33",
+   "start": "2CH.29.33",
+   "end": "2CH.29.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.34.1",
+   "at": 55,
+   "text": "v. 34",
+   "start": "2CH.29.34",
+   "end": "2CH.29.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.34.2",
+   "at": 111,
+   "text": "v. 34",
+   "start": "2CH.29.34",
+   "end": "2CH.29.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.34.2",
+   "at": 391,
+   "text": "Lev. i. 5, 6",
+   "start": "LEV.1.5",
+   "end": "LEV.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.29.36.1",
+   "at": 154,
+   "text": "v. 36",
+   "start": "2CH.29.36",
+   "end": "2CH.29.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.1-12.1",
+   "at": 626,
+   "text": "v. 3",
+   "start": "2CH.30.3",
+   "end": "2CH.30.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.1-12.1",
+   "at": 1069,
+   "text": "Num. ix. 11",
+   "start": "NUM.9.11",
+   "end": "NUM.9.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.1-12.2",
+   "at": 200,
+   "text": "v. 1",
+   "start": "2CH.30.1",
+   "end": "2CH.30.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.1",
+   "at": 42,
+   "text": "v. 8",
+   "start": "2CH.30.8",
+   "end": "2CH.30.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.1",
+   "at": 405,
+   "text": "Isa. xliv. 5",
+   "start": "ISA.44.5",
+   "end": "ISA.44.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.2",
+   "at": 105,
+   "text": "v. 6",
+   "start": "2CH.30.6",
+   "end": "2CH.30.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.2",
+   "at": 923,
+   "text": "v. 7",
+   "start": "2CH.30.7",
+   "end": "2CH.30.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.2",
+   "at": 1068,
+   "text": "v. 6",
+   "start": "2CH.30.6",
+   "end": "2CH.30.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.2",
+   "at": 1294,
+   "text": "v. 8",
+   "start": "2CH.30.8",
+   "end": "2CH.30.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.2",
+   "at": 1476,
+   "text": "v. 6",
+   "start": "2CH.30.6",
+   "end": "2CH.30.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.2",
+   "at": 1502,
+   "text": "v. 9",
+   "start": "2CH.30.9",
+   "end": "2CH.30.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.3",
+   "at": 490,
+   "text": "2 Kings xvii. 2",
+   "start": "2KI.17.2",
+   "end": "2KI.17.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.3",
+   "at": 1034,
+   "text": "v. 10",
+   "start": "2CH.30.10",
+   "end": "2CH.30.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.4",
+   "at": 331,
+   "text": "v. 11",
+   "start": "2CH.30.11",
+   "end": "2CH.30.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.8.4",
+   "at": 520,
+   "text": "v. 18",
+   "start": "2CH.30.18",
+   "end": "2CH.30.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.12.1",
+   "at": 101,
+   "text": "v. 12",
+   "start": "2CH.30.12",
+   "end": "2CH.30.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.1",
+   "at": 111,
+   "text": "v. 13",
+   "start": "2CH.30.13",
+   "end": "2CH.30.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.1",
+   "at": 313,
+   "text": "v. 14",
+   "start": "2CH.30.14",
+   "end": "2CH.30.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.1",
+   "at": 778,
+   "text": "v. 15",
+   "start": "2CH.30.15",
+   "end": "2CH.30.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.1",
+   "at": 1080,
+   "text": "v. 16",
+   "start": "2CH.30.16",
+   "end": "2CH.30.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.2",
+   "at": 261,
+   "text": "v. 17",
+   "start": "2CH.30.17",
+   "end": "2CH.30.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.2",
+   "at": 790,
+   "text": "v. 18",
+   "start": "2CH.30.18",
+   "end": "2CH.30.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.4",
+   "at": 676,
+   "text": "Job i. 5",
+   "start": "JOB.1.5",
+   "end": "JOB.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.4",
+   "at": 854,
+   "text": "v. 20",
+   "start": "2CH.30.20",
+   "end": "2CH.30.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.4",
+   "at": 1008,
+   "text": "Isa. vi. 10",
+   "start": "ISA.6.10",
+   "end": "ISA.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.13-20.4",
+   "at": 1021,
+   "text": "Ps. ciii. 3",
+   "start": "PSA.103.3",
+   "end": "PSA.103.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.1",
+   "at": 403,
+   "text": "v. 22",
+   "start": "2CH.30.22",
+   "end": "2CH.30.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.1",
+   "at": 897,
+   "text": "v. 24",
+   "start": "2CH.30.24",
+   "end": "2CH.30.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.1",
+   "at": 1455,
+   "text": "v. 22",
+   "start": "2CH.30.22",
+   "end": "2CH.30.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.2",
+   "at": 425,
+   "text": "Deut. xxxiii. 10",
+   "start": "DEU.33.10",
+   "end": "DEU.33.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.2",
+   "at": 1204,
+   "text": "v. 21",
+   "start": "2CH.30.21",
+   "end": "2CH.30.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.2",
+   "at": 1606,
+   "text": "v. 23",
+   "start": "2CH.30.23",
+   "end": "2CH.30.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.3",
+   "at": 844,
+   "text": "v. 23",
+   "start": "2CH.30.23",
+   "end": "2CH.30.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.3",
+   "at": 903,
+   "text": "v. 25",
+   "start": "2CH.30.25",
+   "end": "2CH.30.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.3",
+   "at": 947,
+   "text": "v. 26",
+   "start": "2CH.30.26",
+   "end": "2CH.30.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.3",
+   "at": 1381,
+   "text": "v. 27",
+   "start": "2CH.30.27",
+   "end": "2CH.30.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.30.21-27.3",
+   "at": 1473,
+   "text": "Num. vi. 22, 23",
+   "start": "NUM.6.22",
+   "end": "NUM.6.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1.1",
+   "at": 81,
+   "text": "v. 1",
+   "start": "2CH.31.1",
+   "end": "2CH.31.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1.1",
+   "at": 133,
+   "text": "2 Kings xviii. 4",
+   "start": "2KI.18.4",
+   "end": "2KI.18.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1.1",
+   "at": 304,
+   "text": "v. 1",
+   "start": "2CH.31.1",
+   "end": "2CH.31.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1.1",
+   "at": 1233,
+   "text": "ch. xxx. 18",
+   "start": "2CH.30.18",
+   "end": "2CH.30.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.2",
+   "at": 363,
+   "text": "v. 3",
+   "start": "2CH.31.3",
+   "end": "2CH.31.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.3",
+   "at": 223,
+   "text": "v. 5, 6",
+   "start": "2CH.31.5",
+   "end": "2CH.31.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.3",
+   "at": 356,
+   "text": "v. 6",
+   "start": "2CH.31.6",
+   "end": "2CH.31.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.3",
+   "at": 701,
+   "text": "v. 7",
+   "start": "2CH.31.7",
+   "end": "2CH.31.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.3",
+   "at": 901,
+   "text": "v. 9",
+   "start": "2CH.31.9",
+   "end": "2CH.31.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.3",
+   "at": 1121,
+   "text": "v. 10",
+   "start": "2CH.31.10",
+   "end": "2CH.31.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.3",
+   "at": 1500,
+   "text": "Hag. ii. 19",
+   "start": "HAG.2.19",
+   "end": "HAG.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.1-10.4",
+   "at": 65,
+   "text": "v. 8",
+   "start": "2CH.31.8",
+   "end": "2CH.31.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.2.1",
+   "at": 146,
+   "text": "v. 2",
+   "start": "2CH.31.2",
+   "end": "2CH.31.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.2.1",
+   "at": 585,
+   "text": "1 Chron. xxiii. 4, 5",
+   "start": "1CH.23.4",
+   "end": "1CH.23.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.4.1",
+   "at": 66,
+   "text": "v. 4",
+   "start": "2CH.31.4",
+   "end": "2CH.31.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.1",
+   "at": 415,
+   "text": "v. 11",
+   "start": "2CH.31.11",
+   "end": "2CH.31.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.1",
+   "at": 499,
+   "text": "v. 12, 13",
+   "start": "2CH.31.12",
+   "end": "2CH.31.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.1",
+   "at": 1372,
+   "text": "v. 14",
+   "start": "2CH.31.14",
+   "end": "2CH.31.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.2",
+   "at": 36,
+   "text": "v. 18",
+   "start": "2CH.31.18",
+   "end": "2CH.31.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.2",
+   "at": 681,
+   "text": "v. 15",
+   "start": "2CH.31.15",
+   "end": "2CH.31.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.2",
+   "at": 1220,
+   "text": "v. 16",
+   "start": "2CH.31.16",
+   "end": "2CH.31.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.2",
+   "at": 1300,
+   "text": "v. 17",
+   "start": "2CH.31.17",
+   "end": "2CH.31.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.2",
+   "at": 1416,
+   "text": "v. 18",
+   "start": "2CH.31.18",
+   "end": "2CH.31.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.11-21.2",
+   "at": 1789,
+   "text": "v. 19",
+   "start": "2CH.31.19",
+   "end": "2CH.31.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.31.20-21.1",
+   "at": 76,
+   "text": "v. 20, 21",
+   "start": "2CH.31.20",
+   "end": "2CH.31.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.1",
+   "at": 908,
+   "text": "v. 1",
+   "start": "2CH.32.1",
+   "end": "2CH.32.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.2",
+   "at": 333,
+   "text": "v. 1",
+   "start": "2CH.32.1",
+   "end": "2CH.32.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.2",
+   "at": 381,
+   "text": "v. 2",
+   "start": "2CH.32.2",
+   "end": "2CH.32.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.2",
+   "at": 391,
+   "text": "2 Kings xviii. 7, 13",
+   "start": "2KI.18.7",
+   "end": "2KI.18.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.2",
+   "at": 391,
+   "text": "2 Kings xviii. 7, 13",
+   "start": "2KI.18.13",
+   "end": "2KI.18.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.2",
+   "at": 586,
+   "text": "v. 3",
+   "start": "2CH.32.3",
+   "end": "2CH.32.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.2",
+   "at": 1458,
+   "text": "v. 5",
+   "start": "2CH.32.5",
+   "end": "2CH.32.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.2",
+   "at": 1489,
+   "text": "v. 6",
+   "start": "2CH.32.6",
+   "end": "2CH.32.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.3",
+   "at": 169,
+   "text": "v. 6",
+   "start": "2CH.32.6",
+   "end": "2CH.32.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.3",
+   "at": 509,
+   "text": "Isa. vii. 2",
+   "start": "ISA.7.2",
+   "end": "ISA.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.3",
+   "at": 1143,
+   "text": "Isa. x. 24",
+   "start": "ISA.10.24",
+   "end": "ISA.10.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.3",
+   "at": 1265,
+   "text": "Isa. xxxiii. 14",
+   "start": "ISA.33.14",
+   "end": "ISA.33.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.3",
+   "at": 1316,
+   "text": "Isa. xxxiii. 15, 16",
+   "start": "ISA.33.15",
+   "end": "ISA.33.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.3",
+   "at": 1386,
+   "text": "Isa. xxxiii. 18",
+   "start": "ISA.33.18",
+   "end": "ISA.33.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.1-8.4",
+   "at": 468,
+   "text": "Isa. li. 12, 13",
+   "start": "ISA.51.12",
+   "end": "ISA.51.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9-23.1",
+   "at": 189,
+   "text": "2 Kings xviii. and xix.",
+   "start": "2KI.18.1",
+   "end": "2KI.19.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.1",
+   "at": 104,
+   "text": "v. 9",
+   "start": "2CH.32.9",
+   "end": "2CH.32.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.1",
+   "at": 858,
+   "text": "v. 11",
+   "start": "2CH.32.11",
+   "end": "2CH.32.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.1",
+   "at": 997,
+   "text": "v. 12",
+   "start": "2CH.32.12",
+   "end": "2CH.32.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.1",
+   "at": 1118,
+   "text": "v. 15",
+   "start": "2CH.32.15",
+   "end": "2CH.32.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.1",
+   "at": 1208,
+   "text": "v. 19",
+   "start": "2CH.32.19",
+   "end": "2CH.32.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.1",
+   "at": 1650,
+   "text": "v. 19",
+   "start": "2CH.32.19",
+   "end": "2CH.32.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 112,
+   "text": "v. 13-15",
+   "start": "2CH.32.13",
+   "end": "2CH.32.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 186,
+   "text": "v. 14",
+   "start": "2CH.32.14",
+   "end": "2CH.32.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 505,
+   "text": "v. 17",
+   "start": "2CH.32.17",
+   "end": "2CH.32.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 760,
+   "text": "v. 16",
+   "start": "2CH.32.16",
+   "end": "2CH.32.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 1003,
+   "text": "Ps. xi. 1",
+   "start": "PSA.11.1",
+   "end": "PSA.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 1014,
+   "text": "xlii. 10",
+   "start": "PSA.42.11",
+   "end": "PSA.42.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 1066,
+   "text": "Ps. iii. 2",
+   "start": "PSA.3.3",
+   "end": "PSA.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9.2",
+   "at": 1078,
+   "text": "lxxi. 11",
+   "start": "PSA.71.11",
+   "end": "PSA.71.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9-23.2",
+   "at": 165,
+   "text": "v. 20",
+   "start": "2CH.32.20",
+   "end": "2CH.32.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9-23.2",
+   "at": 765,
+   "text": "Deut. xxxii. 27",
+   "start": "DEU.32.27",
+   "end": "DEU.32.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9-23.2",
+   "at": 1508,
+   "text": "v. 21",
+   "start": "2CH.32.21",
+   "end": "2CH.32.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9-23.3",
+   "at": 180,
+   "text": "v. 22",
+   "start": "2CH.32.22",
+   "end": "2CH.32.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.9-23.3",
+   "at": 835,
+   "text": "v. 22, 23",
+   "start": "2CH.32.22",
+   "end": "2CH.32.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24.1",
+   "at": 131,
+   "text": "v. 24",
+   "start": "2CH.32.24",
+   "end": "2CH.32.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24.1",
+   "at": 229,
+   "text": "2 Kings xx.",
+   "start": "2KI.20.1",
+   "end": "2KI.20.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.1",
+   "at": 77,
+   "text": "2 Kings xx. 12",
+   "start": "2KI.20.12",
+   "end": "2KI.20.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.1",
+   "at": 387,
+   "text": "v. 31",
+   "start": "2CH.32.31",
+   "end": "2CH.32.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.1",
+   "at": 722,
+   "text": "v. 31",
+   "start": "2CH.32.31",
+   "end": "2CH.32.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.1",
+   "at": 988,
+   "text": "Matt. ii. 1, 2",
+   "start": "MAT.2.1",
+   "end": "MAT.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.1",
+   "at": 1050,
+   "text": "v. 31",
+   "start": "2CH.32.31",
+   "end": "2CH.32.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.2",
+   "at": 84,
+   "text": "v. 25",
+   "start": "2CH.32.25",
+   "end": "2CH.32.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.2",
+   "at": 845,
+   "text": "v. 25",
+   "start": "2CH.32.25",
+   "end": "2CH.32.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.2",
+   "at": 1299,
+   "text": "Ps. cxvi. 12",
+   "start": "PSA.116.12",
+   "end": "PSA.116.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.24-33.2",
+   "at": 1542,
+   "text": "v. 25",
+   "start": "2CH.32.25",
+   "end": "2CH.32.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 127,
+   "text": "v. 27",
+   "start": "2CH.32.27",
+   "end": "2CH.32.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 274,
+   "text": "v. 29",
+   "start": "2CH.32.29",
+   "end": "2CH.32.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 363,
+   "text": "v. 30",
+   "start": "2CH.32.30",
+   "end": "2CH.32.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 427,
+   "text": "v. 3, 4",
+   "start": "2CH.32.3",
+   "end": "2CH.32.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 495,
+   "text": "Isa. xxii. 11",
+   "start": "ISA.22.11",
+   "end": "ISA.22.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 530,
+   "text": "Isa. vii. 3",
+   "start": "ISA.7.3",
+   "end": "ISA.7.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 653,
+   "text": "Isa. xxii. 9",
+   "start": "ISA.22.9",
+   "end": "ISA.22.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 846,
+   "text": "v. 32",
+   "start": "2CH.32.32",
+   "end": "2CH.32.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.32.27.1",
+   "at": 1024,
+   "text": "v. 33",
+   "start": "2CH.32.33",
+   "end": "2CH.32.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 120,
+   "text": "2 Kings xxi. 1-9",
+   "start": "2KI.21.1",
+   "end": "2KI.21.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 430,
+   "text": "v. 2",
+   "start": "2CH.33.2",
+   "end": "2CH.33.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 516,
+   "text": "v. 3",
+   "start": "2CH.33.3",
+   "end": "2CH.33.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 568,
+   "text": "v. 4, 5",
+   "start": "2CH.33.4",
+   "end": "2CH.33.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 679,
+   "text": "v. 6",
+   "start": "2CH.33.6",
+   "end": "2CH.33.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 794,
+   "text": "v. 8",
+   "start": "2CH.33.8",
+   "end": "2CH.33.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 983,
+   "text": "v. 9",
+   "start": "2CH.33.9",
+   "end": "2CH.33.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.1-10.1",
+   "at": 1219,
+   "text": "v. 10",
+   "start": "2CH.33.10",
+   "end": "2CH.33.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.11-20.2",
+   "at": 284,
+   "text": "v. 11",
+   "start": "2CH.33.11",
+   "end": "2CH.33.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.11-20.2",
+   "at": 1252,
+   "text": "2 Kings xx. 17, 18",
+   "start": "2KI.20.17",
+   "end": "2KI.20.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.11-20.4",
+   "at": 243,
+   "text": "v. 14",
+   "start": "2CH.33.14",
+   "end": "2CH.33.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.11-20.5",
+   "at": 198,
+   "text": "v. 18, 19",
+   "start": "2CH.33.18",
+   "end": "2CH.33.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.11-20.5",
+   "at": 582,
+   "text": "v. 18",
+   "start": "2CH.33.18",
+   "end": "2CH.33.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.11-20.5",
+   "at": 948,
+   "text": "v. 10, 18",
+   "start": "2CH.33.10",
+   "end": "2CH.33.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.12-13.1",
+   "at": 39,
+   "text": "v. 12, 13",
+   "start": "2CH.33.12",
+   "end": "2CH.33.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.15-16.1",
+   "at": 92,
+   "text": "v. 15, 16",
+   "start": "2CH.33.15",
+   "end": "2CH.33.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.15-16.1",
+   "at": 535,
+   "text": "Isa. xxx. 22",
+   "start": "ISA.30.22",
+   "end": "ISA.30.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.15-16.1",
+   "at": 1484,
+   "text": "v. 17",
+   "start": "2CH.33.17",
+   "end": "2CH.33.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.22.1",
+   "at": 167,
+   "text": "v. 22",
+   "start": "2CH.33.22",
+   "end": "2CH.33.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.22.1",
+   "at": 495,
+   "text": "Deut. vii. 2",
+   "start": "DEU.7.2",
+   "end": "DEU.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.22.1",
+   "at": 855,
+   "text": "v. 23",
+   "start": "2CH.33.23",
+   "end": "2CH.33.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.33.24.1",
+   "at": 111,
+   "text": "v. 24",
+   "start": "2CH.33.24",
+   "end": "2CH.33.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.1-7.1",
+   "at": 195,
+   "text": "v. 1",
+   "start": "2CH.34.1",
+   "end": "2CH.34.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.1-7.1",
+   "at": 520,
+   "text": "v. 3",
+   "start": "2CH.34.3",
+   "end": "2CH.34.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.1-7.1",
+   "at": 614,
+   "text": "v. 2",
+   "start": "2CH.34.2",
+   "end": "2CH.34.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.1-7.1",
+   "at": 852,
+   "text": "v. 3",
+   "start": "2CH.34.3",
+   "end": "2CH.34.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.1-7.1",
+   "at": 1547,
+   "text": "v. 3, 4",
+   "start": "2CH.34.3",
+   "end": "2CH.34.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.1-7.1",
+   "at": 1734,
+   "text": "2 Kings xxiii. 23",
+   "start": "2KI.23.23",
+   "end": "2KI.23.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.8.1",
+   "at": 68,
+   "text": "v. 8",
+   "start": "2CH.34.8",
+   "end": "2CH.34.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.8.1",
+   "at": 640,
+   "text": "v. 8",
+   "start": "2CH.34.8",
+   "end": "2CH.34.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.8.1",
+   "at": 690,
+   "text": "v. 9",
+   "start": "2CH.34.9",
+   "end": "2CH.34.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.8.1",
+   "at": 842,
+   "text": "v. 10, 11",
+   "start": "2CH.34.10",
+   "end": "2CH.34.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.8.1",
+   "at": 944,
+   "text": "v. 12",
+   "start": "2CH.34.12",
+   "end": "2CH.34.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.1",
+   "at": 57,
+   "text": "2 Kings xxii. 8-20",
+   "start": "2KI.22.8",
+   "end": "2KI.22.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.1",
+   "at": 1122,
+   "text": "v. 19",
+   "start": "2CH.34.19",
+   "end": "2CH.34.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.1",
+   "at": 1174,
+   "text": "v. 27",
+   "start": "2CH.34.27",
+   "end": "2CH.34.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.1",
+   "at": 1635,
+   "text": "v. 21",
+   "start": "2CH.34.21",
+   "end": "2CH.34.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.1",
+   "at": 1678,
+   "text": "Acts ii. 37",
+   "start": "ACT.2.37",
+   "end": "ACT.2.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.2",
+   "at": 39,
+   "text": "Isa. xxi. 12",
+   "start": "ISA.21.12",
+   "end": "ISA.21.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.2",
+   "at": 270,
+   "text": "v. 24, 25",
+   "start": "2CH.34.24",
+   "end": "2CH.34.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.14-28.2",
+   "at": 671,
+   "text": "v. 27, 28",
+   "start": "2CH.34.27",
+   "end": "2CH.34.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.1",
+   "at": 762,
+   "text": "v. 30",
+   "start": "2CH.34.30",
+   "end": "2CH.34.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.1",
+   "at": 1259,
+   "text": "v. 31",
+   "start": "2CH.34.31",
+   "end": "2CH.34.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.1",
+   "at": 1603,
+   "text": "v. 32",
+   "start": "2CH.34.32",
+   "end": "2CH.34.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.1",
+   "at": 1673,
+   "text": "v. 33",
+   "start": "2CH.34.33",
+   "end": "2CH.34.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.2",
+   "at": 728,
+   "text": "Jer. iii. 6",
+   "start": "JER.3.6",
+   "end": "JER.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.2",
+   "at": 847,
+   "text": "v. 10",
+   "start": "2CH.34.10",
+   "end": "2CH.34.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.2",
+   "at": 883,
+   "text": "v. 8",
+   "start": "2CH.34.8",
+   "end": "2CH.34.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.2",
+   "at": 940,
+   "text": "v. 11",
+   "start": "2CH.34.11",
+   "end": "2CH.34.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.2",
+   "at": 1090,
+   "text": "Jer. xxv. 3-7",
+   "start": "JER.25.3",
+   "end": "JER.25.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.34.29-33.2",
+   "at": 1360,
+   "text": "Ezek. iv. 6",
+   "start": "EZK.4.6",
+   "end": "EZK.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.1",
+   "at": 217,
+   "text": "2 Kings xxiii. 21",
+   "start": "2KI.23.21",
+   "end": "2KI.23.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.1",
+   "at": 1447,
+   "text": "v. 17, 18",
+   "start": "2CH.35.17",
+   "end": "2CH.35.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.2",
+   "at": 380,
+   "text": "Col. iv. 17",
+   "start": "COL.4.17",
+   "end": "COL.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.2",
+   "at": 539,
+   "text": "v. 6",
+   "start": "2CH.35.6",
+   "end": "2CH.35.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.2",
+   "at": 600,
+   "text": "v. 4",
+   "start": "2CH.35.4",
+   "end": "2CH.35.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.2",
+   "at": 635,
+   "text": "v. 2",
+   "start": "2CH.35.2",
+   "end": "2CH.35.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.2",
+   "at": 900,
+   "text": "v. 5",
+   "start": "2CH.35.5",
+   "end": "2CH.35.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.2",
+   "at": 1351,
+   "text": "v. 3",
+   "start": "2CH.35.3",
+   "end": "2CH.35.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.3",
+   "at": 59,
+   "text": "v. 3",
+   "start": "2CH.35.3",
+   "end": "2CH.35.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.3",
+   "at": 160,
+   "text": "2 Cor. iv. 5",
+   "start": "2CO.4.5",
+   "end": "2CO.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.3",
+   "at": 366,
+   "text": "Tit. i. 1",
+   "start": "TIT.1.1",
+   "end": "TIT.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.3",
+   "at": 675,
+   "text": "v. 6",
+   "start": "2CH.35.6",
+   "end": "2CH.35.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.3",
+   "at": 1159,
+   "text": "v. 2",
+   "start": "2CH.35.2",
+   "end": "2CH.35.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.3",
+   "at": 1212,
+   "text": "ch. xxx. 22",
+   "start": "2CH.30.22",
+   "end": "2CH.30.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.4",
+   "at": 626,
+   "text": "v. 7",
+   "start": "2CH.35.7",
+   "end": "2CH.35.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.4",
+   "at": 1194,
+   "text": "v. 8",
+   "start": "2CH.35.8",
+   "end": "2CH.35.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.1-19.4",
+   "at": 1442,
+   "text": "v. 9",
+   "start": "2CH.35.9",
+   "end": "2CH.35.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.10.1",
+   "at": 66,
+   "text": "v. 10",
+   "start": "2CH.35.10",
+   "end": "2CH.35.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.10.1",
+   "at": 271,
+   "text": "v. 11, 12",
+   "start": "2CH.35.11",
+   "end": "2CH.35.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.10.1",
+   "at": 429,
+   "text": "v. 13",
+   "start": "2CH.35.13",
+   "end": "2CH.35.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.10.1",
+   "at": 821,
+   "text": "v. 14",
+   "start": "2CH.35.14",
+   "end": "2CH.35.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.15.1",
+   "at": 76,
+   "text": "v. 15",
+   "start": "2CH.35.15",
+   "end": "2CH.35.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.16-17.1",
+   "at": 81,
+   "text": "v. 16, 17",
+   "start": "2CH.35.16",
+   "end": "2CH.35.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.16-17.1",
+   "at": 161,
+   "text": "v. 18",
+   "start": "2CH.35.18",
+   "end": "2CH.35.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.20-27.1",
+   "at": 562,
+   "text": "2 Kings xxiii. 29, 30",
+   "start": "2KI.23.29",
+   "end": "2KI.23.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.20-27.2",
+   "at": 367,
+   "text": "Prov. iii. 30",
+   "start": "PRO.3.30",
+   "end": "PRO.3.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.20-27.2",
+   "at": 382,
+   "text": "xxv. 8",
+   "start": "PRO.25.8",
+   "end": "PRO.25.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.20-27.2",
+   "at": 636,
+   "text": "2 Kings xviii. 25",
+   "start": "2KI.18.25",
+   "end": "2KI.18.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.20-27.2",
+   "at": 772,
+   "text": "v. 22",
+   "start": "2CH.35.22",
+   "end": "2CH.35.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.20-27.3",
+   "at": 373,
+   "text": "v. 22",
+   "start": "2CH.35.22",
+   "end": "2CH.35.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.35.20-27.4",
+   "at": 393,
+   "text": "v. 24",
+   "start": "2CH.35.24",
+   "end": "2CH.35.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.1",
+   "at": 413,
+   "text": "v. 1",
+   "start": "2CH.36.1",
+   "end": "2CH.36.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.1",
+   "at": 551,
+   "text": "v. 2-4",
+   "start": "2CH.36.2",
+   "end": "2CH.36.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.1",
+   "at": 983,
+   "text": "v. 4",
+   "start": "2CH.36.4",
+   "end": "2CH.36.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.1",
+   "at": 1108,
+   "text": "v. 5",
+   "start": "2CH.36.5",
+   "end": "2CH.36.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.1",
+   "at": 1162,
+   "text": "v. 8",
+   "start": "2CH.36.8",
+   "end": "2CH.36.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.1",
+   "at": 1337,
+   "text": "v. 6",
+   "start": "2CH.36.6",
+   "end": "2CH.36.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.1",
+   "at": 1686,
+   "text": "v. 7",
+   "start": "2CH.36.7",
+   "end": "2CH.36.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.2",
+   "at": 432,
+   "text": "Jer. xxvii. 16",
+   "start": "JER.27.16",
+   "end": "JER.27.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.2",
+   "at": 507,
+   "text": "Jer. xxvii. 21, 22",
+   "start": "JER.27.21",
+   "end": "JER.27.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.2",
+   "at": 844,
+   "text": "Dan. v. 3",
+   "start": "DAN.5.3",
+   "end": "DAN.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.2",
+   "at": 975,
+   "text": "v. 8",
+   "start": "2CH.36.8",
+   "end": "2CH.36.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.1-10.2",
+   "at": 1241,
+   "text": "Lev. xix. 28",
+   "start": "LEV.19.28",
+   "end": "LEV.19.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.2",
+   "at": 461,
+   "text": "v. 12",
+   "start": "2CH.36.12",
+   "end": "2CH.36.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.2",
+   "at": 1028,
+   "text": "Jer. i. 10",
+   "start": "JER.1.10",
+   "end": "JER.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.2",
+   "at": 1392,
+   "text": "v. 13",
+   "start": "2CH.36.13",
+   "end": "2CH.36.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.3",
+   "at": 787,
+   "text": "v. 14",
+   "start": "2CH.36.14",
+   "end": "2CH.36.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.4",
+   "at": 165,
+   "text": "v. 15, 16",
+   "start": "2CH.36.15",
+   "end": "2CH.36.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.5",
+   "at": 447,
+   "text": "v. 16",
+   "start": "2CH.36.16",
+   "end": "2CH.36.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.5",
+   "at": 1247,
+   "text": "Matt. xxiii. 34-37",
+   "start": "MAT.23.34",
+   "end": "MAT.23.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 92,
+   "text": "2 Kings xxv. 1",
+   "start": "2KI.25.1",
+   "end": "2KI.25.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 180,
+   "text": "v. 17",
+   "start": "2CH.36.17",
+   "end": "2CH.36.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 385,
+   "text": "v. 14",
+   "start": "2CH.36.14",
+   "end": "2CH.36.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 664,
+   "text": "v. 15",
+   "start": "2CH.36.15",
+   "end": "2CH.36.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 1018,
+   "text": "v. 18",
+   "start": "2CH.36.18",
+   "end": "2CH.36.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 1130,
+   "text": "Ps. xlviii. 3",
+   "start": "PSA.48.4",
+   "end": "PSA.48.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 1277,
+   "text": "v. 19",
+   "start": "2CH.36.19",
+   "end": "2CH.36.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.6",
+   "at": 1518,
+   "text": "v. 20",
+   "start": "2CH.36.20",
+   "end": "2CH.36.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.7",
+   "at": 217,
+   "text": "v. 21",
+   "start": "2CH.36.21",
+   "end": "2CH.36.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.7",
+   "at": 644,
+   "text": "v. 21",
+   "start": "2CH.36.21",
+   "end": "2CH.36.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.7",
+   "at": 684,
+   "text": "Lev. xxvi. 34",
+   "start": "LEV.26.34",
+   "end": "LEV.26.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.7",
+   "at": 1160,
+   "text": "Hos. ii. 9",
+   "start": "HOS.2.11",
+   "end": "HOS.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.11-21.7",
+   "at": 1682,
+   "text": "Jer. xxxiv. 13",
+   "start": "JER.34.13",
+   "end": "JER.34.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.22.1",
+   "at": 140,
+   "text": "v. 22",
+   "start": "2CH.36.22",
+   "end": "2CH.36.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-2chronicles.2CH.36.22.1",
+   "at": 527,
+   "text": "these last two verses",
+   "start": "2CH.36.22",
+   "end": "2CH.36.23",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}
