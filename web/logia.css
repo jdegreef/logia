@@ -4365,6 +4365,18 @@ footer.site .lg-canon-key .lg-canon-b { height: 0; width: 18px; border: 0; borde
 .lg-loved-text { margin: .3rem 0 0; font-family: var(--serif, Georgia, serif); }
 .lg-loved-later { columns: 3 10rem; padding-left: 1.1rem; }
 
+/* The first words of three voices, straight under the verse (verse_glance) */
+.lg-glance { margin: 14px 0 18px; padding: 14px 0 12px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); clear: both; }
+.lg-glance h2 { margin: 0 0 10px; font: 600 13px/1.4 var(--sans); letter-spacing: .04em; color: var(--muted); }
+.lg-glance ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.lg-glance li { padding-left: 14px; border-left: 3px solid var(--era); }
+.lg-glance li p { margin: 0 0 2px; font-size: 14.5px; }
+.lg-glance li a { color: var(--text); text-decoration: none; }
+.lg-glance li a:hover b { color: var(--accent); text-decoration: underline; }
+.lg-glance li span { color: var(--muted); }
+.lg-glance li .lg-glance-q { font-family: var(--read-font); font-size: calc(17.5px * var(--read-scale)); line-height: 1.5; text-wrap: pretty; }
+.lg-glance-all { margin: 12px 0 0; font-size: 14.5px; }
+.lg-numbering { margin: 10px 0 0; font-size: 14.5px; clear: both; }
 .lg-old-wording { margin: .6rem 0 0; font-family: var(--serif, Georgia, serif); }
 .lg-old-wording .lg-quiet { font-family: var(--sans, system-ui, sans-serif); font-size: .85em; display: block; }
 

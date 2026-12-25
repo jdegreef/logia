@@ -27,13 +27,14 @@
   // only the footer's box, which loads the same data from /search.json when
   // it is first used.
   var waiting = null;
-  function withData(then) {
+  // Without the data (no connection), els runs instead, when given.
+  function withData(then, els) {
     if (D) return then();
     if (!waiting) {
       waiting = fetch("/search.json").then(function (r) { return r.json(); })
         .then(function (d) { D = d; }, function () { waiting = null; });
     }
-    waiting.then(function () { if (D) then(); });
+    waiting.then(function () { if (D) then(); else if (els) els(); });
   }
 
   // "John 3:16", "jn 3.16", "1 Cor 13", "Ps 23 4", "john3:16": a book (any
@@ -114,6 +115,42 @@
   function rangeLabel(r) {
     return refLabel(r) + "–" + (r.to.chapter !== r.chapter ? r.to.chapter + ":" : "") + r.to.verse;
   }
+  // A typed verse is taken as English Bibles number it: "Psalm 46:10" is our
+  // 46:11, a psalm's title being its first verse here (D.english:
+  // "PSA.46": [[first verse, our chapter, how much to add], ...]). Null
+  // where the two agree.
+  function fromEnglish(r) {
+    var runs = r.verse && !r.to && D.english && D.english[r.code + "." + r.chapter], hit = null;
+    (runs || []).forEach(function (x) { if (r.verse >= x[0]) hit = x; });
+    if (!hit || (hit[1] === r.chapter && !hit[2])) return null;
+    return { code: r.code, chapter: hit[1], verse: r.verse + hit[2] };
+  }
+  // A question's own words: "What does the Bible say about divorce?" is
+  // about divorce. Anything that isn't put as a question is left as typed.
+  function keywords(q) {
+    var words = String(q).trim().replace(/[?!.,;]+(?=\s|$)/g, "").split(/\s+/);
+    if (!D || !D.ui.ask || words.length < 3 || D.ui.ask.indexOf(words[0].toLowerCase()) < 0) return String(q).trim();
+    var left = words.filter(function (w) { return D.ui.stop.indexOf(w.toLowerCase()) < 0; });
+    return left.length ? left.join(" ") : String(q).trim();
+  }
+  // The topics a query names, by their heading or the everyday words for
+  // them ("worried", "infant baptism"), the longest match first.
+  function topicsFor(q) {
+    var plain = function (x) { return " " + x.toLowerCase().replace(/[\u2019]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim() + " "; };
+    var asked = plain(q), typed = asked.trim(), found = [];
+    if (typed.length < 3) return found;
+    (D.topics || []).forEach(function (x) {
+      var best = 0;
+      [x[0]].concat(x[2].split(",")).forEach(function (w) {
+        var word = plain(w);
+        if (asked.indexOf(word) >= 0 || (typed.length > 3 && word.indexOf(asked.slice(0, -1)) === 0)) best = Math.max(best, word.length);
+      });
+      if (best) found.push([best, x]);
+    });
+    return found.sort(function (a, b) { return b[0] - a[0]; }).slice(0, 3).map(function (f) {
+      return { href: f[1][1], title: f[1][0], note: D.ui.topic };
+    });
+  }
   function refHref(r) { return "/" + r.code.toLowerCase() + "/" + r.chapter + "/" + (r.verse ? "#v" + r.verse : ""); }
   function refLabel(r) { return D.names[r.code] + " " + r.chapter + (r.verse ? ":" + r.verse : ""); }
 
@@ -142,7 +179,9 @@
     } else if (r) {
       var note = D.ui[r.verse ? "verse" : "chapter"];
       if (D.has && !hasCommentary(r.code, r.chapter)) note += " · " + D.ui.text_only;
-      out.push({ href: refHref(r), title: refLabel(r), note: note });
+      var ours = fromEnglish(r);
+      if (ours) out.push({ href: refHref(ours), title: refLabel(ours), note: fmt(D.ui.english, { ref: refLabel(r) }) });
+      out.push({ href: refHref(r), title: refLabel(r), note: ours ? note + " · " + D.ui.ours : note });
     }
     Object.keys(D.names).forEach(function (c) {
       if (out.length < 6 && D.names[c].toLowerCase().indexOf(low) === 0 && !(r && r.code === c)) {
@@ -155,10 +194,12 @@
         out.unshift({ href: "/" + b.toLowerCase() + "/", title: D.names[b], note: fmt(D.ui.book, { n: D.chapters[b] }) });
       }
     }
+    var named = r ? [] : topicsFor(q);
+    out = out.concat(named);
     var people = D.people.filter(function (p) { return p[0].toLowerCase().indexOf(low) >= 0; });
     // A commentator's name misspelt ("calvn", "agustine"): any word of it
     // within a slip or two.
-    if (!people.length && low.length >= 4 && !r) {
+    if (!people.length && low.length >= 4 && !r && !named.length) {
       people = D.people.filter(function (p) {
         return p[0].toLowerCase().split(/[\s.]+/).some(function (w) { return w.length >= 3 && distance(low, w, low.length > 6 ? 2 : 1) <= (low.length > 6 ? 2 : 1); });
       }).map(function (p) { return [p[0], p[1], fmt(D.ui.meant, { name: p[0] })]; });
@@ -172,7 +213,7 @@
     return out;
   }
   window.LogiaSearch = { parseRef: parseRef, refHref: refHref, refLabel: refLabel, suggest: suggest,
-    esc: esc, fmt: fmt, withData: withData, distance: distance };
+    esc: esc, fmt: fmt, withData: withData, distance: distance, keywords: keywords };
 
   // The search box: a combobox whose list shows what the query could mean;
   // Enter, or the button, goes to the first.
