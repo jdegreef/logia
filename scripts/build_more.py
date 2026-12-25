@@ -577,7 +577,7 @@ def scripture_index_pages(lib, wid, groups, cites, by_ref):
                                 + f'>{e(lib.books[b]["en"])}</a>' for b, _r in groups)
             html_body = f"""
 <header class="page-head"><p class="eyebrow"><a href="/commentators/{a["id"]}/">{e(a["name"])}</a> · <a href="{path}">{e(t("scripture_index.heading"))}</a></p>
-<h1>{e(t("scripture_index.book_h1", name=a["name"], book=bname, books=books))}</h1><p class="dek">{e(t("scripture_index.book_dek", n=f"{len(r):,}", title=w["title"], book=bname))}</p>
+<h1>{e(t("scripture_index.book_h1", name=a["name"], book=bname, books=books))}</h1><p class="dek">{e(t("scripture_index.book_dek" if len(r) != 1 else "scripture_index.book_dek_one", n=f"{len(r):,}", title=w["title"], book=bname))}</p>
 <p class="lg-quiet">{e(t("scripture_index.note"))}</p><p class="lg-index-jump">{others}</p></header>
 <section class="lg-block"><ul class="lg-scripture-index">{"".join(r)}</ul></section>"""
             out[sub] = B.page(lib, t("scripture_index.book_h1", name=a["name"], book=bname, books=books), html_body, sub, current="/commentators/",

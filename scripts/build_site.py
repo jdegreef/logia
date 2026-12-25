@@ -8570,7 +8570,7 @@ def differ_page(lib, pg, on, present):
         c = next((x for x in es if ref_parts(x["start"])[1:] <= focus <= ref_parts(x["end"])[1:]), es[0])
         cards += (f'<li class="lg-differ-voice"><p class="lg-differ-who"><b><a href="/commentators/{a["id"]}/">{e(a["name"])}</a></b> '
                   f'<span class="lg-quiet">{e(a["dates"])} · {e(a["tradition"])}</span></p>'
-                  f'<p class="lg-quiet">{e(t("differ.on", ref=scripture.label(c["start"], c["end"]), n=len(es)))}</p>'
+                  f'<p class="lg-quiet">{e(t("differ.on" if len(es) != 1 else "differ.on_one", ref=scripture.label(c["start"], c["end"]), n=len(es)))}</p>'
                   f'<blockquote><p>{e(opening_words(c, 60))}</p></blockquote>'
                   f'<p><a href="{excerpt_href(lib, c)}">{e(t("era.read_on"))}</a></p></li>')
     review = (f'<p class="lg-guide-draft">{ai_mark("ai_draft")} '
