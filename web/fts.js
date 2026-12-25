@@ -5,7 +5,7 @@
   "use strict";
   var L = window.LogiaSearch;
   if (!L) return;
-  var esc = L.esc, fmt = L.fmt, withData = L.withData, parseRef = L.parseRef, suggest = L.suggest, distance = L.distance;
+  var esc = L.esc, fmt = L.fmt, withData = L.withData, parseRef = L.parseRef, suggest = L.suggest, distance = L.distance, keywords = L.keywords;
 
   // /search/: the words of every excerpt, through Pagefind's index in
   // /pagefind/ (build_search_index in scripts/build_site.py). Filters for
@@ -128,7 +128,7 @@
       var x = (d.meta.x || "").split("~"), bible = x[0] === "b";
       var link = d.url.replace(/\/v(\d+)\.html$/, "/#v$1").replace(/\/([^/]+)\.html$/, "/#$1");
       // The words searched for go along (?hl=), to be marked where the result opens.
-      var words = input.value.trim().replace(/\b[a-z]+:\S+/gi, "").trim();
+      var words = keywords(input.value).replace(/\b[a-z]+:\S+/gi, "").trim();
       if (words && !bible) link = link.replace("#", "?hl=" + encodeURIComponent(words) + "#");
       var book = U.books[+x[1]] || "", ch = x[2], v = x[3];
       var ref = book + " " + ch + ":" + v;
@@ -150,7 +150,7 @@
       var b = e.target.closest("[data-open]");
       if (!b) return;
       var text = opened[+b.getAttribute("data-open")] || "", low = text.toLowerCase();
-      var words = input.value.trim().replace(/\b[a-z]+:\S+/gi, "").replace(/["']/g, "").split(/\s+/).filter(function (w) { return w.length > 1; });
+      var words = keywords(input.value).replace(/\b[a-z]+:\S+/gi, "").replace(/["']/g, "").split(/\s+/).filter(function (w) { return w.length > 1; });
       var at = words.reduce(function (best, w) { var i = low.indexOf(w.toLowerCase()); return i >= 0 && (best < 0 || i < best) ? i : best; }, -1);
       var from = Math.max(0, (at < 0 ? 0 : at) - 400);
       from = from ? text.indexOf(" ", from) + 1 : 0;
@@ -353,7 +353,12 @@
       });
     }
     function search() {
-      var q = operators(), mine = ++run, any = Object.keys(filters()).length;
+      // The names and the question words first (withData), so a question is
+      // searched by its own words.
+      withData(searchNow, searchNow);
+    }
+    function searchNow() {
+      var q = keywords(operators()), mine = ++run, any = Object.keys(filters()).length;
       if (tryBox) tryBox.hidden = !!(q || any);
       keep();
       if (!q && !any) { list.innerHTML = ""; more.hidden = true; view.hidden = true; status.textContent = U.start; chips(allCounts); return; }

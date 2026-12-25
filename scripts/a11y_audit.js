@@ -19,7 +19,7 @@ const AXE = fs.readFileSync(require.resolve("axe-core/axe.min.js"), "utf8");
 // without commentary and with verses left out, the commentators, a
 // commentator, a work, one of its chapters, a verse, a passage the churches
 // read differently, About, the open data and the word search.
-const PAGES = ["/", "/read/", "/jhn/", "/jhn/3/", "/jhn/8/", "/rom/8/", "/gen/1/", "/commentators/",
+const PAGES = ["/", "/read/", "/jhn/", "/jhn/3/", "/psa/46/10/", "/jhn/8/", "/rom/8/", "/gen/1/", "/commentators/",
   "/commentators/calvin/", "/works/chrysostom/", "/works/chrysostom/jhn/1/", "/jhn/1/1/", "/differ/matthew-16-rock/",
   "/about/", "/open-data/", "/topics/", "/topics/baptism/", "/search/", "/who-names-whom/", "/jhn/3/side-by-side/",
   // Every other kind of page: creeds, the glossary, the readings, Saved, a homily, the most-discussed

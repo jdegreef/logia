@@ -1670,6 +1670,33 @@ class Site(unittest.TestCase):
 
     # --- Topics ---
 
+    def test_a_verse_page_opens_with_three_voices(self):
+        """The first words of three voices stand between the verse and the rest,
+        each copied from an excerpt and linked to it (verse_glance)."""
+        text = self.read(os.path.join("php", "4", "6", "index.html"))
+        glance = re.search(r'<section class="lg-glance".*?</section>', text, re.S)[0]
+        self.assertLess(text.index("lg-glance"), text.index('id="voices"'))
+        quotes = [html.unescape(x) for x in re.findall(r'<p class="lg-glance-q">(.*?)</p>', glance)]
+        self.assertEqual(len(quotes), 3)
+        lib = build_site.Library()
+        words = " ".join(" ".join(c["text"].split()) for c in lib.comments_in("PHP", 4))
+        for q in quotes:
+            self.assertIn(q.rstrip("…").strip(), words)
+        for anchor in re.findall(r'href="#([^"]+)"', glance):
+            self.assertIn(f'id="{anchor}"', text)
+
+    def test_a_psalm_page_says_what_english_bibles_number_it(self):
+        """Psalm 46:10 in English Bibles is 46:11 here: both pages say so, and
+        the search box takes the English number to our page."""
+        self.assertIn("is Psalm 46:10 in most English Bibles", self.read(os.path.join("psa", "46", "11", "index.html")))
+        other = self.read(os.path.join("psa", "46", "10", "index.html"))
+        self.assertIn('href="/psa/46/11/"', re.search(r'<p class="lg-numbering.*?</p>', other, re.S)[0])
+        self.assertNotIn('<p class="lg-numbering', self.read(os.path.join("psa", "23", "1", "index.html")))
+        self.assertEqual(build_site.english_shifts()["PSA.46"][0], [1, 46, 1])
+
+    def test_an_opening_quotation_mark_faces_the_word_after_it(self):
+        self.assertTrue(build_site.chapter_plain("PSA", 46)[11].startswith("\u201cStop"))
+
     def test_topic_passages_are_real_and_their_words_are_in_the_catalog(self):
         lib = build_site.Library()
         data = build_site.load(os.path.join(build_site.ROOT, "library", "topics.json"))["topics"]
