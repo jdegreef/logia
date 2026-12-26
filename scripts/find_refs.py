@@ -58,6 +58,9 @@ STATUSES = ("detected", "reviewed", "rejected")
 # reference CCEL marks is marked as Romans ("v. 6" as Rom 12:6), and nothing as 1 Corinthians. A mark
 # that prints its book ("Rom. xii. 18") is read as printed anyway; this corrects the bare ones.
 MISMARKED = {"mhc6.iCor.xii.html": {"Rom": "iCor"}, "mhc6.iCor.xiii.html": {"Rom": "iCor"}}
+# Pages whose CCEL marks name the wrong chapter: on Henry's Joshua 14 and 22, every bare reference
+# ("v. 6") is marked a chapter low. {page: (book, the chapter marked, the page's chapter)}
+MISCHAPTERED = {"mhc2.Jos.xv.html": ("Josh", "13", "14"), "mhc2.Jos.xxiii.html": ("Josh", "21", "22")}
 
 
 def load(path):
@@ -127,6 +130,10 @@ def read_page(path, part=None):
     text = "".join(p.text)
     swap = MISMARKED.get(os.path.basename(path), {})
     refs = [(a, b, (swap.get(r[0], r[0]),) + tuple(r[1:]) if r else r) for a, b, r in p.refs]
+    if os.path.basename(path) in MISCHAPTERED:
+        book, wrong, right = MISCHAPTERED[os.path.basename(path)]
+        refs = [(a, b, (r[0], *(right if i in (0, 2) and x == wrong else x for i, x in enumerate(r[1:]))))
+                if r and r[0] == book else (a, b, r) for a, b, r in refs]
     # Letters only, with where each sits in the text: the excerpt and its
     # source differ in spacing, quotes and footnote markers, not in words.
     letters, at = [], []

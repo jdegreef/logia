@@ -2,11 +2,11 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 79647,
-   "marked": 74817,
-   "right": 70822,
-   "caught": 72498,
-   "precision": 0.889,
+   "found": 96640,
+   "marked": 90943,
+   "right": 85999,
+   "caught": 88146,
+   "precision": 0.89,
    "recall": 0.969
   },
   "works": {
@@ -41,6 +41,38 @@
     "caught": 408,
     "precision": 0.915,
     "recall": 0.986
+   },
+   "calvin-1peter": {
+    "found": 107,
+    "marked": 105,
+    "right": 96,
+    "caught": 96,
+    "precision": 0.897,
+    "recall": 0.914
+   },
+   "calvin-1thessalonians": {
+    "found": 51,
+    "marked": 49,
+    "right": 49,
+    "caught": 49,
+    "precision": 0.961,
+    "recall": 1.0
+   },
+   "calvin-2corinthians": {
+    "found": 272,
+    "marked": 254,
+    "right": 253,
+    "caught": 253,
+    "precision": 0.93,
+    "recall": 0.996
+   },
+   "calvin-2timothy": {
+    "found": 51,
+    "marked": 43,
+    "right": 43,
+    "caught": 43,
+    "precision": 0.843,
+    "recall": 1.0
    },
    "calvin-acts": {
     "found": 665,
@@ -97,6 +129,22 @@
     "caught": 2060,
     "precision": 0.894,
     "recall": 0.987
+   },
+   "calvin-james": {
+    "found": 52,
+    "marked": 50,
+    "right": 49,
+    "caught": 49,
+    "precision": 0.942,
+    "recall": 0.98
+   },
+   "calvin-joshua": {
+    "found": 68,
+    "marked": 67,
+    "right": 65,
+    "caught": 65,
+    "precision": 0.956,
+    "recall": 0.97
    },
    "calvin-luke": {
     "found": 531,
@@ -178,6 +226,30 @@
     "precision": 0.95,
     "recall": 0.579
    },
+   "chrysostom-1thessalonians": {
+    "found": 130,
+    "marked": 168,
+    "right": 122,
+    "caught": 122,
+    "precision": 0.938,
+    "recall": 0.726
+   },
+   "chrysostom-2corinthians": {
+    "found": 326,
+    "marked": 526,
+    "right": 311,
+    "caught": 315,
+    "precision": 0.954,
+    "recall": 0.599
+   },
+   "chrysostom-2timothy": {
+    "found": 107,
+    "marked": 155,
+    "right": 106,
+    "caught": 106,
+    "precision": 0.991,
+    "recall": 0.684
+   },
    "chrysostom-acts": {
     "found": 1551,
     "marked": 1518,
@@ -258,6 +330,46 @@
     "precision": 0.934,
     "recall": 0.977
    },
+   "henry-1peter": {
+    "found": 237,
+    "marked": 234,
+    "right": 227,
+    "caught": 227,
+    "precision": 0.958,
+    "recall": 0.97
+   },
+   "henry-1thessalonians": {
+    "found": 153,
+    "marked": 144,
+    "right": 142,
+    "caught": 140,
+    "precision": 0.928,
+    "recall": 0.972
+   },
+   "henry-2chronicles": {
+    "found": 983,
+    "marked": 928,
+    "right": 919,
+    "caught": 918,
+    "precision": 0.935,
+    "recall": 0.989
+   },
+   "henry-2corinthians": {
+    "found": 319,
+    "marked": 319,
+    "right": 310,
+    "caught": 307,
+    "precision": 0.972,
+    "recall": 0.962
+   },
+   "henry-2timothy": {
+    "found": 152,
+    "marked": 153,
+    "right": 148,
+    "caught": 148,
+    "precision": 0.974,
+    "recall": 0.967
+   },
    "henry-acts": {
     "found": 2499,
     "marked": 2380,
@@ -290,6 +402,14 @@
     "precision": 0.975,
     "recall": 0.957
    },
+   "henry-exodus": {
+    "found": 1818,
+    "marked": 1703,
+    "right": 1696,
+    "caught": 1684,
+    "precision": 0.933,
+    "recall": 0.989
+   },
    "henry-genesis": {
     "found": 2537,
     "marked": 2365,
@@ -314,6 +434,22 @@
     "precision": 0.945,
     "recall": 0.985
    },
+   "henry-james": {
+    "found": 167,
+    "marked": 175,
+    "right": 162,
+    "caught": 163,
+    "precision": 0.97,
+    "recall": 0.931
+   },
+   "henry-jeremiah": {
+    "found": 2565,
+    "marked": 2471,
+    "right": 2450,
+    "caught": 2445,
+    "precision": 0.955,
+    "recall": 0.989
+   },
    "henry-job": {
     "found": 2370,
     "marked": 2272,
@@ -321,6 +457,14 @@
     "caught": 2231,
     "precision": 0.942,
     "recall": 0.982
+   },
+   "henry-joshua": {
+    "found": 983,
+    "marked": 934,
+    "right": 923,
+    "caught": 921,
+    "precision": 0.939,
+    "recall": 0.986
    },
    "henry-luke": {
     "found": 1741,
@@ -410,6 +554,46 @@
     "precision": 0.924,
     "recall": 0.982
    },
+   "jfb-1peter": {
+    "found": 568,
+    "marked": 581,
+    "right": 539,
+    "caught": 573,
+    "precision": 0.949,
+    "recall": 0.986
+   },
+   "jfb-1thessalonians": {
+    "found": 549,
+    "marked": 543,
+    "right": 497,
+    "caught": 539,
+    "precision": 0.905,
+    "recall": 0.993
+   },
+   "jfb-2chronicles": {
+    "found": 479,
+    "marked": 314,
+    "right": 304,
+    "caught": 313,
+    "precision": 0.635,
+    "recall": 0.997
+   },
+   "jfb-2corinthians": {
+    "found": 1174,
+    "marked": 1144,
+    "right": 1058,
+    "caught": 1136,
+    "precision": 0.901,
+    "recall": 0.993
+   },
+   "jfb-2timothy": {
+    "found": 470,
+    "marked": 470,
+    "right": 432,
+    "caught": 465,
+    "precision": 0.919,
+    "recall": 0.989
+   },
    "jfb-acts": {
     "found": 1098,
     "marked": 1006,
@@ -442,6 +626,14 @@
     "precision": 0.937,
     "recall": 0.992
    },
+   "jfb-exodus": {
+    "found": 405,
+    "marked": 330,
+    "right": 314,
+    "caught": 329,
+    "precision": 0.775,
+    "recall": 0.997
+   },
    "jfb-genesis": {
     "found": 420,
     "marked": 334,
@@ -466,6 +658,22 @@
     "precision": 0.881,
     "recall": 0.996
    },
+   "jfb-james": {
+    "found": 412,
+    "marked": 421,
+    "right": 389,
+    "caught": 417,
+    "precision": 0.944,
+    "recall": 0.99
+   },
+   "jfb-jeremiah": {
+    "found": 3935,
+    "marked": 3459,
+    "right": 3209,
+    "caught": 3440,
+    "precision": 0.816,
+    "recall": 0.995
+   },
    "jfb-job": {
     "found": 2316,
     "marked": 1981,
@@ -473,6 +681,14 @@
     "caught": 1971,
     "precision": 0.81,
     "recall": 0.995
+   },
+   "jfb-joshua": {
+    "found": 368,
+    "marked": 340,
+    "right": 319,
+    "caught": 340,
+    "precision": 0.867,
+    "recall": 1.0
    },
    "jfb-luke": {
     "found": 1075,
@@ -578,6 +794,38 @@
     "precision": 0.925,
     "recall": 0.973
    },
+   "wesley-1peter": {
+    "found": 18,
+    "marked": 9,
+    "right": 8,
+    "caught": 8,
+    "precision": 0.444,
+    "recall": 0.889
+   },
+   "wesley-1thessalonians": {
+    "found": 8,
+    "marked": 2,
+    "right": 2,
+    "caught": 2,
+    "precision": 0.25,
+    "recall": 1.0
+   },
+   "wesley-2corinthians": {
+    "found": 26,
+    "marked": 15,
+    "right": 15,
+    "caught": 15,
+    "precision": 0.577,
+    "recall": 1.0
+   },
+   "wesley-2timothy": {
+    "found": 5,
+    "marked": 2,
+    "right": 2,
+    "caught": 2,
+    "precision": 0.4,
+    "recall": 1.0
+   },
    "wesley-acts": {
     "found": 159,
     "marked": 52,
@@ -600,6 +848,14 @@
     "right": 11,
     "caught": 11,
     "precision": 0.423,
+    "recall": 1.0
+   },
+   "wesley-james": {
+    "found": 35,
+    "marked": 18,
+    "right": 18,
+    "caught": 18,
+    "precision": 0.514,
     "recall": 1.0
    },
    "wesley-mark": {

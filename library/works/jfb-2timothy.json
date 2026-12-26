@@ -1,0 +1,18 @@
+{
+ "id": "jfb-2timothy",
+ "author": "fausset",
+ "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: 2 Timothy",
+ "divisions": "verse",
+ "edition": "Robert Jamieson, A. R. Fausset and David Brown, Commentary Critical and Explanatory on the Whole Bible (1871); 2 Timothy is Fausset's; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1871,
+ "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1910 (A. R. Fausset (d. 1910); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "2 Timothy 1–4 are CCEL jfb xi.xvi.ii–xi.xvi.v, a page a chapter; the introduction (xi.xvi.i) is not included. Every note is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '5, 6.' or '4-7.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a chapter or section ('2Ti 2:1-10. ...') is on the verses it names. The script is scripts/extract/nine/build_jfb.py.",
+ "status": "ai_draft"
+}

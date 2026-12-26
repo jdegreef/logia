@@ -4,14 +4,15 @@
     {"id": "god", "topics": ["creation", "incarnation", "holy-spirit", "the-cross", "resurrection", "shepherd", "the-trinity", "angels"]},
     {"id": "salvation", "topics": ["the-fall", "new-birth", "repentance", "justification", "grace-and-law", "election", "christs-return", "adoption", "sin", "heaven"]},
     {"id": "church", "topics": ["baptism", "lords-supper", "peter", "the-church", "mary"]},
-    {"id": "life", "topics": ["prayer", "love", "faith", "suffering", "wisdom", "marriage", "forgiveness", "humility"]}
+    {"id": "life", "topics": ["prayer", "love", "faith", "suffering", "wisdom", "marriage", "forgiveness", "humility"]},
+    {"id": "need", "topics": ["anxiety", "fear", "hope", "healing", "grief", "death", "doubt", "anger", "money", "thankfulness"]}
   ],
   "topics": [
     {"id": "creation", "items": [
       {"key": "beginning", "start": "GEN.1.1", "end": "GEN.1.5"},
       {"key": "image", "start": "GEN.1.26", "end": "GEN.1.28"},
       {"key": "rest", "start": "GEN.2.1", "end": "GEN.2.3"},
-      {"key": "heavens", "start": "PSA.19.1", "end": "PSA.19.6"},
+      {"key": "heavens", "start": "PSA.19.1", "end": "PSA.19.7"},
       {"key": "all-things", "start": "JHN.1.3", "end": "JHN.1.3"},
       {"key": "seen", "start": "ROM.1.20", "end": "ROM.1.20"}
     ]},
@@ -19,7 +20,7 @@
       {"key": "serpent", "start": "GEN.3.1", "end": "GEN.3.7"},
       {"key": "seed", "start": "GEN.3.14", "end": "GEN.3.15"},
       {"key": "one-man", "start": "ROM.5.12", "end": "ROM.5.21"},
-      {"key": "conceived", "start": "PSA.51.5", "end": "PSA.51.5"}
+      {"key": "conceived", "start": "PSA.51.7", "end": "PSA.51.7"}
     ]},
     {"id": "incarnation", "items": [
       {"key": "word", "start": "JHN.1.1", "end": "JHN.1.5"},
@@ -75,7 +76,7 @@
       {"key": "remnant", "start": "ROM.11.1", "end": "ROM.11.6"}
     ]},
     {"id": "the-cross", "items": [
-      {"key": "forsaken", "start": "PSA.22.1", "end": "PSA.22.18"},
+      {"key": "forsaken", "start": "PSA.22.1", "end": "PSA.22.19"},
       {"key": "golgotha", "start": "MAT.27.32", "end": "MAT.27.54"},
       {"key": "paradise", "start": "LUK.23.33", "end": "LUK.23.46"},
       {"key": "finished", "start": "JHN.19.16", "end": "JHN.19.30"},
@@ -237,6 +238,90 @@
       {"key": "publican", "start": "LUK.18.9", "end": "LUK.18.14"},
       {"key": "lowly", "start": "PSA.131.1", "end": "PSA.131.2"},
       {"key": "pride", "start": "PRO.16.18", "end": "PRO.16.19"}
+    ]},
+    {"id": "anxiety", "items": [
+      {"key": "careful", "start": "PHP.4.4", "end": "PHP.4.7"},
+      {"key": "lilies", "start": "MAT.6.25", "end": "MAT.6.34"},
+      {"key": "martha", "start": "LUK.10.38", "end": "LUK.10.42"},
+      {"key": "burden", "start": "PSA.55.23", "end": "PSA.55.23"},
+      {"key": "fret", "start": "PSA.37.1", "end": "PSA.37.7"},
+      {"key": "comforts", "start": "PSA.94.19", "end": "PSA.94.19"}
+    ]},
+    {"id": "fear", "items": [
+      {"key": "shadow", "start": "PSA.23.4", "end": "PSA.23.4"},
+      {"key": "light", "start": "PSA.27.1", "end": "PSA.27.3"},
+      {"key": "trust", "start": "PSA.56.4", "end": "PSA.56.5"},
+      {"key": "shelter", "start": "PSA.91.1", "end": "PSA.91.6"},
+      {"key": "with-you", "start": "ISA.41.10", "end": "ISA.41.10"},
+      {"key": "sparrows", "start": "MAT.10.28", "end": "MAT.10.31"},
+      {"key": "storm", "start": "MRK.4.35", "end": "MRK.4.41"},
+      {"key": "perfect-love", "start": "1JN.4.18", "end": "1JN.4.18"}
+    ]},
+    {"id": "hope", "items": [
+      {"key": "downcast", "start": "PSA.42.6", "end": "PSA.42.6"},
+      {"key": "watchmen", "start": "PSA.130.5", "end": "PSA.130.8"},
+      {"key": "eagles", "start": "ISA.40.28", "end": "ISA.40.31"},
+      {"key": "not-ashamed", "start": "ROM.5.3", "end": "ROM.5.5"},
+      {"key": "unseen", "start": "ROM.8.24", "end": "ROM.8.25"},
+      {"key": "god-of-hope", "start": "ROM.15.13", "end": "ROM.15.13"},
+      {"key": "anchor", "start": "HEB.6.18", "end": "HEB.6.20"}
+    ]},
+    {"id": "healing", "items": [
+      {"key": "diseases", "start": "PSA.103.1", "end": "PSA.103.5"},
+      {"key": "stripes", "start": "ISA.53.4", "end": "ISA.53.5"},
+      {"key": "leper", "start": "MAT.8.1", "end": "MAT.8.4"},
+      {"key": "hem", "start": "MRK.5.25", "end": "MRK.5.34"},
+      {"key": "roof", "start": "LUK.5.17", "end": "LUK.5.26"},
+      {"key": "born-blind", "start": "JHN.9.1", "end": "JHN.9.7"},
+      {"key": "gate", "start": "ACT.3.1", "end": "ACT.3.10"}
+    ]},
+    {"id": "grief", "items": [
+      {"key": "job", "start": "JOB.1.20", "end": "JOB.1.22"},
+      {"key": "morning", "start": "PSA.30.6", "end": "PSA.30.6"},
+      {"key": "brokenhearted", "start": "PSA.34.19", "end": "PSA.34.19"},
+      {"key": "mourn", "start": "MAT.5.4", "end": "MAT.5.4"},
+      {"key": "wept", "start": "JHN.11.32", "end": "JHN.11.36"},
+      {"key": "no-more", "start": "REV.21.3", "end": "REV.21.4"}
+    ]},
+    {"id": "death", "items": [
+      {"key": "dust", "start": "ECC.12.7", "end": "ECC.12.7"},
+      {"key": "today", "start": "LUK.23.39", "end": "LUK.23.43"},
+      {"key": "resurrection-life", "start": "JHN.11.25", "end": "JHN.11.26"},
+      {"key": "the-lords", "start": "ROM.14.7", "end": "ROM.14.9"},
+      {"key": "sting", "start": "1CO.15.54", "end": "1CO.15.57"},
+      {"key": "gain", "start": "PHP.1.21", "end": "PHP.1.24"},
+      {"key": "bondage", "start": "HEB.2.14", "end": "HEB.2.15"}
+    ]},
+    {"id": "doubt", "items": [
+      {"key": "how-long", "start": "PSA.13.1", "end": "PSA.13.6"},
+      {"key": "slipped", "start": "PSA.73.1", "end": "PSA.73.3"},
+      {"key": "john", "start": "MAT.11.2", "end": "MAT.11.6"},
+      {"key": "peter-sinks", "start": "MAT.14.28", "end": "MAT.14.33"},
+      {"key": "unbelief", "start": "MRK.9.20", "end": "MRK.9.24"},
+      {"key": "thomas", "start": "JHN.20.24", "end": "JHN.20.29"}
+    ]},
+    {"id": "anger", "items": [
+      {"key": "soft-answer", "start": "PRO.15.1", "end": "PRO.15.1"},
+      {"key": "slow", "start": "PRO.16.32", "end": "PRO.16.32"},
+      {"key": "cease", "start": "PSA.37.8", "end": "PSA.37.8"},
+      {"key": "brother", "start": "MAT.5.21", "end": "MAT.5.26"},
+      {"key": "vengeance", "start": "ROM.12.17", "end": "ROM.12.21"},
+      {"key": "sun", "start": "EPH.4.26", "end": "EPH.4.27"}
+    ]},
+    {"id": "money", "items": [
+      {"key": "firstfruits", "start": "PRO.3.9", "end": "PRO.3.10"},
+      {"key": "never-satisfied", "start": "ECC.5.9", "end": "ECC.5.11"},
+      {"key": "treasures", "start": "MAT.6.19", "end": "MAT.6.24"},
+      {"key": "needle", "start": "MRK.10.17", "end": "MRK.10.27"},
+      {"key": "barns", "start": "LUK.12.13", "end": "LUK.12.21"},
+      {"key": "content", "start": "PHP.4.11", "end": "PHP.4.13"}
+    ]},
+    {"id": "thankfulness", "items": [
+      {"key": "enter", "start": "PSA.100.1", "end": "PSA.100.5"},
+      {"key": "benefits", "start": "PSA.103.1", "end": "PSA.103.5"},
+      {"key": "ten-lepers", "start": "LUK.17.11", "end": "LUK.17.19"},
+      {"key": "always", "start": "EPH.5.18", "end": "EPH.5.20"},
+      {"key": "hearts", "start": "COL.3.15", "end": "COL.3.17"}
     ]}
   ]
 }

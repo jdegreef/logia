@@ -1,0 +1,609 @@
+{
+ "work": "calvin-joshua",
+ "book": "JOS",
+ "citations": [
+  {
+   "in": "calvin-joshua.JOS.1.5.1",
+   "at": 969,
+   "text": "Hebrews 13:5",
+   "start": "HEB.13.5",
+   "end": "HEB.13.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.1.16.1",
+   "at": 238,
+   "text": "2 Corinthians 9:7",
+   "start": "2CO.9.7",
+   "end": "2CO.9.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.1.16.1",
+   "at": 806,
+   "text": "Psalm 95:8-11",
+   "start": "PSA.95.8",
+   "end": "PSA.95.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.2.1.1",
+   "at": 576,
+   "text": "Deuteronomy 1:22",
+   "start": "DEU.1.22",
+   "end": "DEU.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.2.1.1",
+   "at": 696,
+   "text": "Numbers 13:4",
+   "start": "NUM.13.4",
+   "end": "NUM.13.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.2.4.1",
+   "at": 1410,
+   "text": "Hebrews 11:31",
+   "start": "HEB.11.31",
+   "end": "HEB.11.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.2.4.1",
+   "at": 1425,
+   "text": "James 2:25",
+   "start": "JAS.2.25",
+   "end": "JAS.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.2.7.1",
+   "at": 1380,
+   "text": "James 2:25",
+   "start": "JAS.2.25",
+   "end": "JAS.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.2.7.1",
+   "at": 1392,
+   "text": "Hebrews 11:31",
+   "start": "HEB.11.31",
+   "end": "HEB.11.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.2.12.2",
+   "at": 201,
+   "text": "Hebrews 11:1",
+   "start": "HEB.11.1",
+   "end": "HEB.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.3.4.1",
+   "at": 100,
+   "text": "Numbers 4:15",
+   "start": "NUM.4.15",
+   "end": "NUM.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.3.10.2",
+   "at": 90,
+   "text": "Psalm 138:8",
+   "start": "PSA.138.8",
+   "end": "PSA.138.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.4.24.1",
+   "at": 556,
+   "text": "Deuteronomy 32:31",
+   "start": "DEU.32.31",
+   "end": "DEU.32.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.2.2",
+   "at": 475,
+   "text": "Genesis 17:14",
+   "start": "GEN.17.14",
+   "end": "GEN.17.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.10.1",
+   "at": 611,
+   "text": "Exodus 12:42",
+   "start": "EXO.12.42",
+   "end": "EXO.12.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.13.3",
+   "at": 518,
+   "text": "1 Corinthians 10:4",
+   "start": "1CO.10.4",
+   "end": "1CO.10.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.13.3",
+   "at": 666,
+   "text": "Exodus 33:2-3",
+   "start": "EXO.33.2",
+   "end": "EXO.33.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.15.1",
+   "at": 189,
+   "text": "Exodus 3:5",
+   "start": "EXO.3.5",
+   "end": "EXO.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.15.1",
+   "at": 451,
+   "text": "Genesis 28:17",
+   "start": "GEN.28.17",
+   "end": "GEN.28.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.15.1",
+   "at": 1294,
+   "text": "Psalm 95:11",
+   "start": "PSA.95.11",
+   "end": "PSA.95.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.5.15.1",
+   "at": 1311,
+   "text": "Psalm 132:14",
+   "start": "PSA.132.14",
+   "end": "PSA.132.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.6.26.2",
+   "at": 210,
+   "text": "1 Kings 16:34",
+   "start": "1KI.16.34",
+   "end": "1KI.16.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.7.1.1",
+   "at": 922,
+   "text": "1 Corinthians 5:4-6",
+   "start": "1CO.5.4",
+   "end": "1CO.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.7.9.1",
+   "at": 1198,
+   "text": "Deuteronomy 32:26, 27",
+   "start": "DEU.32.26",
+   "end": "DEU.32.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.7.19.1",
+   "at": 416,
+   "text": "John 9:24",
+   "start": "JHN.9.24",
+   "end": "JHN.9.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.8.29.2",
+   "at": 701,
+   "text": "Deuteronomy 21:23",
+   "start": "DEU.21.23",
+   "end": "DEU.21.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.8.30.3",
+   "at": 428,
+   "text": "Psalm 122:1, 2",
+   "start": "PSA.122.1",
+   "end": "PSA.122.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.9.16.1",
+   "at": 1615,
+   "text": "Psalm 15:4",
+   "start": "PSA.15.4",
+   "end": "PSA.15.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.10.12.1",
+   "at": 806,
+   "text": "Matthew 17:20",
+   "start": "MAT.17.20",
+   "end": "MAT.17.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.10.12.1",
+   "at": 821,
+   "text": "Luke 17:6",
+   "start": "LUK.17.6",
+   "end": "LUK.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.10.14.1",
+   "at": 165,
+   "text": "Isaiah 38:5-8",
+   "start": "ISA.38.5",
+   "end": "ISA.38.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.10.14.1",
+   "at": 595,
+   "text": "the Psalm",
+   "start": "PSA.145.18",
+   "end": "PSA.145.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.10.18.2",
+   "at": 481,
+   "text": "Psalm 149:6-9",
+   "start": "PSA.149.6",
+   "end": "PSA.149.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.10.29.2",
+   "at": 1482,
+   "text": "1 Thessalonians 5:3",
+   "start": "1TH.5.3",
+   "end": "1TH.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.10.29.2",
+   "at": 1794,
+   "text": "Jeremiah 24:2",
+   "start": "JER.24.2",
+   "end": "JER.24.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.6.2",
+   "at": 1361,
+   "text": "Deuteronomy 17:16",
+   "start": "DEU.17.16",
+   "end": "DEU.17.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.6.2",
+   "at": 1613,
+   "text": "Psalm 20:7",
+   "start": "PSA.20.8",
+   "end": "PSA.20.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.16.1",
+   "at": 240,
+   "text": "Psalm 44:3",
+   "start": "PSA.44.4",
+   "end": "PSA.44.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.16.1",
+   "at": 753,
+   "text": "Joshua 11:21",
+   "start": "JOS.11.21",
+   "end": "JOS.11.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.16.1",
+   "at": 1065,
+   "text": "Joshua 11:17",
+   "start": "JOS.11.17",
+   "end": "JOS.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.18.1",
+   "at": 864,
+   "text": "Deuteronomy 7:22",
+   "start": "DEU.7.22",
+   "end": "DEU.7.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.19.1",
+   "at": 343,
+   "text": "Exodus 23:32",
+   "start": "EXO.23.32",
+   "end": "EXO.23.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.11.19.1",
+   "at": 357,
+   "text": "Deuteronomy 7:2",
+   "start": "DEU.7.2",
+   "end": "DEU.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.12.1.1",
+   "at": 652,
+   "text": "Genesis 12:7",
+   "start": "GEN.12.7",
+   "end": "GEN.12.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.12.1.1",
+   "at": 666,
+   "text": "Genesis 13:15",
+   "start": "GEN.13.15",
+   "end": "GEN.13.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.12.1.1",
+   "at": 681,
+   "text": "Genesis 15:18",
+   "start": "GEN.15.18",
+   "end": "GEN.15.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.13.2.1",
+   "at": 611,
+   "text": "Philippians 3:14",
+   "start": "PHP.3.14",
+   "end": "PHP.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.13.2.2",
+   "at": 1262,
+   "text": "Acts 8:26",
+   "start": "ACT.8.26",
+   "end": "ACT.8.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.15.20.1",
+   "at": 1152,
+   "text": "Genesis 49:7",
+   "start": "GEN.49.7",
+   "end": "GEN.49.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.18.1.2",
+   "at": 1055,
+   "text": "Psalm 122:2",
+   "start": "PSA.122.2",
+   "end": "PSA.122.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.18.11.2",
+   "at": 326,
+   "text": "Genesis 28:19",
+   "start": "GEN.28.19",
+   "end": "GEN.28.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.19.1.1",
+   "at": 215,
+   "text": "Genesis 49:7",
+   "start": "GEN.49.7",
+   "end": "GEN.49.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.19.10.1",
+   "at": 996,
+   "text": "Genesis 49:13-15",
+   "start": "GEN.49.13",
+   "end": "GEN.49.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.19.10.2",
+   "at": 219,
+   "text": "Genesis 49:20",
+   "start": "GEN.49.20",
+   "end": "GEN.49.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.22.10.2",
+   "at": 53,
+   "text": "Exodus 20:24",
+   "start": "EXO.20.24",
+   "end": "EXO.20.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.22.10.2",
+   "at": 1000,
+   "text": "1 Corinthians 6:12",
+   "start": "1CO.6.12",
+   "end": "1CO.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.22.10.2",
+   "at": 1020,
+   "text": "1 Corinthians 10:23",
+   "start": "1CO.10.23",
+   "end": "1CO.10.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.22.16.1",
+   "at": 663,
+   "text": "1 Samuel 15:22",
+   "start": "1SA.15.22",
+   "end": "1SA.15.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.22.26.1",
+   "at": 508,
+   "text": "Exodus 20:4",
+   "start": "EXO.20.4",
+   "end": "EXO.20.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.22.26.1",
+   "at": 521,
+   "text": "Leviticus 26:1",
+   "start": "LEV.26.1",
+   "end": "LEV.26.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.22.26.1",
+   "at": 537,
+   "text": "Deuteronomy 5:8",
+   "start": "DEU.5.8",
+   "end": "DEU.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.23.1.1",
+   "at": 1127,
+   "text": "2 Peter 1:15",
+   "start": "2PE.1.15",
+   "end": "2PE.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.23.6.1",
+   "at": 1099,
+   "text": "Deuteronomy 5:32",
+   "start": "DEU.5.32",
+   "end": "DEU.5.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.23.7.1",
+   "at": 640,
+   "text": "2 Corinthians 6:14",
+   "start": "2CO.6.14",
+   "end": "2CO.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.23.14.1",
+   "at": 94,
+   "text": "Hebrews 9:27",
+   "start": "HEB.9.27",
+   "end": "HEB.9.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.24.8.1",
+   "at": 1109,
+   "text": "Deuteronomy 7:20",
+   "start": "DEU.7.20",
+   "end": "DEU.7.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-joshua.JOS.24.8.1",
+   "at": 1790,
+   "text": "the 44th Psalm",
+   "start": "PSA.44.4",
+   "end": "PSA.44.4",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

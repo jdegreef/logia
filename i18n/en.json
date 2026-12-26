@@ -62,7 +62,7 @@
     "rules": "Editorial rules",
     "rules_note": "How texts get in, and each one's rights",
     "readings": "Readings for the church year",
-    "readings_note": "The coming Sundays, and the great days from John",
+    "readings_note": "The coming Sundays, and the great days of the church year",
     "collection_i-am": "The “I am” sayings",
     "collection_i-am_note": "Seven sayings in John, with their commentary",
     "collection_signs": "The signs in John",
@@ -450,6 +450,11 @@
     "go": "Go",
     "try": "Try",
     "ui": {
+      "topic": "Topic",
+      "english": "{ref} in most English Bibles",
+      "ours": "as Logia numbers it",
+      "ask": ["what", "how", "why", "when", "where", "who", "which", "is", "are", "was", "were", "does", "do", "did", "can", "could", "should", "will", "would", "may", "must", "has", "have"],
+      "stop": ["what", "how", "why", "when", "where", "who", "which", "is", "are", "was", "were", "does", "do", "did", "can", "could", "should", "will", "would", "may", "must", "has", "have", "the", "a", "an", "of", "to", "in", "on", "for", "from", "by", "with", "about", "at", "and", "or", "it", "i", "me", "my", "we", "us", "our", "you", "your", "he", "his", "they", "there", "that", "this", "if", "be", "been", "bible", "scripture", "scriptures", "christian", "christians", "say", "says", "said", "teach", "teaches", "mean", "means", "meaning", "verse", "verses", "get", "someone"],
       "verse": "Verse",
       "chapter": "Chapter",
       "book": "{n} chapters",
@@ -1449,6 +1454,12 @@
     "and": " and ",
     "description": "What {names} said on {ref}, “{text}”, word for word from public-domain editions.",
     "description_gap": "What {names} said on {ref}, a verse the oldest manuscripts leave out, word for word from public-domain editions.",
+    "numbered": "{ref} is {english} in most English Bibles.",
+    "numbered_title": "{ref} is the psalm’s title, which most English Bibles leave without a number.",
+    "numbered_theirs": "Looking for the verse they number {ref}, {words}? It is {link} here.",
+    "glance": "In their own words",
+    "glance_quoting": "{name}, quoting {who}",
+    "glance_all": "Read all {n} voices in full ↓",
     "lead": "{n} commentators in Logia comment on {ref}, from {first} ({first_dates}) to {last} ({last_dates}): {names}.",
     "lead_one": "{name} ({dates}) comments on {ref} in Logia.",
     "contents": "On this page",
@@ -2185,6 +2196,7 @@
     "voices_note": "All of them, in the order they died, each by the opening words of what they say. Logia chooses none of them, and publishes a page like this only when they come from enough traditions to be fair.",
     "families_label": "How many of them come from each tradition",
     "on": "On {ref} · {n} excerpts on the passage",
+    "on_one": "On {ref} · 1 excerpt on the passage",
     "count": "{n} commentators",
     "index_title": "Where the churches read a passage differently",
     "index_dek": "Passages that Catholic, Orthodox and Protestant Christians read differently: a short note on how the readings differ, then every commentator in Logia on the passage, in their own words.",
@@ -2634,6 +2646,7 @@
     "family_god": "God and Christ",
     "family_salvation": "Sin and salvation",
     "family_church": "The church and the sacraments",
+    "family_need": "In time of need",
     "family_life": "The Christian life",
     "eyebrow": "Topics",
     "on_verse": "Topics:",
@@ -2653,6 +2666,7 @@
       "heading": "Creation",
       "dek": "God creating the heavens and the earth in Genesis, humankind made in God's image, the heavens declaring his glory, the Word through whom all things were made, and creation as witness.",
       "note": "",
+      "words": "made the world, maker, beginning of the world, image of god",
       "items": {
         "beginning": "In the beginning",
         "image": "In our image, after our likeness",
@@ -2666,6 +2680,7 @@
       "heading": "The fall and sin",
       "dek": "The serpent and the first sin in Genesis, the promise of the woman's seed, sin and death through one man in Romans, and David's confession that he was sinful from birth.",
       "note": "Genesis 3:15 is read by some as the first promise of a redeemer and by others more plainly; the commentators differ.",
+      "words": "adam and eve, original sin, garden of eden, serpent",
       "items": {
         "serpent": "The serpent and the fruit",
         "seed": "Her seed shall bruise your head",
@@ -2677,6 +2692,7 @@
       "heading": "The Incarnation",
       "dek": "The Word who was with God becomes flesh: the opening of John, the birth of Jesus in Matthew and Luke, and Paul on the Son born of David's line.",
       "note": "",
+      "words": "word became flesh, birth of jesus, christmas, virgin birth, jesus god and man",
       "items": {
         "word": "In the beginning was the Word",
         "flesh": "The Word became flesh",
@@ -2690,6 +2706,7 @@
       "heading": "New birth and adoption",
       "dek": "Being born of God, born from above, raised to new life, and made God's children: John and Romans.",
       "note": "",
+      "words": "born again, born from above, regeneration, conversion",
       "items": {
         "children": "Born not of blood, but of God",
         "nicodemus": "You must be born from above",
@@ -2701,6 +2718,7 @@
       "heading": "Baptism",
       "dek": "The baptism of Jesus in Matthew and Luke, being born of water and the Spirit, baptism into Christ's death, and the command to baptize the nations.",
       "note": "Whether John 3:5 speaks of baptism is itself read differently by the commentators.",
+      "words": "baptize, baptized, baptised, infant baptism, christening",
       "items": {
         "jordan": "Jesus is baptized in the Jordan",
         "water-spirit": "Born of water and the Spirit",
@@ -2713,6 +2731,7 @@
       "heading": "The Lord's Supper",
       "dek": "Jesus's words over the bread and the cup at the Last Supper in Matthew and Luke, and his words on eating his flesh in John 6.",
       "note": "Whether John 6 speaks of the Lord's Supper is itself read differently by the commentators.",
+      "words": "communion, eucharist, mass, last supper, bread and wine, real presence",
       "items": {
         "supper": "This is my body",
         "bread": "Whoever eats my flesh",
@@ -2723,6 +2742,7 @@
       "heading": "Justification and faith",
       "dek": "Abraham's faith counted as righteousness in Genesis, and Paul's words in Romans on the righteousness of God, being justified by faith, and peace with God.",
       "note": "",
+      "words": "justified, saved by faith, faith and works, faith alone",
       "items": {
         "gospel": "The righteous shall live by faith",
         "apart": "The righteousness of God apart from the law",
@@ -2735,6 +2755,7 @@
       "heading": "The law and grace",
       "dek": "Jesus on fulfilling the law, John on the law given through Moses, and Paul on what the law does.",
       "note": "",
+      "words": "grace, the law, law of moses, commandments, ten commandments",
       "items": {
         "fulfil": "Not to abolish but to fulfil",
         "moses": "The law through Moses, grace and truth through Jesus Christ",
@@ -2747,6 +2768,7 @@
       "heading": "Election and predestination",
       "dek": "The passages on God's choosing: those the Father gives to the Son, those he foreknew, Jacob and Esau, and the remnant chosen by grace.",
       "note": "",
+      "words": "predestination, predestined, chosen, free will, foreknowledge",
       "items": {
         "given": "All that the Father gives me",
         "foreknew": "Those he foreknew he predestined",
@@ -2758,6 +2780,7 @@
       "heading": "The cross",
       "dek": "Psalm 22, the crucifixion in Matthew, Luke and John, and Paul on Christ's death for sinners.",
       "note": "",
+      "words": "crucifixion, atonement, why did jesus die, good friday, blood of christ",
       "items": {
         "golgotha": "The crucifixion",
         "finished": "It is finished",
@@ -2771,6 +2794,7 @@
       "heading": "The resurrection of Jesus",
       "dek": "The empty tomb in Matthew and John, the road to Emmaus, Thomas, and Paul on Christ raised for our justification.",
       "note": "",
+      "words": "rose from the dead, easter, risen, empty tomb",
       "items": {
         "tomb": "He is not here, he is risen",
         "mary": "Mary Magdalene at the tomb",
@@ -2784,6 +2808,7 @@
       "heading": "The Holy Spirit",
       "dek": "Jesus's promise of the Spirit in John's farewell discourse, the Spirit breathed on the disciples, and Paul on the Spirit who dwells in believers.",
       "note": "",
+      "words": "holy ghost, spirit of god, pentecost, gifts of the spirit",
       "items": {
         "helper": "Another Helper",
         "teach": "He will teach you all things",
@@ -2797,6 +2822,7 @@
       "heading": "Prayer",
       "dek": "The Lord's Prayer in Matthew and Luke, asking and seeking, the persistent widow, praying in Jesus's name, Jesus's own prayer in John 17, and the Spirit who helps us pray.",
       "note": "",
+      "words": "pray, praying, how to pray, lord's prayer",
       "items": {
         "lords-prayer": "The Lord's Prayer",
         "ask": "Ask, seek, knock",
@@ -2811,6 +2837,7 @@
       "heading": "The commandment to love",
       "dek": "Love of enemies, the greatest commandment, the good Samaritan, Jesus's new commandment, and love as the fulfilling of the law.",
       "note": "",
+      "words": "charity, love your neighbor, love your neighbour, love your enemies",
       "items": {
         "enemies": "Love your enemies",
         "greatest": "The greatest commandment",
@@ -2824,6 +2851,7 @@
       "heading": "Peter",
       "dek": "Simon named Cephas, the call by the lake, the rock and the keys of the kingdom, Jesus's prayer for Peter, and Peter restored after the resurrection.",
       "note": "Catholic, Orthodox and Protestant readers understand the rock and the keys differently; every commentator in Logia on each passage is here.",
+      "words": "pope, papacy, the rock, keys of the kingdom",
       "items": {
         "cephas": "You shall be called Cephas",
         "rock": "On this rock",
@@ -2836,6 +2864,7 @@
       "heading": "Repentance and forgiveness",
       "dek": "David's prayer for mercy in Psalm 51, the blessing of forgiven sin in Psalm 32, the prodigal son, the Pharisee and the tax collector, and forgiving seventy times seven.",
       "note": "",
+      "words": "repent, confession, turning back",
       "items": {
         "miserere": "Have mercy on me, O God",
         "blessed": "Blessed is the one whose sin is forgiven",
@@ -2848,6 +2877,7 @@
       "heading": "The Good Shepherd",
       "dek": "The Lord is my shepherd in Psalm 23, the lost sheep in Luke, the good shepherd who lays down his life in John, and Peter told to feed the sheep.",
       "note": "",
+      "words": "good shepherd, lost sheep",
       "items": {
         "psalm-23": "The Lord is my shepherd",
         "lost-sheep": "The lost sheep",
@@ -2859,6 +2889,7 @@
       "heading": "Faith",
       "dek": "Faith as the assurance of things hoped for in Hebrews 11, Abraham who believed against hope, living by faith in the Son of God, faith like a mustard seed, the apostles' “increase our faith”, and Thomas who doubted.",
       "note": "",
+      "words": "believe, believing, trust in god",
       "items": {
         "hoped-for": "The assurance of things hoped for",
         "abraham": "Abraham believed against hope",
@@ -2872,6 +2903,7 @@
       "heading": "Suffering",
       "dek": "Job blessing God after his losses, tribulation that works patience, the sufferings of this present time, the Lord's discipline of his children in Hebrews 12, and the blessing on the persecuted.",
       "note": "",
+      "words": "pain, trials, persecution, why does god allow suffering, evil",
       "items": {
         "job-loses": "The Lord gave, and the Lord has taken away",
         "tribulation": "Tribulation works patience",
@@ -2884,6 +2916,7 @@
       "heading": "Wisdom",
       "dek": "The fear of the Lord as the beginning of knowledge in Proverbs, wisdom beside God at the creation, the end of the matter in Ecclesiastes, and Jesus growing in wisdom.",
       "note": "Whether Wisdom in Proverbs 8 speaks of Christ is itself read differently by the commentators.",
+      "words": "wise, understanding, guidance, decisions, fear of the lord",
       "items": {
         "fear-of-the-lord": "The fear of the Lord is the beginning of knowledge",
         "wisdom-at-creation": "Wisdom at the creation",
@@ -2896,6 +2929,7 @@
       "heading": "Marriage",
       "dek": "The man and the woman made one flesh in Genesis, Jesus on marriage and divorce in Matthew 19, the wedding at Cana, the worthy woman of Proverbs 31, and love as strong as death in the Song of Songs.",
       "note": "",
+      "words": "divorce, remarriage, husband, wife, wedding, adultery",
       "items": {
         "helper": "It is not good for the man to be alone",
         "one-flesh": "What God has joined together",
@@ -2908,6 +2942,7 @@
       "heading": "The Trinity",
       "dek": "The Father, the Son and the Spirit in the Gospels and Paul: the Word who was with God, the voice and the dove at the Jordan, the Advocate the Father sends, and baptism in the one name.",
       "note": "Where the Spirit proceeds from (John 15:26) is read differently by the Eastern and Western churches.",
+      "words": "trinity, father son and holy spirit, three persons, is jesus god",
       "items": {
         "name": "Baptizing them in the name of the Father, the Son and the Holy Spirit",
         "word": "The Word was with God, and the Word was God",
@@ -2922,6 +2957,7 @@
       "heading": "Christ's return",
       "dek": "The Son of Man coming on the clouds, the judgment of the nations, a place prepared in the Father's house, and seeing him as he is.",
       "note": "",
+      "words": "second coming, end times, return of christ, last days, judgment day, judgement day, rapture",
       "items": {
         "clouds": "The Son of Man coming on the clouds",
         "throne": "When the Son of Man comes in his glory",
@@ -2935,6 +2971,7 @@
       "heading": "Children of God",
       "dek": "Adoption in John, Paul, Hebrews and 1 John: the right to become God's children, the Spirit of adoption, the Son sent in the fullness of time, and the discipline of a father.",
       "note": "",
+      "words": "children of god, sons of god",
       "items": {
         "children": "The right to become children of God",
         "spirit-of-adoption": "The Spirit of adoption",
@@ -2947,6 +2984,7 @@
       "heading": "Forgiveness",
       "dek": "God's forgiveness and ours: the blessing of the forgiven in the Psalms, sins like scarlet made white, the Lord's Prayer, seventy times seven, the prodigal's father, the prayer from the cross, and confession.",
       "note": "",
+      "words": "forgive, forgiven, forgiving, mercy, pardon",
       "items": {
         "blessed": "Blessed is the one whose sin is forgiven",
         "scarlet": "Though your sins are like scarlet",
@@ -2962,6 +3000,7 @@
       "heading": "Mary, the mother of Jesus",
       "dek": "The passages on Mary: the angel's greeting, her visit to Elizabeth, the Magnificat, the virgin birth in Matthew, the wedding at Cana, and Mary at the cross.",
       "note": "Catholic, Orthodox and Protestant commentators read these passages differently, on Mary's place and on Matthew 1:25; each is shown in their own words.",
+      "words": "mother of jesus, mother of god, virgin mary",
       "items": {
         "annunciation": "The angel's greeting",
         "visitation": "Mary visits Elizabeth",
@@ -2975,6 +3014,7 @@
       "heading": "Sin",
       "dek": "Where sin begins in Genesis, all have sinned, sin entering by one man, the wages of sin, the struggle of Romans 7, and the confession of sin.",
       "note": "How sin passes from Adam (Romans 5:12) and whose struggle Romans 7 describes are read differently by the commentators.",
+      "words": "sins, temptation, unforgivable sin",
       "items": {
         "first": "The serpent and the fruit",
         "all-have": "All have sinned",
@@ -2988,6 +3028,7 @@
       "heading": "The church",
       "dek": "The church in Scripture: the rock of Matthew 16, two or three gathered, the first church in Acts, one body with many members, the vine and the branches, and Christ's prayer that they may be one.",
       "note": "What the rock of Matthew 16:18 is, and what it means for the church, are read differently by the commentators.",
+      "words": "body of christ, church",
       "items": {
         "rock": "Upon this rock",
         "gathered": "Where two or three are gathered",
@@ -3001,6 +3042,7 @@
       "heading": "Angels",
       "dek": "Angels in Scripture: the charge given over us in Psalm 91, Gabriel, the angels and the shepherds, the angels of the little ones, ministering spirits, and strangers who were angels.",
       "note": "",
+      "words": "angel, demons, guardian angel",
       "items": {
         "charge": "He shall give his angels charge",
         "gabriel": "The angel Gabriel was sent",
@@ -3014,6 +3056,7 @@
       "heading": "Heaven",
       "dek": "What the commentators say of heaven: many mansions, paradise today, a better country, face to face, the change at the last trumpet, and seeing him as he is.",
       "note": "",
+      "words": "new jerusalem, eternal life, hell, life after death, afterlife",
       "items": {
         "mansions": "In my Father's house are many mansions",
         "paradise": "Today you will be with me in paradise",
@@ -3027,6 +3070,7 @@
       "heading": "Humility",
       "dek": "Humility in Scripture: the poor in spirit, becoming as a little child, the washing of feet, the Pharisee and the publican, a quieted soul, and pride before a fall.",
       "note": "",
+      "words": "humble, pride, proud, meekness",
       "items": {
         "poor-in-spirit": "Blessed are the poor in spirit",
         "child": "Become as little children",
@@ -3034,6 +3078,150 @@
         "publican": "God be merciful to me a sinner",
         "lowly": "My heart is not haughty",
         "pride": "Pride goes before destruction"
+      }
+    },
+    "anxiety": {
+      "heading": "Anxiety and worry",
+      "dek": "Do not worry about tomorrow, bring your requests to God, and hand over what weighs on you: Jesus, Paul and the Psalms on an anxious heart.",
+      "note": "",
+      "words": "anxious, worry, worried, worrying, worries, stress, stressed, overwhelmed, peace of mind",
+      "items": {
+        "careful": "Do not worry about anything",
+        "lilies": "Consider the lilies",
+        "martha": "Martha, anxious about many things",
+        "burden": "Cast your burden on the Lord",
+        "fret": "Do not fret",
+        "comforts": "When worries crowd in"
+      }
+    },
+    "fear": {
+      "heading": "Fear",
+      "dek": "The valley of the shadow of death, the Lord my light, the sparrows, and the storm on the lake: what Scripture says to people who are afraid.",
+      "note": "",
+      "words": "afraid, scared, frightened, courage, be strong, fearful, terror, protection, safety",
+      "items": {
+        "shadow": "Through the valley of the shadow of death",
+        "light": "The Lord is my light; whom shall I fear?",
+        "trust": "When I am afraid, I will trust",
+        "shelter": "In the shelter of the Most High",
+        "with-you": "Do not be afraid, for I am with you",
+        "sparrows": "Worth more than many sparrows",
+        "storm": "Jesus calms the storm",
+        "perfect-love": "Perfect love casts out fear"
+      }
+    },
+    "hope": {
+      "heading": "Hope",
+      "dek": "Hope when the soul is bent low, waiting for the Lord, and hope for what is not yet seen: the Psalms, Isaiah, Romans and Hebrews.",
+      "note": "",
+      "words": "hopeless, discouraged, discouragement, depression, depressed, despair, waiting on god, strength",
+      "items": {
+        "downcast": "Why are you cast down, my soul?",
+        "watchmen": "More than watchmen for the morning",
+        "eagles": "They will rise up on wings like eagles",
+        "not-ashamed": "Hope does not put us to shame",
+        "unseen": "Hope for what we do not see",
+        "god-of-hope": "May the God of hope fill you",
+        "anchor": "An anchor of the soul"
+      }
+    },
+    "healing": {
+      "heading": "Healing and illness",
+      "dek": "The Lord who heals, the servant who bore our sicknesses, and the sick whom Jesus and his apostles made well.",
+      "note": "",
+      "words": "heal, healed, heals, sick, sickness, illness, disease, ill, health, miracles, cancer",
+      "items": {
+        "diseases": "Who heals all your diseases",
+        "stripes": "By his wounds we are healed",
+        "leper": "A leper is made clean",
+        "hem": "The woman who touched his cloak",
+        "roof": "The paralysed man let down through the roof",
+        "born-blind": "The man born blind",
+        "gate": "The lame man at the temple gate"
+      }
+    },
+    "grief": {
+      "heading": "Grief and mourning",
+      "dek": "Job in his loss, weeping that lasts for the night, Jesus at the tomb of Lazarus, and every tear wiped away.",
+      "note": "",
+      "words": "grieving, grieve, mourn, mourning, loss, bereavement, bereaved, sadness, sad, sorrow, comfort, funeral, broken heart, brokenhearted, loss of a loved one",
+      "items": {
+        "job": "The Lord gave, and the Lord has taken away",
+        "morning": "Joy comes with the morning",
+        "brokenhearted": "Near to the brokenhearted",
+        "mourn": "Blessed are those who mourn",
+        "wept": "Jesus wept",
+        "no-more": "No more mourning, no crying, no pain"
+      }
+    },
+    "death": {
+      "heading": "Death and dying",
+      "dek": "The dust and the spirit, the thief on the cross, the resurrection and the life, and death swallowed up in victory.",
+      "note": "",
+      "words": "dying, die, dead, fear of death, fear of dying, what happens when we die, funeral",
+      "items": {
+        "dust": "The dust returns to the earth",
+        "today": "Today you will be with me in paradise",
+        "resurrection-life": "I am the resurrection and the life",
+        "the-lords": "Living or dying, we are the Lord's",
+        "sting": "Death, where is your sting?",
+        "gain": "To live is Christ, to die is gain",
+        "bondage": "Freed from the fear of death"
+      }
+    },
+    "doubt": {
+      "heading": "Doubt",
+      "dek": "How long, Lord? John the Baptist's question from prison, Peter sinking, a father's “help my unbelief”, and Thomas.",
+      "note": "",
+      "words": "doubts, doubting, unbelief, losing faith, lost my faith, god feels distant, silence of god, questioning",
+      "items": {
+        "how-long": "How long, O Lord?",
+        "slipped": "My feet had almost slipped",
+        "john": "Are you the one who is to come?",
+        "peter-sinks": "Peter begins to sink",
+        "unbelief": "Help my unbelief",
+        "thomas": "Thomas and the risen Jesus"
+      }
+    },
+    "anger": {
+      "heading": "Anger",
+      "dek": "A gentle answer, being slow to anger, being reconciled to a brother, and not letting the sun go down on your wrath.",
+      "note": "",
+      "words": "angry, wrath, rage, temper, revenge, vengeance, resentment, bitterness",
+      "items": {
+        "soft-answer": "A gentle answer turns away wrath",
+        "slow": "Better slow to anger than mighty",
+        "cease": "Cease from anger",
+        "brother": "Angry with a brother",
+        "vengeance": "Never avenge yourselves",
+        "sun": "Do not let the sun go down on your anger"
+      }
+    },
+    "money": {
+      "heading": "Money and possessions",
+      "dek": "Treasure in heaven, the rich young man, the barns, and being content with much or little.",
+      "note": "",
+      "words": "wealth, riches, rich, poor, poverty, greed, tithe, tithing, giving, debt, possessions, contentment, content, treasure",
+      "items": {
+        "firstfruits": "Honour the Lord with your wealth",
+        "never-satisfied": "Whoever loves money never has enough",
+        "treasures": "Treasures in heaven",
+        "needle": "A camel through the eye of a needle",
+        "barns": "The rich man and his barns",
+        "content": "I have learned to be content"
+      }
+    },
+    "thankfulness": {
+      "heading": "Thankfulness",
+      "dek": "Entering his gates with thanksgiving, the one leper who came back, and giving thanks in everything.",
+      "note": "",
+      "words": "thanks, thanksgiving, thankful, gratitude, grateful, give thanks, praise",
+      "items": {
+        "enter": "Enter his gates with thanksgiving",
+        "benefits": "Forget not all his benefits",
+        "ten-lepers": "One of ten came back",
+        "always": "Giving thanks always",
+        "hearts": "Be thankful"
       }
     }
   },
@@ -3156,6 +3344,7 @@
   "scripture_index": {
     "book_description": "Every verse of {book} that {name} cites in {title}: {n} references, each linked to where it is cited.",
     "book_dek": "{n} verses of {book} cited in {title}, each with where it is cited.",
+    "book_dek_one": "1 verse of {book} cited in {title}, with where it is cited.",
     "book_head_title": "Verses of {book} cited by {name} on {books} · Logia",
     "book_h1": "Verses of {book} that {name} cites on {books}",
     "h1": "Scripture index: {name} on {books}",

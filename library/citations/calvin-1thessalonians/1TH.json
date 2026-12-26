@@ -1,0 +1,447 @@
+{
+ "work": "calvin-1thessalonians",
+ "book": "1TH",
+ "citations": [
+  {
+   "in": "calvin-1thessalonians.1TH.1.3.2",
+   "at": 1252,
+   "text": "Romans 8:24",
+   "start": "ROM.8.24",
+   "end": "ROM.8.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.1.6.1",
+   "at": 885,
+   "text": "Exodus 14:13",
+   "start": "EXO.14.13",
+   "end": "EXO.14.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.1.9.2",
+   "at": 1100,
+   "text": "Romans 6:20",
+   "start": "ROM.6.20",
+   "end": "ROM.6.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.1.9.4",
+   "at": 590,
+   "text": "Romans 3:23",
+   "start": "ROM.3.23",
+   "end": "ROM.3.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.1.9.4",
+   "at": 1106,
+   "text": "Hebrews 11:1",
+   "start": "HEB.11.1",
+   "end": "HEB.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.4.2",
+   "at": 104,
+   "text": "Galatians 1:10",
+   "start": "GAL.1.10",
+   "end": "GAL.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.9.1",
+   "at": 449,
+   "text": "1 Corinthians 9:14",
+   "start": "1CO.9.14",
+   "end": "1CO.9.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.9.1",
+   "at": 1386,
+   "text": "2 Corinthians 11:8",
+   "start": "2CO.11.8",
+   "end": "2CO.11.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.11.1",
+   "at": 798,
+   "text": "Acts 20:26",
+   "start": "ACT.20.26",
+   "end": "ACT.20.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.12.1",
+   "at": 405,
+   "text": "Acts 2:37",
+   "start": "ACT.2.37",
+   "end": "ACT.2.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.13.2",
+   "at": 846,
+   "text": "Isaiah 55:11,13",
+   "start": "ISA.55.11",
+   "end": "ISA.55.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.13.2",
+   "at": 846,
+   "text": "Isaiah 55:11,13",
+   "start": "ISA.55.13",
+   "end": "ISA.55.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.13.2",
+   "at": 863,
+   "text": "Jeremiah 23:29",
+   "start": "JER.23.29",
+   "end": "JER.23.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.16.1",
+   "at": 839,
+   "text": "1 Thessalonians 2:15",
+   "start": "1TH.2.15",
+   "end": "1TH.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.16.2",
+   "at": 631,
+   "text": "Romans 11:5",
+   "start": "ROM.11.5",
+   "end": "ROM.11.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.16.2",
+   "at": 952,
+   "text": "Romans 4:15",
+   "start": "ROM.4.15",
+   "end": "ROM.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.16.2",
+   "at": 998,
+   "text": "Romans 12:19",
+   "start": "ROM.12.19",
+   "end": "ROM.12.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.18.1",
+   "at": 76,
+   "text": "Acts 20:3",
+   "start": "ACT.20.3",
+   "end": "ACT.20.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.18.1",
+   "at": 329,
+   "text": "Ephesians 6:12",
+   "start": "EPH.6.12",
+   "end": "EPH.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.2.18.1",
+   "at": 1203,
+   "text": "Romans 1:13",
+   "start": "ROM.1.13",
+   "end": "ROM.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.3.2.1",
+   "at": 532,
+   "text": "Philippians 2:20",
+   "start": "PHP.2.20",
+   "end": "PHP.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.3.2.2",
+   "at": 971,
+   "text": "Hebrews 13:7",
+   "start": "HEB.13.7",
+   "end": "HEB.13.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.3.10.1",
+   "at": 1250,
+   "text": "1 Corinthians 14:14",
+   "start": "1CO.14.14",
+   "end": "1CO.14.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.3.12.1",
+   "at": 539,
+   "text": "Galatians 6:10",
+   "start": "GAL.6.10",
+   "end": "GAL.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.3.12.1",
+   "at": 1371,
+   "text": "1 Timothy 1:5",
+   "start": "1TI.1.5",
+   "end": "1TI.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.1.1",
+   "at": 1213,
+   "text": "Philippians 3:13",
+   "start": "PHP.3.13",
+   "end": "PHP.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.3.2",
+   "at": 591,
+   "text": "Romans 13:14",
+   "start": "ROM.13.14",
+   "end": "ROM.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.6.1",
+   "at": 375,
+   "text": "Jeremiah 5:8",
+   "start": "JER.5.8",
+   "end": "JER.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.9.1",
+   "at": 443,
+   "text": "1 John 2:27",
+   "start": "1JN.2.27",
+   "end": "1JN.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.14.1",
+   "at": 258,
+   "text": "1 Corinthians 15:13",
+   "start": "1CO.15.13",
+   "end": "1CO.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.14.1",
+   "at": 533,
+   "text": "Romans 10:6",
+   "start": "ROM.10.6",
+   "end": "ROM.10.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.16.2",
+   "at": 797,
+   "text": "1 Corinthians 15:36",
+   "start": "1CO.15.36",
+   "end": "1CO.15.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.4.16.2",
+   "at": 1213,
+   "text": "2 Corinthians 5:4",
+   "start": "2CO.5.4",
+   "end": "2CO.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.3.1",
+   "at": 1318,
+   "text": "Matthew 24:37",
+   "start": "MAT.24.37",
+   "end": "MAT.24.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.4.1",
+   "at": 660,
+   "text": "Isaiah 60:2",
+   "start": "ISA.60.2",
+   "end": "ISA.60.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.6.1",
+   "at": 417,
+   "text": "Malachi 4:2",
+   "start": "MAL.3.20",
+   "end": "MAL.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.8.2",
+   "at": 163,
+   "text": "Ephesians 6:14",
+   "start": "EPH.6.14",
+   "end": "EPH.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.10.1",
+   "at": 770,
+   "text": "John 5:24",
+   "start": "JHN.5.24",
+   "end": "JHN.5.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.15.2",
+   "at": 440,
+   "text": "Romans 12:21",
+   "start": "ROM.12.21",
+   "end": "ROM.12.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.16.1",
+   "at": 482,
+   "text": "Philippians 4:4",
+   "start": "PHP.4.4",
+   "end": "PHP.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.16.1",
+   "at": 1247,
+   "text": "Psalm 37:5",
+   "start": "PSA.37.5",
+   "end": "PSA.37.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.16.1",
+   "at": 1262,
+   "text": "Psalm 55:22",
+   "start": "PSA.55.23",
+   "end": "PSA.55.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.16.1",
+   "at": 1311,
+   "text": "1 Peter 5:7",
+   "start": "1PE.5.7",
+   "end": "1PE.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.19.1",
+   "at": 1304,
+   "text": "Hebrews 6:4",
+   "start": "HEB.6.4",
+   "end": "HEB.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.20.1",
+   "at": 597,
+   "text": "1 Corinthians 14:3",
+   "start": "1CO.14.3",
+   "end": "1CO.14.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.21.2",
+   "at": 647,
+   "text": "Ephesians 4:14",
+   "start": "EPH.4.14",
+   "end": "EPH.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.21.3",
+   "at": 809,
+   "text": "Titus 1:11",
+   "start": "TIT.1.11",
+   "end": "TIT.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.21.3",
+   "at": 966,
+   "text": "1 Timothy 3:2",
+   "start": "1TI.3.2",
+   "end": "1TI.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1thessalonians.1TH.5.24.1",
+   "at": 730,
+   "text": "Psalm 138:8",
+   "start": "PSA.138.8",
+   "end": "PSA.138.8",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

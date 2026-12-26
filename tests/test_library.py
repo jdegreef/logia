@@ -918,11 +918,11 @@ class Site(unittest.TestCase):
             self.assertIn(key, data["ui"])
 
     def test_a_chapter_without_commentary_still_reads(self):
-        # The library covers John; 2 Corinthians has no commentary yet.
-        text = self.read(os.path.join("2co", "1", "index.html"))
+        # The library covers John; 1 Timothy has no commentary yet.
+        text = self.read(os.path.join("1ti", "1", "index.html"))
         data = json.loads(re.search(r'id="chapter-data">(.*?)</script>', text, re.S)[1])
         self.assertEqual(data["commentaries"], [])
-        self.assertEqual(data["verses"][-1], 24)
+        self.assertEqual(data["verses"][-1], 20)
 
     def test_the_whole_bible_is_here(self):
         lib = build_site.Library()
@@ -1058,7 +1058,7 @@ class Site(unittest.TestCase):
         text = self.read("jhn/3/index.html")
         self.assertIn('class="lg-in-order"', text)
         self.assertIn('href="/works/westcott/jhn/3/"', text)
-        self.assertNotIn('class="lg-in-order"', self.read("2co/8/index.html"))
+        self.assertNotIn('class="lg-in-order"', self.read("1ti/2/index.html"))
 
     def test_pages_carry_a_share_card_and_data_for_search_engines(self):
         home = self.read("index.html")
@@ -1241,8 +1241,8 @@ class Site(unittest.TestCase):
         for book, chapter, verse in lib.voices_on:
             path = os.path.join(build_site.SITE, book.lower(), str(chapter), str(verse), "index.html")
             self.assertTrue(os.path.isfile(path), (book, chapter, verse))
-        # 2 Corinthians has no commentary, so no verse pages.
-        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "2co", "1", "1")))
+        # 1 Timothy has no commentary, so no verse pages.
+        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "1ti", "1", "1")))
         sitemap = self.sitemap()
         self.assertIn("<loc>https://logia.faith/jhn/3/16/</loc>", sitemap)
         verse_locs = re.findall(r"<loc>https://logia\.faith/jhn/\d+/\d+/</loc>", sitemap)
@@ -1541,13 +1541,13 @@ class Site(unittest.TestCase):
         text = self.read(os.path.join("jhn", "3", "index.html"))
         self.assertIn('href="/jhn/3/16/"', text)
         self.assertIn('id="vpage"', text)
-        self.assertNotIn('id="by-verse"', self.read(os.path.join("2co", "1", "index.html")))
+        self.assertNotIn('id="by-verse"', self.read(os.path.join("1ti", "1", "index.html")))
 
     # --- Search engines and answer engines ---
 
     def test_pages_with_only_the_bible_text_stay_out_of_search(self):
         sitemap = self.sitemap()
-        for page in ("exo/1/index.html", "exo/index.html", "2co/1/index.html"):
+        for page in ("num/1/index.html", "num/index.html", "1ti/1/index.html"):
             self.assertIn('<meta name="robots" content="noindex">', self.read(page), page)
             self.assertNotIn(f"<loc>https://logia.faith/{page[:-len('index.html')]}</loc>", sitemap)
         for page in ("jhn/3/index.html", "jhn/index.html", "rom/8/index.html", "jhn/3/16/index.html"):
@@ -1669,6 +1669,33 @@ class Site(unittest.TestCase):
         self.assertRegex(self.sitemap(), r"<loc>https://logia\.faith/jhn/3/16/</loc><lastmod>\d{4}-\d\d-\d\d</lastmod>")
 
     # --- Topics ---
+
+    def test_a_verse_page_opens_with_three_voices(self):
+        """The first words of three voices stand between the verse and the rest,
+        each copied from an excerpt and linked to it (verse_glance)."""
+        text = self.read(os.path.join("php", "4", "6", "index.html"))
+        glance = re.search(r'<section class="lg-glance".*?</section>', text, re.S)[0]
+        self.assertLess(text.index("lg-glance"), text.index('id="voices"'))
+        quotes = [html.unescape(x) for x in re.findall(r'<p class="lg-glance-q">(.*?)</p>', glance)]
+        self.assertEqual(len(quotes), 3)
+        lib = build_site.Library()
+        words = " ".join(" ".join(c["text"].split()) for c in lib.comments_in("PHP", 4))
+        for q in quotes:
+            self.assertIn(q.rstrip("…").strip(), words)
+        for anchor in re.findall(r'href="#([^"]+)"', glance):
+            self.assertIn(f'id="{anchor}"', text)
+
+    def test_a_psalm_page_says_what_english_bibles_number_it(self):
+        """Psalm 46:10 in English Bibles is 46:11 here: both pages say so, and
+        the search box takes the English number to our page."""
+        self.assertIn("is Psalm 46:10 in most English Bibles", self.read(os.path.join("psa", "46", "11", "index.html")))
+        other = self.read(os.path.join("psa", "46", "10", "index.html"))
+        self.assertIn('href="/psa/46/11/"', re.search(r'<p class="lg-numbering.*?</p>', other, re.S)[0])
+        self.assertNotIn('<p class="lg-numbering', self.read(os.path.join("psa", "23", "1", "index.html")))
+        self.assertEqual(build_site.english_shifts()["PSA.46"][0], [1, 46, 1])
+
+    def test_an_opening_quotation_mark_faces_the_word_after_it(self):
+        self.assertTrue(build_site.chapter_plain("PSA", 46)[11].startswith("\u201cStop"))
 
     def test_topic_passages_are_real_and_their_words_are_in_the_catalog(self):
         lib = build_site.Library()

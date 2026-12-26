@@ -1,0 +1,18 @@
+{
+ "id": "calvin-2corinthians",
+ "author": "calvin",
+ "title": "Commentary on the Epistles of Paul the Apostle to the Corinthians: Second Corinthians",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, translated from the original Latin and collated with the author's French version by John Pringle (his preface to Second Corinthians is dated Elgin, June 1849), 2 vols., Edinburgh, 1848-1849; CCEL edition",
+ "original_language": "Latin",
+ "translation": "Translated by the Rev. John Pringle for the Calvin Translation Society (1849)",
+ "published": 1849,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom40.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "to confirm: death dates of every author, translator and editor named (life + 70 years), John Pringle's (the translator, of Elgin) among them"
+ },
+ "source_kind": "digital",
+ "notes": "2 Corinthians 1–13 are CCEL calcom40 sections vii–xix, a page a printed section; the translator's preface, the dedication and Calvin's argument (iv–vi) are not included. Every comment paragraph is kept, in the order printed: each of Calvin's lemmas (the verse number or the italic words he comments on) opens an entry, with the paragraphs after it; a lemma's comment longer than about 350 words goes on in the next entry. The verse text CCEL prints in a table at the head of each section, in English and Latin, and the line that closes the book are left out. Headings are Calvin's lemmas. The script is scripts/extract/nine/build_calvin.py.",
+ "status": "ai_draft"
+}

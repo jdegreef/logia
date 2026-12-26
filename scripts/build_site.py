@@ -1890,6 +1890,34 @@ def number_runs(ns):
 
 
 @functools.lru_cache(maxsize=None)
+def english_shifts():
+    """{"PSA.46": [[1, 46, 1]]}: for each chapter that English Bibles number
+    otherwise, runs of [first English verse, our chapter, how much to add], so
+    the search box can take "Psalm 46:10" to 46:11."""
+    english = scripture._load("versification.json")["english"]
+    held = {}
+    for ours, theirs in english.items():
+        _b, c, v = ref_parts(ours)
+        for ref in theirs:
+            b, ec, ev = ref_parts(ref)
+            held.setdefault(f"{b}.{ec}", {}).setdefault(ev, (c, v - ev))
+    out = {}
+    for key, verses in held.items():
+        runs = []
+        for ev in sorted(verses):
+            c, add = verses[ev]
+            if not runs or runs[-1][1:] != [c, add]:
+                # A gap before this verse is numbered alike in both.
+                if runs and ev - 1 not in verses:
+                    last = max(x for x in verses if x < ev)
+                    runs.append([last + 1, int(key.split(".")[1]), 0])
+                runs.append([ev, c, add])
+        last = max(verses)
+        runs.append([last + 1, int(key.split(".")[1]), 0])
+        out[key] = runs
+    return out
+
+
 def search_json(lib):
     """What the search box needs: every book's names and abbreviations, its
     chapters, and the commentators."""
@@ -1922,6 +1950,10 @@ def search_json(lib):
                          for b in dict.fromkeys(bk for bk, _c in lib.chapters) for _h, st, en, _v in passages_with_commentary(lib, b)},
             # ... and the readings of the church year ("John 1:1-14", Christmas).
             "readings": {f"{b}.{st[0]}.{st[1]}-{en[0]}.{en[1]}": t(f"occasions.{oid}.path") for oid, b, st, en, _v in occasions(lib)},
+            # The topics, each with the everyday words that mean it ("worry").
+            "topics": [[t(f'topics.{x["id"]}.heading'), f'/topics/{x["id"]}/', t(f'topics.{x["id"]}.words')] for x in topics(lib)],
+            # Where most English Bibles number the verses otherwise.
+            "english": english_shifts(),
             "ui": CATALOG["search"]["ui"]}
     return json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
@@ -3102,8 +3134,10 @@ def plain_verses(bible):
             if v in verses:
                 verses[v] += " "
         for p in r["pieces"]:
-            verses[p[0]] = verses.get(p[0], "") + default_wording(p[1])
-    return {v: " ".join(x.split()) for v, x in verses.items()}
+            verses[p[0]] = verses.get(p[0], "") + p[1]
+    # Set as one text, not piece by piece: a quotation mark is often a piece
+    # of its own, and only the word after it says which way it faces.
+    return {v: " ".join(default_wording(x).split()) for v, x in verses.items()}
 
 
 def verse_gaps(lib, book, chapter, verses, commentaries):
@@ -3849,7 +3883,7 @@ def verse_excerpt(lib, c, book, chapter, verse, first=False, prev_heading=None):
         # Printed in full where it begins.
         start = verse_ref(lib, book, chapter, sv)
         return (f'<article class="lg-excerpt lg-vx">{on}<p class="lg-quiet">{e(t("verse.continues", ref=start))}</p>'
-                f'<div class="lg-text"><p>{e(snippet(c["text"], 40))}</p></div>'
+                f'<div class="lg-text"><p>{e(snippet(from_verse_mark(c, verse) or c["text"], 40))}</p></div>'
                 f'<p class="lg-vx-links"><a href="{verse_url(book, chapter, sv)}#{e(c["id"])}">'
                 f'{e(t("verse.read_full", ref=start))}</a></p></article>')
     links = [f'<a href="{e(c["source_url"])}" rel="noopener">{e(t("verse.source"))}</a>']
@@ -4246,6 +4280,128 @@ def old_wording(lib, voices, ref, text):
     return None
 
 
+def numbering_line(lib, book, chapter, verse):
+    """Where the Hebrew numbering the page follows and that of most English
+    Bibles part (a psalm's title counts as its first verse): what English
+    Bibles call this verse, and where the verse they give this number is.
+    Someone looking for "Psalm 46:10" finds it at 46:11."""
+    english = scripture._load("versification.json")["english"].get(f"{book}.{chapter}.{verse}")
+    theirs = [x for x in scripture.from_english(book, chapter, verse) if x != (chapter, verse)]
+    if (chapter, verse) in scripture.from_english(book, chapter, verse):
+        theirs = []
+    parts = []
+    ref = verse_ref(lib, book, chapter, verse)
+    if english:
+        parts.append(e(t("verse.numbered", ref=ref, english=scripture.label(english[0]))))
+    elif english == []:
+        parts.append(e(t("verse.numbered_title", ref=ref)))
+    if theirs:
+        c, v = theirs[0]
+        href = verse_url(book, c, v) if verse_counts_cached(lib, book).get((c, v)) else f"{chapter_url(book, c)}#v{v}"
+        words = snippet(chapter_plain(book, c).get(v, "").lstrip("“‘"), 8)
+        parts.append(t("verse.numbered_theirs", ref=e(ref), link=f'<a href="{href}">{e(verse_ref(lib, book, c, v))}</a>', words=in_quotes(words)))
+    return f'<p class="lg-numbering lg-quiet">{" ".join(parts)}</p>' if parts else ""
+
+
+def from_verse_mark(c, verse):
+    """An excerpt on several verses, from where it marks this one ("Ver. 6."),
+    or None where it has no such mark. The commentators count the verses as
+    English Bibles do."""
+    book, chapter, _v = ref_parts(c["start"])
+    english = scripture._load("versification.json")["english"].get(f"{book}.{chapter}.{verse}")
+    n = ref_parts(english[0])[2] if english else verse
+    m = re.search(rf"(?<!\w)(?:Verse|Vers?\.)\s+{n}(?!\d)[.,]?\s", c["text"], re.I)
+    return c["text"][m.start():].replace("\n\n", " ") if m else None
+
+
+GLANCE_VOICES = 3
+GLANCE_WORDS = 36
+
+
+# What an opening leaves off its front besides (lead_of): the edition's
+# outline numbers ("V.", "(1.)", "13").
+OUTLINE = re.compile(r"^(?:\(?(?:[IVX]+|\d+)\.?\)?[.,]?\s+)+(?=[A-Z“\"])")
+# A full stop that doesn't end a sentence: after "St.", "ver.", "Matt.", an
+# initial or a number.
+NOT_AN_END = re.compile(r"(?:^|[\s(\[])(?:St|Sts|Mr|Dr|SS|Rev|viz|vers?|vv?|cf|chap|ch|comp|Gr|Heb|Lat|Matt|Rom|Cor|Gal|Eph|Phil|Ps|Psa|Isa|Gen|Exod?|Deut|i\. ?e|e\. ?g|[A-Z]|[ivxlc]+|[IVXLC]+|\d+)\.[)\]]?\s*$")
+
+
+def opening_sentences(text, words=GLANCE_WORDS):
+    """(the first whole sentences of a text that fit in so many words, True),
+    or (its first words, cut, False) when the first is longer."""
+    text, end = OUTLINE.sub("", text.split("\n\n")[0].strip(), count=1), 0
+    for m in SENTENCE_END.finditer(text + " A"):
+        if len(text[:m.end()].split()) > words:
+            break
+        if not NOT_AN_END.search(text[:m.end()]):
+            end = m.end()
+    if len(text[:end].split()) >= 6:
+        return text[:end].strip(), True
+    return snippet(text, words), False
+
+
+def verse_glance(lib, voices, verse):
+    """The first words of three voices straight under the verse, so the page
+    opens with an answer: each the commentator's own opening sentence on this
+    verse (lead_of), copied as printed, linked to the whole. They are chosen
+    from as many traditions and eras as the page has, a comment on this verse
+    alone before one on a longer passage, a whole sentence before one cut
+    short or a gloss on a single phrase, and shown in the order they lived."""
+    def reads(c, text):
+        """An excerpt's opening for a reader who starts here, and its worth."""
+        lead = lead_of(lib, {**c, "text": text})
+        if not lead:
+            return None
+        words, whole = opening_sentences(lead[0])
+        gloss = words[:1].islower() or re.match(r"[^.]{1,60}—|(?!St\.|Mr\.|Dr\.)[A-Z][a-z]{1,6}\. [A-Z]|[\"“][^\"”]*[\"”]$", words)
+        return words, lead[1], whole - 2 * bool(gloss)
+    def openings(neighbour):
+        """Each voice's best opening; with neighbour, a comment that began on
+        the verse before counts too (Proverbs 3:5-6, read as one)."""
+        out = []
+        for n, (wid, cs) in enumerate(voices):
+            best = None
+            for c in cs:
+                here = ref_parts(c["start"])[2] == verse
+                text = c["text"] if here else from_verse_mark(c, verse)
+                if not text and neighbour and ref_parts(c["start"])[2] == verse - 1:
+                    text = c["text"]
+                got = reads(c, text) if text else None
+                if got:
+                    # A voice's first comment, unless it is a gloss: a later
+                    # one starts in the middle of what he is saying.
+                    fit = got[2] + (2 if c["end"] == c["start"] else 1 if here else 0) - 1.6 * bool(best)
+                    if not best or fit > best[0]:
+                        best = (fit, got[0], got[1], c["id"] if here else wid)
+            if best:
+                out.append((n, wid, *best))
+        return out
+    found = openings(False)
+    if len(found) < 2:
+        found = openings(True)
+    if len(found) < 2:
+        return ""
+    chosen, kinds, eras = [], set(), set()
+    while found and len(chosen) < GLANCE_VOICES:
+        def worth(x):
+            a = lib.author_of(x[1])
+            return 2 * (tradition_kind(a) not in kinds) + (a["era"] not in eras) + x[2], -x[0]
+        pick = max(found, key=worth)
+        found.remove(pick)
+        chosen.append(pick)
+        kinds.add(tradition_kind(lib.author_of(pick[1])))
+        eras.add(lib.author_of(pick[1])["era"])
+    rows = []
+    for _n, wid, _fit, text, who, anchor in sorted(chosen, key=lambda x: x[0]):
+        a = lib.author_of(wid)
+        name = t("verse.glance_quoting", name=short_name(a), who=who) if who else short_name(a)
+        rows.append(f'<li class="lg-era-{ERAS.index(a["era"])}"><p><a href="#{e(anchor)}"><b>{e(name)}</b> <span>{e(a["dates"])}</span></a></p>'
+                    f'<p class="lg-glance-q">{e(text)}</p></li>')
+    more = t("verse.glance_all", n=len(voices))
+    return (f'<section class="lg-glance" aria-labelledby="glance-h"><h2 id="glance-h">{e(t("verse.glance"))}</h2>'
+            f'<ul>{"".join(rows)}</ul><p class="lg-glance-all"><a href="#voices">{e(more)}</a></p></section>')
+
+
 def verse_page(lib, book, chapter, verse, bible, pages_here, cited_by):
     """A verse's page. cited_by is lib.cited_by for its whole chapter."""
     name = lib.books[book]["en"]
@@ -4270,7 +4426,10 @@ def verse_page(lib, book, chapter, verse, bible, pages_here, cited_by):
             b += 1
         note = t("chapter.gap_one", v=a) if a == b else t("chapter.gap_range", a=a, b=b)
         verse_html = f'<p class="lg-gap">{e(note)}</p>'
-    voices = verse_voices(lib, book, chapter, verse)
+    # Each voice's comments that begin on this verse first, then those that
+    # began earlier and run on to it.
+    voices = [(w, sorted(cs, key=lambda c: ref_parts(c["start"])[2] != verse)) for w, cs in verse_voices(lib, book, chapter, verse)]
+    verse_html += numbering_line(lib, book, chapter, verse) + verse_glance(lib, voices, verse)
     older = old_wording(lib, voices, f"{book}.{chapter}.{verse}", text) if text else None
     if older:
         verse_html += (f'<p class="lg-old-wording"><span class="lg-quiet">{e(t("verse.old_wording", name=short_name(lib.author_of(older[1])), work=short_title(lib.works[older[1]])))}</span> '
@@ -8570,7 +8729,7 @@ def differ_page(lib, pg, on, present):
         c = next((x for x in es if ref_parts(x["start"])[1:] <= focus <= ref_parts(x["end"])[1:]), es[0])
         cards += (f'<li class="lg-differ-voice"><p class="lg-differ-who"><b><a href="/commentators/{a["id"]}/">{e(a["name"])}</a></b> '
                   f'<span class="lg-quiet">{e(a["dates"])} · {e(a["tradition"])}</span></p>'
-                  f'<p class="lg-quiet">{e(t("differ.on", ref=scripture.label(c["start"], c["end"]), n=len(es)))}</p>'
+                  f'<p class="lg-quiet">{e(t("differ.on" if len(es) != 1 else "differ.on_one", ref=scripture.label(c["start"], c["end"]), n=len(es)))}</p>'
                   f'<blockquote><p>{e(opening_words(c, 60))}</p></blockquote>'
                   f'<p><a href="{excerpt_href(lib, c)}">{e(t("era.read_on"))}</a></p></li>')
     review = (f'<p class="lg-guide-draft">{ai_mark("ai_draft")} '

@@ -119,17 +119,24 @@
   var SPAN = /\{\{([a-z_]+):([^{}]*)\}\}/g;
   var LINES = / ?\\q ?/g, LINE = / ?\\q ?/;
   var DEFAULT_OPTION = { deity_pronoun: 1 };
-  function wording(text) {
+  function wording(text, next) {
     return typeset(String(text || "").replace(SPAN, function (_, name, opts) {
       var options = opts.split("|"), values = DATA.wording[name];
       var i = values && Prefs ? values.indexOf(Prefs.get(name)) : -1;
       if (i < 0) i = DEFAULT_OPTION[name] || 0;
       return i < options.length ? options[i] : options[0];
-    }));
+    }), next);
   }
   // Typewriter marks set as a printer would: curly quotes and apostrophes,
   // one ellipsis. Keep in step with TYPESET in scripts/build_site.py.
-  function typeset(text) {
+  // next is what follows text, where text is one piece of a verse: a mark that
+  // ends the piece opens a quotation when it stands before a word.
+  function typeset(text, next) {
+    if (next && /^[\w"'([{\u2014\u2013]/.test(next)) {
+      text = text.replace(/(^|[\s(\u2014]|\\q)(["']+)$/, function (_, before, marks) {
+        return before + marks.replace(/"/g, "\u201C").replace(/'/g, "\u2018");
+      });
+    }
     return text.replace(/\.(?: ?\.){2}/g, "\u2026")
       .replace(/"(?=[\w\u2018'(\[\u2014\u2013{])/g, "\u201C").replace(/"/g, "\u201D")
       .replace(/(\w)'/g, "$1\u2019").replace(/'(?=\w)/g, "\u2018").replace(/'/g, "\u2019");
@@ -142,7 +149,7 @@
   // On one line (the panel, notes): a poetic line break reads as a space.
   function flat(text) { return wording(text).replace(LINES, " "); }
   // In the passage: each poetic line on its own line.
-  function lined(text) { return divineCaps(esc(wording(text))).replace(LINES, '<br class="cx-q">'); }
+  function lined(text, next) { return divineCaps(esc(wording(text, next))).replace(LINES, '<br class="cx-q">'); }
   var HEBREW = DATA.source === "hbo";
   var SOURCE_LANG = HEBREW ? "hbo" : "grc";
   var DIR = HEBREW ? ' dir="rtl"' : "";
@@ -177,8 +184,9 @@
       r.verses.forEach(function (v) {
         var inner;
         if (lv === "B") {
-          inner = r.pieces.filter(function (p) { return p[0] === v; }).map(function (p) {
-            return p[2] ? '<span class="cx-w" data-tok="' + p[2].join(" ") + '">' + lined(p[1]) + "</span>" : lined(p[1]);
+          inner = r.pieces.filter(function (p) { return p[0] === v; }).map(function (p, i, all) {
+            var next = all[i + 1] && all[i + 1][1];
+            return p[2] ? '<span class="cx-w" data-tok="' + p[2].join(" ") + '">' + lined(p[1], next) + "</span>" : lined(p[1], next);
           }).join("");
         } else inner = lined(r[lv][v] || "");
         // The verse's next sentence, in a later record: it carries on the

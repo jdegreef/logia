@@ -645,6 +645,12 @@ services:
         source: /thomas-aquinas/*
         destination: /commentators/aquinas/
       - type: redirect
+        source: /atkinson/*
+        destination: /commentators/atkinson/
+      - type: redirect
+        source: /benjamin-andrews-atkinson/*
+        destination: /commentators/atkinson/
+      - type: redirect
         source: /augustine/*
         destination: /commentators/augustine/
       - type: redirect
@@ -789,6 +795,18 @@ services:
         source: /martin-luther/*
         destination: /commentators/luther/
       - type: redirect
+        source: /daniel-mayo/*
+        destination: /commentators/mayo/
+      - type: redirect
+        source: /mayo/*
+        destination: /commentators/mayo/
+      - type: redirect
+        source: /merrill/*
+        destination: /commentators/merrill/
+      - type: redirect
+        source: /zechariah-merrill/*
+        destination: /commentators/merrill/
+      - type: redirect
         source: /origen/*
         destination: /commentators/origen/
       - type: redirect
@@ -845,6 +863,12 @@ services:
       - type: redirect
         source: /westcott/*
         destination: /commentators/westcott/
+      - type: redirect
+        source: /samuel-wright/*
+        destination: /commentators/wright/
+      - type: redirect
+        source: /wright/*
+        destination: /commentators/wright/
       - type: redirect
         source: /creation/*
         destination: /gen/1/1-2.3/
