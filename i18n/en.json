@@ -1687,7 +1687,7 @@
       "name": "Pentecost",
       "season": "Pentecost",
       "path": "/pentecost/",
-      "intro": "At Pentecost in Year B, the year that begins in Advent 2026, the Revised Common Lectionary reads Jesus's promise of the Advocate, John 15:26–27 and 16:4b–15. This page shows the whole of John 15:26–16:15.",
+      "intro": "At Pentecost in Year B, the year that begins in Advent 2026, the Revised Common Lectionary reads Jesus' promise of the Advocate, John 15:26–27 and 16:4b–15. This page shows the whole of John 15:26–16:15.",
       "read": "Revised Common Lectionary, Year B: John 15:26–27; 16:4b–15."
     },
     "visitation": {
@@ -1703,7 +1703,7 @@
       "season": "After Pentecost",
       "path": "/holy-cross/",
       "heading": "The Gospel for Holy Cross Day: {ref}",
-      "intro": "On 14 September the Revised Common Lectionary reads Jesus's words to Nicodemus: as Moses lifted up the serpent, so must the Son of Man be lifted up, John 3:13–17.",
+      "intro": "On 14 September the Revised Common Lectionary reads Jesus' words to Nicodemus: as Moses lifted up the serpent, so must the Son of Man be lifted up, John 3:13–17.",
       "read": "Revised Common Lectionary: John 3:13–17."
     }
   },
@@ -1958,7 +1958,7 @@
       "heading": "The seven signs in John",
       "title": "The seven signs in the Gospel of John: what the church fathers and later commentators said",
       "description": "The seven signs in John, from water made wine at Cana to the raising of Lazarus, with what Chrysostom, Augustine, Aquinas, Calvin and others wrote on each.",
-      "dek": "John calls Jesus's miracles signs. He numbers the first two, at Cana (2:11) and the healing of the official's son (4:54), and ends by saying Jesus did many other signs not written in his book (20:30). Here are the seven usually counted, each with what the commentators in Logia wrote on it.",
+      "dek": "John calls Jesus' miracles signs. He numbers the first two, at Cana (2:11) and the healing of the official's son (4:54), and ends by saying Jesus did many other signs not written in his book (20:30). Here are the seven usually counted, each with what the commentators in Logia wrote on it.",
       "note": "Lists of the seven differ. Some count the catch of fish in John 21 in place of the walking on the sea, and some count the resurrection itself as the last sign.",
       "items": {
         "cana": "Water made wine at Cana",
@@ -2010,7 +2010,7 @@
       "heading": "The parables in Luke",
       "title": "The parables of Jesus in Luke: what the church fathers and later commentators said",
       "description": "Thirteen parables in the Gospel of Luke, from the good Samaritan to the prodigal son, with what the Fathers in the Catena Aurea, Calvin, Matthew Henry and Jamieson-Fausset-Brown wrote on each.",
-      "dek": "Many of Jesus's best-known parables are told only in Luke. Here they are in order, each in the Open Word Bible, with what the commentators in Logia wrote on it.",
+      "dek": "Many of Jesus' best-known parables are told only in Luke. Here they are in order, each in the Open Word Bible, with what the commentators in Logia wrote on it.",
       "note": "Lists of the parables differ, since a short saying with an image can be counted as one or not.",
       "items": {
         "samaritan": "The good Samaritan",
@@ -2729,7 +2729,7 @@
     },
     "lords-supper": {
       "heading": "The Lord's Supper",
-      "dek": "Jesus's words over the bread and the cup at the Last Supper in Matthew and Luke, and his words on eating his flesh in John 6.",
+      "dek": "Jesus' words over the bread and the cup at the Last Supper in Matthew and Luke, and his words on eating his flesh in John 6.",
       "note": "Whether John 6 speaks of the Lord's Supper is itself read differently by the commentators.",
       "words": "communion, eucharist, mass, last supper, bread and wine, real presence",
       "items": {
@@ -2806,7 +2806,7 @@
     },
     "holy-spirit": {
       "heading": "The Holy Spirit",
-      "dek": "Jesus's promise of the Spirit in John's farewell discourse, the Spirit breathed on the disciples, and Paul on the Spirit who dwells in believers.",
+      "dek": "Jesus' promise of the Spirit in John's farewell discourse, the Spirit breathed on the disciples, and Paul on the Spirit who dwells in believers.",
       "note": "",
       "words": "holy ghost, spirit of god, pentecost, gifts of the spirit",
       "items": {
@@ -2820,14 +2820,14 @@
     },
     "prayer": {
       "heading": "Prayer",
-      "dek": "The Lord's Prayer in Matthew and Luke, asking and seeking, the persistent widow, praying in Jesus's name, Jesus's own prayer in John 17, and the Spirit who helps us pray.",
+      "dek": "The Lord's Prayer in Matthew and Luke, asking and seeking, the persistent widow, praying in Jesus' name, Jesus' own prayer in John 17, and the Spirit who helps us pray.",
       "note": "",
       "words": "pray, praying, how to pray, lord's prayer",
       "items": {
         "lords-prayer": "The Lord's Prayer",
         "ask": "Ask, seek, knock",
         "in-my-name": "Whatever you ask in my name",
-        "high-priestly": "Jesus's prayer for his disciples",
+        "high-priestly": "Jesus' prayer for his disciples",
         "groanings": "We do not know what to pray for",
         "teach-us": "Lord, teach us to pray",
         "widow": "The persistent widow"
@@ -2835,7 +2835,7 @@
     },
     "love": {
       "heading": "The commandment to love",
-      "dek": "Love of enemies, the greatest commandment, the good Samaritan, Jesus's new commandment, and love as the fulfilling of the law.",
+      "dek": "Love of enemies, the greatest commandment, the good Samaritan, Jesus' new commandment, and love as the fulfilling of the law.",
       "note": "",
       "words": "charity, love your neighbor, love your neighbour, love your enemies",
       "items": {
@@ -2849,7 +2849,7 @@
     },
     "peter": {
       "heading": "Peter",
-      "dek": "Simon named Cephas, the call by the lake, the rock and the keys of the kingdom, Jesus's prayer for Peter, and Peter restored after the resurrection.",
+      "dek": "Simon named Cephas, the call by the lake, the rock and the keys of the kingdom, Jesus' prayer for Peter, and Peter restored after the resurrection.",
       "note": "Catholic, Orthodox and Protestant readers understand the rock and the keys differently; every commentator in Logia on each passage is here.",
       "words": "pope, papacy, the rock, keys of the kingdom",
       "items": {
@@ -3351,11 +3351,12 @@
     "head_title": "Scripture index of {name} on {books} · Logia",
     "heading": "Scripture index",
     "dek": "Every verse {title} cites, {verses} verses in {n} references, from Genesis to Revelation, each with where it is cited.",
-    "dek_one": "Every verse {title} cites, from Genesis to Revelation, each with where it is cited.",
+    "dek_one": "The one verse {title} cites in Logia's excerpts, with where it is cited.",
     "note": "The references were found in the excerpts by a program and are still to be checked by a person; a few may be wrong.",
     "in": "cited on",
     "none": "No references found in this work yet.",
-    "description": "The Scripture index of {name}'s {title}: {n} verses cited, each linked to where it is cited."
+    "description": "The Scripture index of {name}'s {title}: {n} verses cited, each linked to where it is cited.",
+    "description_one": "The Scripture index of {name}'s {title}: 1 verse cited, linked to where it is cited."
   },
   "corrections": {
     "heading": "Scan corrections",
