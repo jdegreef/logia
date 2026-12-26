@@ -2,10 +2,10 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 96631,
-   "marked": 90933,
-   "right": 85990,
-   "caught": 88136,
+   "found": 96640,
+   "marked": 90943,
+   "right": 85999,
+   "caught": 88146,
    "precision": 0.89,
    "recall": 0.969
   },
@@ -761,6 +761,14 @@
     "caught": 267,
     "precision": 0.797,
     "recall": 0.971
+   },
+   "spurgeon-ephesians": {
+    "found": 9,
+    "marked": 10,
+    "right": 9,
+    "caught": 10,
+    "precision": 1.0,
+    "recall": 1.0
    },
    "wesley": {
     "found": 181,
