@@ -1,0 +1,393 @@
+{
+ "work": "calvin-2timothy",
+ "book": "2TI",
+ "citations": [
+  {
+   "in": "calvin-2timothy.2TI.1.1.3",
+   "at": 554,
+   "text": "Acts 26:6",
+   "start": "ACT.26.6",
+   "end": "ACT.26.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.3.3",
+   "at": 179,
+   "text": "Romans 7:8",
+   "start": "ROM.7.8",
+   "end": "ROM.7.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.3.3",
+   "at": 993,
+   "text": "Acts 24:14",
+   "start": "ACT.24.14",
+   "end": "ACT.24.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.3.3",
+   "at": 1159,
+   "text": "Acts 26:6",
+   "start": "ACT.26.6",
+   "end": "ACT.26.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.6.2",
+   "at": 977,
+   "text": "1 Corinthians 14:40",
+   "start": "1CO.14.40",
+   "end": "1CO.14.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.7.1",
+   "at": 739,
+   "text": "Romans 8:15",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.8.1",
+   "at": 939,
+   "text": "Acts 1:8",
+   "start": "ACT.1.8",
+   "end": "ACT.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.9.5",
+   "at": 166,
+   "text": "Titus 1:2",
+   "start": "TIT.1.2",
+   "end": "TIT.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.10.1",
+   "at": 1488,
+   "text": "Hebrews 13:8",
+   "start": "HEB.13.8",
+   "end": "HEB.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.10.3",
+   "at": 576,
+   "text": "1 John 3:2",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.12.2",
+   "at": 914,
+   "text": "1 John 5:4",
+   "start": "1JN.5.4",
+   "end": "1JN.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.12.2",
+   "at": 1028,
+   "text": "Matthew 16:18",
+   "start": "MAT.16.18",
+   "end": "MAT.16.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.12.2",
+   "at": 1176,
+   "text": "Titus 1:2",
+   "start": "TIT.1.2",
+   "end": "TIT.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.12.4",
+   "at": 404,
+   "text": "John 10:29",
+   "start": "JHN.10.29",
+   "end": "JHN.10.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.12.4",
+   "at": 1211,
+   "text": "Colossians 1:29",
+   "start": "COL.1.29",
+   "end": "COL.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.1.18.1",
+   "at": 264,
+   "text": "Genesis 19:24",
+   "start": "GEN.19.24",
+   "end": "GEN.19.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.5.1",
+   "at": 358,
+   "text": "1 Corinthians 9:24",
+   "start": "1CO.9.24",
+   "end": "1CO.9.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.7.1",
+   "at": 528,
+   "text": "1 Corinthians 9:25",
+   "start": "1CO.9.25",
+   "end": "1CO.9.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.8.1",
+   "at": 372,
+   "text": "2 Timothy 2:17",
+   "start": "2TI.2.17",
+   "end": "2TI.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.10.1",
+   "at": 534,
+   "text": "Colossians 1:24",
+   "start": "COL.1.24",
+   "end": "COL.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.11.2",
+   "at": 291,
+   "text": "Romans 8:29",
+   "start": "ROM.8.29",
+   "end": "ROM.8.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.12.1",
+   "at": 1070,
+   "text": "Matthew 10:33",
+   "start": "MAT.10.33",
+   "end": "MAT.10.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.19.1",
+   "at": 1468,
+   "text": "Matthew 15:13",
+   "start": "MAT.15.13",
+   "end": "MAT.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.19.3",
+   "at": 451,
+   "text": "Psalm 69:28",
+   "start": "PSA.69.29",
+   "end": "PSA.69.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.19.4",
+   "at": 696,
+   "text": "1 John 2:19",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.19.5",
+   "at": 861,
+   "text": "Isaiah 4:1",
+   "start": "ISA.4.1",
+   "end": "ISA.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.19.5",
+   "at": 981,
+   "text": "Genesis 48:16",
+   "start": "GEN.48.16",
+   "end": "GEN.48.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.20.1",
+   "at": 1324,
+   "text": "Romans 9:21",
+   "start": "ROM.9.21",
+   "end": "ROM.9.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.21.1",
+   "at": 751,
+   "text": "Romans 9:16",
+   "start": "ROM.9.16",
+   "end": "ROM.9.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.21.2",
+   "at": 1030,
+   "text": "Ezekiel 36:25",
+   "start": "EZK.36.25",
+   "end": "EZK.36.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.25.1",
+   "at": 948,
+   "text": "1 Corinthians 3:6",
+   "start": "1CO.3.6",
+   "end": "1CO.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.2.26.2",
+   "at": 545,
+   "text": "Ephesians 2:2",
+   "start": "EPH.2.2",
+   "end": "EPH.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.3.8.1",
+   "at": 513,
+   "text": "Psalm 129:1,3",
+   "start": "PSA.129.1",
+   "end": "PSA.129.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.3.8.1",
+   "at": 513,
+   "text": "Psalm 129:1,3",
+   "start": "PSA.129.3",
+   "end": "PSA.129.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.3.13.1",
+   "at": 282,
+   "text": "Galatians 4:29",
+   "start": "GAL.4.29",
+   "end": "GAL.4.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.5.2",
+   "at": 261,
+   "text": "Ephesians 4:11",
+   "start": "EPH.4.11",
+   "end": "EPH.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.6.2",
+   "at": 1075,
+   "text": "Philippians 2:17",
+   "start": "PHP.2.17",
+   "end": "PHP.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.10.1",
+   "at": 865,
+   "text": "Colossians 4:14",
+   "start": "COL.4.14",
+   "end": "COL.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.10.1",
+   "at": 925,
+   "text": "Philemon 1:24",
+   "start": "PHM.1.24",
+   "end": "PHM.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.14.2",
+   "at": 791,
+   "text": "ver. 15",
+   "start": "2TI.4.15",
+   "end": "2TI.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.14.3",
+   "at": 199,
+   "text": "Psalm 69:9",
+   "start": "PSA.69.10",
+   "end": "PSA.69.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.14.4",
+   "at": 893,
+   "text": "Luke 9:55",
+   "start": "LUK.9.55",
+   "end": "LUK.9.55",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-2timothy.2TI.4.14.4",
+   "at": 961,
+   "text": "2 Kings 1:10",
+   "start": "2KI.1.10",
+   "end": "2KI.1.10",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "id": "calvin-2timothy",
+ "author": "calvin",
+ "title": "Commentaries on the Epistles to Timothy, Titus, and Philemon: Second Timothy",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, translated from the original Latin by William Pringle, Edinburgh, 1856 (Timothy, Titus and Philemon in one volume); CCEL edition",
+ "original_language": "Latin",
+ "translation": "Translated from the original Latin by the Rev. William Pringle for the Calvin Translation Society (1856)",
+ "published": 1856,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom43.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "likely public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1873 (John Calvin (d. 1564), William Pringle (d. 1873)); to confirm: that the Wikidata item for William Pringle is the translator (matched by name and dates only; library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "2 Timothy 1–4 are CCEL calcom43 iv.ii to iv.v, a page a printed section; the translator's preface, the dedication and Calvin's argument (iv.i) are not included. Every comment paragraph is kept, in the order printed: each of Calvin's lemmas (the verse number or the italic words he comments on) opens an entry, with the paragraphs after it; a lemma's comment longer than about 350 words goes on in the next entry. The verse text CCEL prints in a table at the head of each section, in English and Latin, and the line that closes the book are left out. Headings are Calvin's lemmas. The script is scripts/extract/nine/build_calvin.py.",
+ "status": "ai_draft"
+}

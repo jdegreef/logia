@@ -1,0 +1,433 @@
+{
+ "work": "jfb-1peter",
+ "book": "1PE",
+ "mentions": [
+  {
+   "in": "jfb-1peter.1PE.1.1.1",
+   "at": 247,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 1803,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 1912,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 1545,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 1947,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.2",
+   "at": 756,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 707,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 463,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 247,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 865,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.10.1",
+   "at": 1081,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 646,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.15.1",
+   "at": 395,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.16.1",
+   "at": 239,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 1577,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.3",
+   "at": 141,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.3",
+   "at": 239,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.1",
+   "at": 1958,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 640,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 1018,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.23.2",
+   "at": 315,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.23.2",
+   "at": 590,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.1.1",
+   "at": 1818,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.3.1",
+   "at": 153,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.3.1",
+   "at": 604,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 342,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 498,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 1170,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.8.1",
+   "at": 1082,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 2022,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.11.1",
+   "at": 1141,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 752,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.2",
+   "at": 360,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.13.1",
+   "at": 1096,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.14.1",
+   "at": 329,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.20.1",
+   "at": 120,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.22.1",
+   "at": 372,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.1.1",
+   "at": 1140,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.4.1",
+   "at": 1129,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.5.1",
+   "at": 262,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.6.1",
+   "at": 364,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.9.1",
+   "at": 622,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.10.1",
+   "at": 627,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 134,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 448,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 264,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 1813,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.2",
+   "at": 166,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.4.1",
+   "at": 113,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.7.1",
+   "at": 161,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.8.1",
+   "at": 1127,
+   "text": "Luther",
+   "author": "luther",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 867,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.2.1",
+   "at": 778,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 236,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 729,
+   "text": "Bernard",
+   "author": "bernard",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 1186,
+   "text": "Bernard",
+   "author": "bernard",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 1277,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 442,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.10.1",
+   "at": 216,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 844,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.1",
+   "at": 29,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  }
+ ]
+}

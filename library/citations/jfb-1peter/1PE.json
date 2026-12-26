@@ -1,0 +1,5235 @@
+{
+ "work": "jfb-1peter",
+ "book": "1PE",
+ "citations": [
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 78,
+   "text": "Joh 7:35",
+   "start": "JHN.7.35",
+   "end": "JHN.7.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 91,
+   "text": "Jas 1:1",
+   "start": "JAS.1.1",
+   "end": "JAS.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 138,
+   "text": "Ps 147:2",
+   "start": "PSA.147.2",
+   "end": "PSA.147.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 692,
+   "text": "1Pe 1:14",
+   "start": "1PE.1.14",
+   "end": "1PE.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 702,
+   "text": "2:10",
+   "start": "1PE.2.10",
+   "end": "1PE.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 708,
+   "text": "4:3",
+   "start": "1PE.4.3",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 759,
+   "text": "1Pe 1:17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 769,
+   "text": "1Pe 2:11",
+   "start": "1PE.2.11",
+   "end": "1PE.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 1691,
+   "text": "Joh 21:21",
+   "start": "JHN.21.21",
+   "end": "JHN.21.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.2",
+   "at": 1702,
+   "text": "22",
+   "start": "JHN.21.22",
+   "end": "JHN.21.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.3",
+   "at": 584,
+   "text": "1Pe 5:13",
+   "start": "1PE.5.13",
+   "end": "1PE.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.1.3",
+   "at": 727,
+   "text": "Ac 2:9",
+   "start": "ACT.2.9",
+   "end": "ACT.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 37,
+   "text": "1Pe 1:20",
+   "start": "1PE.1.20",
+   "end": "1PE.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 163,
+   "text": "Ac 2:23",
+   "start": "ACT.2.23",
+   "end": "ACT.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 176,
+   "text": "Ro 11:2",
+   "start": "ROM.11.2",
+   "end": "ROM.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 478,
+   "text": "1Pe 1:20",
+   "start": "1PE.1.20",
+   "end": "1PE.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 1412,
+   "text": "Heb 10:10",
+   "start": "HEB.10.10",
+   "end": "HEB.10.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 1763,
+   "text": "Ga 1:4",
+   "start": "GAL.1.4",
+   "end": "GAL.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.1",
+   "at": 1964,
+   "text": "Nu 6:24-26",
+   "start": "NUM.6.24",
+   "end": "NUM.6.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.2",
+   "at": 177,
+   "text": "1Pe 1:22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.2",
+   "at": 188,
+   "text": "Ro 1:5",
+   "start": "ROM.1.5",
+   "end": "ROM.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.2.2",
+   "at": 624,
+   "text": "Da 4:1",
+   "start": "DAN.3.31",
+   "end": "DAN.3.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 156,
+   "text": "1Pe 1:3-9",
+   "start": "1PE.1.3",
+   "end": "1PE.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 196,
+   "text": "1Pe 1:10-12",
+   "start": "1PE.1.10",
+   "end": "1PE.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 412,
+   "text": "1Pe 1:3",
+   "start": "1PE.1.3",
+   "end": "1PE.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 421,
+   "text": "14",
+   "start": "1PE.1.14",
+   "end": "1PE.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 425,
+   "text": "17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 429,
+   "text": "23",
+   "start": "1PE.1.23",
+   "end": "1PE.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 433,
+   "text": "2:2",
+   "start": "1PE.2.2",
+   "end": "1PE.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 445,
+   "text": "1Pe 1:4",
+   "start": "1PE.1.4",
+   "end": "1PE.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 472,
+   "text": "1Pe 1:4",
+   "start": "1PE.1.4",
+   "end": "1PE.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 505,
+   "text": "1Pe 1:15",
+   "start": "1PE.1.15",
+   "end": "1PE.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 515,
+   "text": "16",
+   "start": "1PE.1.16",
+   "end": "1PE.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 519,
+   "text": "3:15",
+   "start": "1PE.3.15",
+   "end": "1PE.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 545,
+   "text": "1Pe 2:9",
+   "start": "1PE.2.9",
+   "end": "1PE.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 574,
+   "text": "1Pe 2:15",
+   "start": "1PE.2.15",
+   "end": "1PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 584,
+   "text": "3:17",
+   "start": "1PE.3.17",
+   "end": "1PE.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 590,
+   "text": "4:2",
+   "start": "1PE.4.2",
+   "end": "1PE.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 595,
+   "text": "19",
+   "start": "1PE.4.19",
+   "end": "1PE.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 614,
+   "text": "1Pe 5:7",
+   "start": "1PE.5.7",
+   "end": "1PE.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 646,
+   "text": "1Pe 4:8",
+   "start": "1PE.4.8",
+   "end": "1PE.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 655,
+   "text": "1",
+   "start": "1PE.4.1",
+   "end": "1PE.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 672,
+   "text": "1Pe 4:12",
+   "start": "1PE.4.12",
+   "end": "1PE.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 697,
+   "text": "1Pe 4:18",
+   "start": "1PE.4.18",
+   "end": "1PE.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 724,
+   "text": "1Pe 3:7",
+   "start": "1PE.3.7",
+   "end": "1PE.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 733,
+   "text": "4:7",
+   "start": "1PE.4.7",
+   "end": "1PE.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.1",
+   "at": 1089,
+   "text": "1Pe 1:23",
+   "start": "1PE.1.23",
+   "end": "1PE.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 146,
+   "text": "1Pe 1:23",
+   "start": "1PE.1.23",
+   "end": "1PE.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 156,
+   "text": "1Pe 2:4",
+   "start": "1PE.2.4",
+   "end": "1PE.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 165,
+   "text": "5",
+   "start": "1PE.2.5",
+   "end": "1PE.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 265,
+   "text": "1Pe 1:8",
+   "start": "1PE.1.8",
+   "end": "1PE.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 274,
+   "text": "21",
+   "start": "1PE.1.21",
+   "end": "1PE.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 278,
+   "text": "22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 769,
+   "text": "1Pe 3:21",
+   "start": "1PE.3.21",
+   "end": "1PE.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 879,
+   "text": "Lu 20:36",
+   "start": "LUK.20.36",
+   "end": "LUK.20.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 889,
+   "text": "Ac 13:33",
+   "start": "ACT.13.33",
+   "end": "ACT.13.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 970,
+   "text": "1Co 15:22",
+   "start": "1CO.15.22",
+   "end": "1CO.15.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.3.2",
+   "at": 1329,
+   "text": "Mt 19:28",
+   "start": "MAT.19.28",
+   "end": "MAT.19.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.1",
+   "at": 47,
+   "text": "1Pe 1:3",
+   "start": "1PE.1.3",
+   "end": "1PE.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.1",
+   "at": 414,
+   "text": "1Pe 1:5",
+   "start": "1PE.1.5",
+   "end": "1PE.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.1",
+   "at": 423,
+   "text": "9",
+   "start": "1PE.1.9",
+   "end": "1PE.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.1",
+   "at": 482,
+   "text": "1Pe 1:13",
+   "start": "1PE.1.13",
+   "end": "1PE.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.1",
+   "at": 1504,
+   "text": "1Pe 1:24",
+   "start": "1PE.1.24",
+   "end": "1PE.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.2",
+   "at": 18,
+   "text": "Col 1:5",
+   "start": "COL.1.5",
+   "end": "COL.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.2",
+   "at": 56,
+   "text": "2Ti 4:8",
+   "start": "2TI.4.8",
+   "end": "2TI.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.2",
+   "at": 385,
+   "text": "Joh 17:12",
+   "start": "JHN.17.12",
+   "end": "JHN.17.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.2",
+   "at": 413,
+   "text": "1Pe 1:5",
+   "start": "1PE.1.5",
+   "end": "1PE.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.4.2",
+   "at": 766,
+   "text": "1Pe 1:3",
+   "start": "1PE.1.3",
+   "end": "1PE.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 286,
+   "text": "1Pe 1:4",
+   "start": "1PE.1.4",
+   "end": "1PE.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 554,
+   "text": "1Pe 1:4",
+   "start": "1PE.1.4",
+   "end": "1PE.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 709,
+   "text": "Lu 8:13",
+   "start": "LUK.8.13",
+   "end": "LUK.8.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 874,
+   "text": "Jude 1",
+   "start": "JUD.1.1",
+   "end": "JUD.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 911,
+   "text": "Php 1:6",
+   "start": "PHP.1.6",
+   "end": "PHP.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.5.1",
+   "at": 920,
+   "text": "4:7",
+   "start": "PHP.4.7",
+   "end": "PHP.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.6.1",
+   "at": 140,
+   "text": "1Pe 1:9",
+   "start": "1PE.1.9",
+   "end": "1PE.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.6.1",
+   "at": 492,
+   "text": "2Ti 3:12",
+   "start": "2TI.3.12",
+   "end": "2TI.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.6.1",
+   "at": 1172,
+   "text": "1Pe 4:12",
+   "start": "1PE.4.12",
+   "end": "1PE.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.6.1",
+   "at": 1182,
+   "text": "13",
+   "start": "1PE.4.13",
+   "end": "1PE.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.7.1",
+   "at": 374,
+   "text": "1Pe 1:18",
+   "start": "1PE.1.18",
+   "end": "1PE.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.7.1",
+   "at": 765,
+   "text": "1Pe 1:13",
+   "start": "1PE.1.13",
+   "end": "1PE.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.7.1",
+   "at": 869,
+   "text": "Ro 8:19",
+   "start": "ROM.8.19",
+   "end": "ROM.8.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.7.1",
+   "at": 916,
+   "text": "1Jo 3:2",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.8.1",
+   "at": 258,
+   "text": "Joh 21:15-17",
+   "start": "JHN.21.15",
+   "end": "JHN.21.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.8.1",
+   "at": 563,
+   "text": "1Co 2:9",
+   "start": "1CO.2.9",
+   "end": "1CO.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.9.1",
+   "at": 260,
+   "text": "1Pe 1:10",
+   "start": "1PE.1.10",
+   "end": "1PE.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.11.1",
+   "at": 498,
+   "text": "Ac 16:7",
+   "start": "ACT.16.7",
+   "end": "ACT.16.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.11.1",
+   "at": 553,
+   "text": "Re 19:10",
+   "start": "REV.19.10",
+   "end": "REV.19.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.11.1",
+   "at": 979,
+   "text": "1Pe 1:9",
+   "start": "1PE.1.9",
+   "end": "1PE.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.11.1",
+   "at": 988,
+   "text": "10",
+   "start": "1PE.1.10",
+   "end": "1PE.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.11.1",
+   "at": 1270,
+   "text": "1Pe 3:18-22",
+   "start": "1PE.3.18",
+   "end": "1PE.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.11.1",
+   "at": 1283,
+   "text": "5:1",
+   "start": "1PE.5.1",
+   "end": "1PE.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.1",
+   "at": 392,
+   "text": "Re 22:10",
+   "start": "REV.22.10",
+   "end": "REV.22.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.1",
+   "at": 792,
+   "text": "Da 9:25",
+   "start": "DAN.9.25",
+   "end": "DAN.9.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.1",
+   "at": 801,
+   "text": "26",
+   "start": "DAN.9.26",
+   "end": "DAN.9.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.1",
+   "at": 1078,
+   "text": "1Pe 1:13",
+   "start": "1PE.1.13",
+   "end": "1PE.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.1",
+   "at": 1139,
+   "text": "1Pe 1:10",
+   "start": "1PE.1.10",
+   "end": "1PE.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.1",
+   "at": 1573,
+   "text": "1Pe 1:11",
+   "start": "1PE.1.11",
+   "end": "1PE.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.2",
+   "at": 41,
+   "text": "1Pe 1:10",
+   "start": "1PE.1.10",
+   "end": "1PE.1.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.2",
+   "at": 256,
+   "text": "Jas 1:25",
+   "start": "JAS.1.25",
+   "end": "JAS.1.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.12.2",
+   "at": 549,
+   "text": "1Ti 3:16",
+   "start": "1TI.3.16",
+   "end": "1TI.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.13.1",
+   "at": 334,
+   "text": "Lu 12:35",
+   "start": "LUK.12.35",
+   "end": "LUK.12.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.13.1",
+   "at": 1290,
+   "text": "1Pe 1:9",
+   "start": "1PE.1.9",
+   "end": "1PE.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.13.1",
+   "at": 1578,
+   "text": "1Pe 1:3",
+   "start": "1PE.1.3",
+   "end": "1PE.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 169,
+   "text": "1Pe 1:3",
+   "start": "1PE.1.3",
+   "end": "1PE.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 178,
+   "text": "22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 372,
+   "text": "Eph 5:6",
+   "start": "EPH.5.6",
+   "end": "EPH.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 421,
+   "text": "1Pe 1:17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 516,
+   "text": "1Pe 1:22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 554,
+   "text": "1Pe 1:16",
+   "start": "1PE.1.16",
+   "end": "1PE.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 564,
+   "text": "18",
+   "start": "1PE.1.18",
+   "end": "1PE.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 1011,
+   "text": "1Pe 1:14",
+   "start": "1PE.1.14",
+   "end": "1PE.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 1170,
+   "text": "1Pe 1:15",
+   "start": "1PE.1.15",
+   "end": "1PE.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 1212,
+   "text": "Eph 4:22",
+   "start": "EPH.4.22",
+   "end": "EPH.4.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.14.1",
+   "at": 1222,
+   "text": "24",
+   "start": "EPH.4.24",
+   "end": "EPH.4.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 133,
+   "text": "Mt 6:9",
+   "start": "MAT.6.9",
+   "end": "MAT.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 141,
+   "text": "Lu 11:2",
+   "start": "LUK.11.2",
+   "end": "LUK.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 231,
+   "text": "Ac 10:34",
+   "start": "ACT.10.34",
+   "end": "ACT.10.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 241,
+   "text": "Ro 2:11",
+   "start": "ROM.2.11",
+   "end": "ROM.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 250,
+   "text": "Jas 2:1",
+   "start": "JAS.2.1",
+   "end": "JAS.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 300,
+   "text": "2Ch 19:7",
+   "start": "2CH.19.7",
+   "end": "2CH.19.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 310,
+   "text": "Lu 20:21",
+   "start": "LUK.20.21",
+   "end": "LUK.20.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.17.1",
+   "at": 493,
+   "text": "Joh 5:22",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.1",
+   "at": 50,
+   "text": "1Pe 1:17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.1",
+   "at": 311,
+   "text": "1Pe 1:4",
+   "start": "1PE.1.4",
+   "end": "1PE.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.1",
+   "at": 385,
+   "text": "1Pe 1:7",
+   "start": "1PE.1.7",
+   "end": "1PE.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.1",
+   "at": 417,
+   "text": "1Pe 1:23",
+   "start": "1PE.1.23",
+   "end": "1PE.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.1",
+   "at": 484,
+   "text": "Ac 3:6",
+   "start": "ACT.3.6",
+   "end": "ACT.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 162,
+   "text": "1Pe 1:19",
+   "start": "1PE.1.19",
+   "end": "1PE.1.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 317,
+   "text": "Ex 30:12-16",
+   "start": "EXO.30.12",
+   "end": "EXO.30.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 338,
+   "text": "Nu 3:44-51",
+   "start": "NUM.3.44",
+   "end": "NUM.3.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 567,
+   "text": "Mt 20:28",
+   "start": "MAT.20.28",
+   "end": "MAT.20.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 577,
+   "text": "1Ti 2:6",
+   "start": "1TI.2.6",
+   "end": "1TI.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 586,
+   "text": "Tit 2:14",
+   "start": "TIT.2.14",
+   "end": "TIT.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 596,
+   "text": "Re 5:9",
+   "start": "REV.5.9",
+   "end": "REV.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 1815,
+   "text": "Ac 14:15",
+   "start": "ACT.14.15",
+   "end": "ACT.14.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 1825,
+   "text": "Ro 1:21",
+   "start": "ROM.1.21",
+   "end": "ROM.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 1834,
+   "text": "Eph 4:17",
+   "start": "EPH.4.17",
+   "end": "EPH.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 1870,
+   "text": "1Co 3:20",
+   "start": "1CO.3.20",
+   "end": "1CO.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.2",
+   "at": 1908,
+   "text": "Jer 4:14",
+   "start": "JER.4.14",
+   "end": "JER.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.3",
+   "at": 191,
+   "text": "1Pe 1:17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.18.3",
+   "at": 209,
+   "text": "Mt 23:9",
+   "start": "MAT.23.9",
+   "end": "MAT.23.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.19.1",
+   "at": 667,
+   "text": "1Pe 1:20",
+   "start": "1PE.1.20",
+   "end": "1PE.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.20.1",
+   "at": 670,
+   "text": "Eph 1:4",
+   "start": "EPH.1.4",
+   "end": "EPH.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.20.1",
+   "at": 809,
+   "text": "1Co 10:11",
+   "start": "1CO.10.11",
+   "end": "1CO.10.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.1",
+   "at": 48,
+   "text": "Ac 3:16",
+   "start": "ACT.3.16",
+   "end": "ACT.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.1",
+   "at": 731,
+   "text": "Ro 3:25",
+   "start": "ROM.3.25",
+   "end": "ROM.3.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.1",
+   "at": 852,
+   "text": "Ac 20:21",
+   "start": "ACT.20.21",
+   "end": "ACT.20.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.2",
+   "at": 269,
+   "text": "1Pe 1:11",
+   "start": "1PE.1.11",
+   "end": "1PE.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.2",
+   "at": 501,
+   "text": "1Pe 1:3",
+   "start": "1PE.1.3",
+   "end": "1PE.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.2",
+   "at": 510,
+   "text": "7-9",
+   "start": "1PE.1.7",
+   "end": "1PE.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.21.2",
+   "at": 515,
+   "text": "13",
+   "start": "1PE.1.13",
+   "end": "1PE.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 247,
+   "text": "Ac 15:9",
+   "start": "ACT.15.9",
+   "end": "ACT.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 256,
+   "text": "Ro 1:5",
+   "start": "ROM.1.5",
+   "end": "ROM.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 415,
+   "text": "1Pe 1:2",
+   "start": "1PE.1.2",
+   "end": "1PE.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 424,
+   "text": "1Co 12:3",
+   "start": "1CO.12.3",
+   "end": "1CO.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 660,
+   "text": "1Pe 2:1",
+   "start": "1PE.2.1",
+   "end": "1PE.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 669,
+   "text": "2",
+   "start": "1PE.2.2",
+   "end": "1PE.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 1053,
+   "text": "2Pe 1:5-7",
+   "start": "2PE.1.5",
+   "end": "2PE.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.22.1",
+   "at": 1543,
+   "text": "1Pe 4:8",
+   "start": "1PE.4.8",
+   "end": "1PE.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.23.1",
+   "at": 616,
+   "text": "Joh 3:3-5",
+   "start": "JHN.3.3",
+   "end": "JHN.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.23.1",
+   "at": 1000,
+   "text": "Jas 1:18",
+   "start": "JAS.1.18",
+   "end": "JAS.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.23.2",
+   "at": 553,
+   "text": "Ex 4:12",
+   "start": "EXO.4.12",
+   "end": "EXO.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.24.1",
+   "at": 613,
+   "text": "Joh 3:6",
+   "start": "JHN.3.6",
+   "end": "JHN.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.25.1",
+   "at": 5,
+   "text": "Ps 119:89",
+   "start": "PSA.119.89",
+   "end": "PSA.119.89",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.25.1",
+   "at": 108,
+   "text": "1Pe 1:24",
+   "start": "1PE.1.24",
+   "end": "1PE.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.25.1",
+   "at": 174,
+   "text": "1Pe 1:25",
+   "start": "1PE.1.25",
+   "end": "1PE.1.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.25.1",
+   "at": 264,
+   "text": "1Pe 1:22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.1.25.1",
+   "at": 274,
+   "text": "23",
+   "start": "1PE.1.23",
+   "end": "1PE.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.1.1",
+   "at": 199,
+   "text": "Eph 3:16",
+   "start": "EPH.3.16",
+   "end": "EPH.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.1.1",
+   "at": 573,
+   "text": "1Pe 1:22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.1.1",
+   "at": 893,
+   "text": "1Pe 1:22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.1.1",
+   "at": 1572,
+   "text": "1Pe 2:2",
+   "start": "1PE.2.2",
+   "end": "1PE.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 46,
+   "text": "1Pe 2:1",
+   "start": "1PE.2.1",
+   "end": "1PE.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 134,
+   "text": "Isa 40:11",
+   "start": "ISA.40.11",
+   "end": "ISA.40.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 309,
+   "text": "1Co 3:2",
+   "start": "1CO.3.2",
+   "end": "1CO.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 318,
+   "text": "Heb 5:12",
+   "start": "HEB.5.12",
+   "end": "HEB.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 328,
+   "text": "13",
+   "start": "HEB.5.13",
+   "end": "HEB.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 378,
+   "text": "1Pe 2:1",
+   "start": "1PE.2.1",
+   "end": "1PE.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 833,
+   "text": "Mt 11:25",
+   "start": "MAT.11.25",
+   "end": "MAT.11.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 1151,
+   "text": "Ps 119:1-176",
+   "start": "PSA.119.1",
+   "end": "PSA.119.176",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 1244,
+   "text": "1Pe 2:1",
+   "start": "1PE.2.1",
+   "end": "1PE.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 1490,
+   "text": "1Pe 2:1",
+   "start": "1PE.2.1",
+   "end": "1PE.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 1581,
+   "text": "Ro 12:1",
+   "start": "ROM.12.1",
+   "end": "ROM.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.1",
+   "at": 1814,
+   "text": "Jas 1:21",
+   "start": "JAS.1.21",
+   "end": "JAS.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.2.2",
+   "at": 394,
+   "text": "Ac 11:14",
+   "start": "ACT.11.14",
+   "end": "ACT.11.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.3.1",
+   "at": 20,
+   "text": "Ps 34:8",
+   "start": "PSA.34.9",
+   "end": "PSA.34.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.3.1",
+   "at": 252,
+   "text": "1Pe 2:4",
+   "start": "1PE.2.4",
+   "end": "1PE.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.3.1",
+   "at": 330,
+   "text": "1Pe 1:22",
+   "start": "1PE.1.22",
+   "end": "1PE.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 44,
+   "text": "Heb 10:22",
+   "start": "HEB.10.22",
+   "end": "HEB.10.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 305,
+   "text": "Ac 4:11",
+   "start": "ACT.4.11",
+   "end": "ACT.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 414,
+   "text": "Mt 16:18",
+   "start": "MAT.16.18",
+   "end": "MAT.16.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 432,
+   "text": "Mt 16:16",
+   "start": "MAT.16.16",
+   "end": "MAT.16.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 795,
+   "text": "Re 1:18",
+   "start": "REV.1.18",
+   "end": "REV.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 920,
+   "text": "1Co 10:4",
+   "start": "1CO.10.4",
+   "end": "1CO.10.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 944,
+   "text": "Ex 17:6",
+   "start": "EXO.17.6",
+   "end": "EXO.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 953,
+   "text": "Nu 20:11",
+   "start": "NUM.20.11",
+   "end": "NUM.20.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 1079,
+   "text": "Isa 8:14",
+   "start": "ISA.8.14",
+   "end": "ISA.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 1089,
+   "text": "Lu 2:34",
+   "start": "LUK.2.34",
+   "end": "LUK.2.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.4.1",
+   "at": 1199,
+   "text": "1Pe 2:6",
+   "start": "1PE.2.6",
+   "end": "1PE.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 92,
+   "text": "1Pe 2:4",
+   "start": "1PE.2.4",
+   "end": "1PE.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 101,
+   "text": "1Co 3:11",
+   "start": "1CO.3.11",
+   "end": "1CO.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 400,
+   "text": "Eph 2:22",
+   "start": "EPH.2.22",
+   "end": "EPH.2.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 475,
+   "text": "1Pe 2:2",
+   "start": "1PE.2.2",
+   "end": "1PE.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 484,
+   "text": "11",
+   "start": "1PE.2.11",
+   "end": "1PE.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 1225,
+   "text": "Re 1:6",
+   "start": "REV.1.6",
+   "end": "REV.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.1",
+   "at": 1693,
+   "text": "1Pe 2:9",
+   "start": "1PE.2.9",
+   "end": "1PE.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 114,
+   "text": "Isa 56:7",
+   "start": "ISA.56.7",
+   "end": "ISA.56.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 169,
+   "text": "Ps 4:5",
+   "start": "PSA.4.6",
+   "end": "PSA.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 177,
+   "text": "50:14",
+   "start": "PSA.50.14",
+   "end": "PSA.50.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 184,
+   "text": "51:17",
+   "start": "PSA.51.19",
+   "end": "PSA.51.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 191,
+   "text": "19",
+   "start": "PSA.51.21",
+   "end": "PSA.51.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 195,
+   "text": "Ho 14:2",
+   "start": "HOS.14.3",
+   "end": "HOS.14.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 204,
+   "text": "Php 4:18",
+   "start": "PHP.4.18",
+   "end": "PHP.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 376,
+   "text": "2Co 8:5",
+   "start": "2CO.8.5",
+   "end": "2CO.8.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 871,
+   "text": "Jas 2:2",
+   "start": "JAS.2.2",
+   "end": "JAS.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 900,
+   "text": "Ac 15:21",
+   "start": "ACT.15.21",
+   "end": "ACT.15.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 1005,
+   "text": "1Pe 2:9",
+   "start": "1PE.2.9",
+   "end": "1PE.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 1238,
+   "text": "1Pe 2:4",
+   "start": "1PE.2.4",
+   "end": "1PE.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.5.2",
+   "at": 1247,
+   "text": "5",
+   "start": "1PE.2.5",
+   "end": "1PE.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.6.1",
+   "at": 234,
+   "text": "1Pe 2:9",
+   "start": "1PE.2.9",
+   "end": "1PE.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.6.1",
+   "at": 302,
+   "text": "Isa 28:16",
+   "start": "ISA.28.16",
+   "end": "ISA.28.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.6.1",
+   "at": 354,
+   "text": "Isa 28:16",
+   "start": "ISA.28.16",
+   "end": "ISA.28.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.6.1",
+   "at": 371,
+   "text": "1Pe 2:7",
+   "start": "1PE.2.7",
+   "end": "1PE.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.6.1",
+   "at": 480,
+   "text": "Ro 9:33",
+   "start": "ROM.9.33",
+   "end": "ROM.9.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.6.1",
+   "at": 564,
+   "text": "Ro 10:11",
+   "start": "ROM.10.11",
+   "end": "ROM.10.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.6.1",
+   "at": 589,
+   "text": "Isa 28:16",
+   "start": "ISA.28.16",
+   "end": "ISA.28.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.7.1",
+   "at": 164,
+   "text": "Joh 9:39",
+   "start": "JHN.9.39",
+   "end": "JHN.9.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.7.1",
+   "at": 174,
+   "text": "2Co 2:15",
+   "start": "2CO.2.15",
+   "end": "2CO.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.7.1",
+   "at": 184,
+   "text": "16",
+   "start": "2CO.2.16",
+   "end": "2CO.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.7.1",
+   "at": 225,
+   "text": "1Pe 2:6",
+   "start": "1PE.2.6",
+   "end": "1PE.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.7.1",
+   "at": 399,
+   "text": "Ps 118:22",
+   "start": "PSA.118.22",
+   "end": "PSA.118.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.8.1",
+   "at": 39,
+   "text": "Isa 8:14",
+   "start": "ISA.8.14",
+   "end": "ISA.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.8.1",
+   "at": 277,
+   "text": "Jer 13:16",
+   "start": "JER.13.16",
+   "end": "JER.13.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.8.1",
+   "at": 288,
+   "text": "Da 11:19",
+   "start": "DAN.11.19",
+   "end": "DAN.11.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.8.1",
+   "at": 360,
+   "text": "1Pe 3:1",
+   "start": "1PE.3.1",
+   "end": "1PE.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.8.1",
+   "at": 369,
+   "text": "4:17",
+   "start": "1PE.4.17",
+   "end": "1PE.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.8.1",
+   "at": 871,
+   "text": "1Pe 2:6",
+   "start": "1PE.2.6",
+   "end": "1PE.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 713,
+   "text": "Ac 20:28",
+   "start": "ACT.20.28",
+   "end": "ACT.20.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1127,
+   "text": "1Pe 2:10",
+   "start": "1PE.2.10",
+   "end": "1PE.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1155,
+   "text": "1Pe 2:3",
+   "start": "1PE.2.3",
+   "end": "1PE.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1164,
+   "text": "Nu 14:17",
+   "start": "NUM.14.17",
+   "end": "NUM.14.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1174,
+   "text": "18",
+   "start": "NUM.14.18",
+   "end": "NUM.14.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1178,
+   "text": "Isa 63:7",
+   "start": "ISA.63.7",
+   "end": "ISA.63.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1228,
+   "text": "2Pe 1:5",
+   "start": "2PE.1.5",
+   "end": "2PE.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1266,
+   "text": "2Pe 1:3",
+   "start": "2PE.1.3",
+   "end": "2PE.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1438,
+   "text": "Ps 118:23",
+   "start": "PSA.118.23",
+   "end": "PSA.118.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.9.1",
+   "at": 1555,
+   "text": "Isa 45:7",
+   "start": "ISA.45.7",
+   "end": "ISA.45.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.10.1",
+   "at": 17,
+   "text": "Ho 1:9",
+   "start": "HOS.1.9",
+   "end": "HOS.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.10.1",
+   "at": 25,
+   "text": "10",
+   "start": "HOS.2.1",
+   "end": "HOS.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.10.1",
+   "at": 29,
+   "text": "2:23",
+   "start": "HOS.2.25",
+   "end": "HOS.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.11.1",
+   "at": 290,
+   "text": "1Pe 1:17",
+   "start": "1PE.1.17",
+   "end": "1PE.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.11.1",
+   "at": 899,
+   "text": "Ga 5:19",
+   "start": "GAL.5.19",
+   "end": "GAL.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 172,
+   "text": "1Pe 2:13",
+   "start": "1PE.2.13",
+   "end": "1PE.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 193,
+   "text": "1Pe 2:18",
+   "start": "1PE.2.18",
+   "end": "1PE.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 211,
+   "text": "1Pe 3:1",
+   "start": "1PE.3.1",
+   "end": "1PE.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 231,
+   "text": "1Pe 3:7",
+   "start": "1PE.3.7",
+   "end": "1PE.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 278,
+   "text": "1Pe 2:8",
+   "start": "1PE.2.8",
+   "end": "1PE.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 317,
+   "text": "1Pe 3:15",
+   "start": "1PE.3.15",
+   "end": "1PE.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 327,
+   "text": "16",
+   "start": "1PE.3.16",
+   "end": "1PE.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 521,
+   "text": "1Pe 3:16",
+   "start": "1PE.3.16",
+   "end": "1PE.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 562,
+   "text": "1Pe 1:18",
+   "start": "1PE.1.18",
+   "end": "1PE.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.1",
+   "at": 798,
+   "text": "1Pe 2:15",
+   "start": "1PE.2.15",
+   "end": "1PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.2",
+   "at": 128,
+   "text": "1Pe 2:15",
+   "start": "1PE.2.15",
+   "end": "1PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.12.2",
+   "at": 269,
+   "text": "1Pe 3:2",
+   "start": "1PE.3.2",
+   "end": "1PE.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.13.1",
+   "at": 718,
+   "text": "Ro 13:5",
+   "start": "ROM.13.5",
+   "end": "ROM.13.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.15.1",
+   "at": 55,
+   "text": "1Pe 2:13",
+   "start": "1PE.2.13",
+   "end": "1PE.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.15.1",
+   "at": 509,
+   "text": "1Pe 2:12",
+   "start": "1PE.2.12",
+   "end": "1PE.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.16.1",
+   "at": 52,
+   "text": "1Pe 2:15",
+   "start": "1PE.2.15",
+   "end": "1PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.16.1",
+   "at": 102,
+   "text": "1Pe 2:15",
+   "start": "1PE.2.15",
+   "end": "1PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.16.1",
+   "at": 568,
+   "text": "1Pe 2:13",
+   "start": "1PE.2.13",
+   "end": "1PE.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.18.1",
+   "at": 617,
+   "text": "1Pe 2:11",
+   "start": "1PE.2.11",
+   "end": "1PE.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.18.1",
+   "at": 627,
+   "text": "12",
+   "start": "1PE.2.12",
+   "end": "1PE.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.18.1",
+   "at": 678,
+   "text": "1Pe 2:13",
+   "start": "1PE.2.13",
+   "end": "1PE.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.18.1",
+   "at": 800,
+   "text": "1Pe 2:16",
+   "start": "1PE.2.16",
+   "end": "1PE.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.18.1",
+   "at": 832,
+   "text": "1Pe 2:18",
+   "start": "1PE.2.18",
+   "end": "1PE.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.18.1",
+   "at": 1174,
+   "text": "1Pe 2:13",
+   "start": "1PE.2.13",
+   "end": "1PE.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.19.1",
+   "at": 65,
+   "text": "Lu 6:33",
+   "start": "LUK.6.33",
+   "end": "LUK.6.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.19.1",
+   "at": 231,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.21.1",
+   "at": 163,
+   "text": "1Pe 3:9",
+   "start": "1PE.3.9",
+   "end": "1PE.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.21.1",
+   "at": 376,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.22.1",
+   "at": 38,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.22.1",
+   "at": 140,
+   "text": "Isa 53:9",
+   "start": "ISA.53.9",
+   "end": "ISA.53.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.22.1",
+   "at": 407,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.22.1",
+   "at": 451,
+   "text": "2Co 5:21",
+   "start": "2CO.5.21",
+   "end": "2CO.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.23.1",
+   "at": 40,
+   "text": "Tit 2:9",
+   "start": "TIT.2.9",
+   "end": "TIT.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.23.1",
+   "at": 313,
+   "text": "Jer 11:20",
+   "start": "JER.11.20",
+   "end": "JER.11.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.23.1",
+   "at": 368,
+   "text": "Isa 53:8",
+   "start": "ISA.53.8",
+   "end": "ISA.53.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.23.1",
+   "at": 386,
+   "text": "Ro 12:19",
+   "start": "ROM.12.19",
+   "end": "ROM.12.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.1",
+   "at": 348,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.1",
+   "at": 423,
+   "text": "Isa 53:11",
+   "start": "ISA.53.11",
+   "end": "ISA.53.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.1",
+   "at": 434,
+   "text": "12",
+   "start": "ISA.53.12",
+   "end": "ISA.53.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.1",
+   "at": 610,
+   "text": "1Pe 2:5",
+   "start": "1PE.2.5",
+   "end": "1PE.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.1",
+   "at": 866,
+   "text": "Isa 53:10",
+   "start": "ISA.53.10",
+   "end": "ISA.53.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.2",
+   "at": 567,
+   "text": "Isa 53:11",
+   "start": "ISA.53.11",
+   "end": "ISA.53.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.2",
+   "at": 805,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.24.2",
+   "at": 815,
+   "text": "24",
+   "start": "1PE.2.24",
+   "end": "1PE.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.25.1",
+   "at": 5,
+   "text": "Isa 53:6",
+   "start": "ISA.53.6",
+   "end": "ISA.53.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.25.1",
+   "at": 62,
+   "text": "1Pe 2:24",
+   "start": "1PE.2.24",
+   "end": "1PE.2.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.2.25.1",
+   "at": 493,
+   "text": "1Pe 3:12",
+   "start": "1PE.3.12",
+   "end": "1PE.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.1.1",
+   "at": 114,
+   "text": "1Co 11:8-10",
+   "start": "1CO.11.8",
+   "end": "1CO.11.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.1.1",
+   "at": 127,
+   "text": "1Ti 2:11-14",
+   "start": "1TI.2.11",
+   "end": "1TI.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.1.1",
+   "at": 662,
+   "text": "1Co 14:34",
+   "start": "1CO.14.34",
+   "end": "1CO.14.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.1.1",
+   "at": 673,
+   "text": "35",
+   "start": "1CO.14.35",
+   "end": "1CO.14.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.3.1",
+   "at": 193,
+   "text": "1Pe 5:5",
+   "start": "1PE.5.5",
+   "end": "1PE.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.4.1",
+   "at": 706,
+   "text": "1Pe 3:3",
+   "start": "1PE.3.3",
+   "end": "1PE.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.5.1",
+   "at": 107,
+   "text": "Pr 31:10-31",
+   "start": "PRO.31.10",
+   "end": "PRO.31.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.5.1",
+   "at": 357,
+   "text": "1Pe 3:3",
+   "start": "1PE.3.3",
+   "end": "1PE.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.6.1",
+   "at": 48,
+   "text": "Ge 18:12",
+   "start": "GEN.18.12",
+   "end": "GEN.18.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.6.1",
+   "at": 442,
+   "text": "1Pe 3:13-16",
+   "start": "1PE.3.13",
+   "end": "1PE.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.6.1",
+   "at": 475,
+   "text": "Pr 3:25",
+   "start": "PRO.3.25",
+   "end": "PRO.3.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.7.1",
+   "at": 53,
+   "text": "1Pe 2:17",
+   "start": "1PE.2.17",
+   "end": "1PE.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.7.1",
+   "at": 492,
+   "text": "1Th 4:4",
+   "start": "1TH.4.4",
+   "end": "1TH.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.7.1",
+   "at": 1181,
+   "text": "1Pe 3:9",
+   "start": "1PE.3.9",
+   "end": "1PE.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.7.1",
+   "at": 1324,
+   "text": "1Pe 1:4",
+   "start": "1PE.1.4",
+   "end": "1PE.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.7.1",
+   "at": 1333,
+   "text": "13",
+   "start": "1PE.1.13",
+   "end": "1PE.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.8.1",
+   "at": 82,
+   "text": "1Pe 2:18",
+   "start": "1PE.2.18",
+   "end": "1PE.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.9.1",
+   "at": 484,
+   "text": "1Pe 3:13",
+   "start": "1PE.3.13",
+   "end": "1PE.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.9.1",
+   "at": 611,
+   "text": "1Pe 3:10",
+   "start": "1PE.3.10",
+   "end": "1PE.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.10.1",
+   "at": 255,
+   "text": "1Pe 3:9",
+   "start": "1PE.3.9",
+   "end": "1PE.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.10.1",
+   "at": 267,
+   "text": "Ps 34:12-16",
+   "start": "PSA.34.13",
+   "end": "PSA.34.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.12.1",
+   "at": 80,
+   "text": "1Pe 3:10",
+   "start": "1PE.3.10",
+   "end": "1PE.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.12.1",
+   "at": 164,
+   "text": "1Jo 5:14",
+   "start": "1JN.5.14",
+   "end": "1JN.5.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.12.1",
+   "at": 174,
+   "text": "15",
+   "start": "1JN.5.15",
+   "end": "1JN.5.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.13.1",
+   "at": 244,
+   "text": "Tit 2:14",
+   "start": "TIT.2.14",
+   "end": "TIT.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 198,
+   "text": "1Pe 3:10",
+   "start": "1PE.3.10",
+   "end": "1PE.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 590,
+   "text": "1Pe 3:9",
+   "start": "1PE.3.9",
+   "end": "1PE.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 817,
+   "text": "1Pe 3:15",
+   "start": "1PE.3.15",
+   "end": "1PE.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 841,
+   "text": "Isa 8:12",
+   "start": "ISA.8.12",
+   "end": "ISA.8.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 851,
+   "text": "13",
+   "start": "ISA.8.13",
+   "end": "ISA.8.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 967,
+   "text": "Le 26:36",
+   "start": "LEV.26.36",
+   "end": "LEV.26.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 977,
+   "text": "De 28:65",
+   "start": "DEU.28.65",
+   "end": "DEU.28.65",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.14.1",
+   "at": 987,
+   "text": "66",
+   "start": "DEU.28.66",
+   "end": "DEU.28.66",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.15.1",
+   "at": 92,
+   "text": "Mt 6:9",
+   "start": "MAT.6.9",
+   "end": "MAT.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.15.1",
+   "at": 1430,
+   "text": "1Pe 3:4",
+   "start": "1PE.3.4",
+   "end": "1PE.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.16.1",
+   "at": 132,
+   "text": "Ac 24:15",
+   "start": "ACT.24.15",
+   "end": "ACT.24.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.16.1",
+   "at": 142,
+   "text": "16",
+   "start": "ACT.24.16",
+   "end": "ACT.24.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.16.1",
+   "at": 297,
+   "text": "1Pe 2:12",
+   "start": "1PE.2.12",
+   "end": "1PE.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.16.1",
+   "at": 553,
+   "text": "Mt 5:44",
+   "start": "MAT.5.44",
+   "end": "MAT.5.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.16.1",
+   "at": 562,
+   "text": "Lu 6:28",
+   "start": "LUK.6.28",
+   "end": "LUK.6.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.17.1",
+   "at": 407,
+   "text": "1Pe 2:15",
+   "start": "1PE.2.15",
+   "end": "1PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.17.1",
+   "at": 479,
+   "text": "1Pe 4:19",
+   "start": "1PE.4.19",
+   "end": "1PE.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 20,
+   "text": "1Pe 3:17",
+   "start": "1PE.3.17",
+   "end": "1PE.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 122,
+   "text": "1Pe 3:17",
+   "start": "1PE.3.17",
+   "end": "1PE.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 393,
+   "text": "1Pe 3:17",
+   "start": "1PE.3.17",
+   "end": "1PE.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 412,
+   "text": "1Pe 2:21",
+   "start": "1PE.2.21",
+   "end": "1PE.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 1099,
+   "text": "1Pe 3:14",
+   "start": "1PE.3.14",
+   "end": "1PE.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 1117,
+   "text": "1Pe 3:12",
+   "start": "1PE.3.12",
+   "end": "1PE.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 1127,
+   "text": "17",
+   "start": "1PE.3.17",
+   "end": "1PE.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 1228,
+   "text": "1Pe 3:22",
+   "start": "1PE.3.22",
+   "end": "1PE.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.1",
+   "at": 1714,
+   "text": "1Pe 4:1-3",
+   "start": "1PE.4.1",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.2",
+   "at": 469,
+   "text": "1Pe 3:21",
+   "start": "1PE.3.21",
+   "end": "1PE.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.2",
+   "at": 553,
+   "text": "1Pe 3:18",
+   "start": "1PE.3.18",
+   "end": "1PE.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.2",
+   "at": 563,
+   "text": "19",
+   "start": "1PE.3.19",
+   "end": "1PE.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.2",
+   "at": 838,
+   "text": "1Pe 3:22",
+   "start": "1PE.3.22",
+   "end": "1PE.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 179,
+   "text": "Mr 1:45",
+   "start": "MRK.1.45",
+   "end": "MRK.1.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 613,
+   "text": "1Pe 3:21",
+   "start": "1PE.3.21",
+   "end": "1PE.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 811,
+   "text": "2Pe 2:4",
+   "start": "2PE.2.4",
+   "end": "2PE.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 1317,
+   "text": "1Pe 4:6",
+   "start": "1PE.4.6",
+   "end": "1PE.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 1377,
+   "text": "1Pe 3:22",
+   "start": "1PE.3.22",
+   "end": "1PE.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 1503,
+   "text": "1Pe 3:21",
+   "start": "1PE.3.21",
+   "end": "1PE.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 1604,
+   "text": "Joh 5:21",
+   "start": "JHN.5.21",
+   "end": "JHN.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 1614,
+   "text": "Ro 8:11",
+   "start": "ROM.8.11",
+   "end": "ROM.8.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 1953,
+   "text": "Eph 4:9",
+   "start": "EPH.4.9",
+   "end": "EPH.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.3",
+   "at": 1962,
+   "text": "10",
+   "start": "EPH.4.10",
+   "end": "EPH.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 398,
+   "text": "Joh 3:13",
+   "start": "JHN.3.13",
+   "end": "JHN.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 408,
+   "text": "Col 1:18",
+   "start": "COL.1.18",
+   "end": "COL.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 641,
+   "text": "2Co 12:2",
+   "start": "2CO.12.2",
+   "end": "2CO.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 651,
+   "text": "4",
+   "start": "2CO.12.4",
+   "end": "2CO.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 1081,
+   "text": "2Pe 2:5",
+   "start": "2PE.2.5",
+   "end": "2PE.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 1109,
+   "text": "Eph 2:17",
+   "start": "EPH.2.17",
+   "end": "EPH.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 1403,
+   "text": "Joh 14:18",
+   "start": "JHN.14.18",
+   "end": "JHN.14.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.4",
+   "at": 1414,
+   "text": "28",
+   "start": "JHN.14.28",
+   "end": "JHN.14.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 277,
+   "text": "Isa 24:22",
+   "start": "ISA.24.22",
+   "end": "ISA.24.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 288,
+   "text": "23",
+   "start": "ISA.24.23",
+   "end": "ISA.24.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 544,
+   "text": "1Pe 2:4",
+   "start": "1PE.2.4",
+   "end": "1PE.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 560,
+   "text": "1Pe 3:18",
+   "start": "1PE.3.18",
+   "end": "1PE.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 649,
+   "text": "Ge 7:11",
+   "start": "GEN.7.11",
+   "end": "GEN.7.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 858,
+   "text": "Isa 61:1",
+   "start": "ISA.61.1",
+   "end": "ISA.61.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 984,
+   "text": "1Pe 1:11",
+   "start": "1PE.1.11",
+   "end": "1PE.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 1179,
+   "text": "Ro 1:3",
+   "start": "ROM.1.3",
+   "end": "ROM.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 1187,
+   "text": "4",
+   "start": "ROM.1.4",
+   "end": "ROM.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 1190,
+   "text": "1Co 15:45",
+   "start": "1CO.15.45",
+   "end": "1CO.15.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.18.5",
+   "at": 1300,
+   "text": "1Pe 3:21",
+   "start": "1PE.3.21",
+   "end": "1PE.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.20.1",
+   "at": 542,
+   "text": "Heb 11:7",
+   "start": "HEB.11.7",
+   "end": "HEB.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.20.1",
+   "at": 1209,
+   "text": "1Co 3:15",
+   "start": "1CO.3.15",
+   "end": "1CO.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 219,
+   "text": "1Co 10:1",
+   "start": "1CO.10.1",
+   "end": "1CO.10.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 229,
+   "text": "2",
+   "start": "1CO.10.2",
+   "end": "1CO.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 232,
+   "text": "5",
+   "start": "1CO.10.5",
+   "end": "1CO.10.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 235,
+   "text": "Jude 5",
+   "start": "JUD.1.5",
+   "end": "JUD.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 1341,
+   "text": "Joh 3:5",
+   "start": "JHN.3.5",
+   "end": "JHN.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 1350,
+   "text": "Eph 5:26",
+   "start": "EPH.5.26",
+   "end": "EPH.5.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 1360,
+   "text": "Tit 3:5",
+   "start": "TIT.3.5",
+   "end": "TIT.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 1369,
+   "text": "Heb 10:22",
+   "start": "HEB.10.22",
+   "end": "HEB.10.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 1388,
+   "text": "1Jo 5:6",
+   "start": "1JN.5.6",
+   "end": "1JN.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.1",
+   "at": 1574,
+   "text": "Eph 2:11",
+   "start": "EPH.2.11",
+   "end": "EPH.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.21.2",
+   "at": 550,
+   "text": "2Sa 11:7",
+   "start": "2SA.11.7",
+   "end": "2SA.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 5,
+   "text": "Ps 110:1",
+   "start": "PSA.110.1",
+   "end": "PSA.110.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 15,
+   "text": "Ro 8:34",
+   "start": "ROM.8.34",
+   "end": "ROM.8.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 24,
+   "text": "38",
+   "start": "ROM.8.38",
+   "end": "ROM.8.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 28,
+   "text": "1Co 15:24",
+   "start": "1CO.15.24",
+   "end": "1CO.15.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 39,
+   "text": "Eph 1:21",
+   "start": "EPH.1.21",
+   "end": "EPH.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 49,
+   "text": "3:10",
+   "start": "EPH.3.10",
+   "end": "EPH.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 55,
+   "text": "Col 1:16",
+   "start": "COL.1.16",
+   "end": "COL.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 65,
+   "text": "2:10-15",
+   "start": "COL.2.10",
+   "end": "COL.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 170,
+   "text": "1Pe 3:17",
+   "start": "1PE.3.17",
+   "end": "1PE.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 180,
+   "text": "18",
+   "start": "1PE.3.18",
+   "end": "1PE.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.3.22.1",
+   "at": 191,
+   "text": "Lu 24:51",
+   "start": "LUK.24.51",
+   "end": "LUK.24.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.1.1",
+   "at": 135,
+   "text": "Eph 6:11",
+   "start": "EPH.6.11",
+   "end": "EPH.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.1.1",
+   "at": 145,
+   "text": "13",
+   "start": "EPH.6.13",
+   "end": "EPH.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.1.1",
+   "at": 512,
+   "text": "Ro 6:6-11",
+   "start": "ROM.6.6",
+   "end": "ROM.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.1.1",
+   "at": 535,
+   "text": "1Pe 4:7",
+   "start": "1PE.4.7",
+   "end": "1PE.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.2.1",
+   "at": 381,
+   "text": "1Pe 4:1",
+   "start": "1PE.4.1",
+   "end": "1PE.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.2.1",
+   "at": 523,
+   "text": "1Pe 4:3",
+   "start": "1PE.4.3",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.3.1",
+   "at": 636,
+   "text": "1Pe 1:1",
+   "start": "1PE.1.1",
+   "end": "1PE.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.4.1",
+   "at": 64,
+   "text": "1Pe 4:3",
+   "start": "1PE.4.3",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.4.1",
+   "at": 309,
+   "text": "1Pe 4:14",
+   "start": "1PE.4.14",
+   "end": "1PE.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.4.1",
+   "at": 319,
+   "text": "2Pe 2:2",
+   "start": "2PE.2.2",
+   "end": "2PE.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.4.1",
+   "at": 605,
+   "text": "1Pe 4:14",
+   "start": "1PE.4.14",
+   "end": "1PE.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.5.1",
+   "at": 112,
+   "text": "Jude 15",
+   "start": "JUD.1.15",
+   "end": "JUD.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.5.1",
+   "at": 169,
+   "text": "1Pe 4:7",
+   "start": "1PE.4.7",
+   "end": "1PE.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.5.1",
+   "at": 178,
+   "text": "2Pe 3:10",
+   "start": "2PE.3.10",
+   "end": "2PE.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 29,
+   "text": "1Pe 4:5",
+   "start": "1PE.4.5",
+   "end": "1PE.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 238,
+   "text": "1Pe 4:5",
+   "start": "1PE.4.5",
+   "end": "1PE.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 447,
+   "text": "1Pe 4:5",
+   "start": "1PE.4.5",
+   "end": "1PE.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 1080,
+   "text": "Lu 20:38",
+   "start": "LUK.20.38",
+   "end": "LUK.20.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 1147,
+   "text": "1Pe 3:18",
+   "start": "1PE.3.18",
+   "end": "1PE.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 1283,
+   "text": "Eph 2:5",
+   "start": "EPH.2.5",
+   "end": "EPH.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 1319,
+   "text": "1Pe 3:18",
+   "start": "1PE.3.18",
+   "end": "1PE.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.1",
+   "at": 1350,
+   "text": "1Pe 3:18",
+   "start": "1PE.3.18",
+   "end": "1PE.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.6.2",
+   "at": 499,
+   "text": "1Pe 4:5",
+   "start": "1PE.4.5",
+   "end": "1PE.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.7.1",
+   "at": 24,
+   "text": "1Pe 4:5",
+   "start": "1PE.4.5",
+   "end": "1PE.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.7.1",
+   "at": 94,
+   "text": "1Pe 4:3",
+   "start": "1PE.4.3",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.7.1",
+   "at": 103,
+   "text": "4",
+   "start": "1PE.4.4",
+   "end": "1PE.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.7.1",
+   "at": 467,
+   "text": "1Pe 4:5",
+   "start": "1PE.4.5",
+   "end": "1PE.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.7.1",
+   "at": 758,
+   "text": "1Pe 4:3",
+   "start": "1PE.4.3",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.7.1",
+   "at": 837,
+   "text": "1Pe 4:3",
+   "start": "1PE.4.3",
+   "end": "1PE.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.8.1",
+   "at": 420,
+   "text": "Pr 10:12",
+   "start": "PRO.10.12",
+   "end": "PRO.10.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.8.1",
+   "at": 438,
+   "text": "Pr 17:9",
+   "start": "PRO.17.9",
+   "end": "PRO.17.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.8.1",
+   "at": 985,
+   "text": "Pr 10:12",
+   "start": "PRO.10.12",
+   "end": "PRO.10.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.8.1",
+   "at": 995,
+   "text": "17:9",
+   "start": "PRO.17.9",
+   "end": "PRO.17.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.8.1",
+   "at": 1185,
+   "text": "Ge 9:23",
+   "start": "GEN.9.23",
+   "end": "GEN.9.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.9.1",
+   "at": 4,
+   "text": "Ro 12:13",
+   "start": "ROM.12.13",
+   "end": "ROM.12.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.9.1",
+   "at": 14,
+   "text": "Heb 13:2",
+   "start": "HEB.13.2",
+   "end": "HEB.13.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.10.1",
+   "at": 441,
+   "text": "1Pe 4:8",
+   "start": "1PE.4.8",
+   "end": "1PE.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.10.1",
+   "at": 616,
+   "text": "Mt 25:15",
+   "start": "MAT.25.15",
+   "end": "MAT.25.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 318,
+   "text": "Ac 7:38",
+   "start": "ACT.7.38",
+   "end": "ACT.7.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 484,
+   "text": "Ro 12:6",
+   "start": "ROM.12.6",
+   "end": "ROM.12.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 710,
+   "text": "1Pe 4:10",
+   "start": "1PE.4.10",
+   "end": "1PE.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 816,
+   "text": "Mt 7:29",
+   "start": "MAT.7.29",
+   "end": "MAT.7.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 825,
+   "text": "Joh 12:49",
+   "start": "JHN.12.49",
+   "end": "JHN.12.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 836,
+   "text": "14:10",
+   "start": "JHN.14.10",
+   "end": "JHN.14.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 857,
+   "text": "2Co 2:17",
+   "start": "2CO.2.17",
+   "end": "2CO.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 951,
+   "text": "Ac 7:38",
+   "start": "ACT.7.38",
+   "end": "ACT.7.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 960,
+   "text": "Ro 3:2",
+   "start": "ROM.3.2",
+   "end": "ROM.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 968,
+   "text": "Heb 5:12",
+   "start": "HEB.5.12",
+   "end": "HEB.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.11.1",
+   "at": 1379,
+   "text": "Mr 12:30",
+   "start": "MRK.12.30",
+   "end": "MRK.12.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.13.1",
+   "at": 373,
+   "text": "1Pe 1:6",
+   "start": "1PE.1.6",
+   "end": "1PE.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.13.1",
+   "at": 382,
+   "text": "8",
+   "start": "1PE.1.8",
+   "end": "1PE.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 63,
+   "text": "1Pe 4:16",
+   "start": "1PE.4.16",
+   "end": "1PE.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 73,
+   "text": "3:14",
+   "start": "1PE.3.14",
+   "end": "1PE.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 157,
+   "text": "1Pe 4:15",
+   "start": "1PE.4.15",
+   "end": "1PE.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 290,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 454,
+   "text": "Lu 4:18",
+   "start": "LUK.4.18",
+   "end": "LUK.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 532,
+   "text": "Jas 2:1",
+   "start": "JAS.2.1",
+   "end": "JAS.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 594,
+   "text": "Heb 11:26",
+   "start": "HEB.11.26",
+   "end": "HEB.11.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.14.1",
+   "at": 1335,
+   "text": "1Pe 3:16",
+   "start": "1PE.3.16",
+   "end": "1PE.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.15.1",
+   "at": 64,
+   "text": "1Pe 4:14",
+   "start": "1PE.4.14",
+   "end": "1PE.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 61,
+   "text": "Ac 11:26",
+   "start": "ACT.11.26",
+   "end": "ACT.11.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 71,
+   "text": "26:28",
+   "start": "ACT.26.28",
+   "end": "ACT.26.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 212,
+   "text": "Ac 6:3",
+   "start": "ACT.6.3",
+   "end": "ACT.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 233,
+   "text": "Ac 6:1",
+   "start": "ACT.6.1",
+   "end": "ACT.6.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 261,
+   "text": "Ac 9:2",
+   "start": "ACT.9.2",
+   "end": "ACT.9.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 279,
+   "text": "Ro 1:7",
+   "start": "ROM.1.7",
+   "end": "ROM.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 470,
+   "text": "Ac 10:1",
+   "start": "ACT.10.1",
+   "end": "ACT.10.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 479,
+   "text": "2",
+   "start": "ACT.10.2",
+   "end": "ACT.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 1408,
+   "text": "1Pe 4:15",
+   "start": "1PE.4.15",
+   "end": "1PE.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 1418,
+   "text": "1Pe 2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 1454,
+   "text": "1Pe 4:14",
+   "start": "1PE.4.14",
+   "end": "1PE.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.16.1",
+   "at": 1464,
+   "text": "1Pe 3:13",
+   "start": "1PE.3.13",
+   "end": "1PE.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.17.1",
+   "at": 470,
+   "text": "Eze 9:6",
+   "start": "EZK.9.6",
+   "end": "EZK.9.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.17.1",
+   "at": 487,
+   "text": "Am 3:2",
+   "start": "AMO.3.2",
+   "end": "AMO.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.17.1",
+   "at": 495,
+   "text": "Jer 25:29",
+   "start": "JER.25.29",
+   "end": "JER.25.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.18.1",
+   "at": 38,
+   "text": "1Co 3:15",
+   "start": "1CO.3.15",
+   "end": "1CO.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.19.1",
+   "at": 28,
+   "text": "1Pe 4:17",
+   "start": "1PE.4.17",
+   "end": "1PE.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.19.1",
+   "at": 38,
+   "text": "18",
+   "start": "1PE.4.18",
+   "end": "1PE.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.19.1",
+   "at": 456,
+   "text": "1Pe 3:14",
+   "start": "1PE.3.14",
+   "end": "1PE.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.19.1",
+   "at": 505,
+   "text": "1Pe 3:17",
+   "start": "1PE.3.17",
+   "end": "1PE.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.19.1",
+   "at": 560,
+   "text": "1Pe 4:17",
+   "start": "1PE.4.17",
+   "end": "1PE.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.19.1",
+   "at": 667,
+   "text": "1Pe 4:15",
+   "start": "1PE.4.15",
+   "end": "1PE.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.4.19.1",
+   "at": 1102,
+   "text": "1Pe 4:2",
+   "start": "1PE.4.2",
+   "end": "1PE.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 35,
+   "text": "1Pe 5:5",
+   "start": "1PE.5.5",
+   "end": "1PE.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 164,
+   "text": "2Jo 1, 2",
+   "start": "2JN.1.1",
+   "end": "2JN.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 1169,
+   "text": "1Pe 4:19",
+   "start": "1PE.4.19",
+   "end": "1PE.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 1179,
+   "text": "2:20",
+   "start": "1PE.2.20",
+   "end": "1PE.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 1300,
+   "text": "1Pe 4:19",
+   "start": "1PE.4.19",
+   "end": "1PE.4.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 1468,
+   "text": "Ac 1:21",
+   "start": "ACT.1.21",
+   "end": "ACT.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 1477,
+   "text": "22",
+   "start": "ACT.1.22",
+   "end": "ACT.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 1481,
+   "text": "2:32",
+   "start": "ACT.2.32",
+   "end": "ACT.2.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.1.1",
+   "at": 1487,
+   "text": "10:39",
+   "start": "ACT.10.39",
+   "end": "ACT.10.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.2.1",
+   "at": 330,
+   "text": "Joh 21:16",
+   "start": "JHN.21.16",
+   "end": "JHN.21.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.2.1",
+   "at": 405,
+   "text": "Ac 20:28",
+   "start": "ACT.20.28",
+   "end": "ACT.20.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.2.1",
+   "at": 1136,
+   "text": "Ro 8:27",
+   "start": "ROM.8.27",
+   "end": "ROM.8.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.2.1",
+   "at": 1169,
+   "text": "Isa 56:11",
+   "start": "ISA.56.11",
+   "end": "ISA.56.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.2.1",
+   "at": 1180,
+   "text": "Tit 1:7",
+   "start": "TIT.1.7",
+   "end": "TIT.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 308,
+   "text": "1Pe 5:2",
+   "start": "1PE.5.2",
+   "end": "1PE.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 453,
+   "text": "De 32:9",
+   "start": "DEU.32.9",
+   "end": "DEU.32.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 691,
+   "text": "Ac 1:17",
+   "start": "ACT.1.17",
+   "end": "ACT.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 700,
+   "text": "25",
+   "start": "ACT.1.25",
+   "end": "ACT.1.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 962,
+   "text": "1Ti 4:12",
+   "start": "1TI.4.12",
+   "end": "1TI.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.3.1",
+   "at": 973,
+   "text": "Tit 2:7",
+   "start": "TIT.2.7",
+   "end": "TIT.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.4.1",
+   "at": 53,
+   "text": "1Pe 5:3",
+   "start": "1PE.5.3",
+   "end": "1PE.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.4.1",
+   "at": 186,
+   "text": "Col 3:4",
+   "start": "COL.3.4",
+   "end": "COL.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.4.1",
+   "at": 603,
+   "text": "Re 19:12",
+   "start": "REV.19.12",
+   "end": "REV.19.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.4.1",
+   "at": 670,
+   "text": "1Pe 5:1",
+   "start": "1PE.5.1",
+   "end": "1PE.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.4.1",
+   "at": 679,
+   "text": "1Pe 4:13",
+   "start": "1PE.4.13",
+   "end": "1PE.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 136,
+   "text": "1Pe 1:13",
+   "start": "1PE.1.13",
+   "end": "1PE.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 146,
+   "text": "4:1",
+   "start": "1PE.4.1",
+   "end": "1PE.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 559,
+   "text": "1Pe 5:2",
+   "start": "1PE.5.2",
+   "end": "1PE.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 572,
+   "text": "Joh 21:15-17",
+   "start": "JHN.21.15",
+   "end": "JHN.21.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 769,
+   "text": "1Pe 3:3",
+   "start": "1PE.3.3",
+   "end": "1PE.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 778,
+   "text": "4",
+   "start": "1PE.3.4",
+   "end": "1PE.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 933,
+   "text": "Jas 4:6",
+   "start": "JAS.4.6",
+   "end": "JAS.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 947,
+   "text": "Pr 3:34",
+   "start": "PRO.3.34",
+   "end": "PRO.3.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 1038,
+   "text": "1Pe 5:9",
+   "start": "1PE.5.9",
+   "end": "1PE.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.5.2",
+   "at": 1051,
+   "text": "Jas 4:7",
+   "start": "JAS.4.7",
+   "end": "JAS.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.6.1",
+   "at": 41,
+   "text": "1Pe 3:15",
+   "start": "1PE.3.15",
+   "end": "1PE.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.7.1",
+   "at": 126,
+   "text": "1Pe 5:6",
+   "start": "1PE.5.6",
+   "end": "1PE.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.7.1",
+   "at": 347,
+   "text": "Ps 22:10",
+   "start": "PSA.22.11",
+   "end": "PSA.22.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.7.1",
+   "at": 357,
+   "text": "37:5",
+   "start": "PSA.37.5",
+   "end": "PSA.37.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.7.1",
+   "at": 363,
+   "text": "55:22",
+   "start": "PSA.55.23",
+   "end": "PSA.55.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.7.1",
+   "at": 394,
+   "text": "Lu 12:22",
+   "start": "LUK.12.22",
+   "end": "LUK.12.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.7.1",
+   "at": 404,
+   "text": "37",
+   "start": "LUK.12.37",
+   "end": "LUK.12.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.7.1",
+   "at": 408,
+   "text": "Php 4:6",
+   "start": "PHP.4.6",
+   "end": "PHP.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 662,
+   "text": "Zec 3:1",
+   "start": "ZEC.3.1",
+   "end": "ZEC.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 727,
+   "text": "Re 12:10",
+   "start": "REV.12.10",
+   "end": "REV.12.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 751,
+   "text": "Mt 13:39",
+   "start": "MAT.13.39",
+   "end": "MAT.13.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 795,
+   "text": "Joh 8:44",
+   "start": "JHN.8.44",
+   "end": "JHN.8.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 1161,
+   "text": "Job 1:7",
+   "start": "JOB.1.7",
+   "end": "JOB.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 1170,
+   "text": "2:2",
+   "start": "JOB.2.2",
+   "end": "JOB.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 1243,
+   "text": "2Pe 2:4",
+   "start": "2PE.2.4",
+   "end": "2PE.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 1252,
+   "text": "Jude 6",
+   "start": "JUD.1.6",
+   "end": "JUD.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.8.1",
+   "at": 1675,
+   "text": "1Pe 5:7",
+   "start": "1PE.5.7",
+   "end": "1PE.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.9.1",
+   "at": 4,
+   "text": "Lu 4:13",
+   "start": "LUK.4.13",
+   "end": "LUK.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.9.1",
+   "at": 13,
+   "text": "Eph 6:11-17",
+   "start": "EPH.6.11",
+   "end": "EPH.6.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.9.1",
+   "at": 26,
+   "text": "Jas 4:7",
+   "start": "JAS.4.7",
+   "end": "JAS.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.9.1",
+   "at": 82,
+   "text": "2Pe 1:12",
+   "start": "2PE.1.12",
+   "end": "2PE.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.9.1",
+   "at": 178,
+   "text": "1Jo 5:18",
+   "start": "1JN.5.18",
+   "end": "1JN.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.9.1",
+   "at": 259,
+   "text": "Jas 1:6",
+   "start": "JAS.1.6",
+   "end": "JAS.1.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.9.1",
+   "at": 421,
+   "text": "1Co 10:13",
+   "start": "1CO.10.13",
+   "end": "1CO.10.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.10.1",
+   "at": 248,
+   "text": "1Pe 4:10",
+   "start": "1PE.4.10",
+   "end": "1PE.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.10.1",
+   "at": 878,
+   "text": "1Pe 5:9",
+   "start": "1PE.5.9",
+   "end": "1PE.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.10.1",
+   "at": 887,
+   "text": "Joh 16:33",
+   "start": "JHN.16.33",
+   "end": "JHN.16.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.10.2",
+   "at": 716,
+   "text": "1Pe 5:9",
+   "start": "1PE.5.9",
+   "end": "1PE.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.10.2",
+   "at": 754,
+   "text": "Lu 22:32",
+   "start": "LUK.22.32",
+   "end": "LUK.22.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.11.1",
+   "at": 87,
+   "text": "1Pe 5:10",
+   "start": "1PE.5.10",
+   "end": "1PE.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.1",
+   "at": 189,
+   "text": "2Pe 3:16",
+   "start": "2PE.3.16",
+   "end": "2PE.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.1",
+   "at": 1318,
+   "text": "Heb 13:22",
+   "start": "HEB.13.22",
+   "end": "HEB.13.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 193,
+   "text": "2Pe 3:15",
+   "start": "2PE.3.15",
+   "end": "2PE.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 203,
+   "text": "16",
+   "start": "2PE.3.16",
+   "end": "2PE.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 208,
+   "text": "2Pe 1:12",
+   "start": "2PE.1.12",
+   "end": "2PE.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 387,
+   "text": "Eph 2:5",
+   "start": "EPH.2.5",
+   "end": "EPH.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 396,
+   "text": "8",
+   "start": "EPH.2.8",
+   "end": "EPH.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 664,
+   "text": "1Pe 1:8",
+   "start": "1PE.1.8",
+   "end": "1PE.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 673,
+   "text": "21",
+   "start": "1PE.1.21",
+   "end": "1PE.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 677,
+   "text": "2:7",
+   "start": "1PE.2.7",
+   "end": "1PE.2.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 682,
+   "text": "8",
+   "start": "1PE.2.8",
+   "end": "1PE.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 685,
+   "text": "9",
+   "start": "1PE.2.9",
+   "end": "1PE.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 748,
+   "text": "Ro 5:2",
+   "start": "ROM.5.2",
+   "end": "ROM.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 756,
+   "text": "1Co 15:1",
+   "start": "1CO.15.1",
+   "end": "1CO.15.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.12.2",
+   "at": 898,
+   "text": "1Pe 1:2",
+   "start": "1PE.1.2",
+   "end": "1PE.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.1",
+   "at": 196,
+   "text": "1Pe 3:7",
+   "start": "1PE.3.7",
+   "end": "1PE.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.1",
+   "at": 481,
+   "text": "1Pe 1:1",
+   "start": "1PE.1.1",
+   "end": "1PE.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.1",
+   "at": 1030,
+   "text": "Ac 12:12",
+   "start": "ACT.12.12",
+   "end": "ACT.12.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.1",
+   "at": 1789,
+   "text": "2Ti 4:11",
+   "start": "2TI.4.11",
+   "end": "2TI.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.2",
+   "at": 278,
+   "text": "Re 17:5",
+   "start": "REV.17.5",
+   "end": "REV.17.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.2",
+   "at": 797,
+   "text": "Ac 2:9",
+   "start": "ACT.2.9",
+   "end": "ACT.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.13.2",
+   "at": 1647,
+   "text": "2Pe 1:14",
+   "start": "2PE.1.14",
+   "end": "2PE.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.14.1",
+   "at": 20,
+   "text": "Ro 16:16",
+   "start": "ROM.16.16",
+   "end": "ROM.16.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.14.1",
+   "at": 146,
+   "text": "Ac 20:37",
+   "start": "ACT.20.37",
+   "end": "ACT.20.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.14.1",
+   "at": 482,
+   "text": "Eph 6:24",
+   "start": "EPH.6.24",
+   "end": "EPH.6.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-1peter.1PE.5.14.1",
+   "at": 636,
+   "text": "Ro 16:24",
+   "start": "ROM.16.24",
+   "end": "ROM.16.24",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

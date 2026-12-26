@@ -1,0 +1,18 @@
+{
+ "id": "jfb-jeremiah",
+ "author": "fausset",
+ "title": "A Commentary, Critical and Explanatory, on the Old and New Testaments: Jeremiah",
+ "divisions": "verse",
+ "edition": "Robert Jamieson, A. R. Fausset and David Brown, Commentary Critical and Explanatory on the Whole Bible (1871); Jeremiah is Fausset's; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1871,
+ "full_text_url": "https://www.ccel.org/ccel/jamieson/jfb.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1910 (A. R. Fausset (d. 1910); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "Jeremiah 1–52 are CCEL jfb x.xxiv.ii–x.xxiv.liii, a page a chapter; the introduction (x.xxiv.i) is not included. Every note is kept, in the order printed. A note opens with its bold lemma: a verse number ('7.', '5, 6.' or '4-7.') places it on those verses, and a lemma of words alone goes on the verses of the note before. The summary that opens a chapter or section ('Jer 2:1-10. ...') is on the verses it names. Fausset numbers the verses as English Bibles do; each entry is set on the Open Word Bible's verses, which follow the Hebrew (English 9:1 is 8:23). The script is scripts/extract/nine/build_jfb.py.",
+ "status": "ai_draft"
+}

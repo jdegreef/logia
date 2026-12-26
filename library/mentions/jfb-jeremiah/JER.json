@@ -1,0 +1,580 @@
+{
+ "work": "jfb-jeremiah",
+ "book": "JER",
+ "mentions": [
+  {
+   "in": "jfb-jeremiah.JER.3.5.1",
+   "at": 513,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.3.19.1",
+   "at": 570,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.4.20.1",
+   "at": 301,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.5.1.1",
+   "at": 364,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.5.22.1",
+   "at": 241,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.6.15.1",
+   "at": 507,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.6.18.1",
+   "at": 412,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.7.9-10.1",
+   "at": 243,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.9.18.1",
+   "at": 109,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.10.22.1",
+   "at": 182,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.11.13.1",
+   "at": 188,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.12.11.1",
+   "at": 282,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.13.1-27.1",
+   "at": 222,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.14.22.1",
+   "at": 232,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.15.4.1",
+   "at": 149,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.15.8.1",
+   "at": 333,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.15.11.1",
+   "at": 187,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.15.11.1",
+   "at": 661,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.15.12.1",
+   "at": 347,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.16.14.1",
+   "at": 301,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.17.3.1",
+   "at": 327,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.17.7.1",
+   "at": 132,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.18.7.1",
+   "at": 267,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.18.15.1",
+   "at": 612,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.18.22.1",
+   "at": 104,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.19.2.1",
+   "at": 539,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.19.7.1",
+   "at": 164,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.19.13.1",
+   "at": 184,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.21.4.1",
+   "at": 245,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.22.8.1",
+   "at": 164,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.22.29-30.1",
+   "at": 353,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.23.21.1",
+   "at": 242,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.23.39.1",
+   "at": 339,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.24.9.1",
+   "at": 28,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.25.34.1",
+   "at": 829,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.25.38.1",
+   "at": 175,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.26.3.1",
+   "at": 261,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.26.20.1",
+   "at": 1096,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.27.1.1",
+   "at": 336,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.27.5.1",
+   "at": 162,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.27.9.1",
+   "at": 94,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.27.11.1",
+   "at": 146,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.28.6.1",
+   "at": 794,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.30.15.1",
+   "at": 186,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.30.19.1",
+   "at": 171,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.31.15.1",
+   "at": 851,
+   "text": "Bengel",
+   "author": "bengel",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.31.16.1",
+   "at": 357,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.31.22.1",
+   "at": 518,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.31.22.1",
+   "at": 1049,
+   "text": "Augustine",
+   "author": "augustine",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.32.2.1",
+   "at": 368,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.32.20.1",
+   "at": 172,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.32.31.1",
+   "at": 59,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.33.2.1",
+   "at": 238,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.33.14.1",
+   "at": 102,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.35.2.1",
+   "at": 1067,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.35.6.1",
+   "at": 652,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.36.14.1",
+   "at": 260,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.36.21.1",
+   "at": 111,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.37.2.1",
+   "at": 83,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.37.20.1",
+   "at": 352,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.38.16.1",
+   "at": 105,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.39.9.1",
+   "at": 535,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.40.1.1",
+   "at": 965,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.41.9.1",
+   "at": 273,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.42.12.1",
+   "at": 79,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.42.20.1",
+   "at": 188,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.44.14.1",
+   "at": 867,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.44.29.1",
+   "at": 212,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.46.27-28.1",
+   "at": 366,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.47.1.1",
+   "at": 326,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.48.27.1",
+   "at": 772,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.48.30.1",
+   "at": 216,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.49.12.1",
+   "at": 432,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.49.19.1",
+   "at": 251,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.33.1",
+   "at": 531,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.34.1",
+   "at": 343,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.51.1",
+   "at": 166,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.55.1",
+   "at": 211,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.55.1",
+   "at": 509,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.59-64.1",
+   "at": 432,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.61.1",
+   "at": 172,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-jeremiah.JER.51.64.1",
+   "at": 316,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  }
+ ]
+}
