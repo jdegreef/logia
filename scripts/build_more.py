@@ -558,6 +558,10 @@ def scripture_index_page(lib, wid):
 # each book it cites (/works/<id>/scripture/<book>/), so no page runs to
 # hundreds of kilobytes (Henry on the Psalms cites over 9,000 places).
 INDEX_SPLIT = 1500
+# An index of fewer references than this is a thin page (a long work whose
+# transcription lost its margin references, or a short one): kept for readers,
+# but not offered to search engines.
+INDEX_MIN = 20
 
 
 def scripture_index_pages(lib, wid, groups, cites, by_ref):
@@ -592,12 +596,13 @@ def scripture_index_pages(lib, wid, groups, cites, by_ref):
     h1 = t("scripture_index.h1", name=a["name"], books=books)
     html_body = f"""
 <header class="page-head"><p class="eyebrow"><a href="/commentators/{a["id"]}/">{e(a["name"])}</a> · <a href="/works/{wid}/">{e(w["title"])}</a></p>
-<h1>{e(h1)}</h1><p class="dek">{e(t("scripture_index.dek", n=f"{len(cites):,}", verses=f"{len(by_ref):,}", title=w["title"]))}</p>
+<h1>{e(h1)}</h1><p class="dek">{e(t("scripture_index.dek" if len(by_ref) != 1 else "scripture_index.dek_one", n=f"{len(cites):,}", verses=f"{len(by_ref):,}", title=w["title"]))}</p>
 <p class="lg-quiet">{e(t("scripture_index.note"))}</p><p class="lg-index-jump">{jump}</p></header>
 {body if groups else f'<p class="lg-quiet">{e(t("scripture_index.none"))}</p>'}"""
-    out[path] = B.page(lib, h1, html_body, path, current="/commentators/",
+    out[path] = B.page(lib, h1, html_body, path, current="/commentators/", noindex=len(cites) < INDEX_MIN,
                        head_title=t("scripture_index.head_title", name=a["name"], books=books), card=f'commentator-{a["id"]}.png',
-                       description=t("scripture_index.description", name=a["name"], title=w["title"], n=f"{len(by_ref):,}"),
+                       description=t("scripture_index.description" if len(by_ref) != 1 else "scripture_index.description_one",
+                                     name=a["name"], title=w["title"], n=f"{len(by_ref):,}"),
                        ld=(B.breadcrumbs(*crumbs),))
     return out
 

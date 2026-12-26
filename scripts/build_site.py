@@ -10291,7 +10291,7 @@ def sunday_sheet(lib, d):
 {"".join(blocks)}
 <p class="lg-quiet lg-psheet-foot">logia.faith{reading_url(d["date"])} · {e(t("sundays.rights"))}</p>
 </article>"""
-    return page(lib, t("sundays.sheet_heading", name=name), body, f'/readings/{d["date"]}/sheet/', current="/read/", noindex=True,
+    return page(lib, t("sundays.sheet_heading", name=t("sundays.on_day", name=name, y=year)), body, f'/readings/{d["date"]}/sheet/', current="/read/", noindex=True,
                 description=t("sundays.sheet_dek"))
 
 
