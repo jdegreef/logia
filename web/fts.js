@@ -8,7 +8,7 @@
   var esc = L.esc, fmt = L.fmt, withData = L.withData, parseRef = L.parseRef, suggest = L.suggest, distance = L.distance, keywords = L.keywords;
 
   // /search/: the words of every excerpt, through Pagefind's index in
-  // /pagefind/ (build_search_index in scripts/build_site.py). Filters for
+  // /pagefind/<part>/ (build_search_index in scripts/build_site.py). Filters for
   // era, tradition and book are chips with the count each would give; the
   // commentator is a list. The query and filters are kept in the address,
   // so a search can be shared.
@@ -21,6 +21,10 @@
     var who = form.querySelector("#fts-who");
     var src = form.getAttribute("data-pagefind"), srcBible = form.getAttribute("data-pagefind-bible");
     if (!src) return;
+    // The commentary's index is in parts, by when the commentators died
+    // (search_parts in scripts/build_site.py): each is searched, and what
+    // they find is put together.
+    var srcs = src.split(" ");
     // The Bible's verses are an index of their own, loaded only when "Bible
     // text" is chosen (build_search_index in scripts/build_site.py).
     var pfBible = null, srcCounts = {};
@@ -74,17 +78,30 @@
     // A bigger search shows the chips without counts.
     var COUNT_UP_TO = 1500, pfCount = null;
     function counter() {
-      if (!pfCount) pfCount = import(src + "?counts").then(function (m) { return m.filters().then(function () { return m; }); });
+      if (!pfCount) pfCount = Promise.all(srcs.map(function (one) {
+        return import(one + "?counts").then(function (m) { return m.filters().then(function () { return m; }); });
+      }));
       return pfCount;
     }
+    // {filter: {value: count}} for a search, the parts' counts added up.
+    function countIn(ms, q, f) {
+      return Promise.all(ms.map(function (m) { return m.search(q || null, { filters: f }); })).then(function (all) {
+        var out = {};
+        all.forEach(function (s) {
+          Object.keys(s.filters).forEach(function (k) {
+            var into = out[k] = out[k] || {};
+            Object.keys(s.filters[k]).forEach(function (v) { into[v] = (into[v] || 0) + s.filters[k][v]; });
+          });
+        });
+        return out;
+      });
+    }
     function facetCounts(q) {
-      return counter().then(function (m) {
-        return m.search(q || null, { filters: filters() }).then(function (s) {
-          var counts = {};
-          Object.keys(s.filters).forEach(function (k) { counts[k] = s.filters[k]; });
+      return counter().then(function (ms) {
+        return countIn(ms, q, filters()).then(function (counts) {
           var groups = Object.keys(chosen).filter(function (k) { return chosen[k].length; });
           return Promise.all(groups.map(function (k) {
-            return m.search(q || null, { filters: filters(k) }).then(function (s2) { counts[k] = s2.filters[k] || {}; });
+            return countIn(ms, q, filters(k)).then(function (c2) { counts[k] = c2[k] || {}; });
           })).then(function () { return counts; });
         });
       });
@@ -308,6 +325,14 @@
         return { results: merged, extra: all.slice(1).some(function (s) { return s.results.length; }) };
       });
     }
+    // The same for the commentary's parts, put end to end: with an order, the
+    // parts' own (oldest first), or turned about for the newest first.
+    function findInParts(ms, q, f, more2, order) {
+      return Promise.all(ms.map(function (m) { return findIn(m, q, f, more2); })).then(function (all) {
+        if (order === "desc") all.reverse();
+        return { results: [].concat.apply([], all.map(function (x) { return x.results; })), extra: all.some(function (x) { return x.extra; }) };
+      });
+    }
     // The chosen sources' results together, best first; srcCounts holds each one's number.
     // Sorted by date (the commentator's death, data-pagefind-sort="died"),
     // the old spellings are left out, so the order holds; the Bible's verses follow.
@@ -316,7 +341,7 @@
       var order = sortBy.value;
       if (order) f = Object.assign({}, f, { sort: { died: order } });
       var on = sources(), more2 = q && !order ? variants(q) : { queries: [], words: [] };
-      var jobs = [on.comm ? findIn(pf, q, f, more2) : Promise.resolve(null),
+      var jobs = [on.comm ? findInParts(pf, q, f, more2, order) : Promise.resolve(null),
         on.bible && srcBible ? bibleIndex().then(function (m) { return findIn(m, q, f, more2); }) : Promise.resolve(null)];
       return Promise.all(jobs).then(function (two) {
         srcCounts = {};
@@ -382,10 +407,10 @@
     // Before anything is typed, the chips show the whole library's counts,
     // worked out when the site is built (search_page in scripts/build_site.py).
     allCounts = U.counts || {};
-    import(src).then(function (m) {
-      pf = m;
-      return pf.options({ excerptLength: 36 });
-    }).then(function () {
+    Promise.all(srcs.map(function (one) {
+      return import(one).then(function (m) { return m.options({ excerptLength: 36 }).then(function () { return m; }); });
+    })).then(function (ms) {
+      pf = ms;
       search();
     }).catch(function () { status.textContent = U.failed; });
     input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { if (pf) search(); }, 250); });

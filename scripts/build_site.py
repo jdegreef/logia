@@ -10839,6 +10839,34 @@ def search_records(lib):
                    f'<main data-pagefind-body><p>{e(text)}</p></main></body></html>')
 
 
+# How many characters of commentary one part of the word index holds, about:
+# Pagefind keeps a whole index in memory as it builds it (the commentary in
+# one took 7.8 GB in December 2026, and Render stops a build that passes 8).
+SEARCH_PART = 32_000_000
+
+
+@functools.lru_cache(maxsize=None)
+def search_parts(lib):
+    """[[work ids]]: the works in each part of the word index, by when their
+    commentators died, a commentator never split. In this order the parts'
+    results sorted by date (web/fts.js) are in order put end to end."""
+    size = {}
+    for c in lib.comments:
+        size[c["work"]] = size.get(c["work"], 0) + len(c["text"])
+    years = {}
+    for wid in size:
+        years.setdefault(lib.author_of(wid)["died"], []).append(wid)
+    parts, held = [], 0
+    for year in sorted(years):
+        more = sum(size[wid] for wid in years[year])
+        if not parts or held + more > SEARCH_PART:
+            parts.append([])
+            held = 0
+        parts[-1] += years[year]
+        held += more
+    return parts
+
+
 def build_search_index(lib):
     """Write site/pagefind/ from search_records; False when Pagefind isn't
     installed (pip install "pagefind[bin]==1.5.2")."""
@@ -10847,16 +10875,20 @@ def build_search_index(lib):
     except ImportError:
         print(f"search: Pagefind is not installed, so the words are not indexed (pip install 'pagefind[bin]=={PAGEFIND_VERSION}')")
         return False
-    # Two indexes: the commentary (/pagefind/), which every search loads, and
-    # the Bible's verses with their Greek and Hebrew words (/pagefind-bible/),
-    # which web/logia.js loads only when "Bible text" is chosen, so a search
-    # of the commentary downloads about a quarter less.
-    records = list(search_records(lib))
-    for folder, bible in (("pagefind", False), ("pagefind-bible", True)):
+    # The commentary in parts (/pagefind/1/, /pagefind/2/ ...), which every
+    # search loads, and the Bible's verses with their Greek and Hebrew words
+    # (/pagefind-bible/), which web/fts.js loads only when "Bible text" is
+    # chosen, so a search of the commentary downloads about a quarter less.
+    parts = search_parts(lib)
+    comments = [[] for _ in parts]
+    bible = []
+    of_work = {wid: i for i, works in enumerate(parts) for wid in works}
+    works = iter(c["work"] for c in lib.comments)   # search_records gives the excerpts first, in this order
+    for url, text in search_records(lib):
+        (bible if BIBLE_RECORD.match(url) else comments[of_work[next(works)]]).append((url, text))
+    for folder, records in [*((f"pagefind/{i}", x) for i, x in enumerate(comments, 1)), ("pagefind-bible", bible)]:
         with tempfile.TemporaryDirectory() as tmp:
             for url, text in records:
-                if bool(BIBLE_RECORD.match(url)) != bible:
-                    continue
                 path = os.path.join(tmp, url.strip("/"))
                 os.makedirs(os.path.dirname(path), exist_ok=True)
                 with open(path, "w", encoding="utf-8") as f:
@@ -10936,7 +10968,7 @@ def search_page(lib, indexed):
 <header class="page-head"><p class="eyebrow">{e(t("search.eyebrow"))}</p>
 <h1>{e(t("search.heading"))}</h1><p class="dek">{e(t("search.dek", n=f"{len(lib.comments):,}", authors=len(lib.authors)))} {e(t("search.dek_bible"))}</p></header>
 <div class="lg-fts-layout">
-<form class="lg-fts" role="search" data-pagefind="{"/pagefind/pagefind.js" if indexed else ""}" data-pagefind-bible="{"/pagefind-bible/pagefind.js" if indexed else ""}" data-ui="{e(json.dumps(fts_ui, ensure_ascii=False))}">
+<form class="lg-fts" role="search" data-pagefind="{" ".join(f"/pagefind/{i}/pagefind.js" for i, _ in enumerate(search_parts(lib), 1)) if indexed else ""}" data-pagefind-bible="{"/pagefind-bible/pagefind.js" if indexed else ""}" data-ui="{e(json.dumps(fts_ui, ensure_ascii=False))}">
 <label class="sr-only" for="fts-q">{e(t("search.words_label"))}</label>
 <div class="lg-fts-box">{SEARCH_ICON}<input id="fts-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="{e(t("search.words_placeholder"))}">
 <button type="submit" class="button">{e(t("search.go"))}</button></div>
