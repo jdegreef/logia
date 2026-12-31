@@ -1551,7 +1551,7 @@ html {
 
 /* Collections (/<book>/<id>/): sayings or passages that belong together. */
 .lg-collection .lg-ctext p { font-size: calc(18px * var(--read-scale)); }
-.lg-cnum { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 6px; border-radius: 50%; background: var(--lg-gold-ink); color: #fff; font-size: 14px; vertical-align: 3px; }
+.lg-cnum { display: inline-grid; place-items: center; width: 28px; height: 28px; margin-right: 6px; border-radius: 50%; background: var(--lg-gold-ink); color: var(--bg); font-size: 14px; vertical-align: 3px; }
 .lg-collection .lg-ex-ref { flex-direction: row; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
 
 /* Reading plans (/<book>/lent/). */
