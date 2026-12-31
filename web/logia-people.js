@@ -216,4 +216,25 @@
     btn.hidden = false;
     sync();
   });
+
+  // Follow a commentator: the ids are kept on this device (logia-follow),
+  // and the home page shows a line of each one's a day.
+  document.querySelectorAll("[data-follow]").forEach(function (b) {
+    var id = b.getAttribute("data-follow"), ids = [];
+    var read = function () { try { ids = JSON.parse(localStorage.getItem("logia-follow") || "[]"); } catch (e) { ids = []; } };
+    var draw = function () {
+      var on = ids.indexOf(id) >= 0;
+      b.setAttribute("aria-pressed", String(on));
+      b.textContent = b.getAttribute(on ? "data-on" : "data-off");
+    };
+    read(); draw();
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      read();
+      var at = ids.indexOf(id);
+      if (at >= 0) ids.splice(at, 1); else ids.push(id);
+      try { localStorage.setItem("logia-follow", JSON.stringify(ids)); } catch (e) { return; }
+      draw();
+    });
+  });
 })();

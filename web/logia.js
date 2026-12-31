@@ -390,6 +390,28 @@
     });
   })();
 
+  // "More ways to read this verse": its script and styles are fetched the
+  // first time one is chosen, or at once for the address of a woven catena.
+  var doBar = document.querySelector(".lg-dobar");
+  if (doBar) {
+    var doIt = function (kind) {
+      if (window.LogiaDo) { window.LogiaDo(kind); return; }
+      var css = document.createElement("link"), js = document.createElement("script");
+      css.rel = "stylesheet"; css.href = doBar.getAttribute("data-do-css");
+      js.src = doBar.getAttribute("data-do-js");
+      var left = 2, ready = function () { if (!--left && window.LogiaDo) window.LogiaDo(kind); };
+      css.onload = css.onerror = js.onload = ready;
+      js.onerror = function () { js.remove(); css.remove(); doBar.querySelector("[role=status]").textContent = doBar.getAttribute("data-failed"); };
+      document.head.append(css, js);
+    };
+    doBar.hidden = false;
+    doBar.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-do]");
+      if (b) doIt(b.getAttribute("data-do"));
+    });
+    if (location.hash.indexOf("#weave=") === 0) doIt("shared");
+  }
+
   // "Print as a handout": the page's print layout (web/logia.css, @media print).
   document.querySelectorAll("[data-print]").forEach(function (b) {
     b.hidden = !window.print;

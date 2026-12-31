@@ -49,6 +49,7 @@ import types
 import unicodedata
 from urllib.parse import quote
 
+import build_extra
 import build_more
 import build_words
 import differ
@@ -1038,6 +1039,8 @@ def nav_menus(lib):
                + row("/explore/most-cited/", t("nav.most_cited"), t("nav.most_cited_note"), "list")
                + row("/random/", t("nav.random"), t("nav.random_note"), "compass")
                + row("/quiz/", t("quiz.heading"), t("nav.quiz_note"), "star")
+               + row("/in-order/", t("in_order.heading"), t("nav.in_order_note"), "star")
+               + row("/tonight/", t("tonight.heading"), t("nav.tonight_note"), "book")
                + "".join(row(collection_path(c), t(f'nav.collection_{c["id"]}'), t(f'nav.collection_{c["id"]}_note'), "list")
                          for c in collections(lib) if c.get("menu", True))
                + row("/most-discussed/", t("most.all_heading"), t("nav.most_note"), "users")
@@ -1054,6 +1057,7 @@ def nav_menus(lib):
                + "</div></div>")
     about = "".join((
         row("/about/", t("nav.about_logia"), t("nav.about_logia_note"), "info"),
+        row("/family/", t("family.heading"), t("nav.family_note"), "compass"),
         row("/about/#checked", t("nav.checked"), t("nav.checked_note"), "check"),
         row("/about/rules/", t("nav.rules"), t("nav.rules_note"), "check"),
         row("/ai/", t("nav.ai"), t("nav.ai_note"), "info"),
@@ -1434,6 +1438,7 @@ def build_footer(lib):
 {e(t("footer.bible_from"))} <a href="{OWB_SITE}/" rel="noopener">{e(t("nav.owb"))}</a>. <a href="#foot-sources" class="lg-foot-sources-link">{e(t("footer.sources_link"))}</a></p>
 <p class="lg-foot-links"><a href="/open-data/">{e(t("footer.data"))}</a> <a href="/about/">{e(t("nav.about_logia"))}</a>
 <a href="{{{{report}}}}" rel="noopener">{e(t("footer.report_page"))}</a></p>
+{build_extra.footer_line()}
 <p class="lg-foot-review">{e(t("footer.review"))} <a href="/about/#checked">{e(t("footer.help_review"))}</a></p>
 </div>
 <details class="lg-foot-sitemap" id="foot-sitemap"><summary>{e(t("footer.sitemap"))}</summary>
@@ -1527,10 +1532,12 @@ JS_PARTS = {
     "logia-days.js": ('class="lg-reading" data-dates=', "lg-sunday-page"),
     "logia-creeds.js": ('class="lg-creed lg-cc"', "data-recite"),
     "logia-discussed.js": ("data-md=",),
+    "logia-order.js": ('id="order-app"',),
+    "logia-tonight.js": ('id="tonight-app"',),
     "logia-home.js": ("data-season", "lg-bookcard", "lg-continue", "data-votd"),
     "logia-people.js": ("lg-tabs", "lg-cmtcards", "lg-tl", "lg-ch-all"),
 }
-LEAN = ("logia.css", "logia.js", "fts.js", "reader.js", "study.js", "sheets.js", "plans.js", *JS_PARTS)
+LEAN = ("logia.css", "logia.js", "logia-do.js", "fts.js", "reader.js", "study.js", "sheets.js", "plans.js", *JS_PARTS)
 
 
 # Styles only one kind of page uses go to a stylesheet of their own, loaded
@@ -1544,6 +1551,8 @@ CSS_PARTS = {
                                  r"|\.lg-strip-(?:left|right|both|none)(?![\w-])"),
     "logia-compare.css": re.compile(r"\.lg-cc-(?:cols|pick|slot|doc|texts)(?![\w-])"),
     "logia-saved.css": re.compile(r"\.lg-saved-(?:colls|empty|export|list|sample|tools|tabs|n|eg|kept|hl)(?![\w-])"),
+    # What a verse page's "More ways to read this verse" opens (web/logia-do.js, which loads it).
+    "logia-do.css": re.compile(r"\.lg-do-[\w-]+"),
     # A plan's own page (web/plans.js): its ticks, start date and catching up.
     "logia-plan.css": re.compile(r"\.lg-pp-(?:tick|today|done|date|group|behind|finished|head)(?![\w-])|\.lg-plan-tools(?![\w-])"),
     # The chapter reader's who-wrote grid, era jumps, presets and focus.
@@ -1558,13 +1567,13 @@ CSS_PARTS = {
 # (tests: PageStylesTest). Chosen from a build: a family with 250 bytes of
 # styles or more on 600 pages or fewer.
 PAGE_FAMILIES = (
-    "about", "also", "az", "bar", "bars", "bk", "bookcard", "bookcards", "books", "bp", "bstrip", "card", "catq",
+    "about", "also", "arcs", "az", "bar", "bars", "bk", "bookcard", "bookcards", "books", "bookshelf", "bp", "bstrip", "card", "catq",
     "cell", "chips", "colophon", "continue", "corrections", "covgrid", "creed", "ct", "data", "differ", "div",
-    "door", "dots", "ds", "dstrip", "erastrip", "facts", "findbar", "finis", "fix", "gap", "guide", "hero", "hm",
-    "hot", "jump", "kbd", "legend", "longest", "map", "mono", "most", "names", "nbrs", "new", "nf", "not", "ov",
+    "door", "dots", "ds", "dstrip", "erastrip", "facts", "family", "findbar", "finis", "fix", "follow", "following", "gap", "guide", "hero", "hm",
+    "hot", "holy", "jump", "kbd", "keyverse", "legend", "longest", "map", "mono", "most", "names", "nbrs", "new", "nf", "not", "opening", "order", "ov",
     "pair", "palimpsest", "pbars", "peek", "person", "pick", "pill", "plate", "portrait", "pq", "psheet", "rank",
-    "rb", "reading", "recite", "related", "review", "sbk", "season", "see", "sheet", "shelf", "sn", "start", "stat",
-    "stats", "steps", "strip", "sunday", "tabs", "tile", "tiles", "titlepage", "tl", "tp", "trad", "trust", "try",
+    "rb", "reading", "recite", "related", "review", "room", "sbk", "seal", "season", "see", "sheet", "shelf", "sn", "start", "stat",
+    "stats", "steps", "strip", "sunday", "tabs", "tile", "tiles", "titlepage", "tl", "tonight", "tp", "trad", "trust", "try",
     "vlist", "ways", "when", "wholes", "within", "wk", "xbars",
 )
 CSS_PARTS["logia-pages.css"] = re.compile(r"\.lg-(?:" + "|".join(PAGE_FAMILIES) + r")(?:-[\w-]+)?(?![\w-])")
@@ -1630,6 +1639,8 @@ def published(name):
         return split_css(lean("logia-all.css", open(os.path.join(WEB, "logia.css"), encoding="utf-8").read()))[name]
     with open(os.path.join(WEB, name), encoding="utf-8") as f:
         text = f.read()
+    if name == "logia-do.js":      # its words come with it: verse pages carry only its buttons
+        return f'window.LG_DO={json.dumps(CATALOG["do"]["ui"], ensure_ascii=False)};\n' + lean(name, text)
     if name in LEAN:
         return lean(name, text)
     if name != "style.css":
@@ -2054,31 +2065,26 @@ SAVED_EXAMPLE = "JHN.3.16"
 # small file (/votd/<n>.html), so the home page fetches only today's.
 VOTD_EPOCH = datetime.date(2026, 1, 1)
 VOTD_DAYS = 366
+VOTD_STEP = 37
 
 
 def votd_refs(lib):
-    """The verses of the day, in order: verses with excerpts on them alone
-    from at least three eras and five works (and in every book its twenty
-    best with four), the most voices first, taking each book in turn so the
-    days move round the library."""
-    eras, works = {}, {}
+    """The verses of the day, in order: the well-loved verses (the "loved"
+    list in library/names.json) and the single verses the topics and
+    collections are made of, each with excerpts on it alone from at least
+    three eras. They are dealt out VOTD_STEP apart, so that Proverbs 3:5 and
+    3:6, or one book's verses, do not fall on days next to each other."""
+    eras = {}
     for c in lib.comments:
         if c["start"] == c["end"]:
             eras.setdefault(c["start"], set()).add(lib.author_of(c["work"])["era"])
-            works.setdefault(c["start"], set()).add(c["work"])
-    by_book = {}
-    for ref in sorted((r for r in eras if len(eras[r]) >= 3 and len(works[r]) >= 4),
-                      key=lambda r: (-len(works[r]), -len(eras[r]), scripture.parse(r))):
-        mine = by_book.setdefault(ref.split(".")[0], [])
-        if len(works[ref]) >= 5 or len(mine) < 20:
-            mine.append(ref)
-    out, queues = [], [v for _k, v in sorted(by_book.items(), key=lambda kv: list(lib.books).index(kv[0]))]
-    while queues and len(out) < VOTD_DAYS:
-        for q in queues:
-            if q and len(out) < VOTD_DAYS:
-                out.append(q.pop(0))
-        queues = [q for q in queues if q]
-    return out
+    chosen = list(NAMES["loved"])
+    for x in load(os.path.join(ROOT, "library", "topics.json"))["topics"] + collections(lib):
+        chosen += [i["start"] for i in x["items"] if i["start"] == i["end"]]
+    chosen = [r for r in dict.fromkeys(chosen) if len(eras.get(r, ())) >= 3][:VOTD_DAYS]
+    n = len(chosen)
+    step = next((k for k in range(VOTD_STEP, VOTD_STEP + n) if math.gcd(k, n) == 1), 1) if n else 1
+    return [chosen[i * step % n] for i in range(n)]
 
 
 def votd_index(refs, day=None):
@@ -2124,6 +2130,12 @@ def home_since(lib):
             f'{icon("star", 15)} <a href="/new/"></a></p>')
 
 
+def this_day(iso):
+    """"This Sunday", or "This Friday" for a holy day in the week: the
+    lectionary has every Sunday, so the next day in it is never over six days off."""
+    return t("home.this_day", day=t("home.weekdays")[datetime.date.fromisoformat(iso).weekday()])
+
+
 def home_sunday(lib):
     """For whoever preaches: the coming Sunday or holy day, its Gospel and how
     much the commentators say on it, linked to its page. The page carries the
@@ -2148,7 +2160,7 @@ def home_sunday(lib):
             faces += f'<span class="lg-face lg-face-count">+{len(who) - 8}</span>'
         faces = f'<span class="lg-faces lg-thisday-faces" aria-hidden="true">{faces}</span>' if faces else ""
         cards.append(f'<a class="lg-thisday" href="{reading_url(d["date"])}" data-date="{d["date"]}" data-keep-urls="{e(json.dumps(sunday_keep_urls(lib, d)))}" hidden>'
-                     f'<span class="label"><span class="lg-thisday-this">{e(t("home.this_sunday"))} · </span>{e(day_label(d["date"]))}</span>'
+                     f'<span class="label"><span class="lg-thisday-this">{e(this_day(d["date"]))} · </span>{e(day_label(d["date"]))}</span>'
                      f'<b>{e(d["name"])}</b><span>{e(t("sundays.gospel"))} {e(gospel)}</span>'
                      f'<span class="lg-thisday-count">{faces}<span class="lg-quiet">{e(count)}</span></span><span class="lg-thisday-go">{e(t("home.this_sunday_go"))} {icon("arrow", 14)}</span></a>')
     keep = (f'<p class="lg-thisday-keep" data-keep-day data-saving="{e(t("commentators.keep_saving"))}" data-done="{e(t("home.keep_sunday_done"))}"'
@@ -2171,8 +2183,8 @@ def sunday_keep_urls(lib, d):
 
 
 def home_doors(lib):
-    """Three ways in by purpose, each to a page that already exists."""
-    doors = (("preach", "/readings/"), ("study", "/jhn/study/"), ("devotion", "/jhn/lent/"))
+    """Four ways in by purpose, each to a page that already exists."""
+    doors = (("preach", "/readings/"), ("study", "/jhn/study/"), ("devotion", "/jhn/lent/"), ("tonight", "/tonight/"))
     items = "".join(f'<li><a class="lg-door" href="{href}"><b>{e(t(f"home.doors.{k}"))}</b>'
                     f'<span>{e(t(f"home.doors.{k}_text"))}</span>'
                     f'<span class="lg-door-go">{e(t(f"home.doors.{k}_go"))} {icon("arrow", 14)}</span></a></li>'
@@ -2377,15 +2389,17 @@ def home_page(lib):
     # One card a book: its voices, a line of its chapters shaded by how much is
     # said on each, where to start and its most-discussed verse. The full
     # chapter grid is on each book's page.
-    cards_ = []
+    cards_ = {}
     books_ = list(dict.fromkeys(b for b, _c in sorted(cov, key=lambda bc: lib.chapters.index(bc))))
-    # On wide screens the cards sit four to a row. The book with well-known
-    # passages, then the books with the most voices, take two columns, as
-    # many as it takes to fill the last row.
+    # The cards stand on five shelves, four to a row on wide screens. On each,
+    # the books with well-known passages, then those with the most voices,
+    # take two columns, as many as it takes to fill the shelf's last row.
     voices_in = {b: len({lib.works[c["work"]]["author"] for c in lib.comments_in_book(b)}) for b in books_}
-    ranked = sorted(books_, key=lambda b: (not any(x == b for x, _c in HOME_PASSAGES), -voices_in[b], books_.index(b)))
-    k = next(k for k in range(1, 5) if (len(books_) + k) % 4 == 0)
-    wide = set(ranked[:k])
+    shelves = [(key, [b for b in books_ if canon_section(lib, b) in parts]) for key, parts in HOME_SHELVES]
+    wide = set()
+    for _key, on in shelves:
+        ranked = sorted(on, key=lambda b: (not any(x == b for x, _c in HOME_PASSAGES), -voices_in[b], books_.index(b)))
+        wide |= set(ranked[:-len(on) % 4])
     for book in books_:
         mine = lib.comments_in_book(book)
         voices = len({lib.works[c["work"]]["author"] for c in mine})
@@ -2411,8 +2425,8 @@ def home_page(lib):
         known_html = (f'<span class="lg-bookcard-known"><span>{e(t("home.known_in"))}</span> '
                       + " · ".join(f'<a href="{chapter_url(book, c)}" title="{e(cname(lib, book))} {c}">{e(title)}</a>' for c, title in known)
                       + "</span>") if known else ""
-        cards_.append(f'<li class="lg-bookcard{" lg-bookcard-wide" if book in wide else ""}" data-book="/{book.lower()}/" data-name="{e(lib.books[book]["en"])}" '
-                      f'data-heat-label="{e(t("book.heat_chapter", ref=cname(lib, book) + " {ch}", n="{n}"))}"><a class="lg-bookcard-name" href="/{book.lower()}/"><b>{e(lib.books[book]["en"])}</b>'
+        cards_[book] = (f'<li class="lg-bookcard{" lg-bookcard-wide" if book in wide else ""}" data-book="/{book.lower()}/" data-name="{e(lib.books[book]["en"])}" '
+                      f'data-heat-label="{e(t("book.heat_chapter", ref=cname(lib, book) + " {ch}", n="{n}"))}"><a class="lg-bookcard-name" href="/{book.lower()}/">{build_extra.seal_img(book)}<b>{e(lib.books[book]["en"])}</b>'
                       f'<span>{e(t("home.n_voices", n=voices))} · {e(t("home.n_chapters", n=lib.books[book]["chapters"]))}</span></a>'
                       f'<span class="lg-bookcard-heat{" lg-dense" if lib.books[book]["chapters"] > 60 else ""}" aria-hidden="true">{heat}</span>'
                       f'<span class="lg-bookcard-go"><a href="{chapter_url(book, first)}">{e(t("home.start_at", ref=f"{cname(lib, book)} {first}"))}</a>'
@@ -2422,7 +2436,9 @@ def home_page(lib):
     # link to the rest of its most-discussed verses and its well-known
     # passages (these were three lists of the same books, then a line of
     # links under the cards).
-    cards = f'<ul class="lg-bookcards" data-continue-in="{e(t("home.continue_in"))}">{"".join(cards_)}</ul>'
+    cards = "".join(f'<section class="lg-bookshelf" aria-labelledby="shelf-{key}"><h3 id="shelf-{key}">{e(t("home.shelves." + key))}</h3>'
+                    f'<ul class="lg-bookcards">{"".join(cards_[b] for b in on)}</ul></section>' for key, on in shelves if on)
+    cards = f'<div data-continue-in="{e(t("home.continue_in"))}">{cards}</div>'
     voices = ""
     for era in ERAS:
         # By birth, as the dates read ("1812-1900" first among those dying later).
@@ -2434,7 +2450,7 @@ def home_page(lib):
     # The first screen shows the idea: today's verse with three voices from
     # different eras beside it, the search under it.
     body = f"""{home_hero(lib, cov, home_verse(lib))}
-{home_doors(lib)}
+{build_extra.home_follow()}{home_doors(lib)}
 <section class="lg-block" aria-labelledby="h-read"><h2 id="h-read">{e(t("home.read_heading"))}</h2>
 <p class="lg-quiet lg-heat-key">{e(t("home.heat_note"))} <span class="lg-heat-ramp" aria-hidden="true">{e(t("home.heat_little"))} <i style="opacity:.15"></i><i style="opacity:.36"></i><i style="opacity:.58"></i><i style="opacity:.79"></i><i></i> {e(t("home.heat_much"))}</span></p>{cards}</section>
 <section class="lg-block" aria-labelledby="h-voices"><h2 id="h-voices">{e(t("home.voices_heading"))}</h2>
@@ -2472,6 +2488,11 @@ def chapter_pills(lib, book, cov, current=None):
 CANON_SECTIONS = (("pentateuch", "GEN", "DEU"), ("history", "JOS", "EST"), ("wisdom", "JOB", "SNG"),
                   ("major_prophets", "ISA", "DAN"), ("minor_prophets", "HOS", "MAL"), ("gospels", "MAT", "ACT"),
                   ("paul", "ROM", "PHM"), ("letters", "HEB", "REV"))
+
+
+# The home page's shelves, each made of parts of the canon.
+HOME_SHELVES = (("story", ("pentateuch", "history")), ("poetry", ("wisdom",)), ("prophets", ("major_prophets", "minor_prophets")),
+                ("gospels", ("gospels",)), ("letters", ("paul", "letters")))
 
 
 def canon_section(lib, code):
@@ -3017,7 +3038,7 @@ def book_page(lib, book):
     body = f"""
 <header class="page-head"><p class="eyebrow"><a href="/read/">{e(t("read.title"))}</a> · <a href="/read/#{"ot" if testament == "old" else "nt"}">{e(t("testaments." + testament))}</a> · {e(t("canon." + canon_section(lib, book)))}</p>
 <h1>{e(name)} <span class="lg-h1-sub">{e(t("book.h1_sub"))}</span></h1><p class="dek">{e(dek)}</p>{start}{go}{read}{keep}</header>
-{bar}
+{build_extra.book_opening(lib, book)}{bar}
 {ways}
 <section class="lg-block" id="passages" aria-labelledby="h-chapters"><h2 id="h-chapters">{e(t("book.chapters"))}</h2>
 {book_heat(lib, book)}
@@ -3285,6 +3306,7 @@ def who_names_page(lib):
 <article class="lg-whonames">
 <header class="page-head"><p class="eyebrow"><a href="/commentators/">{e(t("commentators.title"))}</a></p>
 <h1>{e(t("names.heading"))}</h1><p class="dek">{e(t("names.dek"))}</p></header>
+{build_extra.name_arcs(lib, pairs)}
 <section class="lg-block" id="most"><h2>{e(t("names.most"))}</h2><ul class="lg-pbars lg-bars-gold">{most}</ul></section>
 <section class="lg-block" id="each"><h2>{e(t("names.each"))}</h2><div class="lg-names-grid">{blocks}</div></section>
 {f'<section class="lg-block" id="catena"><h2>{e(t("names.catena"))}</h2><p class="lg-quiet">{e(t("names.catena_note"))}</p><ul class="lg-names-cat">{catena}</ul></section>' if catena else ""}
@@ -4525,9 +4547,10 @@ def verse_page(lib, book, chapter, verse, bible, pages_here, cited_by):
 <div class="lg-vbar"><nav class="lg-chbar" aria-label="{e(t("verse.contents"))}">{"".join(toc)}</nav>
 <div class="lg-vtools">{compare_dialog(ref, chapter_url(book, chapter) + "side-by-side/") if voices_n > 1 else ""}
 <button type="button" class="button ghost lg-vsheet" data-verse-sheet="{e(ref)}" hidden>{icon("list", 16)} {e(t("verse.to_sheet"))}</button>
-<button type="button" class="button ghost" data-print hidden>{e(t("verse.print"))}</button></div></div></header>
+<button type="button" class="button ghost" data-print hidden>{e(t("verse.print"))}</button></div>{build_extra.do_bar(ref, book, voices_n)}</div></header>
 <section class="lg-block" id="voices" tabindex="-1"{voice_filters(authors)}><h2>{e(t("verse.voices", ref=ref))}</h2><p class="dek lg-vlead">{e(lead)}</p>{build_more.verse_grid(lib, voices, book, chapter, verse)}{"".join(sections)}{glossary_line(" ".join(c["text"] for _w, cs in voices for c in cs))}</section>
 {'<hr class="ornament">' if about_html else ""}{about_html}{cited_html}{whole_html}{verse_creeds(lib, book, chapter, verse, ref)}{verse_words(bible, verse)}{verse_notes(bible, verse, ref)}{verse_xrefs(lib, bible, verse, book, chapter)}
+{build_extra.carry_on(lib, book, chapter, verse, ref)}
 <p class="lg-block"><a class="lg-more" href="{chapter_url(book, chapter)}#v{verse}">{e(t("verse.open_chapter", chapter=chapter_name))} {icon("arrow", 15)}</a></p>
 <nav class="lg-turns" aria-label="{e(t("verse.previous"))} / {e(t("verse.next"))}">{"".join(turns)}</nav>
 {last_line()}
@@ -4869,6 +4892,7 @@ def readings_page(lib):
 <div class="lg-cal-pick" role="group" aria-label="{e(t("occasions.cal_label"))}"><span class="lg-quiet">{e(t("occasions.cal_label"))}</span>{chips}</div>
 <ul class="lg-people lg-wide lg-readings">{"".join(rows)}</ul>
 <p class="lg-quiet">{e(t("occasions.index_note"))}</p>
+<p><a class="lg-more" href="/holy-week/">{e(t("holy_week.heading"))} {icon("arrow", 15)}</a></p>
 <p><a class="lg-more" href="/jhn/lent/">{e(t("plan.heading", book=lib.books["JHN"]["en"], n=40))} {icon("arrow", 15)}</a></p>
 <p><a class="lg-more" href="/plans/">{e(t("nav.plans"))}: {e(t("nav.plans_note"))} {icon("arrow", 15)}</a></p></section>"""
     return page(lib, t("occasions.index_heading"), body, "/readings/", current="/read/",
@@ -6010,6 +6034,34 @@ def compare_with(lib, work, book):
             f'<select id="{pid}" name="b">{opts}</select><button type="submit" class="button ghost">{e(t("commentators.compare_go"))}</button></form>')
 
 
+def most_shared_first(lib, comments):
+    """Excerpts on the verses most commentators speak on, then those most quoted, first."""
+    return sorted(comments, key=lambda c: (-len(lib.voices_on.get(ref_parts(c["start"]), [])), -len(c["quoted_in"]),
+                                           -len(c["text"].split()), order_key(c)))
+
+
+@functools.lru_cache(maxsize=None)
+def _own_words(lib, aid):
+    pool, seen = [], set()
+    for c in most_shared_first(lib, [c for c in lib.comments if lib.works[c["work"]]["author"] == aid]):
+        k = ref_parts(c["start"])[:2]
+        q = None if k in seen else quote_of(c)
+        if q:
+            seen.add(k)
+            pool.append({"q": q, "ref": scripture.label(c["start"], c["end"]), "href": excerpt_href(lib, c),
+                         "work": lib.works[c["work"]]["title"]})
+        if len(pool) == 30:
+            break
+    return pool
+
+
+def own_words(lib, author):
+    """Up to thirty sentences in a commentator's own words, one a chapter,
+    from the passages most discussed: for their page, and for the readers
+    who follow them (/follow/<id>.json)."""
+    return _own_words(lib, author["id"])
+
+
 def author_page(lib, author):
     works = lib.ordered_works([w for w, x in lib.works.items() if x["author"] == author["id"]])
     comments = sorted((c for c in lib.comments if c["work"] in works), key=order_key)
@@ -6121,18 +6173,8 @@ def author_page(lib, author):
 
     # In their own words: a sentence from the passages the commentators discuss
     # most; a script shows a different one each day, and another on request.
-    ranked = sorted(comments, key=lambda c: (-len(lib.voices_on.get(ref_parts(c["start"]), [])), -len(c["quoted_in"]),
-                                             -len(c["text"].split()), order_key(c)))
-    pool, seen = [], set()
-    for c in ranked:
-        k = ref_parts(c["start"])[:2]
-        q = None if k in seen else quote_of(c)
-        if q:
-            seen.add(k)
-            pool.append({"q": q, "ref": scripture.label(c["start"], c["end"]), "href": excerpt_href(lib, c),
-                         "work": lib.works[c["work"]]["title"]})
-        if len(pool) == 30:
-            break
+    ranked = most_shared_first(lib, comments)
+    pool = own_words(lib, author)
     words_q = ""
     if pool:
         p0 = pool[0]
@@ -6359,14 +6401,14 @@ def author_page(lib, author):
 <div class="lg-profile-main"><header class="page-head lg-person-head">{portrait_html(author) or f'<span class="lg-mono" aria-hidden="true">{e(name_initials(author))}</span>'}<div>
 {trail((t("commentators.title"), "/commentators/"), (t("eras." + author["era"]), era_url(author["era"])))}
 <h1>{e(name)}</h1><p class="dek">{dek}</p>{also_known_as({**lib.identifiers.get(aid, {}), "name": name})}<ul class="lg-chips">{chips}</ul></div></header>
-<section class="prose lg-bio">{bio}{draft}</section>{stats}{works_block}{canon}{words_q}
+<section class="prose lg-bio">{bio}{draft}</section>{stats}{works_block}{canon}{words_q}{build_extra.follow_button(author, pool)}
 {search_within(t("search.within_author", name=short), "commentator", author["name"], t("search.within_placeholder"))}{keep}</div>
 <dl class="lg-facts-card">{dl}</dl></div>
 {secbar}
 {start}{pair}
 {shape}{alongside}
 <section class="lg-block" id="says"><h2>{e(t("commentators.comments_on", name=name))}</h2>{says}</section>
-{differs}{related}{about}{neighbours}
+{build_extra.author_books(lib, aid)}{differs}{related}{about}{neighbours}
 {last_line()}
 </div>"""
     # The title names at most four books (search engines cut it near 60
@@ -7748,6 +7790,7 @@ def topic_page(lib, tp):
 <article class="lg-verse lg-collection lg-path" data-path="{path}" data-ui="{path_ui}">
 <header class="page-head"><p class="eyebrow"><a href="/topics/">{e(t("topic.eyebrow"))}</a> · {e(name_list(books))}</p>
 <h1>{e(heading)}</h1><p class="dek">{e(t(key + ".dek"))}</p>
+{build_extra.key_verse(tp["items"])}
 <p class="dek lg-vlead">{e(t("topic.lead", n=len(tp["items"]), k=len(names), names=name_list(names), total=total))}</p>
 <div class="lg-path-progress" hidden><span class="lg-path-bar"><span></span></span><span class="lg-path-n"></span></div>
 <p class="lg-print-row"><button type="button" class="lg-linkish" data-print hidden>{e(t("topic.print_handout"))}</button>
@@ -7757,6 +7800,7 @@ def topic_page(lib, tp):
 <section class="lg-block" id="items"><h2>{e(t("collection.passages"))}</h2>{"".join(blocks)}</section>
 {note}
 <p class="lg-quiet">{e(t("topic.how"))}</p>
+{build_extra.topic_questions(tp["id"])}
 <section class="lg-block lg-near-topics"><h2>{e(t("topic.nearest"))}</h2><ul class="lg-cards">{near}</ul></section>
 <section class="lg-block"><h2>{e(t("topic.others"))}</h2><ul class="lg-people lg-wide">{others}</ul></section>
 </div>
@@ -8248,7 +8292,7 @@ def era_page(lib, era, book=None):
 <header class="page-head"><p class="eyebrow">{eyebrow}</p>
 <h1>{e(title)}</h1><p class="dek">{e(dek)}</p>
 <p class="lg-quiet">{others}</p></header>
-{extra if not book else ""}
+{build_extra.era_room(lib, era, people, mine) + extra if not book else ""}
 <section class="lg-block"><h2>{e(t("era.people"))}</h2><ul class="lg-grid lg-people-grid">{cards}</ul></section>
 <section class="lg-block"><h2>{e(t("era.on_verses"))}</h2><p class="lg-quiet">{e(t("era.on_verses_note"))}</p>{samples}</section>
 <section class="lg-block"><h2>{e(t("era.verses_title", n=len(top)))}</h2>
@@ -10974,7 +11018,7 @@ def build():
     if os.path.isdir(SITE):
         shutil.rmtree(SITE)
     os.makedirs(SITE)
-    for name in ("style.css", "logia.css", *CSS_PARTS, "site.js", "account.js", "logia.js", "fts.js", "reader.js", "sheets.js", "study.js", "plans.js", "review.js", *JS_PARTS):
+    for name in ("style.css", "logia.css", *CSS_PARTS, "logia-do.js", "site.js", "account.js", "logia.js", "fts.js", "reader.js", "sheets.js", "study.js", "plans.js", "review.js", *JS_PARTS):
         with open(os.path.join(SITE, name), "w", encoding="utf-8") as f:
             f.write(published(name))
     shutil.copytree(os.path.join(WEB, "fonts"), os.path.join(SITE, "fonts"))
@@ -10989,6 +11033,7 @@ def build():
     # with the icon rather than the 404 page.
     shutil.copy(os.path.join(WEB, "icons", "favicon.ico"), os.path.join(SITE, "favicon.ico"))
     build_more.setup(sys.modules[__name__])
+    build_extra.setup(sys.modules[__name__])
     build_more.prepare(lib)
     global LIB
     LIB = lib                       # for build_words.index(), which verse pages ask
@@ -11176,6 +11221,7 @@ def build():
         with open(os.path.join(SITE, "data", f"{book}.{chapter}.json"), "w", encoding="utf-8") as f:
             json.dump(chapter_file(lib, book, chapter), f, ensure_ascii=False, separators=(",", ":"))
     build_more.build(lib, write, pages)
+    build_extra.build(lib, write, pages)
     build_words.build(lib, write, pages)
     for name, text in sitemap_files(lib, pages).items():
         write("/" + name, text)

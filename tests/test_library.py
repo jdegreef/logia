@@ -119,6 +119,61 @@ class PageStyles(unittest.TestCase):
         self.assertFalse(build_site.uses_page_css('<div class="lg-tiled lg-trail">', ("logia.js",)))
 
 
+class RoundNine(unittest.TestCase):
+    """The home page's day and verse, the sister sites and the games."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.lib = build_site.Library()
+        build_site.build_more.setup(build_site)
+        build_site.build_extra.setup(build_site)
+
+    def test_a_weekday_is_not_called_sunday(self):
+        self.assertEqual(build_site.this_day("2027-01-01"), "This Friday")
+        self.assertEqual(build_site.this_day("2027-01-03"), "This Sunday")
+
+    def test_the_verses_of_the_day_are_chosen_and_heard_in_three_eras(self):
+        refs = build_site.votd_refs(self.lib)
+        self.assertEqual(len(refs), len(set(refs)))
+        self.assertGreater(len(refs), 80)
+        self.assertNotIn("1TH.3.1", refs)
+        for ref in refs:
+            eras = {self.lib.author_of(c["work"])["era"] for c in self.lib.comments if c["start"] == c["end"] == ref}
+            self.assertGreaterEqual(len(eras), 3, ref)
+
+    def test_the_family_links_name_what_is_there(self):
+        links, family = build_site.build_extra.family_links(), build_site.build_extra.family()
+        topics = {x["id"] for x in build_site.topics(self.lib)}
+        self.assertLessEqual(set(links["topics"]), topics)
+        self.assertLessEqual(set(links["authors"]), set(self.lib.authors))
+        self.assertEqual({q for qs in links["topics"].values() for q in qs}, set(family["questions"]))
+        for s in family["sermons"]:
+            for lo, hi in s["on"]:
+                self.assertLessEqual(build_site.ref_parts(lo)[1:], build_site.ref_parts(hi)[1:], s["slug"])
+
+    def test_a_sermon_is_found_on_its_verse_only(self):
+        s = next(s for s in build_site.build_extra.family()["sermons"] if s["slug"] == "a-faithful-friend")
+        self.assertIn(s, build_site.build_extra.sermons_on("PRO", 18, 24))
+        self.assertNotIn(s, build_site.build_extra.sermons_on("PRO", 18, 23))
+
+    def test_who_came_first_prints_the_excerpts_own_words_in_order(self):
+        texts = {}
+        for c in self.lib.comments:
+            texts.setdefault(self.lib.author_of(c["work"])["name"], []).append(c)
+        born = {a["name"]: build_site.born(a) for a in self.lib.authors.values()}
+        rounds = build_site.build_extra.order_rounds(self.lib)
+        self.assertGreater(len(rounds), 100)
+        for r in rounds:
+            years = [born[v["n"]] for v in r["v"]]
+            self.assertEqual(years, sorted(set(years)), r["r"])
+        for v in rounds[0]["v"]:
+            self.assertTrue(any(v["q"] in " ".join(c["text"].split()) for c in texts[v["n"]]), v["q"])
+
+    def test_a_seal_has_a_petal_for_each_chapter(self):
+        svg = build_site.build_extra.seal_svg(self.lib, "JHN")
+        self.assertEqual(svg.count("rotate("), 21)
+
+
 class HebrewGlosses(unittest.TestCase):
     """MACULA's dotted Hebrew glosses ("do.not") show with spaces."""
 
@@ -411,6 +466,7 @@ class EveryWordFromTheCatalog(unittest.TestCase):
         import copy
         lib = build_site.Library()
         build_site.build_more.setup(build_site)
+        build_site.build_extra.setup(build_site)
         words = {"Logia", "Esc", "Enter", "OWB"}
         texts = [a["name"] for a in lib.authors.values()] + [a["tradition"] for a in lib.authors.values()]
         texts += [w["title"] for w in lib.works.values()] + [b["en"] for b in lib.books.values()]
@@ -811,6 +867,20 @@ class Site(unittest.TestCase):
         self.assertTrue(urls[0].startswith("/readings/"))
         for u in urls:
             self.assertTrue(os.path.isfile(os.path.join(build_site.SITE, u.strip("/"), "index.html")), u)
+
+    def test_a_verse_page_carries_on_to_the_sister_sites(self):
+        text = self.read("jhn/3/16/index.html")
+        self.assertIn('id="carry-on"', text)
+        self.assertIn("https://takeroot.bible/memorize?translation=owb-en&amp;book=JHN&amp;chapter=3&amp;verse=16",
+                      text)
+        self.assertIn('data-do="weave"', text)
+        self.assertNotIn('<script src="/logia-do.js', text)      # fetched only when it is asked for
+
+    def test_the_home_page_stands_its_books_on_shelves(self):
+        text = self.read("index.html")
+        self.assertEqual(text.count('class="lg-bookshelf"'), 5)
+        for seal in re.findall(r'src="/seals/([^"]+)"', text):
+            self.assertTrue(os.path.isfile(os.path.join(build_site.SITE, "seals", seal)), seal)
 
     def test_readings_hold_the_sundays_and_the_great_days(self):
         text = self.read("readings/index.html")

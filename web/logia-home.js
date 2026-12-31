@@ -160,4 +160,26 @@
     var ch = [].indexOf.call(cell.parentNode.children, cell) + 1;
     cell.title = fmt(card.getAttribute("data-heat-label"), { ch: ch, n: Number(cell.getAttribute("data-n")).toLocaleString("en") });
   });
+
+  // Home: a line a day from each commentator followed on this device
+  // (web/logia-people.js), copied from their excerpts (/follow/<id>.json).
+  var following = document.querySelector(".lg-following");
+  if (following) {
+    var ids = [];
+    try { ids = JSON.parse(localStorage.getItem("logia-follow") || "[]"); } catch (e) { /* storage blocked */ }
+    var at = following.getAttribute("data-epoch").split("-"), d0 = new Date();
+    var dayN = Math.round((Date.UTC(d0.getFullYear(), d0.getMonth(), d0.getDate()) - Date.UTC(+at[0], +at[1] - 1, +at[2])) / 864e5);
+    Promise.all(ids.filter(function (x) { return /^[a-z0-9-]+$/.test(x); }).slice(0, 12).map(function (id) {
+      return fetch("/follow/" + id + ".json").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+        return d && { id: id, d: d, q: d.quotes[dayN % d.quotes.length] };
+      }).catch(function () { return null; });
+    })).then(function (rows) {
+      rows = rows.filter(Boolean);
+      following.querySelector("ul").innerHTML = rows.map(function (x) {
+        return '<li class="lg-era-' + x.d.era + '"><p class="lg-following-q">' + (/^["“'‘]/.test(x.q.q) ? esc(x.q.q) : "“" + esc(x.q.q) + "”") + '</p><p><a href="/commentators/' + esc(x.id) + '/"><b>' + esc(x.d.name) +
+          '</b></a> <a class="lg-quiet" href="' + esc(x.q.href) + '">' + esc(x.q.ref) + "</a></p></li>";
+      }).join("");
+      following.hidden = !rows.length;
+    });
+  }
 })();

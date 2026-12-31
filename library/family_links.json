@@ -1,0 +1,12 @@
+{
+ "about": "Who is who, and which question goes with which topic, on Logia's sister sites; chosen by hand, read by scripts/import_family.py. authors: Logia's commentator to Ochorus's author. topics: Logia's topic to Evangelia's questions on it.",
+ "authors": {"aquinas": "thomas-aquinas", "augustine": "augustine-of-hippo", "basil": "basil-of-caesarea", "bernard": "bernard-of-clairvaux", "calvin": "john-calvin", "chrysostom": "john-chrysostom", "gregory": "gregory-the-great", "luther": "martin-luther", "origen": "origen-of-alexandria", "ryle": "j-c-ryle", "spurgeon": "charles-h-spurgeon", "wesley": "john-wesley"},
+ "topics": {
+  "creation": ["genesis-and-science", "what-caused-the-universe"], "incarnation": ["god-and-man", "virgin-birth"], "new-birth": ["become-a-christian"],
+  "baptism": ["baptism"], "justification": ["good-enough"], "election": ["free-will"], "the-cross": ["why-did-jesus-die"],
+  "resurrection": ["did-jesus-rise", "why-the-resurrection-matters"], "holy-spirit": ["holy-spirit"], "prayer": ["why-pray", "unanswered-prayer"],
+  "faith": ["is-faith-blind"], "suffering": ["where-is-god-in-suffering", "good-from-suffering"], "the-trinity": ["trinity"],
+  "christs-return": ["second-coming"], "forgiveness": ["forgiveness"], "sin": ["what-is-sin"], "the-church": ["why-church", "denominations"],
+  "angels": ["angels-and-demons"], "heaven": ["heaven"], "anxiety": ["anxiety"], "healing": ["miracles"], "grief": ["grief"], "death": ["life-after-death"], "doubt": ["doubt"]
+ }
+}

@@ -259,6 +259,236 @@
           "end": "LUK.19.27"
         }
       ]
+    },
+    {
+      "id": "songs-of-ascents",
+      "book": "PSA",
+      "menu": false,
+      "items": [
+        {
+          "key": "p120",
+          "start": "PSA.120.1",
+          "end": "PSA.120.7"
+        },
+        {
+          "key": "p121",
+          "start": "PSA.121.1",
+          "end": "PSA.121.8"
+        },
+        {
+          "key": "p122",
+          "start": "PSA.122.1",
+          "end": "PSA.122.9"
+        },
+        {
+          "key": "p123",
+          "start": "PSA.123.1",
+          "end": "PSA.123.4"
+        },
+        {
+          "key": "p124",
+          "start": "PSA.124.1",
+          "end": "PSA.124.8"
+        },
+        {
+          "key": "p125",
+          "start": "PSA.125.1",
+          "end": "PSA.125.5"
+        },
+        {
+          "key": "p126",
+          "start": "PSA.126.1",
+          "end": "PSA.126.6"
+        },
+        {
+          "key": "p127",
+          "start": "PSA.127.1",
+          "end": "PSA.127.5"
+        },
+        {
+          "key": "p128",
+          "start": "PSA.128.1",
+          "end": "PSA.128.6"
+        },
+        {
+          "key": "p129",
+          "start": "PSA.129.1",
+          "end": "PSA.129.8"
+        },
+        {
+          "key": "p130",
+          "start": "PSA.130.1",
+          "end": "PSA.130.8"
+        },
+        {
+          "key": "p131",
+          "start": "PSA.131.1",
+          "end": "PSA.131.3"
+        },
+        {
+          "key": "p132",
+          "start": "PSA.132.1",
+          "end": "PSA.132.18"
+        },
+        {
+          "key": "p133",
+          "start": "PSA.133.1",
+          "end": "PSA.133.3"
+        },
+        {
+          "key": "p134",
+          "start": "PSA.134.1",
+          "end": "PSA.134.3"
+        }
+      ]
+    },
+    {
+      "id": "servant-songs",
+      "book": "ISA",
+      "menu": false,
+      "items": [
+        {
+          "key": "first",
+          "start": "ISA.42.1",
+          "end": "ISA.42.9"
+        },
+        {
+          "key": "second",
+          "start": "ISA.49.1",
+          "end": "ISA.49.13"
+        },
+        {
+          "key": "third",
+          "start": "ISA.50.4",
+          "end": "ISA.50.9"
+        },
+        {
+          "key": "fourth",
+          "start": "ISA.52.13",
+          "end": "ISA.53.12"
+        }
+      ]
+    },
+    {
+      "id": "farewell-discourse",
+      "book": "JHN",
+      "menu": false,
+      "items": [
+        {
+          "key": "way",
+          "start": "JHN.14.1",
+          "end": "JHN.14.14"
+        },
+        {
+          "key": "helper",
+          "start": "JHN.14.15",
+          "end": "JHN.14.31"
+        },
+        {
+          "key": "vine",
+          "start": "JHN.15.1",
+          "end": "JHN.15.17"
+        },
+        {
+          "key": "world",
+          "start": "JHN.15.18",
+          "end": "JHN.16.4"
+        },
+        {
+          "key": "spirit",
+          "start": "JHN.16.5",
+          "end": "JHN.16.15"
+        },
+        {
+          "key": "joy",
+          "start": "JHN.16.16",
+          "end": "JHN.16.33"
+        },
+        {
+          "key": "prayer",
+          "start": "JHN.17.1",
+          "end": "JHN.17.26"
+        }
+      ]
+    },
+    {
+      "id": "armour-of-god",
+      "book": "EPH",
+      "menu": false,
+      "items": [
+        {
+          "key": "stand",
+          "start": "EPH.6.10",
+          "end": "EPH.6.13"
+        },
+        {
+          "key": "belt",
+          "start": "EPH.6.14",
+          "end": "EPH.6.14"
+        },
+        {
+          "key": "shoes",
+          "start": "EPH.6.15",
+          "end": "EPH.6.15"
+        },
+        {
+          "key": "shield",
+          "start": "EPH.6.16",
+          "end": "EPH.6.16"
+        },
+        {
+          "key": "sword",
+          "start": "EPH.6.17",
+          "end": "EPH.6.17"
+        },
+        {
+          "key": "prayer",
+          "start": "EPH.6.18",
+          "end": "EPH.6.18"
+        }
+      ]
+    },
+    {
+      "id": "seven-letters",
+      "book": "REV",
+      "menu": false,
+      "items": [
+        {
+          "key": "ephesus",
+          "start": "REV.2.1",
+          "end": "REV.2.7"
+        },
+        {
+          "key": "smyrna",
+          "start": "REV.2.8",
+          "end": "REV.2.11"
+        },
+        {
+          "key": "pergamum",
+          "start": "REV.2.12",
+          "end": "REV.2.17"
+        },
+        {
+          "key": "thyatira",
+          "start": "REV.2.18",
+          "end": "REV.2.29"
+        },
+        {
+          "key": "sardis",
+          "start": "REV.3.1",
+          "end": "REV.3.6"
+        },
+        {
+          "key": "philadelphia",
+          "start": "REV.3.7",
+          "end": "REV.3.13"
+        },
+        {
+          "key": "laodicea",
+          "start": "REV.3.14",
+          "end": "REV.3.22"
+        }
+      ]
     }
   ]
 }
