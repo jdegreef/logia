@@ -1,0 +1,1581 @@
+{
+ "work": "jfb-2samuel",
+ "book": "2SA",
+ "citations": [
+  {
+   "in": "jfb-2samuel.2SA.1.2-12.1",
+   "at": 813,
+   "text": "2Sa 1:9",
+   "start": "2SA.1.9",
+   "end": "2SA.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.1.17-18.1",
+   "at": 492,
+   "text": "Ps 22:1",
+   "start": "PSA.22.2",
+   "end": "PSA.22.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.1.17-18.1",
+   "at": 501,
+   "text": "56:1",
+   "start": "PSA.56.2",
+   "end": "PSA.56.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.1.17-18.1",
+   "at": 507,
+   "text": "60:1",
+   "start": "PSA.60.3",
+   "end": "PSA.60.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.1.17-18.1",
+   "at": 513,
+   "text": "80:1",
+   "start": "PSA.80.2",
+   "end": "PSA.80.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.1.17-18.1",
+   "at": 519,
+   "text": "100:1",
+   "start": "PSA.100.1",
+   "end": "PSA.100.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.1-4.1",
+   "at": 41,
+   "text": "1Sa 23:6",
+   "start": "1SA.23.6",
+   "end": "1SA.23.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.1-4.1",
+   "at": 51,
+   "text": "9",
+   "start": "1SA.23.9",
+   "end": "1SA.23.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.1-4.1",
+   "at": 54,
+   "text": "30:7",
+   "start": "1SA.30.7",
+   "end": "1SA.30.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.1-4.1",
+   "at": 60,
+   "text": "8",
+   "start": "1SA.30.8",
+   "end": "1SA.30.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.1-4.1",
+   "at": 576,
+   "text": "1Sa 30:26",
+   "start": "1SA.30.26",
+   "end": "1SA.30.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.8-17.1",
+   "at": 266,
+   "text": "1Ch 8:33",
+   "start": "1CH.8.33",
+   "end": "1CH.8.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.8-17.1",
+   "at": 276,
+   "text": "9:39",
+   "start": "1CH.9.39",
+   "end": "1CH.9.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.8-17.1",
+   "at": 366,
+   "text": "Jud 9:53",
+   "start": "JDG.9.53",
+   "end": "JDG.9.53",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.8-17.1",
+   "at": 380,
+   "text": "2Sa 11:21",
+   "start": "2SA.11.21",
+   "end": "2SA.11.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.2.8-17.1",
+   "at": 939,
+   "text": "Ge 32:2",
+   "start": "GEN.32.3",
+   "end": "GEN.32.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.3.3.1",
+   "at": 56,
+   "text": "1Ch 3:1",
+   "start": "1CH.3.1",
+   "end": "1CH.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.3.5.1",
+   "at": 193,
+   "text": "2Sa 6:23",
+   "start": "2SA.6.23",
+   "end": "2SA.6.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.3.6-11.1",
+   "at": 280,
+   "text": "1Ki 2:17",
+   "start": "1KI.2.17",
+   "end": "1KI.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.3.24-27.1",
+   "at": 924,
+   "text": "2Sa 2:23",
+   "start": "2SA.2.23",
+   "end": "2SA.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.3.33-34.1",
+   "at": 147,
+   "text": "2Sa 2:23",
+   "start": "2SA.2.23",
+   "end": "2SA.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.3.33-34.1",
+   "at": 283,
+   "text": "1Ki 2:5",
+   "start": "1KI.2.5",
+   "end": "1KI.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.4.1-2.1",
+   "at": 0,
+   "text": "2",
+   "start": "2SA.4.2",
+   "end": "2SA.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.5.1-2.1",
+   "at": 114,
+   "text": "1Ch 11:1",
+   "start": "1CH.11.1",
+   "end": "1CH.11.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.5.1-2.1",
+   "at": 235,
+   "text": "De 17:15",
+   "start": "DEU.17.15",
+   "end": "DEU.17.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.5.3.1",
+   "at": 72,
+   "text": "1Sa 10:17",
+   "start": "1SA.10.17",
+   "end": "1SA.10.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.5.3.1",
+   "at": 245,
+   "text": "2Ki 11:17",
+   "start": "2KI.11.17",
+   "end": "2KI.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.5.3.1",
+   "at": 352,
+   "text": "1Ki 12:4",
+   "start": "1KI.12.4",
+   "end": "1KI.12.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.1.1",
+   "at": 68,
+   "text": "2Sa 5:1",
+   "start": "2SA.5.1",
+   "end": "2SA.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.2.1",
+   "at": 302,
+   "text": "1Ch 13:6",
+   "start": "1CH.13.6",
+   "end": "1CH.13.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.3.1",
+   "at": 70,
+   "text": "1Sa 6:7",
+   "start": "1SA.6.7",
+   "end": "1SA.6.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.3.1",
+   "at": 169,
+   "text": "Nu 4:15",
+   "start": "NUM.4.15",
+   "end": "NUM.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.6-8.1",
+   "at": 56,
+   "text": "1Ch 13:9",
+   "start": "1CH.13.9",
+   "end": "1CH.13.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.6-8.1",
+   "at": 198,
+   "text": "2Sa 6:13",
+   "start": "2SA.6.13",
+   "end": "2SA.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.6-8.1",
+   "at": 244,
+   "text": "1Ch 13:9",
+   "start": "1CH.13.9",
+   "end": "1CH.13.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.6-8.1",
+   "at": 929,
+   "text": "1Sa 5:8-12",
+   "start": "1SA.5.8",
+   "end": "1SA.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.6-8.1",
+   "at": 991,
+   "text": "1Sa 6:19",
+   "start": "1SA.6.19",
+   "end": "1SA.6.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.11.1",
+   "at": 36,
+   "text": "1Ch 15:18",
+   "start": "1CH.15.18",
+   "end": "1CH.15.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.11.1",
+   "at": 47,
+   "text": "21",
+   "start": "1CH.15.21",
+   "end": "1CH.15.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.11.1",
+   "at": 51,
+   "text": "24",
+   "start": "1CH.15.24",
+   "end": "1CH.15.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.11.1",
+   "at": 55,
+   "text": "16:5",
+   "start": "1CH.16.5",
+   "end": "1CH.16.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.11.1",
+   "at": 61,
+   "text": "26:4",
+   "start": "1CH.26.4",
+   "end": "1CH.26.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.12.1",
+   "at": 537,
+   "text": "1Ch 15:1-13",
+   "start": "1CH.15.1",
+   "end": "1CH.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.17.1",
+   "at": 166,
+   "text": "1Ch 16:39",
+   "start": "1CH.16.39",
+   "end": "1CH.16.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.17.1",
+   "at": 177,
+   "text": "21:29",
+   "start": "1CH.21.29",
+   "end": "1CH.21.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.17.1",
+   "at": 184,
+   "text": "2Ch 1:3",
+   "start": "2CH.1.3",
+   "end": "2CH.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.18.1",
+   "at": 75,
+   "text": "1Ki 8:55",
+   "start": "1KI.8.55",
+   "end": "1KI.8.55",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.6.18.1",
+   "at": 85,
+   "text": "56",
+   "start": "1KI.8.56",
+   "end": "1KI.8.56",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.7.3.1",
+   "at": 325,
+   "text": "1Sa 16:6",
+   "start": "1SA.16.6",
+   "end": "1SA.16.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.7.12.1",
+   "at": 240,
+   "text": "2Sa 5:14-16",
+   "start": "2SA.5.14",
+   "end": "2SA.5.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.7.12.1",
+   "at": 261,
+   "text": "1Ch 3:5",
+   "start": "1CH.3.5",
+   "end": "1CH.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.7.13.1",
+   "at": 294,
+   "text": "Heb 1:8",
+   "start": "HEB.1.8",
+   "end": "HEB.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.7.18.1",
+   "at": 100,
+   "text": "Ex 17:12",
+   "start": "EXO.17.12",
+   "end": "EXO.17.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.7.18.1",
+   "at": 110,
+   "text": "1Sa 4:13",
+   "start": "1SA.4.13",
+   "end": "1SA.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.7.18.1",
+   "at": 120,
+   "text": "1Ki 19:4",
+   "start": "1KI.19.4",
+   "end": "1KI.19.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.1-2.1",
+   "at": 0,
+   "text": "2",
+   "start": "2SA.8.2",
+   "end": "2SA.8.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.1.1",
+   "at": 100,
+   "text": "1Ch 18:1",
+   "start": "1CH.18.1",
+   "end": "1CH.18.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.3.1",
+   "at": 10,
+   "text": "1Ch 18:3",
+   "start": "1CH.18.3",
+   "end": "1CH.18.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.3.1",
+   "at": 479,
+   "text": "Ge 15:18",
+   "start": "GEN.15.18",
+   "end": "GEN.15.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.3.1",
+   "at": 489,
+   "text": "Nu 24:17",
+   "start": "NUM.24.17",
+   "end": "NUM.24.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.3.1",
+   "at": 1116,
+   "text": "Ge 46:6",
+   "start": "GEN.46.6",
+   "end": "GEN.46.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.3.1",
+   "at": 1125,
+   "text": "Jos 11:6",
+   "start": "JOS.11.6",
+   "end": "JOS.11.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.3.1",
+   "at": 1135,
+   "text": "9",
+   "start": "JOS.11.9",
+   "end": "JOS.11.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.13.1",
+   "at": 177,
+   "text": "2Sa 8:14",
+   "start": "2SA.8.14",
+   "end": "2SA.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.13.1",
+   "at": 300,
+   "text": "1Ch 18:12",
+   "start": "1CH.18.12",
+   "end": "1CH.18.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.13.1",
+   "at": 319,
+   "text": "Ps 60:1",
+   "start": "PSA.60.3",
+   "end": "PSA.60.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.16.1",
+   "at": 61,
+   "text": "2Sa 5:8",
+   "start": "2SA.5.8",
+   "end": "2SA.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.17.1",
+   "at": 85,
+   "text": "1Sa 22:19",
+   "start": "1SA.22.19",
+   "end": "1SA.22.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.17.1",
+   "at": 163,
+   "text": "1Ch 6:50",
+   "start": "1CH.6.35",
+   "end": "1CH.6.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.18.1",
+   "at": 38,
+   "text": "Zep 2:5",
+   "start": "ZEP.2.5",
+   "end": "ZEP.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.8.18.1",
+   "at": 72,
+   "text": "1Ch 12:3",
+   "start": "1CH.12.3",
+   "end": "1CH.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.9.1-7.1",
+   "at": 307,
+   "text": "2Sa 4:4",
+   "start": "2SA.4.4",
+   "end": "2SA.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.9.1-7.1",
+   "at": 1092,
+   "text": "Nu 27:8",
+   "start": "NUM.27.8",
+   "end": "NUM.27.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.9.1-7.1",
+   "at": 1161,
+   "text": "2Sa 12:8",
+   "start": "2SA.12.8",
+   "end": "2SA.12.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.9.1-7.1",
+   "at": 1186,
+   "text": "2Sa 9:11",
+   "start": "2SA.9.11",
+   "end": "2SA.9.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.9.1-7.1",
+   "at": 1201,
+   "text": "2Sa 19:28",
+   "start": "2SA.19.29",
+   "end": "2SA.19.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.2.1",
+   "at": 195,
+   "text": "1Sa 11:11",
+   "start": "1SA.11.11",
+   "end": "1SA.11.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.3.1",
+   "at": 242,
+   "text": "De 23:3-6",
+   "start": "DEU.23.4",
+   "end": "DEU.23.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.6-14.1",
+   "at": 505,
+   "text": "2Sa 8:3",
+   "start": "2SA.8.3",
+   "end": "2SA.8.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.6-14.1",
+   "at": 593,
+   "text": "De 3:14",
+   "start": "DEU.3.14",
+   "end": "DEU.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.6-14.1",
+   "at": 693,
+   "text": "1Ch 19:6",
+   "start": "1CH.19.6",
+   "end": "1CH.19.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.6-14.1",
+   "at": 703,
+   "text": "Ps 60:1",
+   "start": "PSA.60.3",
+   "end": "PSA.60.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.6-14.1",
+   "at": 835,
+   "text": "1Ch 19:7-9",
+   "start": "1CH.19.7",
+   "end": "1CH.19.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.10.16.1",
+   "at": 133,
+   "text": "2Sa 8:3",
+   "start": "2SA.8.3",
+   "end": "2SA.8.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.3.1",
+   "at": 295,
+   "text": "1Ch 3:5",
+   "start": "1CH.3.5",
+   "end": "1CH.3.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.3.1",
+   "at": 330,
+   "text": "2Sa 23:34",
+   "start": "2SA.23.34",
+   "end": "2SA.23.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.4.1",
+   "at": 673,
+   "text": "1Ki 1:13",
+   "start": "1KI.1.13",
+   "end": "1KI.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.4.1",
+   "at": 683,
+   "text": "15",
+   "start": "1KI.1.15",
+   "end": "1KI.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.4.1",
+   "at": 687,
+   "text": "17",
+   "start": "1KI.1.17",
+   "end": "1KI.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.4.1",
+   "at": 691,
+   "text": "28",
+   "start": "1KI.1.28",
+   "end": "1KI.1.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.8.1",
+   "at": 114,
+   "text": "2Sa 11:7",
+   "start": "2SA.11.7",
+   "end": "2SA.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.11.9.1",
+   "at": 417,
+   "text": "2Sa 11:11",
+   "start": "2SA.11.11",
+   "end": "2SA.11.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.5.1",
+   "at": 155,
+   "text": "Ex 22:1",
+   "start": "EXO.21.37",
+   "end": "EXO.21.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.7.1",
+   "at": 219,
+   "text": "Ps 32:1-11",
+   "start": "PSA.32.1",
+   "end": "PSA.32.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.7.1",
+   "at": 231,
+   "text": "51:1-19",
+   "start": "PSA.51.3",
+   "end": "PSA.51.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.7.1",
+   "at": 240,
+   "text": "103:1-22",
+   "start": "PSA.103.1",
+   "end": "PSA.103.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.7.1",
+   "at": 694,
+   "text": "2Sa 12:5",
+   "start": "2SA.12.5",
+   "end": "2SA.12.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.15-23.1",
+   "at": 483,
+   "text": "Joh 11:17",
+   "start": "JHN.11.17",
+   "end": "JHN.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.24-25.1",
+   "at": 11,
+   "text": "25",
+   "start": "2SA.12.25",
+   "end": "2SA.12.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.12.31.1",
+   "at": 271,
+   "text": "1Sa 11:2",
+   "start": "1SA.11.2",
+   "end": "1SA.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.2.1",
+   "at": 341,
+   "text": "Le 18:11",
+   "start": "LEV.18.11",
+   "end": "LEV.18.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.2.1",
+   "at": 396,
+   "text": "Ge 20:12",
+   "start": "GEN.20.12",
+   "end": "GEN.20.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.3.1",
+   "at": 43,
+   "text": "1Sa 16:9",
+   "start": "1SA.16.9",
+   "end": "1SA.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.23-27.1",
+   "at": 274,
+   "text": "Jos 11:10",
+   "start": "JOS.11.10",
+   "end": "JOS.11.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.23-27.1",
+   "at": 436,
+   "text": "2Sa 13:25",
+   "start": "2SA.13.25",
+   "end": "2SA.13.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.23-27.1",
+   "at": 504,
+   "text": "2Sa 13:26",
+   "start": "2SA.13.26",
+   "end": "2SA.13.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.29.1",
+   "at": 128,
+   "text": "1Ki 1:33",
+   "start": "1KI.1.33",
+   "end": "1KI.1.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.13.37.1",
+   "at": 72,
+   "text": "Nu 35:21",
+   "start": "NUM.35.21",
+   "end": "NUM.35.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.7.1",
+   "at": 127,
+   "text": "2Sa 21:17",
+   "start": "2SA.21.17",
+   "end": "2SA.21.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.7.1",
+   "at": 199,
+   "text": "Ps 132:17",
+   "start": "PSA.132.17",
+   "end": "PSA.132.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.9.1",
+   "at": 544,
+   "text": "2Sa 1:16",
+   "start": "2SA.1.16",
+   "end": "2SA.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.9.1",
+   "at": 554,
+   "text": "3:28",
+   "start": "2SA.3.28",
+   "end": "2SA.3.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.22.1",
+   "at": 1086,
+   "text": "Ge 9:6",
+   "start": "GEN.9.6",
+   "end": "GEN.9.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.22.1",
+   "at": 1094,
+   "text": "Nu 35:30",
+   "start": "NUM.35.30",
+   "end": "NUM.35.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.22.1",
+   "at": 1104,
+   "text": "31",
+   "start": "NUM.35.31",
+   "end": "NUM.35.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.22.1",
+   "at": 1149,
+   "text": "De 18:18",
+   "start": "DEU.18.18",
+   "end": "DEU.18.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.22.1",
+   "at": 1159,
+   "text": "Jos 1:8",
+   "start": "JOS.1.8",
+   "end": "JOS.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.14.28.1",
+   "at": 930,
+   "text": "2Sa 14:30",
+   "start": "2SA.14.30",
+   "end": "2SA.14.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.15.1.1",
+   "at": 200,
+   "text": "1Ki 1:5",
+   "start": "1KI.1.5",
+   "end": "1KI.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.15.1.1",
+   "at": 383,
+   "text": "Ps 32:9",
+   "start": "PSA.32.9",
+   "end": "PSA.32.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.15.1.1",
+   "at": 392,
+   "text": "66:12",
+   "start": "PSA.66.12",
+   "end": "PSA.66.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.15.7-9.1",
+   "at": 640,
+   "text": "2Sa 3:3",
+   "start": "2SA.3.3",
+   "end": "2SA.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.15.18-20.1",
+   "at": 300,
+   "text": "2Sa 15:19",
+   "start": "2SA.15.19",
+   "end": "2SA.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.15.32.1",
+   "at": 212,
+   "text": "Jos 16:2",
+   "start": "JOS.16.2",
+   "end": "JOS.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.16.5-12.1",
+   "at": 58,
+   "text": "2Sa 3:16",
+   "start": "2SA.3.16",
+   "end": "2SA.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.16.5-12.1",
+   "at": 68,
+   "text": "19:16",
+   "start": "2SA.19.17",
+   "end": "2SA.19.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.17.25.1",
+   "at": 227,
+   "text": "1Ch 2:17",
+   "start": "1CH.2.17",
+   "end": "1CH.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.17.27-29.1",
+   "at": 420,
+   "text": "2Sa 9:4",
+   "start": "2SA.9.4",
+   "end": "2SA.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.17.27-29.1",
+   "at": 1022,
+   "text": "So 4:11",
+   "start": "SNG.4.11",
+   "end": "SNG.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.18.14.1",
+   "at": 308,
+   "text": "1Ki 2:5",
+   "start": "1KI.2.5",
+   "end": "1KI.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.18.16.1",
+   "at": 553,
+   "text": "De 21:18",
+   "start": "DEU.21.18",
+   "end": "DEU.21.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.18.16.1",
+   "at": 563,
+   "text": "21",
+   "start": "DEU.21.21",
+   "end": "DEU.21.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.19.10-12.1",
+   "at": 174,
+   "text": "2Sa 19:9",
+   "start": "2SA.19.10",
+   "end": "2SA.19.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.19.10-12.1",
+   "at": 184,
+   "text": "10",
+   "start": "2SA.19.11",
+   "end": "2SA.19.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.19.21.1",
+   "at": 93,
+   "text": "Ps 77:15",
+   "start": "PSA.77.16",
+   "end": "PSA.77.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.19.21.1",
+   "at": 103,
+   "text": "80:1",
+   "start": "PSA.80.2",
+   "end": "PSA.80.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.19.21.1",
+   "at": 109,
+   "text": "81:5",
+   "start": "PSA.81.6",
+   "end": "PSA.81.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.19.25-31.1",
+   "at": 333,
+   "text": "Le 13:45",
+   "start": "LEV.13.45",
+   "end": "LEV.13.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.19.25-31.1",
+   "at": 1306,
+   "text": "2Sa 19:29",
+   "start": "2SA.19.30",
+   "end": "2SA.19.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.20.14-15.1",
+   "at": 11,
+   "text": "15",
+   "start": "2SA.20.15",
+   "end": "2SA.20.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.20.18-20.1",
+   "at": 232,
+   "text": "De 20:10",
+   "start": "DEU.20.10",
+   "end": "DEU.20.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.21.1.1",
+   "at": 259,
+   "text": "1Sa 22:19",
+   "start": "1SA.22.19",
+   "end": "1SA.22.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.21.2.1",
+   "at": 406,
+   "text": "1Sa 22:7",
+   "start": "1SA.22.7",
+   "end": "1SA.22.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.21.9.1",
+   "at": 108,
+   "text": "De 21:22",
+   "start": "DEU.21.22",
+   "end": "DEU.21.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.21.9.1",
+   "at": 118,
+   "text": "23",
+   "start": "DEU.21.23",
+   "end": "DEU.21.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.21.9.1",
+   "at": 450,
+   "text": "2Sa 21:2",
+   "start": "2SA.21.2",
+   "end": "2SA.21.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.21.10-11.1",
+   "at": 11,
+   "text": "11",
+   "start": "2SA.21.11",
+   "end": "2SA.21.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.21.12.1",
+   "at": 454,
+   "text": "1Sa 10:2",
+   "start": "1SA.10.2",
+   "end": "1SA.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.22.1-51.1",
+   "at": 219,
+   "text": "Ps 18:1",
+   "start": "PSA.18.2",
+   "end": "PSA.18.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.23.15-16.1",
+   "at": 606,
+   "text": "1Ch 11:7",
+   "start": "1CH.11.7",
+   "end": "1CH.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.23.15-16.1",
+   "at": 1006,
+   "text": "Jos 15:35",
+   "start": "JOS.15.35",
+   "end": "JOS.15.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.23.19-39.1",
+   "at": 448,
+   "text": "2Sa 3:30",
+   "start": "2SA.3.30",
+   "end": "2SA.3.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.23.19-39.1",
+   "at": 469,
+   "text": "2Sa 11:17",
+   "start": "2SA.11.17",
+   "end": "2SA.11.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 215,
+   "text": "2Sa 21:1",
+   "start": "2SA.21.1",
+   "end": "2SA.21.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 263,
+   "text": "Jas 1:13",
+   "start": "JAS.1.13",
+   "end": "JAS.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 541,
+   "text": "Ex 7:13",
+   "start": "EXO.7.13",
+   "end": "EXO.7.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 550,
+   "text": "1Sa 26:19",
+   "start": "1SA.26.19",
+   "end": "1SA.26.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 561,
+   "text": "2Sa 16:10",
+   "start": "2SA.16.10",
+   "end": "2SA.16.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 572,
+   "text": "Ps 105:25",
+   "start": "PSA.105.25",
+   "end": "PSA.105.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 583,
+   "text": "Isa 7:17",
+   "start": "ISA.7.17",
+   "end": "ISA.7.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.1-4.1",
+   "at": 737,
+   "text": "1Ch 21:3",
+   "start": "1CH.21.3",
+   "end": "1CH.21.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.6.1",
+   "at": 113,
+   "text": "1Ch 5:10",
+   "start": "1CH.5.10",
+   "end": "1CH.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.9.1",
+   "at": 104,
+   "text": "1Ch 21:5",
+   "start": "1CH.21.5",
+   "end": "1CH.21.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.9.1",
+   "at": 242,
+   "text": "1Ch 27:1-15",
+   "start": "1CH.27.1",
+   "end": "1CH.27.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.9.1",
+   "at": 810,
+   "text": "1Ch 21:5",
+   "start": "1CH.21.5",
+   "end": "1CH.21.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.9.1",
+   "at": 1260,
+   "text": "2Sa 6:1",
+   "start": "2SA.6.1",
+   "end": "2SA.6.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.15.1",
+   "at": 56,
+   "text": "2Sa 24:18",
+   "start": "2SA.24.18",
+   "end": "2SA.24.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.17.1",
+   "at": 373,
+   "text": "2Sa 24:1",
+   "start": "2SA.24.1",
+   "end": "2SA.24.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.18.1",
+   "at": 22,
+   "text": "1Ch 21:18",
+   "start": "1CH.21.18",
+   "end": "1CH.21.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.18.1",
+   "at": 246,
+   "text": "2Ch 3:1",
+   "start": "2CH.3.1",
+   "end": "2CH.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.21.1",
+   "at": 196,
+   "text": "2Sa 24:16",
+   "start": "2SA.24.16",
+   "end": "2SA.24.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.21.1",
+   "at": 349,
+   "text": "2Sa 24:17",
+   "start": "2SA.24.17",
+   "end": "2SA.24.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.21.1",
+   "at": 531,
+   "text": "1Ch 21:29",
+   "start": "1CH.21.29",
+   "end": "1CH.21.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.21.1",
+   "at": 542,
+   "text": "30",
+   "start": "1CH.21.30",
+   "end": "1CH.21.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-2samuel.2SA.24.24.1",
+   "at": 201,
+   "text": "1Ch 21:25",
+   "start": "1CH.21.25",
+   "end": "1CH.21.25",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

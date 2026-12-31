@@ -1,0 +1,34 @@
+{
+ "work": "henry-numbers",
+ "book": "NUM",
+ "mentions": [
+  {
+   "in": "henry-numbers.NUM.9.1-14.2",
+   "at": 4,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "henry-numbers.NUM.10.29-36.3",
+   "at": 279,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "henry-numbers.NUM.11.26.1",
+   "at": 134,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  },
+  {
+   "in": "henry-numbers.NUM.32.1-15.3",
+   "at": 236,
+   "text": "Calvin",
+   "author": "calvin",
+   "status": "detected"
+  }
+ ]
+}

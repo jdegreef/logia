@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 96640,
-   "marked": 90943,
-   "right": 85999,
-   "caught": 88146,
+   "found": 111771,
+   "marked": 104967,
+   "right": 99508,
+   "caught": 101976,
    "precision": 0.89,
-   "recall": 0.969
+   "recall": 0.972
   },
   "works": {
    "augustine": {
@@ -330,6 +330,14 @@
     "precision": 0.934,
     "recall": 0.977
    },
+   "henry-1kings": {
+    "found": 1201,
+    "marked": 1154,
+    "right": 1127,
+    "caught": 1125,
+    "precision": 0.938,
+    "recall": 0.975
+   },
    "henry-1peter": {
     "found": 237,
     "marked": 234,
@@ -337,6 +345,14 @@
     "caught": 227,
     "precision": 0.958,
     "recall": 0.97
+   },
+   "henry-1samuel": {
+    "found": 1459,
+    "marked": 1393,
+    "right": 1377,
+    "caught": 1378,
+    "precision": 0.944,
+    "recall": 0.989
    },
    "henry-1thessalonians": {
     "found": 153,
@@ -362,6 +378,14 @@
     "precision": 0.972,
     "recall": 0.962
    },
+   "henry-2samuel": {
+    "found": 1141,
+    "marked": 1095,
+    "right": 1077,
+    "caught": 1075,
+    "precision": 0.944,
+    "recall": 0.982
+   },
    "henry-2timothy": {
     "found": 152,
     "marked": 153,
@@ -378,6 +402,14 @@
     "precision": 0.938,
     "recall": 0.986
    },
+   "henry-amos": {
+    "found": 359,
+    "marked": 336,
+    "right": 333,
+    "caught": 332,
+    "precision": 0.928,
+    "recall": 0.988
+   },
    "henry-colossians": {
     "found": 257,
     "marked": 240,
@@ -385,6 +417,14 @@
     "caught": 233,
     "precision": 0.907,
     "recall": 0.971
+   },
+   "henry-deuteronomy": {
+    "found": 1672,
+    "marked": 1582,
+    "right": 1553,
+    "caught": 1551,
+    "precision": 0.929,
+    "recall": 0.98
    },
    "henry-ecclesiastes": {
     "found": 557,
@@ -409,6 +449,14 @@
     "caught": 1684,
     "precision": 0.933,
     "recall": 0.989
+   },
+   "henry-ezekiel": {
+    "found": 2422,
+    "marked": 2304,
+    "right": 2284,
+    "caught": 2267,
+    "precision": 0.943,
+    "recall": 0.984
    },
    "henry-genesis": {
     "found": 2537,
@@ -490,6 +538,14 @@
     "precision": 0.916,
     "recall": 0.982
    },
+   "henry-numbers": {
+    "found": 1377,
+    "marked": 1289,
+    "right": 1265,
+    "caught": 1262,
+    "precision": 0.919,
+    "recall": 0.979
+   },
    "henry-philippians": {
     "found": 209,
     "marked": 206,
@@ -554,6 +610,14 @@
     "precision": 0.924,
     "recall": 0.982
    },
+   "jfb-1kings": {
+    "found": 474,
+    "marked": 359,
+    "right": 344,
+    "caught": 359,
+    "precision": 0.726,
+    "recall": 1.0
+   },
    "jfb-1peter": {
     "found": 568,
     "marked": 581,
@@ -561,6 +625,14 @@
     "caught": 573,
     "precision": 0.949,
     "recall": 0.986
+   },
+   "jfb-1samuel": {
+    "found": 320,
+    "marked": 209,
+    "right": 201,
+    "caught": 209,
+    "precision": 0.628,
+    "recall": 1.0
    },
    "jfb-1thessalonians": {
     "found": 549,
@@ -586,6 +658,14 @@
     "precision": 0.901,
     "recall": 0.993
    },
+   "jfb-2samuel": {
+    "found": 272,
+    "marked": 175,
+    "right": 169,
+    "caught": 174,
+    "precision": 0.621,
+    "recall": 0.994
+   },
    "jfb-2timothy": {
     "found": 470,
     "marked": 470,
@@ -602,6 +682,14 @@
     "precision": 0.849,
     "recall": 0.991
    },
+   "jfb-amos": {
+    "found": 702,
+    "marked": 673,
+    "right": 622,
+    "caught": 666,
+    "precision": 0.886,
+    "recall": 0.99
+   },
    "jfb-colossians": {
     "found": 695,
     "marked": 716,
@@ -609,6 +697,14 @@
     "caught": 700,
     "precision": 0.945,
     "recall": 0.978
+   },
+   "jfb-deuteronomy": {
+    "found": 453,
+    "marked": 406,
+    "right": 377,
+    "caught": 405,
+    "precision": 0.832,
+    "recall": 0.998
    },
    "jfb-ecclesiastes": {
     "found": 953,
@@ -633,6 +729,14 @@
     "caught": 329,
     "precision": 0.775,
     "recall": 0.997
+   },
+   "jfb-ezekiel": {
+    "found": 2713,
+    "marked": 2559,
+    "right": 2320,
+    "caught": 2540,
+    "precision": 0.855,
+    "recall": 0.993
    },
    "jfb-genesis": {
     "found": 420,
@@ -713,6 +817,14 @@
     "caught": 1450,
     "precision": 0.87,
     "recall": 0.995
+   },
+   "jfb-numbers": {
+    "found": 566,
+    "marked": 490,
+    "right": 460,
+    "caught": 487,
+    "precision": 0.813,
+    "recall": 0.994
    },
    "jfb-philippians": {
     "found": 581,

@@ -1,4 +1,4 @@
-"""common.py: what the scripts beside it share: the nine books, CCEL's names for them, and
+"""common.py: what the scripts beside it share: the books, CCEL's names for them, and
 the last step every commentary on them goes through."""
 import os
 import re
@@ -19,7 +19,18 @@ BOOKS = {
     '2TI': ('2timothy', '2Tim', '2Ti'),
     'JAS': ('james', 'Jas', 'Jas'),
     '1PE': ('1peter', '1Pet', '1Pe'),
+    # added a week later: the books the Sunday readings most lacked
+    'NUM': ('numbers', 'Num', 'Nu'),
+    'DEU': ('deuteronomy', 'Deut', 'De'),
+    '1SA': ('1samuel', '1Sam', '1Sa'),
+    '2SA': ('2samuel', '2Sam', '2Sa'),
+    '1KI': ('1kings', '1Kgs', '1Ki'),
+    'EZK': ('ezekiel', 'Ezek', 'Eze'),
+    'AMO': ('amos', 'Amos', 'Am'),
 }
+
+# the books added later, so that the rules made for them leave the first nine as they were
+SECOND = ('NUM', 'DEU', '1SA', '2SA', '1KI', 'EZK', 'AMO')
 
 
 def roman(page):
