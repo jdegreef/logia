@@ -39,12 +39,14 @@ import html
 import io
 import json
 import math
+import multiprocessing
 import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import traceback
 import types
 import unicodedata
 from urllib.parse import quote
@@ -10837,6 +10839,34 @@ def search_records(lib):
                    f'<main data-pagefind-body><p>{e(text)}</p></main></body></html>')
 
 
+# How many characters of commentary one part of the word index holds, about:
+# Pagefind keeps a whole index in memory as it builds it (the commentary in
+# one took 7.8 GB in December 2026, and Render stops a build that passes 8).
+SEARCH_PART = 32_000_000
+
+
+@functools.lru_cache(maxsize=None)
+def search_parts(lib):
+    """[[work ids]]: the works in each part of the word index, by when their
+    commentators died, a commentator never split. In this order the parts'
+    results sorted by date (web/fts.js) are in order put end to end."""
+    size = {}
+    for c in lib.comments:
+        size[c["work"]] = size.get(c["work"], 0) + len(c["text"])
+    years = {}
+    for wid in size:
+        years.setdefault(lib.author_of(wid)["died"], []).append(wid)
+    parts, held = [], 0
+    for year in sorted(years):
+        more = sum(size[wid] for wid in years[year])
+        if not parts or held + more > SEARCH_PART:
+            parts.append([])
+            held = 0
+        parts[-1] += years[year]
+        held += more
+    return parts
+
+
 def build_search_index(lib):
     """Write site/pagefind/ from search_records; False when Pagefind isn't
     installed (pip install "pagefind[bin]==1.5.2")."""
@@ -10845,16 +10875,20 @@ def build_search_index(lib):
     except ImportError:
         print(f"search: Pagefind is not installed, so the words are not indexed (pip install 'pagefind[bin]=={PAGEFIND_VERSION}')")
         return False
-    # Two indexes: the commentary (/pagefind/), which every search loads, and
-    # the Bible's verses with their Greek and Hebrew words (/pagefind-bible/),
-    # which web/logia.js loads only when "Bible text" is chosen, so a search
-    # of the commentary downloads about a quarter less.
-    records = list(search_records(lib))
-    for folder, bible in (("pagefind", False), ("pagefind-bible", True)):
+    # The commentary in parts (/pagefind/1/, /pagefind/2/ ...), which every
+    # search loads, and the Bible's verses with their Greek and Hebrew words
+    # (/pagefind-bible/), which web/fts.js loads only when "Bible text" is
+    # chosen, so a search of the commentary downloads about a quarter less.
+    parts = search_parts(lib)
+    comments = [[] for _ in parts]
+    bible = []
+    of_work = {wid: i for i, works in enumerate(parts) for wid in works}
+    works = iter(c["work"] for c in lib.comments)   # search_records gives the excerpts first, in this order
+    for url, text in search_records(lib):
+        (bible if BIBLE_RECORD.match(url) else comments[of_work[next(works)]]).append((url, text))
+    for folder, records in [*((f"pagefind/{i}", x) for i, x in enumerate(comments, 1)), ("pagefind-bible", bible)]:
         with tempfile.TemporaryDirectory() as tmp:
             for url, text in records:
-                if bool(BIBLE_RECORD.match(url)) != bible:
-                    continue
                 path = os.path.join(tmp, url.strip("/"))
                 os.makedirs(os.path.dirname(path), exist_ok=True)
                 with open(path, "w", encoding="utf-8") as f:
@@ -10934,7 +10968,7 @@ def search_page(lib, indexed):
 <header class="page-head"><p class="eyebrow">{e(t("search.eyebrow"))}</p>
 <h1>{e(t("search.heading"))}</h1><p class="dek">{e(t("search.dek", n=f"{len(lib.comments):,}", authors=len(lib.authors)))} {e(t("search.dek_bible"))}</p></header>
 <div class="lg-fts-layout">
-<form class="lg-fts" role="search" data-pagefind="{"/pagefind/pagefind.js" if indexed else ""}" data-pagefind-bible="{"/pagefind-bible/pagefind.js" if indexed else ""}" data-ui="{e(json.dumps(fts_ui, ensure_ascii=False))}">
+<form class="lg-fts" role="search" data-pagefind="{" ".join(f"/pagefind/{i}/pagefind.js" for i, _ in enumerate(search_parts(lib), 1)) if indexed else ""}" data-pagefind-bible="{"/pagefind-bible/pagefind.js" if indexed else ""}" data-ui="{e(json.dumps(fts_ui, ensure_ascii=False))}">
 <label class="sr-only" for="fts-q">{e(t("search.words_label"))}</label>
 <div class="lg-fts-box">{SEARCH_ICON}<input id="fts-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="{e(t("search.words_placeholder"))}">
 <button type="submit" class="button">{e(t("search.go"))}</button></div>
@@ -10969,6 +11003,150 @@ def write(rel, text):
         f.write(text)
 
 
+def machine_gb():
+    """The memory this build may use, in GB: the machine's, or its container's
+    limit if that is less (0 where neither can be read)."""
+    found = []
+    try:
+        found.append(os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES"))
+    except (AttributeError, OSError, ValueError):
+        pass
+    for path in ("/sys/fs/cgroup/memory.max", "/sys/fs/cgroup/memory/memory.limit_in_bytes"):
+        try:
+            with open(path) as f:
+                found.append(int(f.read()))
+        except (OSError, ValueError):   # no such file, or "max": no limit
+            pass
+    return min(found, default=0) / 1e9
+
+
+def default_jobs():
+    """One process a core this build may use, at most four, and no more than
+    one for each 3 GB of memory: four and the word index take about 8 GB."""
+    cores = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else os.cpu_count() or 1
+    return max(1, min(4, cores, int(machine_gb() // 3)))
+
+
+# How many processes build the pages; LOGIA_BUILD_JOBS sets it (1 builds them
+# all in this process, one after another).
+JOBS = int(os.environ.get("LOGIA_BUILD_JOBS") or default_jobs())
+_JOB = None
+
+
+def _run_job(item):
+    """One item of in_parallel's job, in a worker: its pages, and the pages it
+    marked noindex (page() notes them in this process's NOINDEXED, which the
+    sitemaps read in the parent)."""
+    try:
+        before = set(NOINDEXED)
+        return _JOB(item), NOINDEXED - before
+    except BaseException:
+        # A worker that dies on SystemExit would leave the pool waiting.
+        raise RuntimeError(f"building {item!r} failed:\n{traceback.format_exc()}") from None
+
+
+def in_parallel(items, job):
+    """[page paths] from job(item), which writes an item's pages, for each
+    item in order: on JOBS processes forked from this one, so each starts
+    with the library and every cache filled so far. Nothing a job works out
+    comes back but its pages and noindex marks, so a job must not leave
+    anything for later pages to read."""
+    global _JOB
+    items = list(items)
+    if JOBS < 2 or len(items) < 2:
+        return [path for item in items for path in job(item)]
+    _JOB = job
+    pages = []
+    with multiprocessing.get_context("fork").Pool(min(JOBS, len(items))) as pool:
+        for got, noindexed in pool.imap(_run_job, items, chunksize=max(1, len(items) // (JOBS * 16))):
+            pages += got
+            NOINDEXED.update(noindexed)
+    _JOB = None
+    return pages
+
+
+def search_index_alongside(lib):
+    """Start the word index (build_search_index) in a process of its own, so
+    it is built while the pages are: (whether there is one, a function that
+    waits for it)."""
+    try:
+        import pagefind  # noqa: F401
+    except ImportError:
+        return build_search_index(lib), lambda: None
+    if JOBS < 2:
+        return build_search_index(lib), lambda: None
+    proc = multiprocessing.get_context("fork").Process(target=build_search_index, args=(lib,))
+    proc.start()
+
+    def wait():
+        proc.join()
+        if proc.exitcode:
+            sys.exit("search: building the word index failed (above)")
+    return True, wait
+
+
+def warm(lib):
+    """Work out before the workers fork what most pages read, so each worker
+    doesn't work it out again."""
+    lib.coverage()
+    side_chapters(lib)
+    for book in dict.fromkeys(b for b, _c in lib.chapters):
+        passages_with_commentary(lib, book)
+    for name in ("by_chapter", "_first_from", "_by_work_chapter", "_text_spans"):
+        getattr(lib, name)
+    lib.ordered_works()
+    word_totals(lib)
+    build_words.index()
+
+
+def chapter_pages(lib, book, chapter):
+    """Write a chapter's reader, its data, side-by-side page and verse pages."""
+    pages = []
+    html_text, panel, comm = chapter_page(lib, book, chapter, lib.chapters)
+    write(chapter_url(book, chapter), html_text)
+    for folder, text in (("panel", panel), ("comm", comm)):
+        if text is None:
+            continue
+        os.makedirs(os.path.join(SITE, folder), exist_ok=True)
+        with open(os.path.join(SITE, folder, f"{book}.{chapter}.json"), "w", encoding="utf-8") as f:
+            f.write(text)
+    pages.append(chapter_url(book, chapter))
+    if (book, chapter) in side_chapters(lib):
+        write(chapter_url(book, chapter) + "side-by-side/", side_by_side_page(lib, book, chapter, comm))
+        pages.append(chapter_url(book, chapter) + "side-by-side/")
+    here = lib.verse_pages(book, chapter)
+    if here:
+        bible = lib.bible(book, chapter)
+        cited_by = lib.cited_by(book, chapter, bible["verses"])
+        for verse in here:
+            write(verse_url(book, chapter, verse), verse_page(lib, book, chapter, verse, bible, here, cited_by))
+            pages.append(verse_url(book, chapter, verse))
+    return pages
+
+
+def book_passage_pages(lib, book):
+    pages = []
+    for heading, start, end, voices in passages_with_commentary(lib, book):
+        write(passage_url(book, start, end), passage_page(lib, book, heading, start, end, voices))
+        pages.append(passage_url(book, start, end))
+    return pages
+
+
+def work_pages(lib, wid):
+    """Write a work's page, its chapter pages and its whole texts."""
+    pages = []
+    write(f"/works/{wid}/", work_page(lib, wid))
+    pages.append(f"/works/{wid}/")
+    comments = sorted((c for c in lib.comments if c["work"] == wid), key=order_key)
+    for book, chapter in work_chapters(comments):
+        write(work_chapter_url(wid, book, chapter), work_chapter_page(lib, wid, book, chapter, comments))
+        pages.append(work_chapter_url(wid, book, chapter))
+    for x in lib.texts.get(wid, []):
+        write(f"/works/{wid}/{x['locus']}/", text_page(lib, wid, x))
+        pages.append(f"/works/{wid}/{x['locus']}/")
+    return pages
+
+
 def build():
     lib = Library()
     if os.path.isdir(SITE):
@@ -10993,6 +11171,8 @@ def build():
     global LIB
     LIB = lib                       # for build_words.index(), which verse pages ask
     build_words.setup(sys.modules[__name__])
+    warm(lib)
+    indexed, search_done = search_index_alongside(lib)
     pages = ["/"]
     write("/", home_page(lib))
     for i, ref in enumerate(votd_refs(lib)):
@@ -11005,30 +11185,10 @@ def build():
     for book in dict.fromkeys(b for b, _c in lib.chapters):
         write(f"/{book.lower()}/", book_page(lib, book))
         pages.append(f"/{book.lower()}/")
-    for book, chapter in lib.chapters:
-        html_text, panel, comm = chapter_page(lib, book, chapter, lib.chapters)
-        write(chapter_url(book, chapter), html_text)
-        for folder, text in (("panel", panel), ("comm", comm)):
-            if text is None:
-                continue
-            os.makedirs(os.path.join(SITE, folder), exist_ok=True)
-            with open(os.path.join(SITE, folder, f"{book}.{chapter}.json"), "w", encoding="utf-8") as f:
-                f.write(text)
-        pages.append(chapter_url(book, chapter))
-        if (book, chapter) in side_chapters(lib):
-            write(chapter_url(book, chapter) + "side-by-side/", side_by_side_page(lib, book, chapter, comm))
-            pages.append(chapter_url(book, chapter) + "side-by-side/")
-        here = lib.verse_pages(book, chapter)
-        if here:
-            bible = lib.bible(book, chapter)
-            cited_by = lib.cited_by(book, chapter, bible["verses"])
-            for verse in here:
-                write(verse_url(book, chapter, verse), verse_page(lib, book, chapter, verse, bible, here, cited_by))
-                pages.append(verse_url(book, chapter, verse))
-    for book in dict.fromkeys(b for b, _c in lib.chapters):
-        for heading, start, end, voices in passages_with_commentary(lib, book):
-            write(passage_url(book, start, end), passage_page(lib, book, heading, start, end, voices))
-            pages.append(passage_url(book, start, end))
+    # The chapters, verses, passages, commentators and works, about nine
+    # pages in ten, are built on every core (in_parallel).
+    pages += in_parallel(lib.chapters, lambda bc: chapter_pages(lib, *bc))
+    pages += in_parallel(dict.fromkeys(b for b, _c in lib.chapters), lambda book: book_passage_pages(lib, book))
     for col in collections(lib):
         path, text = collection_page(lib, col)
         write(path, text)
@@ -11102,19 +11262,11 @@ def build():
     pages.append("/commentators/")
     write("/works/", works_index_page(lib))
     pages.append("/works/")
-    for author in lib.ordered_authors():
+    def author_pages(author):
         write(f'/commentators/{author["id"]}/', author_page(lib, author))
-        pages.append(f'/commentators/{author["id"]}/')
-    for wid in lib.ordered_works():
-        write(f"/works/{wid}/", work_page(lib, wid))
-        pages.append(f"/works/{wid}/")
-        comments = sorted((c for c in lib.comments if c["work"] == wid), key=order_key)
-        for book, chapter in work_chapters(comments):
-            write(work_chapter_url(wid, book, chapter), work_chapter_page(lib, wid, book, chapter, comments))
-            pages.append(work_chapter_url(wid, book, chapter))
-        for x in lib.texts.get(wid, []):
-            write(f"/works/{wid}/{x['locus']}/", text_page(lib, wid, x))
-            pages.append(f"/works/{wid}/{x['locus']}/")
+        return [f'/commentators/{author["id"]}/']
+    pages += in_parallel(lib.ordered_authors(), author_pages)
+    pages += in_parallel(lib.ordered_works(), lambda wid: work_pages(lib, wid))
     for x in {id(x): x for x in lib.prefaces.values()}.values():
         path, text = preface_page(lib, x)
         write(path, text)
@@ -11123,7 +11275,6 @@ def build():
         path, text = catena_fathers_page(lib)
         write(path, text)
         pages.append(path)
-    indexed = build_search_index(lib)
     write("/search/", search_page(lib, indexed))
     pages.append("/search/")
     write("/about/", about_page(lib))
@@ -11194,6 +11345,7 @@ def build():
     # IndexNow (scripts/indexnow.py): the key file, and a digest of each
     # indexed page, so that a deploy tells Bing only what changed.
     write_indexnow(lib, pages)
+    search_done()
     print(f"site/: {len(pages)} pages ({len(lib.chapters)} chapters), {len(lib.works)} works, "
           f"{len(lib.authors)} commentators, {len(lib.comments)} excerpts")
 

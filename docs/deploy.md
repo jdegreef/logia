@@ -4,7 +4,9 @@ The site is static: Render runs `python3 scripts/build_site.py` and serves
 `site/`. `render.yaml` holds the settings. DNS is on Cloudflare.
 
 The build's one dependency is [Pagefind](https://pagefind.app), which indexes
-the words of every excerpt for `/search/` into `site/pagefind/`, and the Bible
+the words of every excerpt for `/search/` into `site/pagefind/`, in parts by
+when the commentators died, so that no part needs more memory to build than
+Render's 8 GB allows (`search_parts` in `scripts/build_site.py`), and the Bible
 text's verses, with their Greek and Hebrew words, into `site/pagefind-bible/`
 (loaded only when a search asks for the Bible text). The build
 command installs it, pinned (`pagefind[bin]==1.5.2` and `pagefind-bin==1.5.2`),
