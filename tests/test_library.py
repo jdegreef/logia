@@ -20,6 +20,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import apply_reviews  # noqa: E402
 import build_more  # noqa: E402
 import build_site  # noqa: E402
+import build_words  # noqa: E402
 import export_data  # noqa: E402
 import differ  # noqa: E402
 import extract_creeds  # noqa: E402
@@ -1009,15 +1010,21 @@ class Site(unittest.TestCase):
         self.assertIn("citedBy", comm)
 
     def test_a_chapter_with_nothing_on_it_has_no_commentary_file(self):
-        # The last chapter, in canonical order, that no excerpt is on or cites.
+        # Every chapter now has an excerpt on it or citing it, so the page is
+        # drawn here for 1 Timothy 2, which has no commentary, without the
+        # excerpts that cite it.
         lib = build_site.Library()
-        book, chapter = next((b, c) for b, c in reversed(lib.chapters)
-                             if not lib.in_chapter(b, c, 999) and not any(lib.cited_by(b, c, range(1, 200)).values()))
-        text = self.read(os.path.join(book.lower(), str(chapter), "index.html"))
+        build_more.setup(build_site)
+        build_site.LIB = lib
+        build_words.setup(build_site)
+        book, chapter = "1TI", 2
+        self.assertFalse(lib.in_chapter(book, chapter, 999))
+        lib.cites_by_chapter.pop((book, chapter), None)
+        text, _panel, comm = build_site.chapter_page(lib, book, chapter, lib.chapters)
+        self.assertIsNone(comm)
         data = json.loads(re.search(r'id="chapter-data">(.*?)</script>', text, re.S)[1])
         self.assertIsNone(data["comm"])
         self.assertNotIn('as="fetch"', text)
-        self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "comm", f"{book}.{chapter}.json")))
 
     def test_the_published_stylesheet_keeps_only_what_logia_uses(self):
         css = ".used{a:1}.unused{b:2}.used .unused,.used a{c:3}#skip{d:4}#gone{e:5}[href=\"#gone\"]{f:6}"
