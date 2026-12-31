@@ -1547,7 +1547,7 @@ class Site(unittest.TestCase):
 
     def test_pages_with_only_the_bible_text_stay_out_of_search(self):
         sitemap = self.sitemap()
-        for page in ("num/1/index.html", "num/index.html", "1ti/1/index.html"):
+        for page in ("lev/1/index.html", "lev/index.html", "1ti/1/index.html"):
             self.assertIn('<meta name="robots" content="noindex">', self.read(page), page)
             self.assertNotIn(f"<loc>https://logia.faith/{page[:-len('index.html')]}</loc>", sitemap)
         for page in ("jhn/3/index.html", "jhn/index.html", "rom/8/index.html", "jhn/3/16/index.html"):

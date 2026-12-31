@@ -1,0 +1,4416 @@
+{
+ "work": "jfb-numbers",
+ "book": "NUM",
+ "citations": [
+  {
+   "in": "jfb-numbers.NUM.1.1-54.1",
+   "at": 0,
+   "text": "Nu 1:1-54",
+   "start": "NUM.1.1",
+   "end": "NUM.1.54",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.1-2.1",
+   "at": 905,
+   "text": "Ex 38:26",
+   "start": "EXO.38.26",
+   "end": "EXO.38.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.1-2.1",
+   "at": 1163,
+   "text": "Nu 1:3",
+   "start": "NUM.1.3",
+   "end": "NUM.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.1-2.1",
+   "at": 1627,
+   "text": "Ge 22:17",
+   "start": "GEN.22.17",
+   "end": "GEN.22.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.3.1",
+   "at": 132,
+   "text": "Ex 13:18",
+   "start": "EXO.13.18",
+   "end": "EXO.13.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.20-44.1",
+   "at": 180,
+   "text": "Ge 49:8-12",
+   "start": "GEN.49.8",
+   "end": "GEN.49.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.20-44.1",
+   "at": 321,
+   "text": "Ge 49:22",
+   "start": "GEN.49.22",
+   "end": "GEN.49.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.45-46.1",
+   "at": 192,
+   "text": "Ge 46:8",
+   "start": "GEN.46.8",
+   "end": "GEN.46.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.45-46.1",
+   "at": 345,
+   "text": "Nu 1:3",
+   "start": "NUM.1.3",
+   "end": "NUM.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.47-54.1",
+   "at": 505,
+   "text": "Nu 16:40",
+   "start": "NUM.17.5",
+   "end": "NUM.17.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.1.47-54.1",
+   "at": 907,
+   "text": "Ex 13:2",
+   "start": "EXO.13.2",
+   "end": "EXO.13.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.1-34.1",
+   "at": 0,
+   "text": "Nu 2:1-34",
+   "start": "NUM.2.1",
+   "end": "NUM.2.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.2.1",
+   "at": 1404,
+   "text": "Ge 49:3-24",
+   "start": "GEN.49.3",
+   "end": "GEN.49.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.2.1",
+   "at": 1617,
+   "text": "Ex 28:17-21",
+   "start": "EXO.28.17",
+   "end": "EXO.28.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.3.1",
+   "at": 484,
+   "text": "Mt 1:4",
+   "start": "MAT.1.4",
+   "end": "MAT.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.3.1",
+   "at": 492,
+   "text": "Lu 3:32",
+   "start": "LUK.3.32",
+   "end": "LUK.3.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.3.1",
+   "at": 501,
+   "text": "33",
+   "start": "LUK.3.33",
+   "end": "LUK.3.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.10-31.1",
+   "at": 739,
+   "text": "Nu 3:38",
+   "start": "NUM.3.38",
+   "end": "NUM.3.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.10-31.1",
+   "at": 974,
+   "text": "Nu 10:14-16",
+   "start": "NUM.10.14",
+   "end": "NUM.10.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.10-31.1",
+   "at": 1046,
+   "text": "Nu 10:18-20",
+   "start": "NUM.10.18",
+   "end": "NUM.10.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.10-31.1",
+   "at": 1152,
+   "text": "Nu 10:21",
+   "start": "NUM.10.21",
+   "end": "NUM.10.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.10-31.1",
+   "at": 1247,
+   "text": "Nu 10:22-24",
+   "start": "NUM.10.22",
+   "end": "NUM.10.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.2.10-31.1",
+   "at": 1328,
+   "text": "Nu 10:25-27",
+   "start": "NUM.10.25",
+   "end": "NUM.10.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.1-51.1",
+   "at": 0,
+   "text": "Nu 3:1-51",
+   "start": "NUM.3.1",
+   "end": "NUM.3.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.1.1",
+   "at": 244,
+   "text": "Nu 3:27",
+   "start": "NUM.3.27",
+   "end": "NUM.3.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.2-4.1",
+   "at": 193,
+   "text": "Le 10:1",
+   "start": "LEV.10.1",
+   "end": "LEV.10.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.2-4.1",
+   "at": 202,
+   "text": "2",
+   "start": "LEV.10.2",
+   "end": "LEV.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.2-4.1",
+   "at": 205,
+   "text": "Nu 3:4",
+   "start": "NUM.3.4",
+   "end": "NUM.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.2-4.1",
+   "at": 213,
+   "text": "26:61",
+   "start": "NUM.26.61",
+   "end": "NUM.26.61",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.11-13.1",
+   "at": 390,
+   "text": "Ex 13:12",
+   "start": "EXO.13.12",
+   "end": "EXO.13.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.11-13.1",
+   "at": 400,
+   "text": "22:29",
+   "start": "EXO.22.28",
+   "end": "EXO.22.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.11-13.1",
+   "at": 987,
+   "text": "Ex 32:29",
+   "start": "EXO.32.29",
+   "end": "EXO.32.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.11-13.1",
+   "at": 1123,
+   "text": "De 33:8",
+   "start": "DEU.33.8",
+   "end": "DEU.33.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.14-31.1",
+   "at": 232,
+   "text": "Nu 1:3",
+   "start": "NUM.1.3",
+   "end": "NUM.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.14-31.1",
+   "at": 410,
+   "text": "Nu 1:3",
+   "start": "NUM.1.3",
+   "end": "NUM.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.32.1",
+   "at": 112,
+   "text": "Nu 3:24",
+   "start": "NUM.3.24",
+   "end": "NUM.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.32.1",
+   "at": 121,
+   "text": "30",
+   "start": "NUM.3.30",
+   "end": "NUM.3.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.32.1",
+   "at": 125,
+   "text": "35",
+   "start": "NUM.3.35",
+   "end": "NUM.3.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.32.1",
+   "at": 203,
+   "text": "2Ki 25:18",
+   "start": "2KI.25.18",
+   "end": "2KI.25.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.39.1",
+   "at": 186,
+   "text": "Nu 3:22",
+   "start": "NUM.3.22",
+   "end": "NUM.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.39.1",
+   "at": 195,
+   "text": "28",
+   "start": "NUM.3.28",
+   "end": "NUM.3.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.39.1",
+   "at": 199,
+   "text": "34",
+   "start": "NUM.3.34",
+   "end": "NUM.3.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.40-51.1",
+   "at": 698,
+   "text": "Nu 18:15",
+   "start": "NUM.18.15",
+   "end": "NUM.18.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.3.40-51.1",
+   "at": 708,
+   "text": "16",
+   "start": "NUM.18.16",
+   "end": "NUM.18.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.1-49.1",
+   "at": 0,
+   "text": "Nu 4:1-49",
+   "start": "NUM.4.1",
+   "end": "NUM.4.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.2-3.1",
+   "at": 95,
+   "text": "Nu 8:24",
+   "start": "NUM.8.24",
+   "end": "NUM.8.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.2-3.1",
+   "at": 609,
+   "text": "Nu 8:26",
+   "start": "NUM.8.26",
+   "end": "NUM.8.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.6.1",
+   "at": 38,
+   "text": "Ex 25:5",
+   "start": "EXO.25.5",
+   "end": "EXO.25.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.6.1",
+   "at": 242,
+   "text": "Ex 25:15",
+   "start": "EXO.25.15",
+   "end": "EXO.25.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.6.1",
+   "at": 266,
+   "text": "1Ki 8:8",
+   "start": "1KI.8.8",
+   "end": "1KI.8.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.13.1",
+   "at": 169,
+   "text": "Ex 18:12",
+   "start": "EXO.18.12",
+   "end": "EXO.18.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.13.1",
+   "at": 179,
+   "text": "24:4",
+   "start": "EXO.24.4",
+   "end": "EXO.24.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.13.1",
+   "at": 259,
+   "text": "Am 5:25",
+   "start": "AMO.5.25",
+   "end": "AMO.5.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.15.1",
+   "at": 169,
+   "text": "Nu 7:9",
+   "start": "NUM.7.9",
+   "end": "NUM.7.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.15.1",
+   "at": 230,
+   "text": "2Sa 6:3",
+   "start": "2SA.6.3",
+   "end": "2SA.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.15.1",
+   "at": 239,
+   "text": "1Ch 15:12",
+   "start": "1CH.15.12",
+   "end": "1CH.15.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.15.1",
+   "at": 382,
+   "text": "1Sa 6:19",
+   "start": "1SA.6.19",
+   "end": "1SA.6.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.15.1",
+   "at": 392,
+   "text": "2Sa 6:6",
+   "start": "2SA.6.6",
+   "end": "2SA.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.15.1",
+   "at": 401,
+   "text": "7",
+   "start": "2SA.6.7",
+   "end": "2SA.6.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.28.1",
+   "at": 315,
+   "text": "Nu 4:16",
+   "start": "NUM.4.16",
+   "end": "NUM.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.4.34-49.1",
+   "at": 203,
+   "text": "Nu 3:15",
+   "start": "NUM.3.15",
+   "end": "NUM.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.1-4.1",
+   "at": 0,
+   "text": "Nu 5:1-4",
+   "start": "NUM.5.1",
+   "end": "NUM.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.2.1",
+   "at": 243,
+   "text": "Le 13:1-14:57",
+   "start": "LEV.13.1",
+   "end": "LEV.14.57",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.2.1",
+   "at": 1428,
+   "text": "Le 13:45",
+   "start": "LEV.13.45",
+   "end": "LEV.13.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.5-10.1",
+   "at": 0,
+   "text": "Nu 5:5-10",
+   "start": "NUM.5.5",
+   "end": "NUM.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.6-8.1",
+   "at": 466,
+   "text": "Ac 5:3",
+   "start": "ACT.5.3",
+   "end": "ACT.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.6-8.1",
+   "at": 474,
+   "text": "4",
+   "start": "ACT.5.4",
+   "end": "ACT.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.6-8.1",
+   "at": 639,
+   "text": "Le 6:2",
+   "start": "LEV.5.21",
+   "end": "LEV.5.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.6-8.1",
+   "at": 1004,
+   "text": "Ex 22:1",
+   "start": "EXO.21.37",
+   "end": "EXO.21.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.11-31.1",
+   "at": 0,
+   "text": "Nu 5:11-31",
+   "start": "NUM.5.11",
+   "end": "NUM.5.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.12-15.1",
+   "at": 357,
+   "text": "Le 20:10",
+   "start": "LEV.20.10",
+   "end": "LEV.20.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.12-15.1",
+   "at": 604,
+   "text": "Ex 23:15",
+   "start": "EXO.23.15",
+   "end": "EXO.23.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.12-15.1",
+   "at": 741,
+   "text": "Ps 141:2",
+   "start": "PSA.141.2",
+   "end": "PSA.141.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.17-18.1",
+   "at": 129,
+   "text": "Ge 3:14",
+   "start": "GEN.3.14",
+   "end": "GEN.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.17-18.1",
+   "at": 138,
+   "text": "Ps 22:15",
+   "start": "PSA.22.16",
+   "end": "PSA.22.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.17-18.1",
+   "at": 252,
+   "text": "Le 6:28",
+   "start": "LEV.6.21",
+   "end": "LEV.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.17-18.1",
+   "at": 261,
+   "text": "11:33",
+   "start": "LEV.11.33",
+   "end": "LEV.11.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.17-18.1",
+   "at": 443,
+   "text": "1Co 11:7",
+   "start": "1CO.11.7",
+   "end": "1CO.11.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.17-18.1",
+   "at": 565,
+   "text": "Nu 5:19-22",
+   "start": "NUM.5.19",
+   "end": "NUM.5.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.5.21.1",
+   "at": 65,
+   "text": "Isa 65:15",
+   "start": "ISA.65.15",
+   "end": "ISA.65.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.1-22.1",
+   "at": 0,
+   "text": "Nu 6:1-22",
+   "start": "NUM.6.1",
+   "end": "NUM.6.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.2-8.1",
+   "at": 483,
+   "text": "Nu 30:4",
+   "start": "NUM.30.5",
+   "end": "NUM.30.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.2-8.1",
+   "at": 549,
+   "text": "Jud 13:5",
+   "start": "JDG.13.5",
+   "end": "JDG.13.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.2-8.1",
+   "at": 559,
+   "text": "16:17",
+   "start": "JDG.16.17",
+   "end": "JDG.16.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.2-8.1",
+   "at": 1102,
+   "text": "Le 14:8",
+   "start": "LEV.14.8",
+   "end": "LEV.14.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.2-8.1",
+   "at": 1111,
+   "text": "9",
+   "start": "LEV.14.9",
+   "end": "LEV.14.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.9-12.1",
+   "at": 310,
+   "text": "Le 15:13",
+   "start": "LEV.15.13",
+   "end": "LEV.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.9-12.1",
+   "at": 320,
+   "text": "Nu 19:11",
+   "start": "NUM.19.11",
+   "end": "NUM.19.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.13-20.1",
+   "at": 173,
+   "text": "Ac 18:18",
+   "start": "ACT.18.18",
+   "end": "ACT.18.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.13-20.1",
+   "at": 437,
+   "text": "Le 7:32",
+   "start": "LEV.7.32",
+   "end": "LEV.7.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.6.23-27.1",
+   "at": 0,
+   "text": "Nu 6:23-27",
+   "start": "NUM.6.23",
+   "end": "NUM.6.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.1-89.1",
+   "at": 0,
+   "text": "Nu 7:1-89",
+   "start": "NUM.7.1",
+   "end": "NUM.7.89",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.1.1",
+   "at": 527,
+   "text": "Ex 40:17",
+   "start": "EXO.40.17",
+   "end": "EXO.40.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.1.1",
+   "at": 914,
+   "text": "Le 8:10",
+   "start": "LEV.8.10",
+   "end": "LEV.8.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.6-9.2",
+   "at": 324,
+   "text": "Nu 4:24-26",
+   "start": "NUM.4.24",
+   "end": "NUM.4.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.6-9.2",
+   "at": 499,
+   "text": "Nu 4:31",
+   "start": "NUM.4.31",
+   "end": "NUM.4.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.6-9.2",
+   "at": 508,
+   "text": "32",
+   "start": "NUM.4.32",
+   "end": "NUM.4.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.6-9.2",
+   "at": 908,
+   "text": "Nu 4:44",
+   "start": "NUM.4.44",
+   "end": "NUM.4.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.6-9.2",
+   "at": 1356,
+   "text": "2Ki 5:23",
+   "start": "2KI.5.23",
+   "end": "2KI.5.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.6-9.2",
+   "at": 1607,
+   "text": "Nu 4:15",
+   "start": "NUM.4.15",
+   "end": "NUM.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.10-11.1",
+   "at": 347,
+   "text": "Le 8:11",
+   "start": "LEV.8.11",
+   "end": "LEV.8.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.12-17.1",
+   "at": 916,
+   "text": "Ex 25:29",
+   "start": "EXO.25.29",
+   "end": "EXO.25.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.7.89.1",
+   "at": 640,
+   "text": "Ex 25:22",
+   "start": "EXO.25.22",
+   "end": "EXO.25.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.1-4.1",
+   "at": 0,
+   "text": "Nu 8:1-4",
+   "start": "NUM.8.1",
+   "end": "NUM.8.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.1.1",
+   "at": 376,
+   "text": "Nu 3:1-4:49",
+   "start": "NUM.3.1",
+   "end": "NUM.4.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.2.1",
+   "at": 199,
+   "text": "Ex 25:31",
+   "start": "EXO.25.31",
+   "end": "EXO.25.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.2.1",
+   "at": 209,
+   "text": "37:17",
+   "start": "EXO.37.17",
+   "end": "EXO.37.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.2.1",
+   "at": 511,
+   "text": "2Pe 1:19",
+   "start": "2PE.1.19",
+   "end": "2PE.1.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.2.1",
+   "at": 793,
+   "text": "Re 4:5",
+   "start": "REV.4.5",
+   "end": "REV.4.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.2.1",
+   "at": 997,
+   "text": "Ex 26:35",
+   "start": "EXO.26.35",
+   "end": "EXO.26.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.5-22.1",
+   "at": 0,
+   "text": "Nu 8:5-22",
+   "start": "NUM.8.5",
+   "end": "NUM.8.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.6-7.1",
+   "at": 558,
+   "text": "Le 1:4",
+   "start": "LEV.1.4",
+   "end": "LEV.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.6-7.1",
+   "at": 566,
+   "text": "3:2",
+   "start": "LEV.3.2",
+   "end": "LEV.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.6-7.1",
+   "at": 571,
+   "text": "4:4",
+   "start": "LEV.4.4",
+   "end": "LEV.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.6-7.1",
+   "at": 643,
+   "text": "Nu 19:9",
+   "start": "NUM.19.9",
+   "end": "NUM.19.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.8.24.1",
+   "at": 49,
+   "text": "Nu 4:3",
+   "start": "NUM.4.3",
+   "end": "NUM.4.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.1-5.1",
+   "at": 0,
+   "text": "Nu 9:1-5",
+   "start": "NUM.9.1",
+   "end": "NUM.9.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 282,
+   "text": "Nu 9:1",
+   "start": "NUM.9.1",
+   "end": "NUM.9.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 294,
+   "text": "Nu 1:1",
+   "start": "NUM.1.1",
+   "end": "NUM.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 302,
+   "text": "2",
+   "start": "NUM.1.2",
+   "end": "NUM.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 649,
+   "text": "Ex 12:25",
+   "start": "EXO.12.25",
+   "end": "EXO.12.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 1052,
+   "text": "Ex 3:1",
+   "start": "EXO.3.1",
+   "end": "EXO.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 1430,
+   "text": "Ex 12:43",
+   "start": "EXO.12.43",
+   "end": "EXO.12.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 1440,
+   "text": "44",
+   "start": "EXO.12.44",
+   "end": "EXO.12.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 1444,
+   "text": "48",
+   "start": "EXO.12.48",
+   "end": "EXO.12.48",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.2-5.1",
+   "at": 1503,
+   "text": "Jos 5:4-7",
+   "start": "JOS.5.4",
+   "end": "JOS.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.6-14.1",
+   "at": 0,
+   "text": "Nu 9:6-14",
+   "start": "NUM.9.6",
+   "end": "NUM.9.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.8-14.1",
+   "at": 516,
+   "text": "2Ch 30:2",
+   "start": "2CH.30.2",
+   "end": "2CH.30.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.15-23.1",
+   "at": 0,
+   "text": "Nu 9:15-23",
+   "start": "NUM.9.15",
+   "end": "NUM.9.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.15.1",
+   "at": 191,
+   "text": "Nu 10:29",
+   "start": "NUM.10.29",
+   "end": "NUM.10.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.15.1",
+   "at": 303,
+   "text": "Ex 14:20",
+   "start": "EXO.14.20",
+   "end": "EXO.14.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.15.1",
+   "at": 313,
+   "text": "Ps 105:39",
+   "start": "PSA.105.39",
+   "end": "PSA.105.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.9.17.1",
+   "at": 206,
+   "text": "Nu 9:18",
+   "start": "NUM.9.18",
+   "end": "NUM.9.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.1-36.1",
+   "at": 0,
+   "text": "Nu 10:1-36",
+   "start": "NUM.10.1",
+   "end": "NUM.10.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.2.1",
+   "at": 690,
+   "text": "Jos 6:8",
+   "start": "JOS.6.8",
+   "end": "JOS.6.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.2.1",
+   "at": 699,
+   "text": "2Ch 5:12",
+   "start": "2CH.5.12",
+   "end": "2CH.5.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.9.1",
+   "at": 242,
+   "text": "Nu 31:6",
+   "start": "NUM.31.6",
+   "end": "NUM.31.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.9.1",
+   "at": 251,
+   "text": "2Ch 13:12",
+   "start": "2CH.13.12",
+   "end": "2CH.13.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.10.1",
+   "at": 169,
+   "text": "Ps 81:3",
+   "start": "PSA.81.4",
+   "end": "PSA.81.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.10.1",
+   "at": 178,
+   "text": "2Ch 29:27",
+   "start": "2CH.29.27",
+   "end": "2CH.29.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.11.1",
+   "at": 248,
+   "text": "Ex 19:1",
+   "start": "EXO.19.1",
+   "end": "EXO.19.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.13-27.1",
+   "at": 279,
+   "text": "Nu 2:1-34",
+   "start": "NUM.2.1",
+   "end": "NUM.2.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.29.1",
+   "at": 82,
+   "text": "Ex 2:18",
+   "start": "EXO.2.18",
+   "end": "EXO.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.32.1",
+   "at": 250,
+   "text": "Jud 1:16",
+   "start": "JDG.1.16",
+   "end": "JDG.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.10.33.1",
+   "at": 508,
+   "text": "Ex 14:19",
+   "start": "EXO.14.19",
+   "end": "EXO.14.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.1-35.1",
+   "at": 0,
+   "text": "Nu 11:1-35",
+   "start": "NUM.11.1",
+   "end": "NUM.11.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.1.1",
+   "at": 671,
+   "text": "Ex 12:38",
+   "start": "EXO.12.38",
+   "end": "EXO.12.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.1.1",
+   "at": 761,
+   "text": "Nu 11:2",
+   "start": "NUM.11.2",
+   "end": "NUM.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.4.1",
+   "at": 96,
+   "text": "Ex 12:38",
+   "start": "EXO.12.38",
+   "end": "EXO.12.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.5.1",
+   "at": 66,
+   "text": "Ex 7:17",
+   "start": "EXO.7.17",
+   "end": "EXO.7.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.6-9.1",
+   "at": 733,
+   "text": "Ex 16:31",
+   "start": "EXO.16.31",
+   "end": "EXO.16.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.16-17.1",
+   "at": 76,
+   "text": "Ex 3:16",
+   "start": "EXO.3.16",
+   "end": "EXO.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.16-17.1",
+   "at": 85,
+   "text": "5:6",
+   "start": "EXO.5.6",
+   "end": "EXO.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.16-17.1",
+   "at": 90,
+   "text": "24:9",
+   "start": "EXO.24.9",
+   "end": "EXO.24.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.16-17.1",
+   "at": 96,
+   "text": "18:21",
+   "start": "EXO.18.21",
+   "end": "EXO.18.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.16-17.1",
+   "at": 103,
+   "text": "24",
+   "start": "EXO.18.24",
+   "end": "EXO.18.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.16-17.1",
+   "at": 107,
+   "text": "Le 4:15",
+   "start": "LEV.4.15",
+   "end": "LEV.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.17.1",
+   "at": 241,
+   "text": "Nu 27:18",
+   "start": "NUM.27.18",
+   "end": "NUM.27.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.17.1",
+   "at": 251,
+   "text": "Joe 2:28",
+   "start": "JOL.3.1",
+   "end": "JOL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.17.1",
+   "at": 261,
+   "text": "Joh 7:39",
+   "start": "JHN.7.39",
+   "end": "JHN.7.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.17.1",
+   "at": 271,
+   "text": "1Co 14:12",
+   "start": "1CO.14.12",
+   "end": "1CO.14.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.17.1",
+   "at": 538,
+   "text": "Nu 11:25",
+   "start": "NUM.11.25",
+   "end": "NUM.11.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.21-23.1",
+   "at": 613,
+   "text": "Nu 20:10",
+   "start": "NUM.20.10",
+   "end": "NUM.20.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.25.1",
+   "at": 415,
+   "text": "1Sa 19:24",
+   "start": "1SA.19.24",
+   "end": "1SA.19.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.31-35.1",
+   "at": 113,
+   "text": "Ex 16:13",
+   "start": "EXO.16.13",
+   "end": "EXO.16.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.31-35.1",
+   "at": 202,
+   "text": "Ps 78:26",
+   "start": "PSA.78.26",
+   "end": "PSA.78.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.31-35.1",
+   "at": 622,
+   "text": "Ps 78:27",
+   "start": "PSA.78.27",
+   "end": "PSA.78.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.32.1",
+   "at": 206,
+   "text": "Ex 8:14",
+   "start": "EXO.8.10",
+   "end": "EXO.8.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.32.1",
+   "at": 215,
+   "text": "Jud 15:16",
+   "start": "JDG.15.16",
+   "end": "JDG.15.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.33.1",
+   "at": 149,
+   "text": "Nu 11:20",
+   "start": "NUM.11.20",
+   "end": "NUM.11.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.11.33.1",
+   "at": 534,
+   "text": "Ex 16:1-8",
+   "start": "EXO.16.1",
+   "end": "EXO.16.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.1-9.1",
+   "at": 0,
+   "text": "Nu 12:1-9",
+   "start": "NUM.12.1",
+   "end": "NUM.12.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.1.1",
+   "at": 166,
+   "text": "Ex 2:15",
+   "start": "EXO.2.15",
+   "end": "EXO.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.1.1",
+   "at": 242,
+   "text": "Am 9:7",
+   "start": "AMO.9.7",
+   "end": "AMO.9.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.1.1",
+   "at": 420,
+   "text": "Nu 11:16",
+   "start": "NUM.11.16",
+   "end": "NUM.11.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.1.1",
+   "at": 514,
+   "text": "Ex 2:21",
+   "start": "EXO.2.21",
+   "end": "EXO.2.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.1.1",
+   "at": 669,
+   "text": "Ex 18:13-26",
+   "start": "EXO.18.13",
+   "end": "EXO.18.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.2.1",
+   "at": 137,
+   "text": "Ex 4:15",
+   "start": "EXO.4.15",
+   "end": "EXO.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.2.1",
+   "at": 146,
+   "text": "16",
+   "start": "EXO.4.16",
+   "end": "EXO.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.2.1",
+   "at": 162,
+   "text": "Ex 15:20",
+   "start": "EXO.15.20",
+   "end": "EXO.15.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 32,
+   "text": "Ex 14:13",
+   "start": "EXO.14.13",
+   "end": "EXO.14.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 42,
+   "text": "32:12",
+   "start": "EXO.32.12",
+   "end": "EXO.32.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 49,
+   "text": "13",
+   "start": "EXO.32.13",
+   "end": "EXO.32.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 53,
+   "text": "Nu 14:13",
+   "start": "NUM.14.13",
+   "end": "NUM.14.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 63,
+   "text": "21:7",
+   "start": "NUM.21.7",
+   "end": "NUM.21.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 69,
+   "text": "De 9:18",
+   "start": "DEU.9.18",
+   "end": "DEU.9.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 477,
+   "text": "2Co 11:5",
+   "start": "2CO.11.5",
+   "end": "2CO.11.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 487,
+   "text": "12:11",
+   "start": "2CO.12.11",
+   "end": "2CO.12.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.3.1",
+   "at": 494,
+   "text": "12",
+   "start": "2CO.12.12",
+   "end": "2CO.12.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.8.1",
+   "at": 298,
+   "text": "Ex 33:20",
+   "start": "EXO.33.20",
+   "end": "EXO.33.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.8.1",
+   "at": 308,
+   "text": "Col 1:15",
+   "start": "COL.1.15",
+   "end": "COL.1.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.8.1",
+   "at": 318,
+   "text": "Joh 1:18",
+   "start": "JHN.1.18",
+   "end": "JHN.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.8.1",
+   "at": 386,
+   "text": "Ex 33:2",
+   "start": "EXO.33.2",
+   "end": "EXO.33.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.8.1",
+   "at": 395,
+   "text": "34:5",
+   "start": "EXO.34.5",
+   "end": "EXO.34.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.10-16.1",
+   "at": 0,
+   "text": "Nu 12:10-16",
+   "start": "NUM.12.10",
+   "end": "NUM.12.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.10.1",
+   "at": 183,
+   "text": "Ex 4:6",
+   "start": "EXO.4.6",
+   "end": "EXO.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.12.10.1",
+   "at": 191,
+   "text": "2Ki 5:27",
+   "start": "2KI.5.27",
+   "end": "2KI.5.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.1-33.1",
+   "at": 0,
+   "text": "Nu 13:1-33",
+   "start": "NUM.13.1",
+   "end": "NUM.13.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.1-2.1",
+   "at": 97,
+   "text": "De 1:22",
+   "start": "DEU.1.22",
+   "end": "DEU.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.3.1",
+   "at": 81,
+   "text": "Nu 10:14-16",
+   "start": "NUM.10.14",
+   "end": "NUM.10.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.3.1",
+   "at": 94,
+   "text": "18-20",
+   "start": "NUM.10.18",
+   "end": "NUM.10.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.3.1",
+   "at": 101,
+   "text": "22-27",
+   "start": "NUM.10.22",
+   "end": "NUM.10.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.16.1",
+   "at": 163,
+   "text": "Mt 1:21",
+   "start": "MAT.1.21",
+   "end": "MAT.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.17.1",
+   "at": 68,
+   "text": "De 1:2",
+   "start": "DEU.1.2",
+   "end": "DEU.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.21-24.1",
+   "at": 682,
+   "text": "2Ki 14:25",
+   "start": "2KI.14.25",
+   "end": "2KI.14.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.22.1",
+   "at": 531,
+   "text": "Ge 23:2",
+   "start": "GEN.23.2",
+   "end": "GEN.23.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.29.1",
+   "at": 246,
+   "text": "Ge 23:7",
+   "start": "GEN.23.7",
+   "end": "GEN.23.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.32.1",
+   "at": 284,
+   "text": "Jos 24:12",
+   "start": "JOS.24.12",
+   "end": "JOS.24.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.33.1",
+   "at": 120,
+   "text": "Jos 15:14",
+   "start": "JOS.15.14",
+   "end": "JOS.15.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.13.33.1",
+   "at": 309,
+   "text": "Ge 6:4",
+   "start": "GEN.6.4",
+   "end": "GEN.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.14.1-45.1",
+   "at": 0,
+   "text": "Nu 14:1-45",
+   "start": "NUM.14.1",
+   "end": "NUM.14.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.14.2-4.1",
+   "at": 266,
+   "text": "Nu 14:29-35",
+   "start": "NUM.14.29",
+   "end": "NUM.14.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.14.2-4.1",
+   "at": 356,
+   "text": "Heb 3:17",
+   "start": "HEB.3.17",
+   "end": "HEB.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.14.2-4.1",
+   "at": 366,
+   "text": "Jude 5",
+   "start": "JUD.1.5",
+   "end": "JUD.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.14.2-4.1",
+   "at": 425,
+   "text": "Ne 9:17",
+   "start": "NEH.9.17",
+   "end": "NEH.9.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.14.9.1",
+   "at": 306,
+   "text": "Ge 15:16",
+   "start": "GEN.15.16",
+   "end": "GEN.15.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.14.21.1",
+   "at": 354,
+   "text": "Ps 65:5",
+   "start": "PSA.65.6",
+   "end": "PSA.65.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.1-41.1",
+   "at": 0,
+   "text": "Nu 15:1-41",
+   "start": "NUM.15.1",
+   "end": "NUM.15.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.1-2.1",
+   "at": 91,
+   "text": "Nu 15:23",
+   "start": "NUM.15.23",
+   "end": "NUM.15.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.3.1",
+   "at": 165,
+   "text": "Ex 18:12",
+   "start": "EXO.18.12",
+   "end": "EXO.18.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.4.1",
+   "at": 60,
+   "text": "Ex 16:36",
+   "start": "EXO.16.36",
+   "end": "EXO.16.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.22.1",
+   "at": 272,
+   "text": "Le 4:13",
+   "start": "LEV.4.13",
+   "end": "LEV.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.30.1",
+   "at": 168,
+   "text": "Ex 14:8",
+   "start": "EXO.14.8",
+   "end": "EXO.14.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.30.1",
+   "at": 177,
+   "text": "Le 26:21",
+   "start": "LEV.26.21",
+   "end": "LEV.26.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.30.1",
+   "at": 187,
+   "text": "Ps 19:13",
+   "start": "PSA.19.14",
+   "end": "PSA.19.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.32-34.1",
+   "at": 1064,
+   "text": "Ex 31:14",
+   "start": "EXO.31.14",
+   "end": "EXO.31.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.38.1",
+   "at": 330,
+   "text": "Mt 23:5",
+   "start": "MAT.23.5",
+   "end": "MAT.23.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.15.38.1",
+   "at": 339,
+   "text": "Lu 8:44",
+   "start": "LUK.8.44",
+   "end": "LUK.8.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-30.1",
+   "at": 0,
+   "text": "Nu 16:1-30",
+   "start": "NUM.16.1",
+   "end": "NUM.16.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 59,
+   "text": "Ex 6:18",
+   "start": "EXO.6.18",
+   "end": "EXO.6.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 251,
+   "text": "Nu 3:30",
+   "start": "NUM.3.30",
+   "end": "NUM.3.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 556,
+   "text": "Nu 16:12",
+   "start": "NUM.16.12",
+   "end": "NUM.16.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 566,
+   "text": "24",
+   "start": "NUM.16.24",
+   "end": "NUM.16.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 570,
+   "text": "25",
+   "start": "NUM.16.25",
+   "end": "NUM.16.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 574,
+   "text": "27",
+   "start": "NUM.16.27",
+   "end": "NUM.16.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 578,
+   "text": "26:9",
+   "start": "NUM.26.9",
+   "end": "NUM.26.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 584,
+   "text": "De 11:6",
+   "start": "DEU.11.6",
+   "end": "DEU.11.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 593,
+   "text": "Ps 106:17",
+   "start": "PSA.106.17",
+   "end": "PSA.106.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.1-2.1",
+   "at": 1488,
+   "text": "Jude 11",
+   "start": "JUD.1.11",
+   "end": "JUD.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.3.1",
+   "at": 255,
+   "text": "Ex 19:6",
+   "start": "EXO.19.6",
+   "end": "EXO.19.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.4.1",
+   "at": 371,
+   "text": "Nu 12:1",
+   "start": "NUM.12.1",
+   "end": "NUM.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.6-7.1",
+   "at": 350,
+   "text": "Nu 11:29",
+   "start": "NUM.11.29",
+   "end": "NUM.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.15.1",
+   "at": 56,
+   "text": "Nu 12:3",
+   "start": "NUM.12.3",
+   "end": "NUM.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.15.1",
+   "at": 326,
+   "text": "1Sa 12:3",
+   "start": "1SA.12.3",
+   "end": "1SA.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.16-18.1",
+   "at": 116,
+   "text": "Nu 16:18",
+   "start": "NUM.16.18",
+   "end": "NUM.16.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.20-21.1",
+   "at": 437,
+   "text": "Le 9:23",
+   "start": "LEV.9.23",
+   "end": "LEV.9.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.35.1",
+   "at": 193,
+   "text": "Nu 26:11",
+   "start": "NUM.26.11",
+   "end": "NUM.26.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.16.35.1",
+   "at": 203,
+   "text": "58",
+   "start": "NUM.26.58",
+   "end": "NUM.26.58",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.17.16-28.1",
+   "at": 0,
+   "text": "Nu 17:1-13",
+   "start": "NUM.17.16",
+   "end": "NUM.17.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.17.17-20.1",
+   "at": 1385,
+   "text": "Nu 17:10",
+   "start": "NUM.17.25",
+   "end": "NUM.17.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.17.17-20.1",
+   "at": 1398,
+   "text": "Heb 9:4",
+   "start": "HEB.9.4",
+   "end": "HEB.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.17.21.1",
+   "at": 115,
+   "text": "Heb 9:4",
+   "start": "HEB.9.4",
+   "end": "HEB.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.18.1-7.1",
+   "at": 0,
+   "text": "Nu 18:1-7",
+   "start": "NUM.18.1",
+   "end": "NUM.18.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.18.1.1",
+   "at": 184,
+   "text": "Nu 17:12",
+   "start": "NUM.17.27",
+   "end": "NUM.17.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.18.8-20.1",
+   "at": 0,
+   "text": "Nu 18:8-20",
+   "start": "NUM.18.8",
+   "end": "NUM.18.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.18.21-32.1",
+   "at": 0,
+   "text": "Nu 18:21-32",
+   "start": "NUM.18.21",
+   "end": "NUM.18.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.19.1-22.1",
+   "at": 0,
+   "text": "Nu 19:1-22",
+   "start": "NUM.19.1",
+   "end": "NUM.19.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.19.3-6.1",
+   "at": 449,
+   "text": "Heb 13:12",
+   "start": "HEB.13.12",
+   "end": "HEB.13.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.19.3-6.1",
+   "at": 465,
+   "text": "Le 24:14",
+   "start": "LEV.24.14",
+   "end": "LEV.24.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.19.3-6.1",
+   "at": 704,
+   "text": "Le 4:17",
+   "start": "LEV.4.17",
+   "end": "LEV.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.19.3-6.1",
+   "at": 1235,
+   "text": "Le 14:4-7",
+   "start": "LEV.14.4",
+   "end": "LEV.14.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.19.11-22.1",
+   "at": 142,
+   "text": "Nu 19:9",
+   "start": "NUM.19.9",
+   "end": "NUM.19.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1-29.1",
+   "at": 0,
+   "text": "Nu 20:1-29",
+   "start": "NUM.20.1",
+   "end": "NUM.20.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1.1",
+   "at": 119,
+   "text": "Nu 20:22",
+   "start": "NUM.20.22",
+   "end": "NUM.20.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1.1",
+   "at": 129,
+   "text": "23",
+   "start": "NUM.20.23",
+   "end": "NUM.20.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1.1",
+   "at": 138,
+   "text": "Nu 33:38",
+   "start": "NUM.33.38",
+   "end": "NUM.33.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1.1",
+   "at": 360,
+   "text": "Nu 19:22",
+   "start": "NUM.19.22",
+   "end": "NUM.19.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1.1",
+   "at": 373,
+   "text": "Nu 20:1",
+   "start": "NUM.20.1",
+   "end": "NUM.20.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1.1",
+   "at": 567,
+   "text": "Nu 13:26",
+   "start": "NUM.13.26",
+   "end": "NUM.13.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.1.1",
+   "at": 647,
+   "text": "De 2:14",
+   "start": "DEU.2.14",
+   "end": "DEU.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.2-13.1",
+   "at": 90,
+   "text": "Ge 14:7",
+   "start": "GEN.14.7",
+   "end": "GEN.14.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.8.1",
+   "at": 60,
+   "text": "Nu 17:10",
+   "start": "NUM.17.25",
+   "end": "NUM.17.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.8.1",
+   "at": 175,
+   "text": "Ex 4:20",
+   "start": "EXO.4.20",
+   "end": "EXO.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.8.1",
+   "at": 203,
+   "text": "Nu 20:11",
+   "start": "NUM.20.11",
+   "end": "NUM.20.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.10.1",
+   "at": 166,
+   "text": "Ps 106:33",
+   "start": "PSA.106.33",
+   "end": "PSA.106.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.10.1",
+   "at": 221,
+   "text": "Nu 20:8",
+   "start": "NUM.20.8",
+   "end": "NUM.20.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.10.1",
+   "at": 254,
+   "text": "Nu 20:11",
+   "start": "NUM.20.11",
+   "end": "NUM.20.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.11.1",
+   "at": 241,
+   "text": "1Co 10:3",
+   "start": "1CO.10.3",
+   "end": "1CO.10.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.11.1",
+   "at": 251,
+   "text": "4",
+   "start": "1CO.10.4",
+   "end": "1CO.10.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.12.1",
+   "at": 292,
+   "text": "Ge 18:13",
+   "start": "GEN.18.13",
+   "end": "GEN.18.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.13.1",
+   "at": 67,
+   "text": "De 32:51",
+   "start": "DEU.32.51",
+   "end": "DEU.32.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.21.1",
+   "at": 127,
+   "text": "Nu 21:4",
+   "start": "NUM.21.4",
+   "end": "NUM.21.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.21.1",
+   "at": 136,
+   "text": "De 2:4",
+   "start": "DEU.2.4",
+   "end": "DEU.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.21.1",
+   "at": 148,
+   "text": "Jud 11:18",
+   "start": "JDG.11.18",
+   "end": "JDG.11.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.21.1",
+   "at": 168,
+   "text": "1Sa 14:47",
+   "start": "1SA.14.47",
+   "end": "1SA.14.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.21.1",
+   "at": 179,
+   "text": "2Sa 8:14",
+   "start": "2SA.8.14",
+   "end": "2SA.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.22.1",
+   "at": 157,
+   "text": "Nu 20:28",
+   "start": "NUM.20.28",
+   "end": "NUM.20.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.26.1",
+   "at": 97,
+   "text": "Isa 22:20-25",
+   "start": "ISA.22.20",
+   "end": "ISA.22.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.28.1",
+   "at": 53,
+   "text": "De 10:6",
+   "start": "DEU.10.6",
+   "end": "DEU.10.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.29.1",
+   "at": 114,
+   "text": "Nu 20:28",
+   "start": "NUM.20.28",
+   "end": "NUM.20.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.29.1",
+   "at": 279,
+   "text": "Le 21:11",
+   "start": "LEV.21.11",
+   "end": "LEV.21.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.20.29.1",
+   "at": 556,
+   "text": "Heb 7:12",
+   "start": "HEB.7.12",
+   "end": "HEB.7.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.1-35.1",
+   "at": 0,
+   "text": "Nu 21:1-35",
+   "start": "NUM.21.1",
+   "end": "NUM.21.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.1.1",
+   "at": 727,
+   "text": "De 9:4",
+   "start": "DEU.9.4",
+   "end": "DEU.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.2-3.1",
+   "at": 248,
+   "text": "Le 27:1-34",
+   "start": "LEV.27.1",
+   "end": "LEV.27.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.2-3.1",
+   "at": 260,
+   "text": "De 13:1-18",
+   "start": "DEU.13.2",
+   "end": "DEU.13.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.2-3.1",
+   "at": 313,
+   "text": "Nu 21:2",
+   "start": "NUM.21.2",
+   "end": "NUM.21.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.4.1",
+   "at": 304,
+   "text": "Nu 33:41",
+   "start": "NUM.33.41",
+   "end": "NUM.33.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.4.1",
+   "at": 314,
+   "text": "42",
+   "start": "NUM.33.42",
+   "end": "NUM.33.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.7-9.1",
+   "at": 735,
+   "text": "Joh 3:14",
+   "start": "JHN.3.14",
+   "end": "JHN.3.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.7-9.1",
+   "at": 745,
+   "text": "15",
+   "start": "JHN.3.15",
+   "end": "JHN.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.12.1",
+   "at": 72,
+   "text": "De 2:13",
+   "start": "DEU.2.13",
+   "end": "DEU.2.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.12.1",
+   "at": 81,
+   "text": "Isa 15:7",
+   "start": "ISA.15.7",
+   "end": "ISA.15.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.12.1",
+   "at": 91,
+   "text": "Am 6:14",
+   "start": "AMO.6.14",
+   "end": "AMO.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.16.1",
+   "at": 103,
+   "text": "Jud 9:21",
+   "start": "JDG.9.21",
+   "end": "JDG.9.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.26.1",
+   "at": 13,
+   "text": "So 7:4",
+   "start": "SNG.7.5",
+   "end": "SNG.7.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.27-30.1",
+   "at": 213,
+   "text": "Nu 21:28",
+   "start": "NUM.21.28",
+   "end": "NUM.21.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.29.1",
+   "at": 52,
+   "text": "1Ki 11:7-33",
+   "start": "1KI.11.7",
+   "end": "1KI.11.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.29.1",
+   "at": 65,
+   "text": "2Ki 23:13",
+   "start": "2KI.23.13",
+   "end": "2KI.23.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.29.1",
+   "at": 76,
+   "text": "Jer 48:46",
+   "start": "JER.48.46",
+   "end": "JER.48.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.21.34-35.1",
+   "at": 101,
+   "text": "De 3:11",
+   "start": "DEU.3.11",
+   "end": "DEU.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.1-20.1",
+   "at": 0,
+   "text": "Nu 22:1-20",
+   "start": "NUM.22.1",
+   "end": "NUM.22.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.2.1",
+   "at": 38,
+   "text": "De 2:25",
+   "start": "DEU.2.25",
+   "end": "DEU.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.2.1",
+   "at": 47,
+   "text": "Ex 15:15",
+   "start": "EXO.15.15",
+   "end": "EXO.15.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.4.1",
+   "at": 34,
+   "text": "Nu 31:8",
+   "start": "NUM.31.8",
+   "end": "NUM.31.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.4.1",
+   "at": 56,
+   "text": "Jos 13:21",
+   "start": "JOS.13.21",
+   "end": "JOS.13.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.5.1",
+   "at": 106,
+   "text": "Jos 13:22",
+   "start": "JOS.13.22",
+   "end": "JOS.13.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.13-15.1",
+   "at": 168,
+   "text": "Nu 22:12",
+   "start": "NUM.22.12",
+   "end": "NUM.22.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.21-41.1",
+   "at": 0,
+   "text": "Nu 22:21-41",
+   "start": "NUM.22.21",
+   "end": "NUM.22.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.22.1",
+   "at": 199,
+   "text": "Nu 22:20",
+   "start": "NUM.22.20",
+   "end": "NUM.22.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.22.1",
+   "at": 274,
+   "text": "2Pe 2:15",
+   "start": "2PE.2.15",
+   "end": "2PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.28.1",
+   "at": 459,
+   "text": "2Pe 2:15",
+   "start": "2PE.2.15",
+   "end": "2PE.2.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.28.1",
+   "at": 469,
+   "text": "16",
+   "start": "2PE.2.16",
+   "end": "2PE.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.28.1",
+   "at": 673,
+   "text": "2Pe 2:16",
+   "start": "2PE.2.16",
+   "end": "2PE.2.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.22.41.1",
+   "at": 82,
+   "text": "Nu 25:3",
+   "start": "NUM.25.3",
+   "end": "NUM.25.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.1-30.1",
+   "at": 0,
+   "text": "Nu 23:1-30",
+   "start": "NUM.23.1",
+   "end": "NUM.23.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.1.1",
+   "at": 199,
+   "text": "Nu 23:4",
+   "start": "NUM.23.4",
+   "end": "NUM.23.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.1.1",
+   "at": 355,
+   "text": "2Ki 18:22",
+   "start": "2KI.18.22",
+   "end": "2KI.18.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.1.1",
+   "at": 366,
+   "text": "Isa 17:8",
+   "start": "ISA.17.8",
+   "end": "ISA.17.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.1.1",
+   "at": 376,
+   "text": "Jer 11:13",
+   "start": "JER.11.13",
+   "end": "JER.11.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.1.1",
+   "at": 387,
+   "text": "Ho 8:11",
+   "start": "HOS.8.11",
+   "end": "HOS.8.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.1.1",
+   "at": 396,
+   "text": "10:1",
+   "start": "HOS.10.1",
+   "end": "HOS.10.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.9.1",
+   "at": 430,
+   "text": "De 33:28",
+   "start": "DEU.33.28",
+   "end": "DEU.33.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.9.1",
+   "at": 550,
+   "text": "Ex 19:5",
+   "start": "EXO.19.5",
+   "end": "EXO.19.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.10.1",
+   "at": 128,
+   "text": "Ge 13:16",
+   "start": "GEN.13.16",
+   "end": "GEN.13.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.10.1",
+   "at": 138,
+   "text": "28:14",
+   "start": "GEN.28.14",
+   "end": "GEN.28.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.18-19.1",
+   "at": 47,
+   "text": "Nu 23:17",
+   "start": "NUM.23.17",
+   "end": "NUM.23.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.22.1",
+   "at": 197,
+   "text": "Job 39:9",
+   "start": "JOB.39.9",
+   "end": "JOB.39.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.23.28.1",
+   "at": 61,
+   "text": "De 3:29",
+   "start": "DEU.3.29",
+   "end": "DEU.3.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.1-25.1",
+   "at": 0,
+   "text": "Nu 24:1-25",
+   "start": "NUM.24.1",
+   "end": "NUM.24.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.1.1",
+   "at": 89,
+   "text": "Nu 23:3",
+   "start": "NUM.23.3",
+   "end": "NUM.23.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.1.1",
+   "at": 98,
+   "text": "15",
+   "start": "NUM.23.15",
+   "end": "NUM.23.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.2.1",
+   "at": 114,
+   "text": "Nu 2:1-34",
+   "start": "NUM.2.1",
+   "end": "NUM.2.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.3.1",
+   "at": 48,
+   "text": "1Sa 9:9",
+   "start": "1SA.9.9",
+   "end": "1SA.9.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.3.1",
+   "at": 148,
+   "text": "Ge 15:12-15",
+   "start": "GEN.15.12",
+   "end": "GEN.15.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.10-14.1",
+   "at": 188,
+   "text": "Eze 21:17",
+   "start": "EZK.21.22",
+   "end": "EZK.21.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.10-14.1",
+   "at": 199,
+   "text": "22:13",
+   "start": "EZK.22.13",
+   "end": "EZK.22.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.17.1",
+   "at": 101,
+   "text": "Joh 8:56",
+   "start": "JHN.8.56",
+   "end": "JHN.8.56",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.17.1",
+   "at": 367,
+   "text": "Ge 49:10",
+   "start": "GEN.49.10",
+   "end": "GEN.49.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.17.1",
+   "at": 427,
+   "text": "Ex 8:2",
+   "start": "EXO.7.27",
+   "end": "EXO.7.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.17.1",
+   "at": 435,
+   "text": "Ps 74:17",
+   "start": "PSA.74.17",
+   "end": "PSA.74.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.18.1",
+   "at": 72,
+   "text": "2Sa 8:14",
+   "start": "2SA.8.14",
+   "end": "2SA.8.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.20.1",
+   "at": 133,
+   "text": "Ex 17:13",
+   "start": "EXO.17.13",
+   "end": "EXO.17.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.21.1",
+   "at": 236,
+   "text": "Jud 1:16",
+   "start": "JDG.1.16",
+   "end": "JDG.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.21.1",
+   "at": 246,
+   "text": "4:11",
+   "start": "JDG.4.11",
+   "end": "JDG.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.21.1",
+   "at": 252,
+   "text": "16",
+   "start": "JDG.4.16",
+   "end": "JDG.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.21.1",
+   "at": 256,
+   "text": "17",
+   "start": "JDG.4.17",
+   "end": "JDG.4.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.24.1",
+   "at": 85,
+   "text": "Da 11:29",
+   "start": "DAN.11.29",
+   "end": "DAN.11.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.24.1",
+   "at": 95,
+   "text": "30",
+   "start": "DAN.11.30",
+   "end": "DAN.11.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.24.24.1",
+   "at": 275,
+   "text": "Ge 10:24",
+   "start": "GEN.10.24",
+   "end": "GEN.10.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.25.1-18.1",
+   "at": 0,
+   "text": "Nu 25:1-18",
+   "start": "NUM.25.1",
+   "end": "NUM.25.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.25.9.1",
+   "at": 100,
+   "text": "1Co 10:8",
+   "start": "1CO.10.8",
+   "end": "1CO.10.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.1-51.1",
+   "at": 0,
+   "text": "Nu 26:1-51",
+   "start": "NUM.25.19",
+   "end": "NUM.26.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.10.1",
+   "at": 113,
+   "text": "Nu 16:35",
+   "start": "NUM.16.35",
+   "end": "NUM.16.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 243,
+   "text": "Ps 42:1",
+   "start": "PSA.42.2",
+   "end": "PSA.42.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 252,
+   "text": "44:1",
+   "start": "PSA.44.2",
+   "end": "PSA.44.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 258,
+   "text": "45:1",
+   "start": "PSA.45.2",
+   "end": "PSA.45.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 264,
+   "text": "46:1",
+   "start": "PSA.46.2",
+   "end": "PSA.46.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 270,
+   "text": "47:1",
+   "start": "PSA.47.2",
+   "end": "PSA.47.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 276,
+   "text": "48:1",
+   "start": "PSA.48.2",
+   "end": "PSA.48.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 282,
+   "text": "49:1",
+   "start": "PSA.49.2",
+   "end": "PSA.49.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 288,
+   "text": "84:1",
+   "start": "PSA.84.2",
+   "end": "PSA.84.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 294,
+   "text": "85:1",
+   "start": "PSA.85.2",
+   "end": "PSA.85.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 300,
+   "text": "87:1",
+   "start": "PSA.87.1",
+   "end": "PSA.87.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.11.1",
+   "at": 306,
+   "text": "88:1",
+   "start": "PSA.88.2",
+   "end": "PSA.88.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.55.1",
+   "at": 138,
+   "text": "Pr 16:33",
+   "start": "PRO.16.33",
+   "end": "PRO.16.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.26.62.1",
+   "at": 75,
+   "text": "Nu 3:39",
+   "start": "NUM.3.39",
+   "end": "NUM.3.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.27.1-11.1",
+   "at": 0,
+   "text": "Nu 27:1-11",
+   "start": "NUM.27.1",
+   "end": "NUM.27.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.27.12-17.1",
+   "at": 0,
+   "text": "Nu 27:12-17",
+   "start": "NUM.27.12",
+   "end": "NUM.27.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.27.12.1",
+   "at": 299,
+   "text": "Nu 33:47",
+   "start": "NUM.33.47",
+   "end": "NUM.33.47",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.27.12.1",
+   "at": 435,
+   "text": "Nu 20:12",
+   "start": "NUM.20.12",
+   "end": "NUM.20.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.27.18-23.1",
+   "at": 0,
+   "text": "Nu 27:18-23",
+   "start": "NUM.27.18",
+   "end": "NUM.27.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.27.18.1",
+   "at": 207,
+   "text": "Ge 48:14",
+   "start": "GEN.48.14",
+   "end": "GEN.48.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.27.18.1",
+   "at": 217,
+   "text": "Le 1:4",
+   "start": "LEV.1.4",
+   "end": "LEV.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.28.1-31.1",
+   "at": 0,
+   "text": "Nu 28:1-31",
+   "start": "NUM.28.1",
+   "end": "NUM.28.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.28.11-15.1",
+   "at": 257,
+   "text": "Nu 10:10",
+   "start": "NUM.10.10",
+   "end": "NUM.10.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.28.11-15.1",
+   "at": 341,
+   "text": "Am 8:5",
+   "start": "AMO.8.5",
+   "end": "AMO.8.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.28.11-15.1",
+   "at": 388,
+   "text": "2Ki 4:23",
+   "start": "2KI.4.23",
+   "end": "2KI.4.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.28.11-15.1",
+   "at": 431,
+   "text": "1Sa 20:5",
+   "start": "1SA.20.5",
+   "end": "1SA.20.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.28.11-15.1",
+   "at": 1169,
+   "text": "Nu 28:15",
+   "start": "NUM.28.15",
+   "end": "NUM.28.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.28.16-25.1",
+   "at": 113,
+   "text": "Le 23:5",
+   "start": "LEV.23.5",
+   "end": "LEV.23.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.1-39.1",
+   "at": 0,
+   "text": "Nu 29:1-40",
+   "start": "NUM.29.1",
+   "end": "NUM.30.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.1.1",
+   "at": 437,
+   "text": "Ex 12:2",
+   "start": "EXO.12.2",
+   "end": "EXO.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.1.1",
+   "at": 446,
+   "text": "Le 23:24",
+   "start": "LEV.23.24",
+   "end": "LEV.23.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.1.1",
+   "at": 980,
+   "text": "Nu 29:6",
+   "start": "NUM.29.6",
+   "end": "NUM.29.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.7-11.1",
+   "at": 208,
+   "text": "Le 16:29",
+   "start": "LEV.16.29",
+   "end": "LEV.16.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.7-11.1",
+   "at": 218,
+   "text": "30",
+   "start": "LEV.16.30",
+   "end": "LEV.16.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.12-34.1",
+   "at": 84,
+   "text": "Le 23:34",
+   "start": "LEV.23.34",
+   "end": "LEV.23.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.12-34.1",
+   "at": 94,
+   "text": "35",
+   "start": "LEV.23.35",
+   "end": "LEV.23.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.18.1",
+   "at": 106,
+   "text": "Nu 29:3-10",
+   "start": "NUM.29.3",
+   "end": "NUM.29.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.29.35-39.1",
+   "at": 149,
+   "text": "Joh 7:37",
+   "start": "JHN.7.37",
+   "end": "JHN.7.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.30.2-17.1",
+   "at": 0,
+   "text": "Nu 30:1-16",
+   "start": "NUM.30.2",
+   "end": "NUM.30.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.30.2.1",
+   "at": 453,
+   "text": "Nu 29:39",
+   "start": "NUM.29.39",
+   "end": "NUM.29.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.30.3.1",
+   "at": 532,
+   "text": "Ps 55:20",
+   "start": "PSA.55.21",
+   "end": "PSA.55.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.30.3.1",
+   "at": 542,
+   "text": "89:34",
+   "start": "PSA.89.35",
+   "end": "PSA.89.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.30.10.1",
+   "at": 479,
+   "text": "Nu 30:10",
+   "start": "NUM.30.11",
+   "end": "NUM.30.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.30.10.1",
+   "at": 489,
+   "text": "11",
+   "start": "NUM.30.12",
+   "end": "NUM.30.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-54.1",
+   "at": 0,
+   "text": "Nu 31:1-54",
+   "start": "NUM.31.1",
+   "end": "NUM.31.54",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-2.1",
+   "at": 416,
+   "text": "Nu 25:1-3",
+   "start": "NUM.25.1",
+   "end": "NUM.25.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-2.1",
+   "at": 427,
+   "text": "17",
+   "start": "NUM.25.17",
+   "end": "NUM.25.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-2.1",
+   "at": 431,
+   "text": "18",
+   "start": "NUM.25.18",
+   "end": "NUM.25.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-2.1",
+   "at": 666,
+   "text": "Jos 13:21",
+   "start": "JOS.13.21",
+   "end": "JOS.13.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-2.1",
+   "at": 741,
+   "text": "De 2:9",
+   "start": "DEU.2.9",
+   "end": "DEU.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-2.1",
+   "at": 859,
+   "text": "Nu 31:2",
+   "start": "NUM.31.2",
+   "end": "NUM.31.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.1-2.1",
+   "at": 903,
+   "text": "Nu 31:3",
+   "start": "NUM.31.3",
+   "end": "NUM.31.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.3.1",
+   "at": 143,
+   "text": "Nu 31:2",
+   "start": "NUM.31.2",
+   "end": "NUM.31.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.6.1",
+   "at": 219,
+   "text": "De 20:2",
+   "start": "DEU.20.2",
+   "end": "DEU.20.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.6.1",
+   "at": 575,
+   "text": "Nu 10:9",
+   "start": "NUM.10.9",
+   "end": "NUM.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.7.1",
+   "at": 89,
+   "text": "De 20:13",
+   "start": "DEU.20.13",
+   "end": "DEU.20.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.7.1",
+   "at": 285,
+   "text": "Nu 25:1-3",
+   "start": "NUM.25.1",
+   "end": "NUM.25.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.8.1",
+   "at": 151,
+   "text": "Jos 13:21",
+   "start": "JOS.13.21",
+   "end": "JOS.13.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.8.1",
+   "at": 340,
+   "text": "Nu 25:15",
+   "start": "NUM.25.15",
+   "end": "NUM.25.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.8.1",
+   "at": 480,
+   "text": "Nu 24:25",
+   "start": "NUM.24.25",
+   "end": "NUM.24.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.14-18.1",
+   "at": 535,
+   "text": "Nu 31:2",
+   "start": "NUM.31.2",
+   "end": "NUM.31.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.14-18.1",
+   "at": 544,
+   "text": "3",
+   "start": "NUM.31.3",
+   "end": "NUM.31.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.19-24.1",
+   "at": 314,
+   "text": "Le 15:13",
+   "start": "LEV.15.13",
+   "end": "LEV.15.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.19-24.1",
+   "at": 324,
+   "text": "Nu 19:9-12",
+   "start": "NUM.19.9",
+   "end": "NUM.19.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.25-39.1",
+   "at": 153,
+   "text": "Ex 15:9",
+   "start": "EXO.15.9",
+   "end": "EXO.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.25-39.1",
+   "at": 162,
+   "text": "Jud 5:30",
+   "start": "JDG.5.30",
+   "end": "JDG.5.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.32-47.1",
+   "at": 118,
+   "text": "Nu 31:17",
+   "start": "NUM.31.17",
+   "end": "NUM.31.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.48-54.1",
+   "at": 327,
+   "text": "Ps 44:2",
+   "start": "PSA.44.3",
+   "end": "PSA.44.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.48-54.1",
+   "at": 336,
+   "text": "3",
+   "start": "PSA.44.4",
+   "end": "PSA.44.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.31.48-54.1",
+   "at": 436,
+   "text": "Nu 31:14-16",
+   "start": "NUM.31.14",
+   "end": "NUM.31.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.1-42.1",
+   "at": 0,
+   "text": "Nu 32:1-42",
+   "start": "NUM.32.1",
+   "end": "NUM.32.42",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.17.1",
+   "at": 331,
+   "text": "Jos 4:13",
+   "start": "JOS.4.13",
+   "end": "JOS.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.17.1",
+   "at": 465,
+   "text": "Nu 26:7",
+   "start": "NUM.26.7",
+   "end": "NUM.26.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.17.1",
+   "at": 474,
+   "text": "18",
+   "start": "NUM.26.18",
+   "end": "NUM.26.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.17.1",
+   "at": 478,
+   "text": "34",
+   "start": "NUM.26.34",
+   "end": "NUM.26.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.20-33.1",
+   "at": 235,
+   "text": "Nu 2:10-31",
+   "start": "NUM.2.10",
+   "end": "NUM.2.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.20-33.1",
+   "at": 369,
+   "text": "Jos 3:4",
+   "start": "JOS.3.4",
+   "end": "JOS.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.20-33.1",
+   "at": 508,
+   "text": "Jos 4:13",
+   "start": "JOS.4.13",
+   "end": "JOS.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.33.1",
+   "at": 454,
+   "text": "Nu 32:1",
+   "start": "NUM.32.1",
+   "end": "NUM.32.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.33.1",
+   "at": 516,
+   "text": "Nu 32:25",
+   "start": "NUM.32.25",
+   "end": "NUM.32.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.33.1",
+   "at": 936,
+   "text": "Nu 32:39",
+   "start": "NUM.32.39",
+   "end": "NUM.32.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.34-36.1",
+   "at": 45,
+   "text": "Nu 32:16",
+   "start": "NUM.32.16",
+   "end": "NUM.32.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.35-38.1",
+   "at": 394,
+   "text": "Jos 13:17",
+   "start": "JOS.13.17",
+   "end": "JOS.13.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.35-38.1",
+   "at": 405,
+   "text": "Jer 48:23",
+   "start": "JER.48.23",
+   "end": "JER.48.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.35-38.1",
+   "at": 437,
+   "text": "Nu 32:3",
+   "start": "NUM.32.3",
+   "end": "NUM.32.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.35-38.1",
+   "at": 479,
+   "text": "Isa 16:9",
+   "start": "ISA.16.9",
+   "end": "ISA.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.35-38.1",
+   "at": 489,
+   "text": "10",
+   "start": "ISA.16.10",
+   "end": "ISA.16.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.32.38.1",
+   "at": 174,
+   "text": "Ex 23:13",
+   "start": "EXO.23.13",
+   "end": "EXO.23.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.1-15.1",
+   "at": 0,
+   "text": "Nu 33:1-15",
+   "start": "NUM.33.1",
+   "end": "NUM.33.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.3.1",
+   "at": 85,
+   "text": "Ex 12:37",
+   "start": "EXO.12.37",
+   "end": "EXO.12.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.12-14.1",
+   "at": 171,
+   "text": "Ex 17:6",
+   "start": "EXO.17.6",
+   "end": "EXO.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-56.1",
+   "at": 0,
+   "text": "Nu 33:16-56",
+   "start": "NUM.33.16",
+   "end": "NUM.33.56",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 55,
+   "text": "Nu 11:34",
+   "start": "NUM.11.34",
+   "end": "NUM.11.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 296,
+   "text": "De 9:22",
+   "start": "DEU.9.22",
+   "end": "DEU.9.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 397,
+   "text": "Nu 11:35",
+   "start": "NUM.11.35",
+   "end": "NUM.11.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 723,
+   "text": "De 1:2",
+   "start": "DEU.1.2",
+   "end": "DEU.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 904,
+   "text": "Nu 1:11",
+   "start": "NUM.1.11",
+   "end": "NUM.1.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 913,
+   "text": "13:20",
+   "start": "NUM.13.20",
+   "end": "NUM.13.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 951,
+   "text": "De 1:45",
+   "start": "DEU.1.45",
+   "end": "DEU.1.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 1243,
+   "text": "Nu 20:1",
+   "start": "NUM.20.1",
+   "end": "NUM.20.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 1598,
+   "text": "Nu 33:8",
+   "start": "NUM.33.8",
+   "end": "NUM.33.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.16-37.1",
+   "at": 1619,
+   "text": "Nu 33:36",
+   "start": "NUM.33.36",
+   "end": "NUM.33.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.19.1",
+   "at": 56,
+   "text": "Jos 15:32",
+   "start": "JOS.15.32",
+   "end": "JOS.15.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.19.1",
+   "at": 110,
+   "text": "Jos 10:29",
+   "start": "JOS.10.29",
+   "end": "JOS.10.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.19.1",
+   "at": 179,
+   "text": "Jos 10:29",
+   "start": "JOS.10.29",
+   "end": "JOS.10.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.50-53.1",
+   "at": 121,
+   "text": "De 7:1",
+   "start": "DEU.7.1",
+   "end": "DEU.7.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.50-53.1",
+   "at": 202,
+   "text": "Le 26:1",
+   "start": "LEV.26.1",
+   "end": "LEV.26.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.33.54.1",
+   "at": 167,
+   "text": "Jos 18:10",
+   "start": "JOS.18.10",
+   "end": "JOS.18.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.34.1-29.1",
+   "at": 0,
+   "text": "Nu 34:1-29",
+   "start": "NUM.34.1",
+   "end": "NUM.34.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.34.7-9.1",
+   "at": 330,
+   "text": "So 4:8",
+   "start": "SNG.4.8",
+   "end": "SNG.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.34.8.1",
+   "at": 106,
+   "text": "Nu 13:21",
+   "start": "NUM.13.21",
+   "end": "NUM.13.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.1-5.1",
+   "at": 0,
+   "text": "Nu 35:1-5",
+   "start": "NUM.35.1",
+   "end": "NUM.35.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.2.1",
+   "at": 395,
+   "text": "Nu 35:4",
+   "start": "NUM.35.4",
+   "end": "NUM.35.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.2.1",
+   "at": 407,
+   "text": "Nu 35:5",
+   "start": "NUM.35.5",
+   "end": "NUM.35.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.2.1",
+   "at": 994,
+   "text": "1Ch 6:60",
+   "start": "1CH.6.45",
+   "end": "1CH.6.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.2.1",
+   "at": 1088,
+   "text": "Jer 32:7",
+   "start": "JER.32.7",
+   "end": "JER.32.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.2.1",
+   "at": 1176,
+   "text": "Le 25:34",
+   "start": "LEV.25.34",
+   "end": "LEV.25.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.6-8.1",
+   "at": 0,
+   "text": "Nu 35:6-8",
+   "start": "NUM.35.6",
+   "end": "NUM.35.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.6.1",
+   "at": 502,
+   "text": "De 4:43",
+   "start": "DEU.4.43",
+   "end": "DEU.4.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.8.1",
+   "at": 246,
+   "text": "Nu 33:54",
+   "start": "NUM.33.54",
+   "end": "NUM.33.54",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.9-34.1",
+   "at": 0,
+   "text": "Nu 35:9-34",
+   "start": "NUM.35.9",
+   "end": "NUM.35.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.11.1",
+   "at": 268,
+   "text": "Ge 4:14",
+   "start": "GEN.4.14",
+   "end": "GEN.4.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.35.11.1",
+   "at": 277,
+   "text": "27:45",
+   "start": "GEN.27.45",
+   "end": "GEN.27.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.36.1-13.1",
+   "at": 0,
+   "text": "Nu 36:1-13",
+   "start": "NUM.36.1",
+   "end": "NUM.36.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.36.1.1",
+   "at": 404,
+   "text": "Nu 27:1-11",
+   "start": "NUM.27.1",
+   "end": "NUM.27.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.36.5-12.1",
+   "at": 520,
+   "text": "1Ch 23:22",
+   "start": "1CH.23.22",
+   "end": "1CH.23.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-numbers.NUM.36.5-12.1",
+   "at": 801,
+   "text": "Ex 18:27",
+   "start": "EXO.18.27",
+   "end": "EXO.18.27",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

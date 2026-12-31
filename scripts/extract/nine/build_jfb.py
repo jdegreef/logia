@@ -13,14 +13,18 @@ BOOK = sys.argv[1]
 NAME, _, ABBR = common.BOOKS[BOOK]
 WORK = f'jfb-{NAME}'
 NUM = re.compile(r'^(\d+)(?:\s*[-,–]\s*(\d+))?(?:\s*,\s*(\d+))*\.\s')
-SUMMARY = re.compile(rf'^{ABBR} (\d+):(\d+)(?:\s*[-,]\s*(?:(\d+):)?(\d+))?\s*\.(?:\s|$)')
+SUMMARY = re.compile(rf'^{ABBR}\.? (\d+):(\d+)(?:\s*[-,]\s*(?:(\d+):)?(\d+))?\s*\.(?:\s|$)')
 units = []
 for path in sorted(glob.glob(f'sources/{WORK}/*.html'), key=common.roman):
     src = path.split('/')[-1]
     ch = cur = None
     for p in ccelparas.paras(path):
         t = p['text']
-        if not t or p['table']:
+        if not t:
+            continue
+        if p['table']:
+            if re.fullmatch(r't\d', p['cls']) and cur:   # lines of a poem quoted inside a note; other tables are left out
+                cur['paras'].append(t)
             continue
         m = re.match(r'^CHAPTERS? (\d+)', t)
         if m and p['cls'] == 'Center':

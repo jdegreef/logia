@@ -70,6 +70,11 @@ for f in sorted(glob.glob(f'sources/{WORK}/*.html'), key=common.roman):
             if a <= v1 <= v2 <= b:
                 mk = (v1, v2)
                 break
+        if not mk and BOOK in common.SECOND and re.match(r'[IVXL]+\.\s', q['text']):
+            # a main point that names one verse, further on, is on that verse (2 Samuel 18:33, David's lament)
+            named = {(int(x[1]), int(x[2] or x[1])) for x in VMARK.finditer(q['text'])}
+            if len(named) == 1 and all(a <= v1 <= v2 <= b for v1, v2 in named):
+                mk = named.pop()
         if mk:
             cur_v = mk
         elif re.match(r'[IVXL]+\.\s', q['text']):

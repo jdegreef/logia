@@ -1,0 +1,3660 @@
+{
+ "work": "jfb-deuteronomy",
+ "book": "DEU",
+ "citations": [
+  {
+   "in": "jfb-deuteronomy.DEU.1.1-46.1",
+   "at": 0,
+   "text": "De 1:1-46",
+   "start": "DEU.1.1",
+   "end": "DEU.1.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.1.1",
+   "at": 1289,
+   "text": "Nu 21:14",
+   "start": "NUM.21.14",
+   "end": "NUM.21.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.6.1",
+   "at": 259,
+   "text": "Ex 19:2",
+   "start": "EXO.19.2",
+   "end": "EXO.19.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.9-18.1",
+   "at": 327,
+   "text": "Ex 18:18",
+   "start": "EXO.18.18",
+   "end": "EXO.18.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.10.1",
+   "at": 138,
+   "text": "Ge 15:5",
+   "start": "GEN.15.5",
+   "end": "GEN.15.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.10.1",
+   "at": 147,
+   "text": "6",
+   "start": "GEN.15.6",
+   "end": "GEN.15.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.10.1",
+   "at": 420,
+   "text": "Nu 26:51",
+   "start": "NUM.26.51",
+   "end": "NUM.26.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.22-33.1",
+   "at": 318,
+   "text": "Nu 13:1",
+   "start": "NUM.13.1",
+   "end": "NUM.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.28.1",
+   "at": 277,
+   "text": "Nu 13:33",
+   "start": "NUM.13.33",
+   "end": "NUM.13.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.28.1",
+   "at": 753,
+   "text": "Heb 3:19",
+   "start": "HEB.3.19",
+   "end": "HEB.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.37.1",
+   "at": 290,
+   "text": "Ps 106:32",
+   "start": "PSA.106.32",
+   "end": "PSA.106.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.37.1",
+   "at": 301,
+   "text": "33",
+   "start": "PSA.106.33",
+   "end": "PSA.106.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.1.40-45.1",
+   "at": 293,
+   "text": "Nu 14:43",
+   "start": "NUM.14.43",
+   "end": "NUM.14.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.1-37.1",
+   "at": 0,
+   "text": "De 2:1-37",
+   "start": "DEU.2.1",
+   "end": "DEU.2.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.1.1",
+   "at": 980,
+   "text": "Nu 21:4",
+   "start": "NUM.21.4",
+   "end": "NUM.21.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.1.1",
+   "at": 989,
+   "text": "5",
+   "start": "NUM.21.5",
+   "end": "NUM.21.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.5-7.1",
+   "at": 58,
+   "text": "De 2:4",
+   "start": "DEU.2.4",
+   "end": "DEU.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.5-7.1",
+   "at": 185,
+   "text": "Ge 36:12",
+   "start": "GEN.36.12",
+   "end": "GEN.36.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.5-7.1",
+   "at": 195,
+   "text": "Ex 17:14",
+   "start": "EXO.17.14",
+   "end": "EXO.17.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.5-7.1",
+   "at": 205,
+   "text": "De 25:17",
+   "start": "DEU.25.17",
+   "end": "DEU.25.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.5-7.1",
+   "at": 624,
+   "text": "De 2:6",
+   "start": "DEU.2.6",
+   "end": "DEU.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.5-7.1",
+   "at": 751,
+   "text": "De 2:29",
+   "start": "DEU.2.29",
+   "end": "DEU.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.8-18.1",
+   "at": 619,
+   "text": "De 23:3",
+   "start": "DEU.23.4",
+   "end": "DEU.23.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.8-18.1",
+   "at": 869,
+   "text": "Ge 14:5",
+   "start": "GEN.14.5",
+   "end": "GEN.14.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.8-18.1",
+   "at": 1004,
+   "text": "Ge 14:6",
+   "start": "GEN.14.6",
+   "end": "GEN.14.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.16.1",
+   "at": 242,
+   "text": "Nu 14:29",
+   "start": "NUM.14.29",
+   "end": "NUM.14.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.16.1",
+   "at": 575,
+   "text": "Eze 20:25",
+   "start": "EZK.20.25",
+   "end": "EZK.20.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.16.1",
+   "at": 586,
+   "text": "26",
+   "start": "EZK.20.26",
+   "end": "EZK.20.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.16.1",
+   "at": 590,
+   "text": "Am 5:25",
+   "start": "AMO.5.25",
+   "end": "AMO.5.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.16.1",
+   "at": 599,
+   "text": "27",
+   "start": "AMO.5.27",
+   "end": "AMO.5.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.19-37.1",
+   "at": 906,
+   "text": "Jos 11:2",
+   "start": "JOS.11.2",
+   "end": "JOS.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.24-36.1",
+   "at": 452,
+   "text": "De 7:2",
+   "start": "DEU.7.2",
+   "end": "DEU.7.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.24-36.1",
+   "at": 460,
+   "text": "20:16",
+   "start": "DEU.20.16",
+   "end": "DEU.20.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.24-36.1",
+   "at": 960,
+   "text": "Nu 21:23",
+   "start": "NUM.21.23",
+   "end": "NUM.21.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.2.24-36.1",
+   "at": 970,
+   "text": "Jud 11:26",
+   "start": "JDG.11.26",
+   "end": "JDG.11.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.1-20.1",
+   "at": 0,
+   "text": "De 3:1-20",
+   "start": "DEU.3.1",
+   "end": "DEU.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.9.1",
+   "at": 679,
+   "text": "De 4:48",
+   "start": "DEU.4.48",
+   "end": "DEU.4.48",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.11.1",
+   "at": 172,
+   "text": "Jos 15:14",
+   "start": "JOS.15.14",
+   "end": "JOS.15.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.14.1",
+   "at": 142,
+   "text": "De 3:4",
+   "start": "DEU.3.4",
+   "end": "DEU.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.15.1",
+   "at": 62,
+   "text": "De 3:12",
+   "start": "DEU.3.12",
+   "end": "DEU.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.15.1",
+   "at": 71,
+   "text": "13",
+   "start": "DEU.3.13",
+   "end": "DEU.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.16.1",
+   "at": 330,
+   "text": "Jos 12:2",
+   "start": "JOS.12.2",
+   "end": "JOS.12.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.25.1",
+   "at": 396,
+   "text": "De 12:5",
+   "start": "DEU.12.5",
+   "end": "DEU.12.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.3.25.1",
+   "at": 405,
+   "text": "Ex 15:2",
+   "start": "EXO.15.2",
+   "end": "EXO.15.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.1-13.1",
+   "at": 0,
+   "text": "De 4:1-13",
+   "start": "DEU.4.1",
+   "end": "DEU.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.2.1",
+   "at": 167,
+   "text": "De 12:32",
+   "start": "DEU.13.1",
+   "end": "DEU.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.2.1",
+   "at": 177,
+   "text": "Nu 15:39",
+   "start": "NUM.15.39",
+   "end": "NUM.15.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.2.1",
+   "at": 187,
+   "text": "Mt 15:9",
+   "start": "MAT.15.9",
+   "end": "MAT.15.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.3-4.1",
+   "at": 216,
+   "text": "Nu 25:1-9",
+   "start": "NUM.25.1",
+   "end": "NUM.25.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.7-9.1",
+   "at": 268,
+   "text": "De 4:7",
+   "start": "DEU.4.7",
+   "end": "DEU.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.7-9.1",
+   "at": 276,
+   "text": "8",
+   "start": "DEU.4.8",
+   "end": "DEU.4.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.14-40.1",
+   "at": 0,
+   "text": "De 4:14-40",
+   "start": "DEU.4.14",
+   "end": "DEU.4.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.26.1",
+   "at": 257,
+   "text": "De 32:1",
+   "start": "DEU.32.1",
+   "end": "DEU.32.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.49.1",
+   "at": 59,
+   "text": "De 3:17",
+   "start": "DEU.3.17",
+   "end": "DEU.3.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.49.1",
+   "at": 68,
+   "text": "Jos 12:3",
+   "start": "JOS.12.3",
+   "end": "JOS.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.4.49.1",
+   "at": 78,
+   "text": "13:20",
+   "start": "JOS.13.20",
+   "end": "JOS.13.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.1-29.1",
+   "at": 0,
+   "text": "De 5:1-29",
+   "start": "DEU.5.1",
+   "end": "DEU.5.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.4.1",
+   "at": 120,
+   "text": "De 4:12",
+   "start": "DEU.4.12",
+   "end": "DEU.4.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.4.1",
+   "at": 129,
+   "text": "15",
+   "start": "DEU.4.15",
+   "end": "DEU.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.5.1",
+   "at": 211,
+   "text": "Ga 3:19",
+   "start": "GAL.3.19",
+   "end": "GAL.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.5.1",
+   "at": 313,
+   "text": "1Ti 2:5",
+   "start": "1TI.2.5",
+   "end": "1TI.2.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.5.1",
+   "at": 358,
+   "text": "Heb 8:6",
+   "start": "HEB.8.6",
+   "end": "HEB.8.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.5.1",
+   "at": 367,
+   "text": "9:15",
+   "start": "HEB.9.15",
+   "end": "HEB.9.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.5.1",
+   "at": 373,
+   "text": "12:24",
+   "start": "HEB.12.24",
+   "end": "HEB.12.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.6-20.1",
+   "at": 275,
+   "text": "Ex 20:2",
+   "start": "EXO.20.2",
+   "end": "EXO.20.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.6-20.1",
+   "at": 389,
+   "text": "Ex 20:1-17",
+   "start": "EXO.20.1",
+   "end": "EXO.20.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.14.1",
+   "at": 157,
+   "text": "Ex 20:8-11",
+   "start": "EXO.20.8",
+   "end": "EXO.20.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.14.1",
+   "at": 696,
+   "text": "De 5:15",
+   "start": "DEU.5.15",
+   "end": "DEU.5.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.21.1",
+   "at": 116,
+   "text": "Ex 20:17",
+   "start": "EXO.20.17",
+   "end": "EXO.20.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.22.1",
+   "at": 22,
+   "text": "Ex 20:1",
+   "start": "EXO.20.1",
+   "end": "EXO.20.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.5.29.1",
+   "at": 151,
+   "text": "Jer 32:40",
+   "start": "JER.32.40",
+   "end": "JER.32.40",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-25.1",
+   "at": 0,
+   "text": "De 6:1-25",
+   "start": "DEU.6.1",
+   "end": "DEU.6.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.1",
+   "at": 576,
+   "text": "De 6:4",
+   "start": "DEU.6.4",
+   "end": "DEU.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.1",
+   "at": 584,
+   "text": "5",
+   "start": "DEU.6.5",
+   "end": "DEU.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.1",
+   "at": 915,
+   "text": "Mt 22:37",
+   "start": "MAT.22.37",
+   "end": "MAT.22.37",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.1",
+   "at": 925,
+   "text": "Mr 12:30",
+   "start": "MRK.12.30",
+   "end": "MRK.12.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.1",
+   "at": 935,
+   "text": "Lu 10:27",
+   "start": "LUK.10.27",
+   "end": "LUK.10.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.1",
+   "at": 1458,
+   "text": "De 6:7",
+   "start": "DEU.6.7",
+   "end": "DEU.6.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.1",
+   "at": 1600,
+   "text": "De 6:8",
+   "start": "DEU.6.8",
+   "end": "DEU.6.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.2",
+   "at": 313,
+   "text": "Ex 13:2-10",
+   "start": "EXO.13.2",
+   "end": "EXO.13.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.2",
+   "at": 341,
+   "text": "Ex 13:11-16",
+   "start": "EXO.13.11",
+   "end": "EXO.13.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.2",
+   "at": 369,
+   "text": "De 6:1-8",
+   "start": "DEU.6.1",
+   "end": "DEU.6.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.6.1-9.2",
+   "at": 399,
+   "text": "De 11:18-21",
+   "start": "DEU.11.18",
+   "end": "DEU.11.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.1-26.1",
+   "at": 0,
+   "text": "De 7:1-26",
+   "start": "DEU.7.1",
+   "end": "DEU.7.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.1.1",
+   "at": 80,
+   "text": "Ge 10:15",
+   "start": "GEN.10.15",
+   "end": "GEN.10.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.1.1",
+   "at": 236,
+   "text": "Mt 8:28",
+   "start": "MAT.8.28",
+   "end": "MAT.8.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.1.1",
+   "at": 330,
+   "text": "Jos 24:11",
+   "start": "JOS.24.11",
+   "end": "JOS.24.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.1.1",
+   "at": 1269,
+   "text": "Ge 15:19-21",
+   "start": "GEN.15.19",
+   "end": "GEN.15.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.2-6.1",
+   "at": 1393,
+   "text": "1Co 15:33",
+   "start": "1CO.15.33",
+   "end": "1CO.15.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.15.1",
+   "at": 36,
+   "text": "Ex 15:26",
+   "start": "EXO.15.26",
+   "end": "EXO.15.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.20.1",
+   "at": 70,
+   "text": "Jos 24:12",
+   "start": "JOS.24.12",
+   "end": "JOS.24.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.7.22.1",
+   "at": 60,
+   "text": "Ex 23:29",
+   "start": "EXO.23.29",
+   "end": "EXO.23.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.1-20.1",
+   "at": 0,
+   "text": "De 8:1-20",
+   "start": "DEU.8.1",
+   "end": "DEU.8.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.1.1",
+   "at": 413,
+   "text": "Ge 17:18",
+   "start": "GEN.17.18",
+   "end": "GEN.17.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.1.1",
+   "at": 423,
+   "text": "Pr 3:2",
+   "start": "PRO.3.2",
+   "end": "PRO.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.2-3.1",
+   "at": 866,
+   "text": "Ex 16:4",
+   "start": "EXO.16.4",
+   "end": "EXO.16.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.2-3.1",
+   "at": 991,
+   "text": "Mt 4:4",
+   "start": "MAT.4.4",
+   "end": "MAT.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.4.1",
+   "at": 533,
+   "text": "De 29:5",
+   "start": "DEU.29.4",
+   "end": "DEU.29.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.8.1",
+   "at": 159,
+   "text": "Ps 81:16",
+   "start": "PSA.81.17",
+   "end": "PSA.81.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.8.1",
+   "at": 169,
+   "text": "147:14",
+   "start": "PSA.147.14",
+   "end": "PSA.147.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.8.1",
+   "at": 260,
+   "text": "Ge 26:12",
+   "start": "GEN.26.12",
+   "end": "GEN.26.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.8.1",
+   "at": 270,
+   "text": "Mt 13:8",
+   "start": "MAT.13.8",
+   "end": "MAT.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.9.1",
+   "at": 386,
+   "text": "1Ch 22:3",
+   "start": "1CH.22.3",
+   "end": "1CH.22.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.8.9.1",
+   "at": 396,
+   "text": "29:2-7",
+   "start": "1CH.29.2",
+   "end": "1CH.29.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.1-25.1",
+   "at": 0,
+   "text": "De 9:1-25",
+   "start": "DEU.9.1",
+   "end": "DEU.9.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.21.1",
+   "at": 464,
+   "text": "Ex 17:5",
+   "start": "EXO.17.5",
+   "end": "EXO.17.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.21.1",
+   "at": 697,
+   "text": "Ps 78:15",
+   "start": "PSA.78.15",
+   "end": "PSA.78.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.21.1",
+   "at": 707,
+   "text": "16",
+   "start": "PSA.78.16",
+   "end": "PSA.78.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.21.1",
+   "at": 964,
+   "text": "De 1:1",
+   "start": "DEU.1.1",
+   "end": "DEU.1.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.21.1",
+   "at": 972,
+   "text": "2",
+   "start": "DEU.1.2",
+   "end": "DEU.1.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.21.1",
+   "at": 1122,
+   "text": "1Co 10:4",
+   "start": "1CO.10.4",
+   "end": "1CO.10.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.25.1",
+   "at": 360,
+   "text": "Nu 14:5",
+   "start": "NUM.14.5",
+   "end": "NUM.14.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.9.25.1",
+   "at": 456,
+   "text": "De 9:18",
+   "start": "DEU.9.18",
+   "end": "DEU.9.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.10.1-22.1",
+   "at": 0,
+   "text": "De 10:1-22",
+   "start": "DEU.10.1",
+   "end": "DEU.10.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.10.3.1",
+   "at": 63,
+   "text": "Ex 37:1",
+   "start": "EXO.37.1",
+   "end": "EXO.37.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.10.6-9.1",
+   "at": 761,
+   "text": "Nu 33:31",
+   "start": "NUM.33.31",
+   "end": "NUM.33.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.10.16.1",
+   "at": 165,
+   "text": "Ro 2:25",
+   "start": "ROM.2.25",
+   "end": "ROM.2.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.10.16.1",
+   "at": 174,
+   "text": "29",
+   "start": "ROM.2.29",
+   "end": "ROM.2.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.1-32.1",
+   "at": 0,
+   "text": "De 11:1-32",
+   "start": "DEU.11.1",
+   "end": "DEU.11.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.2-9.1",
+   "at": 783,
+   "text": "Nu 14:28-30",
+   "start": "NUM.14.28",
+   "end": "NUM.14.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.2-9.1",
+   "at": 796,
+   "text": "16:49",
+   "start": "NUM.17.14",
+   "end": "NUM.17.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.14.1",
+   "at": 631,
+   "text": "Jer 5:24",
+   "start": "JER.5.24",
+   "end": "JER.5.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.14.1",
+   "at": 641,
+   "text": "Joe 2:23",
+   "start": "JOL.2.23",
+   "end": "JOL.2.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.14.1",
+   "at": 651,
+   "text": "Am 4:7",
+   "start": "AMO.4.7",
+   "end": "AMO.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.15-17.1",
+   "at": 122,
+   "text": "De 11:14",
+   "start": "DEU.11.14",
+   "end": "DEU.11.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.15-17.1",
+   "at": 326,
+   "text": "De 11:13",
+   "start": "DEU.11.13",
+   "end": "DEU.11.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.11.15-17.1",
+   "at": 1181,
+   "text": "De 11:9",
+   "start": "DEU.11.9",
+   "end": "DEU.11.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.1-15.1",
+   "at": 0,
+   "text": "De 12:1-15",
+   "start": "DEU.12.1",
+   "end": "DEU.12.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.2.1",
+   "at": 731,
+   "text": "Isa 57:5-7",
+   "start": "ISA.57.5",
+   "end": "ISA.57.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.2.1",
+   "at": 743,
+   "text": "Ho 4:13",
+   "start": "HOS.4.13",
+   "end": "HOS.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.7.1",
+   "at": 63,
+   "text": "De 12:6",
+   "start": "DEU.12.6",
+   "end": "DEU.12.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.12.1",
+   "at": 198,
+   "text": "Ex 23:17",
+   "start": "EXO.23.17",
+   "end": "EXO.23.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.15.1",
+   "at": 1041,
+   "text": "Le 7:20",
+   "start": "LEV.7.20",
+   "end": "LEV.7.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.16-25.1",
+   "at": 0,
+   "text": "De 12:16-25",
+   "start": "DEU.12.16",
+   "end": "DEU.12.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.16.1",
+   "at": 220,
+   "text": "Ge 9:4",
+   "start": "GEN.9.4",
+   "end": "GEN.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.16.1",
+   "at": 329,
+   "text": "Le 17:12",
+   "start": "LEV.17.12",
+   "end": "LEV.17.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.16.1",
+   "at": 686,
+   "text": "Le 17:13",
+   "start": "LEV.17.13",
+   "end": "LEV.17.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.26-31.1",
+   "at": 0,
+   "text": "De 12:26-32",
+   "start": "DEU.12.26",
+   "end": "DEU.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.12.26.1",
+   "at": 63,
+   "text": "De 12:17",
+   "start": "DEU.12.17",
+   "end": "DEU.12.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.2-6.1",
+   "at": 0,
+   "text": "De 13:1-5",
+   "start": "DEU.13.2",
+   "end": "DEU.13.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.2.1",
+   "at": 118,
+   "text": "De 12:32",
+   "start": "DEU.13.1",
+   "end": "DEU.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.2.1",
+   "at": 534,
+   "text": "Nu 12:6",
+   "start": "NUM.12.6",
+   "end": "NUM.12.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.2.1",
+   "at": 543,
+   "text": "1Sa 10:6",
+   "start": "1SA.10.6",
+   "end": "1SA.10.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.2.1",
+   "at": 796,
+   "text": "Joh 18:14",
+   "start": "JHN.18.14",
+   "end": "JHN.18.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.2.1",
+   "at": 1145,
+   "text": "Ga 1:8",
+   "start": "GAL.1.8",
+   "end": "GAL.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.7-19.1",
+   "at": 0,
+   "text": "De 13:6-18",
+   "start": "DEU.13.7",
+   "end": "DEU.13.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.7.1",
+   "at": 104,
+   "text": "Ge 20:13",
+   "start": "GEN.20.13",
+   "end": "GEN.20.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.10.1",
+   "at": 166,
+   "text": "De 17:2",
+   "start": "DEU.17.2",
+   "end": "DEU.17.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.10.1",
+   "at": 175,
+   "text": "Ac 7:58",
+   "start": "ACT.7.58",
+   "end": "ACT.7.58",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.13-19.1",
+   "at": 74,
+   "text": "Jud 19:22",
+   "start": "JDG.19.22",
+   "end": "JDG.19.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.13-19.1",
+   "at": 85,
+   "text": "1Sa 1:16",
+   "start": "1SA.1.16",
+   "end": "1SA.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.13.13-19.1",
+   "at": 95,
+   "text": "25:25",
+   "start": "1SA.25.25",
+   "end": "1SA.25.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1-2.1",
+   "at": 0,
+   "text": "De 14:1",
+   "start": "DEU.14.1",
+   "end": "DEU.14.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1-2.1",
+   "at": 9,
+   "text": "2",
+   "start": "DEU.14.2",
+   "end": "DEU.14.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1.1",
+   "at": 133,
+   "text": "1Ki 18:28",
+   "start": "1KI.18.28",
+   "end": "1KI.18.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1.1",
+   "at": 170,
+   "text": "Jer 16:6",
+   "start": "JER.16.6",
+   "end": "JER.16.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1.1",
+   "at": 180,
+   "text": "41:5",
+   "start": "JER.41.5",
+   "end": "JER.41.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1.1",
+   "at": 414,
+   "text": "Le 19:27",
+   "start": "LEV.19.27",
+   "end": "LEV.19.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1.1",
+   "at": 424,
+   "text": "28",
+   "start": "LEV.19.28",
+   "end": "LEV.19.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1.1",
+   "at": 428,
+   "text": "Le 21:5",
+   "start": "LEV.21.5",
+   "end": "LEV.21.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.1.1",
+   "at": 540,
+   "text": "1Th 4:13",
+   "start": "1TH.4.13",
+   "end": "1TH.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.3-21.1",
+   "at": 0,
+   "text": "De 14:3-21",
+   "start": "DEU.14.3",
+   "end": "DEU.14.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.4-8.1",
+   "at": 0,
+   "text": "De 14:4-8",
+   "start": "DEU.14.4",
+   "end": "DEU.14.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.5.1",
+   "at": 20,
+   "text": "De 12:15",
+   "start": "DEU.12.15",
+   "end": "DEU.12.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.5.1",
+   "at": 408,
+   "text": "1Sa 24:2",
+   "start": "1SA.24.3",
+   "end": "1SA.24.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.5.1",
+   "at": 418,
+   "text": "Ps 104:18",
+   "start": "PSA.104.18",
+   "end": "PSA.104.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.5.1",
+   "at": 429,
+   "text": "Pr 5:19",
+   "start": "PRO.5.19",
+   "end": "PRO.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.11-20.1",
+   "at": 0,
+   "text": "De 14:11-20",
+   "start": "DEU.14.11",
+   "end": "DEU.14.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.17.1",
+   "at": 190,
+   "text": "Le 11:18",
+   "start": "LEV.11.18",
+   "end": "LEV.11.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.21.1",
+   "at": 63,
+   "text": "Le 17:15",
+   "start": "LEV.17.15",
+   "end": "LEV.17.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.21.1",
+   "at": 73,
+   "text": "Le 22:8",
+   "start": "LEV.22.8",
+   "end": "LEV.22.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.21.1",
+   "at": 367,
+   "text": "Ex 23:19",
+   "start": "EXO.23.19",
+   "end": "EXO.23.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.21.1",
+   "at": 377,
+   "text": "34:26",
+   "start": "EXO.34.26",
+   "end": "EXO.34.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.21.1",
+   "at": 441,
+   "text": "Ex 23:19",
+   "start": "EXO.23.19",
+   "end": "EXO.23.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.21.1",
+   "at": 451,
+   "text": "Ex 34:26",
+   "start": "EXO.34.26",
+   "end": "EXO.34.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.21.1",
+   "at": 464,
+   "text": "De 14:22-29",
+   "start": "DEU.14.22",
+   "end": "DEU.14.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.28-29.1",
+   "at": 200,
+   "text": "Nu 18:24",
+   "start": "NUM.18.24",
+   "end": "NUM.18.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.14.28-29.1",
+   "at": 313,
+   "text": "Nu 35:7",
+   "start": "NUM.35.7",
+   "end": "NUM.35.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.1-11.1",
+   "at": 0,
+   "text": "De 15:1-11",
+   "start": "DEU.15.1",
+   "end": "DEU.15.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.1.1",
+   "at": 95,
+   "text": "Ex 21:2",
+   "start": "EXO.21.2",
+   "end": "EXO.21.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.1.1",
+   "at": 104,
+   "text": "23:11",
+   "start": "EXO.23.11",
+   "end": "EXO.23.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.1.1",
+   "at": 111,
+   "text": "Le 25:4",
+   "start": "LEV.25.4",
+   "end": "LEV.25.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.3.1",
+   "at": 259,
+   "text": "Le 25:44",
+   "start": "LEV.25.44",
+   "end": "LEV.25.44",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.3.1",
+   "at": 269,
+   "text": "Jer 34:14",
+   "start": "JER.34.14",
+   "end": "JER.34.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.3.1",
+   "at": 288,
+   "text": "1Ch 22:2",
+   "start": "1CH.22.2",
+   "end": "1CH.22.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.4.1",
+   "at": 140,
+   "text": "De 15:3",
+   "start": "DEU.15.3",
+   "end": "DEU.15.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.7-11.1",
+   "at": 322,
+   "text": "Ro 12:8",
+   "start": "ROM.12.8",
+   "end": "ROM.12.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.12-19.1",
+   "at": 0,
+   "text": "De 15:12-19",
+   "start": "DEU.15.12",
+   "end": "DEU.15.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.12.1",
+   "at": 221,
+   "text": "Le 25:39",
+   "start": "LEV.25.39",
+   "end": "LEV.25.39",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.12.1",
+   "at": 231,
+   "text": "2Ki 4:1",
+   "start": "2KI.4.1",
+   "end": "2KI.4.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.12.1",
+   "at": 240,
+   "text": "Ne 5:1-13",
+   "start": "NEH.5.1",
+   "end": "NEH.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.12.1",
+   "at": 251,
+   "text": "Job 24:9",
+   "start": "JOB.24.9",
+   "end": "JOB.24.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.12.1",
+   "at": 261,
+   "text": "Mt 18:25",
+   "start": "MAT.18.25",
+   "end": "MAT.18.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.18.1",
+   "at": 239,
+   "text": "Le 25:53",
+   "start": "LEV.25.53",
+   "end": "LEV.25.53",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.19.1",
+   "at": 107,
+   "text": "Ex 13:2",
+   "start": "EXO.13.2",
+   "end": "EXO.13.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.15.19.1",
+   "at": 121,
+   "text": "Ex 22:30",
+   "start": "EXO.22.29",
+   "end": "EXO.22.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.1-22.1",
+   "at": 0,
+   "text": "De 16:1-22",
+   "start": "DEU.16.1",
+   "end": "DEU.16.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.1.1",
+   "at": 373,
+   "text": "Ex 12:22",
+   "start": "EXO.12.22",
+   "end": "EXO.12.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.1.1",
+   "at": 465,
+   "text": "Ex 13:3",
+   "start": "EXO.13.3",
+   "end": "EXO.13.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.1.1",
+   "at": 474,
+   "text": "Nu 33:3",
+   "start": "NUM.33.3",
+   "end": "NUM.33.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.2.1",
+   "at": 272,
+   "text": "Nu 28:18",
+   "start": "NUM.28.18",
+   "end": "NUM.28.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.2.1",
+   "at": 282,
+   "text": "19",
+   "start": "NUM.28.19",
+   "end": "NUM.28.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.2.1",
+   "at": 286,
+   "text": "2Ch 35:8",
+   "start": "2CH.35.8",
+   "end": "2CH.35.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.2.1",
+   "at": 296,
+   "text": "9",
+   "start": "2CH.35.9",
+   "end": "2CH.35.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.5-6.1",
+   "at": 244,
+   "text": "Ex 12:27",
+   "start": "EXO.12.27",
+   "end": "EXO.12.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.5-6.1",
+   "at": 254,
+   "text": "23:18",
+   "start": "EXO.23.18",
+   "end": "EXO.23.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.5-6.1",
+   "at": 261,
+   "text": "34:25",
+   "start": "EXO.34.25",
+   "end": "EXO.34.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.7.1",
+   "at": 39,
+   "text": "Ex 12:8",
+   "start": "EXO.12.8",
+   "end": "EXO.12.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.7.1",
+   "at": 56,
+   "text": "2Ch 35:13",
+   "start": "2CH.35.13",
+   "end": "2CH.35.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.7.1",
+   "at": 496,
+   "text": "2Ch 30:21",
+   "start": "2CH.30.21",
+   "end": "2CH.30.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.9-12.1",
+   "at": 107,
+   "text": "Le 23:10",
+   "start": "LEV.23.10",
+   "end": "LEV.23.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.9-12.1",
+   "at": 126,
+   "text": "Ex 34:22",
+   "start": "EXO.34.22",
+   "end": "EXO.34.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.9-12.1",
+   "at": 136,
+   "text": "Ac 2:1",
+   "start": "ACT.2.1",
+   "end": "ACT.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.9-12.1",
+   "at": 323,
+   "text": "Ex 23:16",
+   "start": "EXO.23.16",
+   "end": "EXO.23.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.9-12.1",
+   "at": 333,
+   "text": "Nu 28:26",
+   "start": "NUM.28.26",
+   "end": "NUM.28.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.13-17.1",
+   "at": 70,
+   "text": "Ex 23:14",
+   "start": "EXO.23.14",
+   "end": "EXO.23.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.13-17.1",
+   "at": 80,
+   "text": "Le 23:34",
+   "start": "LEV.23.34",
+   "end": "LEV.23.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.13-17.1",
+   "at": 90,
+   "text": "Nu 29:12",
+   "start": "NUM.29.12",
+   "end": "NUM.29.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.13-17.1",
+   "at": 718,
+   "text": "Joh 1:14",
+   "start": "JHN.1.14",
+   "end": "JHN.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.21.1",
+   "at": 217,
+   "text": "Jud 6:25",
+   "start": "JDG.6.25",
+   "end": "JDG.6.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.16.21.1",
+   "at": 227,
+   "text": "2Ki 23:4-6",
+   "start": "2KI.23.4",
+   "end": "2KI.23.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.1.1",
+   "at": 0,
+   "text": "De 17:1",
+   "start": "DEU.17.1",
+   "end": "DEU.17.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.1.1",
+   "at": 362,
+   "text": "Ex 12:5",
+   "start": "EXO.12.5",
+   "end": "EXO.12.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.2-7.1",
+   "at": 0,
+   "text": "De 17:2-7",
+   "start": "DEU.17.2",
+   "end": "DEU.17.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.8-13.1",
+   "at": 0,
+   "text": "De 17:8-13",
+   "start": "DEU.17.8",
+   "end": "DEU.17.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.8-13.1",
+   "at": 765,
+   "text": "Nu 27:21",
+   "start": "NUM.27.21",
+   "end": "NUM.27.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.14-20.1",
+   "at": 0,
+   "text": "De 17:14-20",
+   "start": "DEU.17.14",
+   "end": "DEU.17.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.14.1",
+   "at": 434,
+   "text": "1Sa 8:7",
+   "start": "1SA.8.7",
+   "end": "1SA.8.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.14.1",
+   "at": 592,
+   "text": "1Sa 9:15",
+   "start": "1SA.9.15",
+   "end": "1SA.9.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.14.1",
+   "at": 602,
+   "text": "10:24",
+   "start": "1SA.10.24",
+   "end": "1SA.10.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.14.1",
+   "at": 609,
+   "text": "16:12",
+   "start": "1SA.16.12",
+   "end": "1SA.16.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.14.1",
+   "at": 616,
+   "text": "1Ch 28:4",
+   "start": "1CH.28.4",
+   "end": "1CH.28.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.15.1",
+   "at": 213,
+   "text": "Jer 38:17",
+   "start": "JER.38.17",
+   "end": "JER.38.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.16.1",
+   "at": 623,
+   "text": "2Sa 8:4",
+   "start": "2SA.8.4",
+   "end": "2SA.8.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.16.1",
+   "at": 632,
+   "text": "1Ki 10:26",
+   "start": "1KI.10.26",
+   "end": "1KI.10.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.16.1",
+   "at": 643,
+   "text": "2Ch 1:16",
+   "start": "2CH.1.16",
+   "end": "2CH.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.16.1",
+   "at": 653,
+   "text": "9:28",
+   "start": "2CH.9.28",
+   "end": "2CH.9.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.18-20.1",
+   "at": 180,
+   "text": "De 31:26",
+   "start": "DEU.31.26",
+   "end": "DEU.31.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.17.18-20.1",
+   "at": 190,
+   "text": "2Ki 22:8",
+   "start": "2KI.22.8",
+   "end": "2KI.22.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.1-8.1",
+   "at": 0,
+   "text": "De 18:1-8",
+   "start": "DEU.18.1",
+   "end": "DEU.18.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.3.1",
+   "at": 113,
+   "text": "Le 7:31-33",
+   "start": "LEV.7.31",
+   "end": "LEV.7.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.6-8.1",
+   "at": 739,
+   "text": "1Co 9:13",
+   "start": "1CO.9.13",
+   "end": "1CO.9.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.9-14.1",
+   "at": 0,
+   "text": "De 18:9-14",
+   "start": "DEU.18.9",
+   "end": "DEU.18.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.9-14.1",
+   "at": 145,
+   "text": "Le 18:21",
+   "start": "LEV.18.21",
+   "end": "LEV.18.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.9-14.1",
+   "at": 155,
+   "text": "Le 19:26",
+   "start": "LEV.19.26",
+   "end": "LEV.19.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.9-14.1",
+   "at": 165,
+   "text": "Le 19:31",
+   "start": "LEV.19.31",
+   "end": "LEV.19.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.9-14.1",
+   "at": 175,
+   "text": "Le 20:4",
+   "start": "LEV.20.4",
+   "end": "LEV.20.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.15-19.1",
+   "at": 0,
+   "text": "De 18:15-19",
+   "start": "DEU.18.15",
+   "end": "DEU.18.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.15-19.1",
+   "at": 585,
+   "text": "De 18:20-22",
+   "start": "DEU.18.20",
+   "end": "DEU.18.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.15-19.1",
+   "at": 703,
+   "text": "De 34:10",
+   "start": "DEU.34.10",
+   "end": "DEU.34.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.15-19.1",
+   "at": 1068,
+   "text": "Ac 3:22",
+   "start": "ACT.3.22",
+   "end": "ACT.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.18.15-19.1",
+   "at": 1077,
+   "text": "23",
+   "start": "ACT.3.23",
+   "end": "ACT.3.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.1-13.1",
+   "at": 0,
+   "text": "De 19:1-13",
+   "start": "DEU.19.1",
+   "end": "DEU.19.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.2.1",
+   "at": 480,
+   "text": "De 4:41",
+   "start": "DEU.4.41",
+   "end": "DEU.4.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.2.1",
+   "at": 489,
+   "text": "Nu 35:11",
+   "start": "NUM.35.11",
+   "end": "NUM.35.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.6-7.1",
+   "at": 110,
+   "text": "De 19:3",
+   "start": "DEU.19.3",
+   "end": "DEU.19.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.6-7.1",
+   "at": 123,
+   "text": "De 19:4",
+   "start": "DEU.19.4",
+   "end": "DEU.19.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.6-7.1",
+   "at": 132,
+   "text": "5",
+   "start": "DEU.19.5",
+   "end": "DEU.19.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.6-7.1",
+   "at": 644,
+   "text": "De 19:10",
+   "start": "DEU.19.10",
+   "end": "DEU.19.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.6-7.1",
+   "at": 691,
+   "text": "De 19:11",
+   "start": "DEU.19.11",
+   "end": "DEU.19.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.6-7.1",
+   "at": 701,
+   "text": "12",
+   "start": "DEU.19.12",
+   "end": "DEU.19.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.6-7.1",
+   "at": 849,
+   "text": "Nu 35:26-28",
+   "start": "NUM.35.26",
+   "end": "NUM.35.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.8-9.1",
+   "at": 204,
+   "text": "Ge 15:18",
+   "start": "GEN.15.18",
+   "end": "GEN.15.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.8-9.1",
+   "at": 214,
+   "text": "Ex 23:31",
+   "start": "EXO.23.31",
+   "end": "EXO.23.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.14.1",
+   "at": 0,
+   "text": "De 19:14",
+   "start": "DEU.19.14",
+   "end": "DEU.19.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.15.1",
+   "at": 0,
+   "text": "De 19:15",
+   "start": "DEU.19.15",
+   "end": "DEU.19.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.16-21.1",
+   "at": 0,
+   "text": "De 19:16-21",
+   "start": "DEU.19.16",
+   "end": "DEU.19.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.19.16-21.1",
+   "at": 247,
+   "text": "Ex 21:23",
+   "start": "EXO.21.23",
+   "end": "EXO.21.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.1-20.1",
+   "at": 0,
+   "text": "De 20:1-20",
+   "start": "DEU.20.1",
+   "end": "DEU.20.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.2-4.1",
+   "at": 652,
+   "text": "Nu 10:9",
+   "start": "NUM.10.9",
+   "end": "NUM.10.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.2-4.1",
+   "at": 661,
+   "text": "31:6",
+   "start": "NUM.31.6",
+   "end": "NUM.31.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.2-4.1",
+   "at": 815,
+   "text": "De 20:3",
+   "start": "DEU.20.3",
+   "end": "DEU.20.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.2-4.1",
+   "at": 824,
+   "text": "4",
+   "start": "DEU.20.4",
+   "end": "DEU.20.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.5-8.1",
+   "at": 112,
+   "text": "Ex 5:6",
+   "start": "EXO.5.6",
+   "end": "EXO.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.5-8.1",
+   "at": 257,
+   "text": "2Ch 26:11",
+   "start": "2CH.26.11",
+   "end": "2CH.26.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.5-8.1",
+   "at": 288,
+   "text": "De 20:5-8",
+   "start": "DEU.20.5",
+   "end": "DEU.20.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.5-8.1",
+   "at": 714,
+   "text": "Ne 12:27",
+   "start": "NEH.12.27",
+   "end": "NEH.12.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.10-20.1",
+   "at": 343,
+   "text": "De 20:17",
+   "start": "DEU.20.17",
+   "end": "DEU.20.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.10-20.1",
+   "at": 353,
+   "text": "18",
+   "start": "DEU.20.18",
+   "end": "DEU.20.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.10-20.1",
+   "at": 537,
+   "text": "De 20:11",
+   "start": "DEU.20.11",
+   "end": "DEU.20.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.10-20.1",
+   "at": 990,
+   "text": "De 20:13",
+   "start": "DEU.20.13",
+   "end": "DEU.20.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.20.10-20.1",
+   "at": 1000,
+   "text": "14",
+   "start": "DEU.20.14",
+   "end": "DEU.20.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.21.1-9.1",
+   "at": 0,
+   "text": "De 21:1-9",
+   "start": "DEU.21.1",
+   "end": "DEU.21.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.21.10-23.1",
+   "at": 0,
+   "text": "De 21:10-23",
+   "start": "DEU.21.10",
+   "end": "DEU.21.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.21.18-21.1",
+   "at": 530,
+   "text": "Le 24:23",
+   "start": "LEV.24.23",
+   "end": "LEV.24.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.22.1-4.1",
+   "at": 0,
+   "text": "De 22:1-4",
+   "start": "DEU.22.1",
+   "end": "DEU.22.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.22.1.1",
+   "at": 309,
+   "text": "Ex 23:4",
+   "start": "EXO.23.4",
+   "end": "EXO.23.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.22.5-12.1",
+   "at": 0,
+   "text": "De 22:5-12",
+   "start": "DEU.22.5",
+   "end": "DEU.22.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.22.10.1",
+   "at": 223,
+   "text": "2Co 6:14",
+   "start": "2CO.6.14",
+   "end": "2CO.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.22.11.1",
+   "at": 76,
+   "text": "Zep 1:8",
+   "start": "ZEP.1.8",
+   "end": "ZEP.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.23.2-26.1",
+   "at": 0,
+   "text": "De 23:1-25",
+   "start": "DEU.23.2",
+   "end": "DEU.23.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.23.4.1",
+   "at": 207,
+   "text": "Ne 13:1",
+   "start": "NEH.13.1",
+   "end": "NEH.13.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.23.4.1",
+   "at": 216,
+   "text": "Ru 4:10",
+   "start": "RUT.4.10",
+   "end": "RUT.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.23.4.1",
+   "at": 225,
+   "text": "2Ki 10:2",
+   "start": "2KI.10.2",
+   "end": "2KI.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.23.4.1",
+   "at": 715,
+   "text": "Ex 12:36",
+   "start": "EXO.12.36",
+   "end": "EXO.12.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.23.25-26.1",
+   "at": 171,
+   "text": "De 23:25",
+   "start": "DEU.23.26",
+   "end": "DEU.23.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.24.1-22.1",
+   "at": 0,
+   "text": "De 24:1-22",
+   "start": "DEU.24.1",
+   "end": "DEU.24.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.24.1-4.1",
+   "at": 370,
+   "text": "Mt 19:8",
+   "start": "MAT.19.8",
+   "end": "MAT.19.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.25.1-19.1",
+   "at": 0,
+   "text": "De 25:1-19",
+   "start": "DEU.25.1",
+   "end": "DEU.25.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.25.4.1",
+   "at": 417,
+   "text": "1Co 9:9",
+   "start": "1CO.9.9",
+   "end": "1CO.9.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.25.5-10.1",
+   "at": 166,
+   "text": "Ge 38:8",
+   "start": "GEN.38.8",
+   "end": "GEN.38.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.25.5-10.1",
+   "at": 227,
+   "text": "Mt 22:25",
+   "start": "MAT.22.25",
+   "end": "MAT.22.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.25.5-10.1",
+   "at": 302,
+   "text": "Ru 4:4",
+   "start": "RUT.4.4",
+   "end": "RUT.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.25.17-19.1",
+   "at": 114,
+   "text": "Ex 17:14",
+   "start": "EXO.17.14",
+   "end": "EXO.17.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.1-15.1",
+   "at": 0,
+   "text": "De 26:1-15",
+   "start": "DEU.26.1",
+   "end": "DEU.26.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.2.1",
+   "at": 433,
+   "text": "Le 2:14",
+   "start": "LEV.2.14",
+   "end": "LEV.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.2.1",
+   "at": 442,
+   "text": "23:10",
+   "start": "LEV.23.10",
+   "end": "LEV.23.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.2.1",
+   "at": 449,
+   "text": "23:15",
+   "start": "LEV.23.15",
+   "end": "LEV.23.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.2.1",
+   "at": 456,
+   "text": "Nu 28:26",
+   "start": "NUM.28.26",
+   "end": "NUM.28.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.2.1",
+   "at": 466,
+   "text": "De 16:9",
+   "start": "DEU.16.9",
+   "end": "DEU.16.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.12-15.1",
+   "at": 179,
+   "text": "Nu 18:21",
+   "start": "NUM.18.21",
+   "end": "NUM.18.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.12-15.1",
+   "at": 378,
+   "text": "De 14:22",
+   "start": "DEU.14.22",
+   "end": "DEU.14.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.26.12-15.1",
+   "at": 388,
+   "text": "23",
+   "start": "DEU.14.23",
+   "end": "DEU.14.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.27.1-10.1",
+   "at": 0,
+   "text": "De 27:1-10",
+   "start": "DEU.27.1",
+   "end": "DEU.27.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.27.11-13.1",
+   "at": 0,
+   "text": "De 27:11-13",
+   "start": "DEU.27.11",
+   "end": "DEU.27.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.27.11-13.1",
+   "at": 1001,
+   "text": "Jud 9:7",
+   "start": "JDG.9.7",
+   "end": "JDG.9.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.27.11-13.1",
+   "at": 1685,
+   "text": "Jos 8:33",
+   "start": "JOS.8.33",
+   "end": "JOS.8.33",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.27.11-13.1",
+   "at": 1695,
+   "text": "34",
+   "start": "JOS.8.34",
+   "end": "JOS.8.34",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.28.1-68.1",
+   "at": 0,
+   "text": "De 28:1-68",
+   "start": "DEU.28.1",
+   "end": "DEU.28.68",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.28.22.1",
+   "at": 167,
+   "text": "Le 26:16",
+   "start": "LEV.26.16",
+   "end": "LEV.26.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.28.36.1",
+   "at": 413,
+   "text": "Jer 44:17-19",
+   "start": "JER.44.17",
+   "end": "JER.44.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.28.53-57.1",
+   "at": 59,
+   "text": "2Ki 6:29",
+   "start": "2KI.6.29",
+   "end": "2KI.6.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.28.53-57.1",
+   "at": 69,
+   "text": "La 4:10",
+   "start": "LAM.4.10",
+   "end": "LAM.4.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.28.68.1",
+   "at": 651,
+   "text": "De 28:45",
+   "start": "DEU.28.45",
+   "end": "DEU.28.45",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.28.68.1",
+   "at": 661,
+   "text": "46",
+   "start": "DEU.28.46",
+   "end": "DEU.28.46",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.29.1-28.1",
+   "at": 0,
+   "text": "De 29:1-29",
+   "start": "DEU.28.69",
+   "end": "DEU.29.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.29.1.1",
+   "at": 393,
+   "text": "De 29:4",
+   "start": "DEU.29.3",
+   "end": "DEU.29.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.29.9-28.1",
+   "at": 535,
+   "text": "Heb 12:15",
+   "start": "HEB.12.15",
+   "end": "HEB.12.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.29.9-28.1",
+   "at": 711,
+   "text": "De 29:12",
+   "start": "DEU.29.11",
+   "end": "DEU.29.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.29.9-28.1",
+   "at": 1927,
+   "text": "De 29:22",
+   "start": "DEU.29.21",
+   "end": "DEU.29.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.1",
+   "at": 0,
+   "text": "De 30:1-10",
+   "start": "DEU.30.1",
+   "end": "DEU.30.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.2",
+   "at": 565,
+   "text": "De 30:4",
+   "start": "DEU.30.4",
+   "end": "DEU.30.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.2",
+   "at": 705,
+   "text": "De 30:5",
+   "start": "DEU.30.5",
+   "end": "DEU.30.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.2",
+   "at": 795,
+   "text": "De 30:6",
+   "start": "DEU.30.6",
+   "end": "DEU.30.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.2",
+   "at": 1280,
+   "text": "Ne 1:8",
+   "start": "NEH.1.8",
+   "end": "NEH.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.2",
+   "at": 1288,
+   "text": "9",
+   "start": "NEH.1.9",
+   "end": "NEH.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.2",
+   "at": 1890,
+   "text": "Col 2:2",
+   "start": "COL.2.2",
+   "end": "COL.2.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.3",
+   "at": 292,
+   "text": "Joh 11:51",
+   "start": "JHN.11.51",
+   "end": "JHN.11.51",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.3",
+   "at": 303,
+   "text": "52",
+   "start": "JHN.11.52",
+   "end": "JHN.11.52",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.3",
+   "at": 352,
+   "text": "Ro 11:1-36",
+   "start": "ROM.11.1",
+   "end": "ROM.11.36",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.3",
+   "at": 559,
+   "text": "De 31:20",
+   "start": "DEU.31.20",
+   "end": "DEU.31.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.1-10.3",
+   "at": 569,
+   "text": "32:15",
+   "start": "DEU.32.15",
+   "end": "DEU.32.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.11-14.1",
+   "at": 0,
+   "text": "De 30:11-14",
+   "start": "DEU.30.11",
+   "end": "DEU.30.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.11-14.1",
+   "at": 972,
+   "text": "Ro 10:6-8",
+   "start": "ROM.10.6",
+   "end": "ROM.10.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.30.15-20.1",
+   "at": 0,
+   "text": "De 30:15-20",
+   "start": "DEU.30.15",
+   "end": "DEU.30.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.1-8.1",
+   "at": 0,
+   "text": "De 31:1-8",
+   "start": "DEU.31.1",
+   "end": "DEU.31.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.1.1",
+   "at": 395,
+   "text": "De 34:7",
+   "start": "DEU.34.7",
+   "end": "DEU.34.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.9-13.1",
+   "at": 0,
+   "text": "De 31:9-13",
+   "start": "DEU.31.9",
+   "end": "DEU.31.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.9-13.1",
+   "at": 592,
+   "text": "Jer 32:12-14",
+   "start": "JER.32.12",
+   "end": "JER.32.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.9-13.1",
+   "at": 994,
+   "text": "Nu 4:15",
+   "start": "NUM.4.15",
+   "end": "NUM.4.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.9-13.1",
+   "at": 1090,
+   "text": "Jos 3:3-8",
+   "start": "JOS.3.3",
+   "end": "JOS.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.9-13.1",
+   "at": 1101,
+   "text": "6:6",
+   "start": "JOS.6.6",
+   "end": "JOS.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.9-13.1",
+   "at": 1106,
+   "text": "1Ch 15:11",
+   "start": "1CH.15.11",
+   "end": "1CH.15.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.9-13.1",
+   "at": 1117,
+   "text": "12",
+   "start": "1CH.15.12",
+   "end": "1CH.15.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.14-15.1",
+   "at": 182,
+   "text": "Nu 27:22",
+   "start": "NUM.27.22",
+   "end": "NUM.27.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.14-15.1",
+   "at": 192,
+   "text": "23",
+   "start": "NUM.27.23",
+   "end": "NUM.27.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.16-22.1",
+   "at": 251,
+   "text": "Am 5:26",
+   "start": "AMO.5.26",
+   "end": "AMO.5.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.26.1",
+   "at": 100,
+   "text": "De 31:9",
+   "start": "DEU.31.9",
+   "end": "DEU.31.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.26.1",
+   "at": 275,
+   "text": "1Ki 8:9",
+   "start": "1KI.8.9",
+   "end": "1KI.8.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.31.26.1",
+   "at": 371,
+   "text": "Heb 9:4",
+   "start": "HEB.9.4",
+   "end": "HEB.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.1-43.1",
+   "at": 0,
+   "text": "De 32:1-43",
+   "start": "DEU.32.1",
+   "end": "DEU.32.43",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.4.1",
+   "at": 492,
+   "text": "Jas 1:17",
+   "start": "JAS.1.17",
+   "end": "JAS.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.8-9.1",
+   "at": 153,
+   "text": "Ge 10:5",
+   "start": "GEN.10.5",
+   "end": "GEN.10.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.8-9.1",
+   "at": 162,
+   "text": "De 2:5-9",
+   "start": "DEU.2.5",
+   "end": "DEU.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.8-9.1",
+   "at": 172,
+   "text": "Ac 17:26",
+   "start": "ACT.17.26",
+   "end": "ACT.17.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.8-9.1",
+   "at": 182,
+   "text": "27",
+   "start": "ACT.17.27",
+   "end": "ACT.17.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.8-9.1",
+   "at": 1194,
+   "text": "De 30:5",
+   "start": "DEU.30.5",
+   "end": "DEU.30.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.8-9.1",
+   "at": 1203,
+   "text": "Ge 34:30",
+   "start": "GEN.34.30",
+   "end": "GEN.34.30",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.13-14.1",
+   "at": 609,
+   "text": "Ps 81:16",
+   "start": "PSA.81.17",
+   "end": "PSA.81.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.13-14.1",
+   "at": 619,
+   "text": "147:14",
+   "start": "PSA.147.14",
+   "end": "PSA.147.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.23.1",
+   "at": 64,
+   "text": "Ps 77:17",
+   "start": "PSA.77.18",
+   "end": "PSA.77.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.32.52.1",
+   "at": 60,
+   "text": "Nu 27:12",
+   "start": "NUM.27.12",
+   "end": "NUM.27.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.1-28.1",
+   "at": 0,
+   "text": "De 33:1-28",
+   "start": "DEU.33.1",
+   "end": "DEU.33.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.1.1",
+   "at": 68,
+   "text": "1Sa 2:27",
+   "start": "1SA.2.27",
+   "end": "1SA.2.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.1.1",
+   "at": 78,
+   "text": "9:6",
+   "start": "1SA.9.6",
+   "end": "1SA.9.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 718,
+   "text": "Jud 5:4",
+   "start": "JDG.5.4",
+   "end": "JDG.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 727,
+   "text": "5",
+   "start": "JDG.5.5",
+   "end": "JDG.5.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 730,
+   "text": "Ps 68:7",
+   "start": "PSA.68.8",
+   "end": "PSA.68.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 739,
+   "text": "8",
+   "start": "PSA.68.9",
+   "end": "PSA.68.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 742,
+   "text": "Hab 3:3",
+   "start": "HAB.3.3",
+   "end": "HAB.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 980,
+   "text": "Ex 19:16-18",
+   "start": "EXO.19.16",
+   "end": "EXO.19.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 993,
+   "text": "De 4:11",
+   "start": "DEU.4.11",
+   "end": "DEU.4.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 1086,
+   "text": "2Co 3:7-9",
+   "start": "2CO.3.7",
+   "end": "2CO.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.2-4.1",
+   "at": 1230,
+   "text": "De 33:3",
+   "start": "DEU.33.3",
+   "end": "DEU.33.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.6.1",
+   "at": 202,
+   "text": "Nu 1:21",
+   "start": "NUM.1.21",
+   "end": "NUM.1.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.6.1",
+   "at": 211,
+   "text": "2:11",
+   "start": "NUM.2.11",
+   "end": "NUM.2.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.6.1",
+   "at": 609,
+   "text": "Nu 25:6-14",
+   "start": "NUM.25.6",
+   "end": "NUM.25.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.6.1",
+   "at": 621,
+   "text": "1:23",
+   "start": "NUM.1.23",
+   "end": "NUM.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.6.1",
+   "at": 627,
+   "text": "26:14",
+   "start": "NUM.26.14",
+   "end": "NUM.26.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.8-10.1",
+   "at": 138,
+   "text": "Le 10:11",
+   "start": "LEV.10.11",
+   "end": "LEV.10.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.8-10.1",
+   "at": 148,
+   "text": "De 22:8",
+   "start": "DEU.22.8",
+   "end": "DEU.22.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.8-10.1",
+   "at": 157,
+   "text": "17:8-11",
+   "start": "DEU.17.8",
+   "end": "DEU.17.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.8-10.1",
+   "at": 364,
+   "text": "Ex 32:25-28",
+   "start": "EXO.32.25",
+   "end": "EXO.32.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.20-21.1",
+   "at": 283,
+   "text": "Ge 30:11",
+   "start": "GEN.30.11",
+   "end": "GEN.30.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.20-21.1",
+   "at": 293,
+   "text": "49:19",
+   "start": "GEN.49.19",
+   "end": "GEN.49.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.20-21.1",
+   "at": 391,
+   "text": "De 33:21",
+   "start": "DEU.33.21",
+   "end": "DEU.33.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.25.1",
+   "at": 187,
+   "text": "1Sa 17:6",
+   "start": "1SA.17.6",
+   "end": "1SA.17.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.33.25.1",
+   "at": 197,
+   "text": "Eph 6:15",
+   "start": "EPH.6.15",
+   "end": "EPH.6.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.1-12.1",
+   "at": 0,
+   "text": "De 34:1-12",
+   "start": "DEU.34.1",
+   "end": "DEU.34.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.1.1",
+   "at": 341,
+   "text": "Nu 23:14",
+   "start": "NUM.23.14",
+   "end": "NUM.23.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.1.1",
+   "at": 351,
+   "text": "De 3:17-27",
+   "start": "DEU.3.17",
+   "end": "DEU.3.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.1.1",
+   "at": 363,
+   "text": "4:49",
+   "start": "DEU.4.49",
+   "end": "DEU.4.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.1.1",
+   "at": 457,
+   "text": "De 32:49",
+   "start": "DEU.32.49",
+   "end": "DEU.32.49",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.6.1",
+   "at": 225,
+   "text": "Jude 9",
+   "start": "JUD.1.9",
+   "end": "JUD.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.6.1",
+   "at": 233,
+   "text": "Nu 21:20",
+   "start": "NUM.21.20",
+   "end": "NUM.21.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-deuteronomy.DEU.34.8.1",
+   "at": 155,
+   "text": "Ge 50:3-10",
+   "start": "GEN.50.3",
+   "end": "GEN.50.10",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}
