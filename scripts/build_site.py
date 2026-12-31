@@ -10971,10 +10971,33 @@ def write(rel, text):
         f.write(text)
 
 
-# How many processes build the pages: one a core this process may use, at
-# most four (each holds the library: four and the word index take about 8 GB),
-# or LOGIA_BUILD_JOBS (1 builds them all in this process, one after another).
-JOBS = int(os.environ.get("LOGIA_BUILD_JOBS") or min(4, len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else os.cpu_count() or 1))
+def machine_gb():
+    """The memory this build may use, in GB: the machine's, or its container's
+    limit if that is less (0 where neither can be read)."""
+    found = []
+    try:
+        found.append(os.sysconf("SC_PAGE_SIZE") * os.sysconf("SC_PHYS_PAGES"))
+    except (AttributeError, OSError, ValueError):
+        pass
+    for path in ("/sys/fs/cgroup/memory.max", "/sys/fs/cgroup/memory/memory.limit_in_bytes"):
+        try:
+            with open(path) as f:
+                found.append(int(f.read()))
+        except (OSError, ValueError):   # no such file, or "max": no limit
+            pass
+    return min(found, default=0) / 1e9
+
+
+def default_jobs():
+    """One process a core this build may use, at most four, and no more than
+    one for each 3 GB of memory: four and the word index take about 8 GB."""
+    cores = len(os.sched_getaffinity(0)) if hasattr(os, "sched_getaffinity") else os.cpu_count() or 1
+    return max(1, min(4, cores, int(machine_gb() // 3)))
+
+
+# How many processes build the pages; LOGIA_BUILD_JOBS sets it (1 builds them
+# all in this process, one after another).
+JOBS = int(os.environ.get("LOGIA_BUILD_JOBS") or default_jobs())
 _JOB = None
 
 
