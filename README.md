@@ -63,7 +63,8 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
   (Jamieson-Fausset-Brown), on the whole Gospel, and Cyril of Alexandria's
   sermons (Payne Smith, 1859).
 - **John**: Chrysostom, Augustine, the Catena Aurea, Calvin, Matthew Henry,
-  Bengel, J. C. Ryle, Westcott, John Wesley and Cornelius a Lapide on the
+  Bengel, J. C. Ryle, Westcott, John Wesley, Cornelius a Lapide and Brown
+  (Jamieson-Fausset-Brown) on the
   whole Gospel; Cyril of Alexandria (all but John 10:19–12:50, whose books
   are lost); and Origen on John 1:1–2:25, the only part of his commentary
   with an English translation from 1930 or earlier.
