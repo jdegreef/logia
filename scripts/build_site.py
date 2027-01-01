@@ -10837,14 +10837,38 @@ def search_records(lib):
                    f'<main data-pagefind-body><p>{e(text)}</p></main></body></html>')
 
 
+def install_pagefind():
+    """On Render only, install the pinned Pagefind into this Python when the
+    build command didn't, and say whether it can now be imported. Render's
+    build command is the service's own copy, which can lag render.yaml (its
+    Blueprint sync failed from 22 Dec 2026 and kept a "pip install --user" that
+    Render's virtualenv refuses), so the build doesn't rely on it."""
+    if not os.environ.get("RENDER"):
+        return False
+    print(f"search: installing Pagefind {PAGEFIND_VERSION}")
+    out = subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", f"pagefind[bin]=={PAGEFIND_VERSION}",
+                          f"pagefind-bin=={PAGEFIND_VERSION}"], capture_output=True, text=True)
+    if out.returncode:
+        print(f"search: pip could not install Pagefind:\n{out.stdout}{out.stderr}")
+        return False
+    import importlib
+    importlib.invalidate_caches()
+    try:
+        import pagefind  # noqa: F401
+    except ImportError:
+        return False
+    return True
+
+
 def build_search_index(lib):
     """Write site/pagefind/ from search_records; False when Pagefind isn't
     installed (pip install "pagefind[bin]==1.5.2")."""
     try:
         import pagefind  # noqa: F401
     except ImportError:
-        print(f"search: Pagefind is not installed, so the words are not indexed (pip install 'pagefind[bin]=={PAGEFIND_VERSION}')")
-        return False
+        if not install_pagefind():
+            print(f"search: Pagefind is not installed, so the words are not indexed (pip install 'pagefind[bin]=={PAGEFIND_VERSION}')")
+            return False
     # Two indexes: the commentary (/pagefind/), which every search loads, and
     # the Bible's verses with their Greek and Hebrew words (/pagefind-bible/),
     # which web/logia.js loads only when "Bible text" is chosen, so a search
