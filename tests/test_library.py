@@ -1064,11 +1064,11 @@ class Site(unittest.TestCase):
         home = self.read("index.html")
         self.assertIn('<meta property="og:image" content="https://logia.faith/card.png">', home)
         self.assertIn('"@type":"WebSite"', home)
-        self.assertIn("<title>Logia: Bible commentary", home)
+        self.assertIn("<title>Logia: free Bible commentary", home)
         self.assertTrue(os.path.exists(os.path.join(build_site.SITE, "card.png")))
         chapter = self.read("jhn/3/index.html")
         self.assertIn('"@type":"BreadcrumbList"', chapter)
-        self.assertRegex(chapter, r"<title>John 3 commentary: Chrysostom, Augustine, [A-Z][a-z]+ and \d+ more")
+        self.assertRegex(chapter, r"<title>John 3 commentary: church fathers to [A-Z][a-z]+, \d+ voices")
         self.assertIn('"@type":"Person"', self.read("commentators/calvin/index.html"))
 
     def test_a_commentator_page_lists_the_verses_they_pass_over(self):
