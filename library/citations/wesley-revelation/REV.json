@@ -3,6 +3,24 @@
  "book": "REV",
  "citations": [
   {
+   "in": "wesley-revelation.REV.1.4.1",
+   "at": 1017,
+   "text": "seven horns and seven eyes, which are the seven spirits of God",
+   "start": "REV.5.6",
+   "end": "REV.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.1.8.1",
+   "at": 611,
+   "text": "the Alpha and the Omega, the beginning and the end",
+   "start": "REV.21.6",
+   "end": "REV.21.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.1.9.1",
    "at": 878,
    "text": "2 Tim. ii, 12",
@@ -120,6 +138,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-revelation.REV.4.6.1",
+   "at": 1632,
+   "text": "out of every kindred, and tongue, and people, and nation",
+   "start": "REV.5.9",
+   "end": "REV.5.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.4.6.2",
    "at": 37,
    "text": "Ezek. i, 10",
@@ -234,6 +261,15 @@
    "start": "1CO.15.27",
    "end": "1CO.15.28",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.6.1-17.1",
+   "at": 633,
+   "text": "the power, and riches, and wisdom, and strength, and honour, and glory, and blessing",
+   "start": "REV.5.12",
+   "end": "REV.5.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -363,12 +399,30 @@
    "status": "detected"
   },
   {
+   "in": "wesley-revelation.REV.10.2.1",
+   "at": 320,
+   "text": "in the right hand of him that sat on the",
+   "start": "REV.5.1",
+   "end": "REV.5.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.10.5.1",
    "at": 879,
    "text": "Dan. xii, 7",
    "start": "DAN.12.7",
    "end": "DAN.12.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.10.6.1",
+   "at": 532,
+   "text": "But in the days of the voice of the seventh angel",
+   "start": "REV.10.7",
+   "end": "REV.10.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -444,6 +498,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-revelation.REV.12.1-18.1",
+   "at": 239,
+   "text": "The second woe is past: behold, the third woe cometh quickly",
+   "start": "REV.11.14",
+   "end": "REV.11.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.12.1.1",
    "at": 583,
    "text": "Eph. ii, 6",
@@ -489,6 +552,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-revelation.REV.14.15.1",
+   "at": 4,
+   "text": "And another angel came out of the temple - \"Which is in heaven",
+   "start": "REV.14.17",
+   "end": "REV.14.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.15.3.1",
    "at": 149,
    "text": "Exod. xv, 11",
@@ -516,6 +588,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-revelation.REV.15.3.1",
+   "at": 1288,
+   "text": "For all the nations shall come and worship before thee",
+   "start": "REV.15.4",
+   "end": "REV.15.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.16.2.1",
    "at": 512,
    "text": "Exod. ix, 10, 11",
@@ -540,6 +621,33 @@
    "start": "JER.51.7",
    "end": "JER.51.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.17.5.1",
+   "at": 761,
+   "text": "the city of the Lord, the Sion of the Holy One of",
+   "start": "ISA.60.14",
+   "end": "ISA.60.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.17.8.1",
+   "at": 541,
+   "text": "come; and when he cometh, he must continue a short space",
+   "start": "REV.17.10",
+   "end": "REV.17.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.17.8.1",
+   "at": 612,
+   "text": "Was;\n\n2. And is not; 3 Even he is the eighth, and is",
+   "start": "REV.17.11",
+   "end": "REV.17.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -714,6 +822,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-revelation.REV.21.9.1",
+   "at": 3,
+   "text": "And there came one of the seven angels that had the seven",
+   "start": "REV.17.1",
+   "end": "REV.17.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.21.10.1",
    "at": 375,
    "text": "Ezek. xl, 1",
@@ -750,6 +867,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-revelation.REV.21.15.1",
+   "at": 1158,
+   "text": "the measure of a man that is, of an angel",
+   "start": "REV.21.17",
+   "end": "REV.21.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-revelation.REV.21.24.1",
    "at": 52,
    "text": "Isaiah lx, 3",
@@ -774,6 +900,24 @@
    "start": "1JN.3.2",
    "end": "1JN.3.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.4.1",
+   "at": 979,
+   "text": "God \"is not ashamed to be called their God, for",
+   "start": "HEB.11.16",
+   "end": "HEB.11.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-revelation.REV.22.8.1",
+   "at": 137,
+   "text": "See thou do it not, for I am thy fellowservant",
+   "start": "REV.22.9",
+   "end": "REV.22.9",
+   "found": "words",
    "status": "detected"
   },
   {

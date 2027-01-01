@@ -39,6 +39,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.1.2.1",
+   "at": 3,
+   "text": "And straightway many were gathered together, insomuch that there was no room to receive them, no, not so much as about the door",
+   "start": "MRK.2.2",
+   "end": "MRK.2.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.1.3.1",
    "at": 298,
    "text": "Mt 11:10",
@@ -90,6 +99,24 @@
    "start": "LUK.5.19",
    "end": "LUK.5.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.4.1",
+   "at": 3,
+   "text": "And when they could not come nigh unto him for the press",
+   "start": "MRK.2.4",
+   "end": "MRK.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.4.1",
+   "at": 261,
+   "text": "they uncovered the roof where he was: and when they had broken it up, they let down the bed",
+   "start": "MRK.2.4",
+   "end": "MRK.2.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -174,6 +201,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.1.7.1",
+   "at": 3,
+   "text": "Why doth this man thus speak blasphemies? who can forgive sins but God only",
+   "start": "MRK.2.7",
+   "end": "MRK.2.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.1.8.1",
    "at": 65,
    "text": "Mt 9:4",
@@ -216,6 +252,42 @@
    "start": "LUK.3.22",
    "end": "LUK.3.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.9.1",
+   "at": 3,
+   "text": "Whether is it easier to say to the sick of the",
+   "start": "MRK.2.9",
+   "end": "MRK.2.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.9.1",
+   "at": 34,
+   "text": "the sick of the palsy, Thy sins be forgiven thee—or",
+   "start": "MRK.2.9",
+   "end": "MRK.2.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.9.1",
+   "at": 87,
+   "text": "are forgiven thee\";\n\nor to say, Arise, and take up thy bed and",
+   "start": "MRK.2.9",
+   "end": "MRK.2.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.11.1",
+   "at": 4,
+   "text": "I say unto thee, Arise, and take up thy bed, and go thy way into thine house",
+   "start": "MRK.2.11",
+   "end": "MRK.2.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -399,12 +471,30 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.1.24.1",
+   "at": 1273,
+   "text": "I know thee who thou art, the Holy One of God",
+   "start": "LUK.4.34",
+   "end": "LUK.4.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.1.25.1",
    "at": 247,
    "text": "Mr 1:26",
    "start": "MRK.1.26",
    "end": "MRK.1.26",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.25.1",
+   "at": 4,
+   "text": "And Jesus rebuked him, saying, Hold thy peace, and come out of him",
+   "start": "LUK.4.35",
+   "end": "LUK.4.35",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -441,6 +531,15 @@
    "start": "MRK.5.37",
    "end": "MRK.5.37",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.1.29.2",
+   "at": 0,
+   "text": "and it was noised that he was in the house",
+   "start": "MRK.2.1",
+   "end": "MRK.2.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -840,6 +939,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.3.25.1",
+   "at": 4,
+   "text": "For a certain woman, whose young daughter had an unclean spirit",
+   "start": "MRK.7.25",
+   "end": "MRK.7.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.3.26.1",
    "at": 233,
    "text": "Mt 15:22",
@@ -891,6 +999,15 @@
    "start": "MAT.15.23",
    "end": "MAT.15.25",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.3.26.1",
+   "at": 356,
+   "text": "and she besought him that he would cast forth the devil out of her daughter",
+   "start": "MRK.7.26",
+   "end": "MRK.7.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1029,6 +1146,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.4.7.1",
+   "at": 3,
+   "text": "And some fell among thorns, and the thorns grew up, and choked",
+   "start": "MAT.13.7",
+   "end": "MAT.13.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.4.11-12.1",
    "at": 33,
    "text": "Mr 4:11",
@@ -1053,6 +1179,24 @@
    "start": "MRK.4.21",
    "end": "MRK.4.25",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.4.11-12.1",
+   "at": 70,
+   "text": "said unto them, Unto you it is given to know the",
+   "start": "MAT.13.11",
+   "end": "MAT.13.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.4.11-12.1",
+   "at": 86,
+   "text": "Unto you it is given to know the mystery of the kingdom of God: but",
+   "start": "LUK.8.10",
+   "end": "LUK.8.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1236,12 +1380,30 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.4.24.1",
+   "at": 165,
+   "text": "with what measure ye mete, it shall be measured to you",
+   "start": "LUK.6.38",
+   "end": "LUK.6.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.4.25.1",
    "at": 168,
    "text": "Mt 13:12",
    "start": "MAT.13.12",
    "end": "MAT.13.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.4.25.1",
+   "at": 57,
+   "text": "hath not, from him shall be taken even that which he",
+   "start": "LUK.8.18",
+   "end": "LUK.8.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1497,6 +1659,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.5.7.1",
+   "at": 13,
+   "text": "I to do with thee, Jesus, Son of the most high God? I",
+   "start": "LUK.8.28",
+   "end": "LUK.8.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.5.9.1",
    "at": 250,
    "text": "Lu 8:30",
@@ -1548,6 +1719,15 @@
    "start": "MAT.8.32",
    "end": "MAT.8.32",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.5.13.1",
+   "at": 263,
+   "text": "went out—of the man.\n\nand entered into the swine: and the herd ran violently",
+   "start": "LUK.8.33",
+   "end": "LUK.8.33",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2073,6 +2253,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.6.27.1",
+   "at": 391,
+   "text": "Blessed is he whosoever shall not be offended in Me",
+   "start": "LUK.7.23",
+   "end": "LUK.7.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.6.29.1",
    "at": 161,
    "text": "Mt 14:12",
@@ -2172,6 +2361,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.6.30.1",
+   "at": 1234,
+   "text": "Come ye yourselves apart into a desert place, and rest a while",
+   "start": "MRK.6.31",
+   "end": "MRK.6.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.6.32.1",
    "at": 128,
    "text": "Joh 6:1",
@@ -2235,6 +2433,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.6.34.1",
+   "at": 83,
+   "text": "a great multitude.\n\nand was moved with compassion toward them",
+   "start": "MAT.14.14",
+   "end": "MAT.14.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.6.35.1",
    "at": 85,
    "text": "Lu 9:12",
@@ -2289,6 +2496,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.6.37.1",
+   "at": 246,
+   "text": "Philip answered Him, Two hundred pennyworth of bread is not sufficient for them, that every one of them may take a little",
+   "start": "JHN.6.7",
+   "end": "JHN.6.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.6.38.1",
    "at": 320,
    "text": "Joh 6:8",
@@ -2322,6 +2538,15 @@
    "start": "JHN.6.11",
    "end": "JHN.6.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.6.41.1",
+   "at": 26,
+   "text": "the five loaves and the two fishes, he looked up to heaven",
+   "start": "LUK.9.16",
+   "end": "LUK.9.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2856,6 +3081,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.8.5.1",
+   "at": 10,
+   "text": "asked them, How many loaves have ye? And they said, Seven",
+   "start": "MAT.15.34",
+   "end": "MAT.15.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.8.9.1",
    "at": 1643,
    "text": "Mr 6:43",
@@ -2964,12 +3198,30 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.8.16.1",
+   "at": 4,
+   "text": "And they reasoned among themselves, saying, It is because we have",
+   "start": "MAT.16.7",
+   "end": "MAT.16.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.8.18.1",
    "at": 66,
    "text": "Mt 13:13",
    "start": "MAT.13.13",
    "end": "MAT.13.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.8.19.1",
+   "at": 63,
+   "text": "thousand.\"\n\nhow many baskets full of fragments took ye up",
+   "start": "MRK.8.20",
+   "end": "MRK.8.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3081,6 +3333,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.9.14.1",
+   "at": 21,
+   "text": "to his disciples, he saw a great multitude about them, and the scribes",
+   "start": "MRK.9.13",
+   "end": "MRK.9.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.9.15.1",
    "at": 454,
    "text": "Ex 34:29",
@@ -3132,6 +3393,15 @@
    "start": "MRK.5.6",
    "end": "MRK.5.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.9.23.1",
+   "at": 259,
+   "text": "If thou canst believe, all things are possible to him that believeth",
+   "start": "MRK.9.22",
+   "end": "MRK.9.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3243,6 +3513,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.9.30.1",
+   "at": 62,
+   "text": "through Galilee; and he would not that any man should know it",
+   "start": "MRK.9.29",
+   "end": "MRK.9.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.9.31.1",
    "at": 98,
    "text": "Lu 9:44",
@@ -3351,6 +3630,33 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.9.37.1",
+   "at": 144,
+   "text": "receiveth me; and whosoever shall receive me, receiveth not me, but Him that sent me",
+   "start": "MRK.9.36",
+   "end": "MRK.9.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.9.38.1",
+   "at": 8,
+   "text": "John answered him, saying, Master, we saw one casting out devils in thy name",
+   "start": "MRK.9.37",
+   "end": "MRK.9.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.9.38.1",
+   "at": 505,
+   "text": "We saw one casting out devils \"in Thy name,\" and we forbade him, because he followeth not",
+   "start": "LUK.9.49",
+   "end": "LUK.9.49",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.9.42-50.1",
    "at": 61,
    "text": "Mr 9:42-50",
@@ -3405,6 +3711,24 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.9.43.1",
+   "at": 62,
+   "text": "thee to enter into life maimed, than having two hands to go into hell",
+   "start": "MRK.9.42",
+   "end": "MRK.9.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.9.47.1",
+   "at": 117,
+   "text": "than having two eyes to be cast into hell-fire",
+   "start": "MAT.18.9",
+   "end": "MAT.18.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.9.48.1",
    "at": 68,
    "text": "Mt 5:30",
@@ -3456,6 +3780,15 @@
    "start": "MAT.5.13",
    "end": "MAT.5.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.9.50.1",
+   "at": 4,
+   "text": "Salt is good; but if the salt have lost his",
+   "start": "LUK.14.34",
+   "end": "LUK.14.34",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3567,6 +3900,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.10.33.1",
+   "at": 180,
+   "text": "of man shall be delivered unto the chief priests and unto the scribes; and they shall condemn him to death",
+   "start": "MAT.20.18",
+   "end": "MAT.20.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.10.34.1",
    "at": 187,
    "text": "Lu 18:34",
@@ -3627,6 +3969,15 @@
    "start": "MRK.9.33",
    "end": "MRK.9.33",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.10.37.1",
+   "at": 26,
+   "text": "may sit, one on thy right hand, and the other",
+   "start": "MAT.20.21",
+   "end": "MAT.20.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3720,6 +4071,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.10.39.1",
+   "at": 728,
+   "text": "for the word of God and for the testimony of Jesus Christ",
+   "start": "REV.1.9",
+   "end": "REV.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.10.40.1",
    "at": 143,
    "text": "Mt 20:23",
@@ -3753,6 +4113,15 @@
    "start": "1PE.3.22",
    "end": "1PE.3.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.10.45.1",
+   "at": 13,
+   "text": "the Son of man came not to be ministered unto, but to minister, and to give his life a ransom for many",
+   "start": "MAT.20.28",
+   "end": "MAT.20.28",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4296,6 +4665,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.12.28-34.1",
+   "at": 39,
+   "text": "But when the Pharisees had heard that He had put the Sadducees to silence, they were gathered together",
+   "start": "MAT.22.34",
+   "end": "MAT.22.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.12.28.1",
    "at": 53,
    "text": "Mt 22:35",
@@ -4314,12 +4692,30 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.12.28.1",
+   "at": 1002,
+   "text": "the dogs, neither cast ye your pearls before swine; lest they trample them under their feet, and turn again and rend you",
+   "start": "MAT.7.6",
+   "end": "MAT.7.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.12.29.1",
    "at": 755,
    "text": "Mt 23:23",
    "start": "MAT.23.23",
    "end": "MAT.23.23",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.12.29.1",
+   "at": 767,
+   "text": "Hear, O Israel; the Lord our God is one Lord",
+   "start": "DEU.6.4",
+   "end": "DEU.6.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4440,6 +4836,33 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.12.35.1",
+   "at": 443,
+   "text": "He saith unto them, How then doth David in spirit call Him Lord",
+   "start": "MAT.22.43",
+   "end": "MAT.22.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.12.36.1",
+   "at": 76,
+   "text": "thou on my right hand, till I make thine enemies thy",
+   "start": "MAT.22.44",
+   "end": "MAT.22.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.12.37.1",
+   "at": 567,
+   "text": "And no man was able to answer Him a word; neither durst any man from that day forth ask Him any more questions",
+   "start": "MAT.22.46",
+   "end": "MAT.22.46",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.12.38.1",
    "at": 162,
    "text": "Mt 23:1-39",
@@ -4482,6 +4905,15 @@
    "start": "MAT.23.33",
    "end": "MAT.23.33",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.12.40.1",
+   "at": 4,
+   "text": "Which devour widows' houses, and for a pretence make long prayers: these shall receive greater",
+   "start": "LUK.20.47",
+   "end": "LUK.20.47",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4572,6 +5004,33 @@
    "start": "MAT.24.2",
    "end": "MAT.24.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.13.2.1",
+   "at": 255,
+   "text": "one stone upon another, that shall not be thrown down",
+   "start": "LUK.21.6",
+   "end": "LUK.21.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.13.4.1",
+   "at": 3,
+   "text": "Tell us, when shall these things be? and what shall be the sign",
+   "start": "MAT.24.3",
+   "end": "MAT.24.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.13.4.1",
+   "at": 110,
+   "text": "and what shall be the sign of Thy coming, and of the end of the world",
+   "start": "MAT.24.3",
+   "end": "MAT.24.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4737,6 +5196,24 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.13.13.1",
+   "at": 11,
+   "text": "shall be hated of all men for my name's sake",
+   "start": "LUK.21.17",
+   "end": "LUK.21.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.13.13.1",
+   "at": 471,
+   "text": "but he that shall endure unto the end, the same shall be saved",
+   "start": "MAT.24.13",
+   "end": "MAT.24.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.13.14.1",
    "at": 256,
    "text": "Mt 24:15",
@@ -4833,6 +5310,15 @@
    "start": "ROM.11.25",
    "end": "ROM.11.25",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.13.21.1",
+   "at": 8,
+   "text": "then, if any man shall say to you, Lo, here is Christ; or",
+   "start": "MAT.24.23",
+   "end": "MAT.24.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5058,6 +5544,24 @@
    "start": "MRK.9.2",
    "end": "MRK.9.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.13.26.2",
+   "at": 31,
+   "text": "And there was given Him dominion, and glory, and a kingdom, that all",
+   "start": "DAN.7.14",
+   "end": "DAN.7.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.13.26.2",
+   "at": 100,
+   "text": "peoples, nations, and languages should serve Him: His dominion is an everlasting dominion, which shall not pass away, and His kingdom that which shall not be destroyed",
+   "start": "DAN.7.14",
+   "end": "DAN.7.14",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5844,6 +6348,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.14.56.1",
+   "at": 374,
+   "text": "False witnesses did rise up: they laid to my charge things that I knew not",
+   "start": "PSA.35.11",
+   "end": "PSA.35.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.14.57.1",
    "at": 73,
    "text": "Mt 26:60",
@@ -5859,6 +6372,24 @@
    "start": "JHN.2.18",
    "end": "JHN.2.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.14.58.1",
+   "at": 1772,
+   "text": "saying, \"Sir, we remember that that deceiver said, while he was yet alive, after three days I will rise again",
+   "start": "MAT.27.63",
+   "end": "MAT.27.63",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.14.60.1",
+   "at": 4,
+   "text": "Answerest thou nothing? what is it which these witness against thee",
+   "start": "MAT.26.62",
+   "end": "MAT.26.62",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6438,6 +6969,24 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.15.2.1",
+   "at": 56,
+   "text": "first day of the week, they came unto the sepulchre at the rising of the sun",
+   "start": "MRK.16.2",
+   "end": "MRK.16.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.15.3.1",
+   "at": 77,
+   "text": "Who shall roll us away the stone from the door of the sepulchre",
+   "start": "MRK.16.3",
+   "end": "MRK.16.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.15.5.1",
    "at": 60,
    "text": "Mt 28:2",
@@ -6483,6 +7032,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-mark.MRK.15.5.1",
+   "at": 3,
+   "text": "And entering into the sepulchre, they saw a young man",
+   "start": "MRK.16.5",
+   "end": "MRK.16.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-mark.MRK.15.6.1",
    "at": 89,
    "text": "Mt 28:5",
@@ -6507,6 +7065,24 @@
    "start": "LUK.24.6",
    "end": "LUK.24.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.15.7.1",
+   "at": 283,
+   "text": "that he goeth before you into Galilee; there shall ye see him, as he said unto you",
+   "start": "MRK.16.7",
+   "end": "MRK.16.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.15.8.1",
+   "at": 3,
+   "text": "And they went out quickly, and fled from the sepulchre: for they trembled and were amazed",
+   "start": "MRK.16.8",
+   "end": "MRK.16.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6633,6 +7209,15 @@
    "start": "LUK.23.56",
    "end": "LUK.23.56",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-mark.MRK.15.40.1",
+   "at": 136,
+   "text": "had bought sweet spices, that they might come and anoint him",
+   "start": "MRK.16.1",
+   "end": "MRK.16.1",
+   "found": "words",
    "status": "detected"
   },
   {

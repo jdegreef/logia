@@ -111,6 +111,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-romans.ROM.1.5.1",
+   "at": 1301,
+   "text": "may believe on the name of the Son of God",
+   "start": "1JN.5.13",
+   "end": "1JN.5.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-romans.ROM.1.5.2",
    "at": 1174,
    "text": "Acts 6:7",
@@ -315,6 +324,15 @@
    "start": "1CO.4.5",
    "end": "1CO.4.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-romans.ROM.2.16.2",
+   "at": 1037,
+   "text": "to be the Judge of the living and of the dead",
+   "start": "ACT.10.42",
+   "end": "ACT.10.42",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -669,6 +687,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-romans.ROM.5.14.1",
+   "at": 567,
+   "text": "of the tree of the knowledge of good and evil",
+   "start": "GEN.2.17",
+   "end": "GEN.2.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-romans.ROM.6.4.2",
    "at": 1169,
    "text": "Galatians 3:27",
@@ -693,6 +720,15 @@
    "start": "JHN.3.6",
    "end": "JHN.3.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-romans.ROM.6.14.1",
+   "at": 548,
+   "text": "Shall we sin because we are not under the law",
+   "start": "ROM.6.15",
+   "end": "ROM.6.15",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -747,6 +783,15 @@
    "start": "GEN.6.3",
    "end": "GEN.6.3",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-romans.ROM.8.3.1",
+   "at": 449,
+   "text": "who walk not according to the flesh, but according to the Spirit",
+   "start": "ROM.8.4",
+   "end": "ROM.8.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1413,6 +1458,15 @@
    "start": "1CO.10.23",
    "end": "1CO.10.23",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-romans.ROM.14.19.1",
+   "at": 1297,
+   "text": "are lawful to me; but all things are not expedient",
+   "start": "1CO.6.12",
+   "end": "1CO.6.12",
+   "found": "words",
    "status": "detected"
   },
   {

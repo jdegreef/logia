@@ -1,0 +1,2508 @@
+{
+ "work": "augustine-sermon-mount",
+ "book": "MAT",
+ "citations": [
+  {
+   "in": "augustine-sermon-mount.MAT.5.1.1",
+   "at": 550,
+   "text": "heareth these words of mine, and doeth them, I will liken him unto a wise man, which built his house upon a rock",
+   "start": "MAT.7.24",
+   "end": "MAT.7.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.1.1",
+   "at": 664,
+   "text": "and the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock",
+   "start": "MAT.7.25",
+   "end": "MAT.7.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.1.1",
+   "at": 804,
+   "text": "And every one that heareth these words of mine, and doeth them not",
+   "start": "MAT.7.26",
+   "end": "MAT.7.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.1.1",
+   "at": 885,
+   "text": "unto a foolish man, which built his house upon the sand",
+   "start": "MAT.7.26",
+   "end": "MAT.7.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.1.1",
+   "at": 942,
+   "text": "and the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell: and great was the fall of it",
+   "start": "MAT.7.27",
+   "end": "MAT.7.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.4.1",
+   "at": 4,
+   "text": "Blessed are they that mourn: for they shall be comforted",
+   "start": "MAT.5.5",
+   "end": "MAT.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.5.1",
+   "at": 134,
+   "text": "Thou art my refuge, my portion in the land of the",
+   "start": "PSA.142.6",
+   "end": "PSA.142.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.6.1",
+   "at": 382,
+   "text": "shall be in him a well of water, springing up into everlasting life",
+   "start": "JHN.4.14",
+   "end": "JHN.4.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.9.1",
+   "at": 1661,
+   "text": "Blessed are they which are persecuted for righteousness’ sake: for theirs is the kingdom of heaven",
+   "start": "MAT.5.10",
+   "end": "MAT.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.10.1",
+   "at": 277,
+   "text": "Blessed are the poor in spirit, for theirs is the kingdom of heaven",
+   "start": "MAT.5.3",
+   "end": "MAT.5.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.10.1",
+   "at": 524,
+   "text": "Blessed are the meek, for they shall inherit the earth",
+   "start": "MAT.5.5",
+   "end": "MAT.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.10.1",
+   "at": 873,
+   "text": "Blessed are they which do hunger and thirst after righteousness, for they shall be filled",
+   "start": "MAT.5.6",
+   "end": "MAT.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.10.1",
+   "at": 1344,
+   "text": "Blessed are the pure in heart, for they shall see God",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.10.1",
+   "at": 1558,
+   "text": "Blessed are the peacemakers, for they shall be called the children of God",
+   "start": "MAT.5.9",
+   "end": "MAT.5.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.1",
+   "at": 373,
+   "text": "Blessed are the poor in spirit, for theirs is the kingdom of heaven",
+   "start": "MAT.5.3",
+   "end": "MAT.5.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.1",
+   "at": 507,
+   "text": "Blessed are the meek, for they shall inherit the earth",
+   "start": "MAT.5.5",
+   "end": "MAT.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.1",
+   "at": 625,
+   "text": "Blessed are they which are persecuted for righteousness’ sake, for theirs is the kingdom of heaven",
+   "start": "MAT.5.10",
+   "end": "MAT.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.3",
+   "at": 168,
+   "text": "Blessed are the peacemakers, for they shall be called the children of God",
+   "start": "MAT.5.9",
+   "end": "MAT.5.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.3",
+   "at": 433,
+   "text": "Blessed are the poor in spirit, for theirs is the kingdom of heaven",
+   "start": "MAT.5.3",
+   "end": "MAT.5.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.3",
+   "at": 509,
+   "text": "Blessed are they which are persecuted for righteousness’ sake, for theirs is the kingdom of heaven",
+   "start": "MAT.5.10",
+   "end": "MAT.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.3",
+   "at": 630,
+   "text": "Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword",
+   "start": "ROM.8.35",
+   "end": "ROM.8.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.4",
+   "at": 1500,
+   "text": "Blessed are they which do hunger and thirst after righteousness",
+   "start": "MAT.5.6",
+   "end": "MAT.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.6",
+   "at": 144,
+   "text": "Rejoice and be exceeding glad: for great is your reward in heaven",
+   "start": "MAT.5.12",
+   "end": "MAT.5.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.11.6",
+   "at": 820,
+   "text": "and hope maketh not ashamed; because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us",
+   "start": "ROM.5.5",
+   "end": "ROM.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.14.1",
+   "at": 775,
+   "text": "Neither do men light a candle and put it under a bushel",
+   "start": "MAT.5.15",
+   "end": "MAT.5.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.14.2",
+   "at": 303,
+   "text": "For with what measure ye mete, it shall be measured to you again",
+   "start": "LUK.6.38",
+   "end": "LUK.6.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.14.2",
+   "at": 1360,
+   "text": "So fight I, not as one that beateth the air",
+   "start": "1CO.9.26",
+   "end": "1CO.9.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.14.2",
+   "at": 1405,
+   "text": "but I keep under my body, and bring it into subjection, lest that by any means, when I",
+   "start": "1CO.9.27",
+   "end": "1CO.9.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.16.1",
+   "at": 416,
+   "text": "If I yet pleased men, I should not be the servant of Christ",
+   "start": "GAL.1.10",
+   "end": "GAL.1.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.16.1",
+   "at": 722,
+   "text": "But let every man prove his own work, and then shall he have rejoicing in himself alone, and not in another",
+   "start": "GAL.6.4",
+   "end": "GAL.6.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.16.1",
+   "at": 1482,
+   "text": "and glorified God, which had given such power unto men",
+   "start": "MAT.9.8",
+   "end": "MAT.9.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.16.1",
+   "at": 1582,
+   "text": "But they had heard only, that he which persecuted us in times past now preacheth the faith which once he destroyed",
+   "start": "GAL.1.23",
+   "end": "GAL.1.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.17.2",
+   "at": 448,
+   "text": "Verily I say unto you, Till heaven and earth pass, one",
+   "start": "MAT.5.18",
+   "end": "MAT.5.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.17.2",
+   "at": 1240,
+   "text": "Whosoever, therefore, shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.17.2",
+   "at": 1623,
+   "text": "shall be called the least in the kingdom of heaven",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.17.3",
+   "at": 143,
+   "text": "shall be called great in the kingdom of heaven.” But",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.20.1",
+   "at": 1053,
+   "text": "the same shall be called great in the kingdom of heaven",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.20.1",
+   "at": 1448,
+   "text": "least commandments, and shall teach men so, shall be called",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.20.2",
+   "at": 460,
+   "text": "shall be called least in the kingdom of heaven; but whosoever shall",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.21.1",
+   "at": 41,
+   "text": "that it was said to them of old time, Thou shalt not",
+   "start": "MAT.5.33",
+   "end": "MAT.5.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.21.1",
+   "at": 167,
+   "text": "say unto you, that whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of the",
+   "start": "MAT.5.22",
+   "end": "MAT.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.23.1",
+   "at": 149,
+   "text": "leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift",
+   "start": "MAT.5.24",
+   "end": "MAT.5.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.23.2",
+   "at": 912,
+   "text": "the temple of God is holy, which temple ye are",
+   "start": "1CO.3.17",
+   "end": "1CO.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.23.3",
+   "at": 823,
+   "text": "are the poor in spirit: for theirs is the kingdom of heaven",
+   "start": "MAT.5.3",
+   "end": "MAT.5.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.25.1",
+   "at": 144,
+   "text": "thee to the judge, and the judge deliver thee to the officer, and",
+   "start": "LUK.12.58",
+   "end": "LUK.12.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.25.1",
+   "at": 236,
+   "text": "Verily I say unto thee, thou shalt by no means come out thence, till thou hast paid the uttermost farthing",
+   "start": "MAT.5.26",
+   "end": "MAT.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.25.1",
+   "at": 377,
+   "text": "For the Father judgeth no man, but hath committed all judgment unto the Son",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.26.1",
+   "at": 1376,
+   "text": "For He must reign, till He hath put all enemies under His feet",
+   "start": "1CO.15.25",
+   "end": "1CO.15.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.26.2",
+   "at": 278,
+   "text": "Thou shalt by no means come out thence, till thou",
+   "start": "LUK.12.59",
+   "end": "LUK.12.59",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.26.5",
+   "at": 284,
+   "text": "for “God resisteth the proud, but giveth grace to the humble",
+   "start": "1PE.5.5",
+   "end": "1PE.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.26.5",
+   "at": 476,
+   "text": "For if, when we were enemies, we were reconciled to God by the death of His Son, much more, being reconciled, we shall be saved by His life",
+   "start": "ROM.5.10",
+   "end": "ROM.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.26.5",
+   "at": 1514,
+   "text": "If I ascend up into heaven, Thou art there; if I make my bed in hell, behold, Thou art there",
+   "start": "PSA.139.8",
+   "end": "PSA.139.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.26.5",
+   "at": 1608,
+   "text": "If I take the wings of the morning, and dwell in the uttermost parts of",
+   "start": "PSA.139.9",
+   "end": "PSA.139.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.26.5",
+   "at": 1689,
+   "text": "even there shall Thy hand lead me, and Thy right hand shall hold me",
+   "start": "PSA.139.10",
+   "end": "PSA.139.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.1",
+   "at": 95,
+   "text": "say unto you, that whosoever looketh on a woman to lust after her, hath committed adultery with her already in his heart",
+   "start": "MAT.5.28",
+   "end": "MAT.5.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.5",
+   "at": 798,
+   "text": "O wretched man that I am! who shall deliver me from the body of this death",
+   "start": "ROM.7.24",
+   "end": "ROM.7.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 55,
+   "text": "said to them of old time, Thou shalt not forswear thyself, but shalt perform unto the Lord thine",
+   "start": "MAT.5.33",
+   "end": "MAT.5.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 158,
+   "text": "But I say unto you, Swear not at all; neither by heaven, for it is God’s throne",
+   "start": "MAT.5.34",
+   "end": "MAT.5.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 239,
+   "text": "nor by the earth, for it is His footstool; neither by Jerusalem, for it is the city of the great King",
+   "start": "MAT.5.35",
+   "end": "MAT.5.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 342,
+   "text": "Neither shalt thou swear by thy head, because thou canst not make one hair white or black",
+   "start": "MAT.5.36",
+   "end": "MAT.5.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 433,
+   "text": "But let your communication be Yea, yea; Nay, nay: for whatsoever is more than these cometh of evil",
+   "start": "MAT.5.37",
+   "end": "MAT.5.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 1057,
+   "text": "Now the things which I write unto you, behold, before God I lie not",
+   "start": "GAL.1.20",
+   "end": "GAL.1.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 1158,
+   "text": "of our Lord Jesus Christ, which is blessed for evermore, knoweth that I lie not",
+   "start": "2CO.11.31",
+   "end": "2CO.11.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.27.6",
+   "at": 1283,
+   "text": "For God is my witness, whom I serve with my spirit in the gospel of His Son, that without ceasing I make mention of you always in my prayers",
+   "start": "ROM.1.9",
+   "end": "ROM.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.28.2",
+   "at": 749,
+   "text": "The wife hath not power of her own body, but the husband; and likewise also the husband hath not power of his own body, but the wife",
+   "start": "1CO.7.4",
+   "end": "1CO.7.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.29.1",
+   "at": 60,
+   "text": "eye offend thee, pluck it out, and cast it from thee",
+   "start": "MAT.18.9",
+   "end": "MAT.18.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.29.1",
+   "at": 91,
+   "text": "and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should",
+   "start": "MAT.5.30",
+   "end": "MAT.5.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.29.1",
+   "at": 1060,
+   "text": "and cast it from thee. For it is profitable for thee, that one of",
+   "start": "MAT.5.30",
+   "end": "MAT.5.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.29.2",
+   "at": 84,
+   "text": "If thy right hand offend thee, cut it off, and cast it from thee: for it is profitable for thee that one of thy members should perish, and not that thy whole body should",
+   "start": "MAT.5.30",
+   "end": "MAT.5.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.1",
+   "at": 234,
+   "text": "shall put away his wife, saving for the cause of fornication, causeth her to commit adultery: and whosoever shall marry her that is",
+   "start": "MAT.5.32",
+   "end": "MAT.5.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.2",
+   "at": 174,
+   "text": "And unto the married I command, yet not I, but the Lord, Let not the wife depart from her husband",
+   "start": "1CO.7.10",
+   "end": "1CO.7.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.2",
+   "at": 273,
+   "text": "but and if she depart, let her remain unmarried, or be reconciled to her husband: and let not the husband put away his wife",
+   "start": "1CO.7.11",
+   "end": "1CO.7.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.2",
+   "at": 1449,
+   "text": "they that have wives be as though they had none",
+   "start": "1CO.7.29",
+   "end": "1CO.7.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.3",
+   "at": 223,
+   "text": "If any man come to me, and hate not his father, and mother, and wife, and children, and brethren, and sisters, yea, and his own life also, he cannot be my disciple",
+   "start": "LUK.14.26",
+   "end": "LUK.14.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.3",
+   "at": 1491,
+   "text": "there is neither Jew nor Greek, there is neither bond nor free, there is neither male nor female",
+   "start": "GAL.3.28",
+   "end": "GAL.3.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.3",
+   "at": 1651,
+   "text": "For in the resurrection they neither marry, nor are given in marriage, but are as the angels of God in heaven",
+   "start": "MAT.22.30",
+   "end": "MAT.22.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.7",
+   "at": 727,
+   "text": "yet not I, but the Lord, Let not the wife depart from her husband",
+   "start": "1CO.7.10",
+   "end": "1CO.7.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.7",
+   "at": 794,
+   "text": "but and if she depart, let her remain unmarried, or be reconciled to her husband",
+   "start": "1CO.7.11",
+   "end": "1CO.7.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.8",
+   "at": 747,
+   "text": "The wife hath not power of her own body, but the husband",
+   "start": "1CO.7.4",
+   "end": "1CO.7.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.8",
+   "at": 858,
+   "text": "And likewise also the husband hath not power of his own body, but the wife",
+   "start": "1CO.7.4",
+   "end": "1CO.7.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.9",
+   "at": 493,
+   "text": "If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away",
+   "start": "1CO.7.12",
+   "end": "1CO.7.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.9",
+   "at": 968,
+   "text": "If any brother hath a wife that believeth not, and she be pleased to dwell with him, let him not put her away",
+   "start": "1CO.7.12",
+   "end": "1CO.7.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.9",
+   "at": 1079,
+   "text": "And the woman which hath an husband that believeth not, and if he be pleased to dwell with her, let her not put",
+   "start": "1CO.7.13",
+   "end": "1CO.7.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.10",
+   "at": 768,
+   "text": "But I speak this by permission, and not of commandment",
+   "start": "1CO.7.6",
+   "end": "1CO.7.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.11",
+   "at": 239,
+   "text": "put away his wife, saving for the cause of fornication",
+   "start": "MAT.5.32",
+   "end": "MAT.5.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.11",
+   "at": 775,
+   "text": "the unbelieving husband is sanctified in the wife, and the unbelieving wife is sanctified in the brother",
+   "start": "1CO.7.14",
+   "end": "1CO.7.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.11",
+   "at": 1174,
+   "text": "Else were your children unclean; but now are they holy",
+   "start": "1CO.7.14",
+   "end": "1CO.7.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.31.11",
+   "at": 1645,
+   "text": "Whatsoever thou spendest more, when I come again, I will repay thee",
+   "start": "LUK.10.35",
+   "end": "LUK.10.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.32.1",
+   "at": 813,
+   "text": "For wherein thou judgest another, thou condemnest thyself; for thou that judgest doest the same things",
+   "start": "ROM.2.1",
+   "end": "ROM.2.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.34.1",
+   "at": 1267,
+   "text": "His footstool. “Neither by Jerusalem, for it is the city of the great King",
+   "start": "MAT.5.35",
+   "end": "MAT.5.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.34.2",
+   "at": 1166,
+   "text": "all things, yet he himself is judged of no man",
+   "start": "1CO.2.15",
+   "end": "1CO.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.34.4",
+   "at": 503,
+   "text": "are they which do hunger and thirst after righteousness: for they shall be filled",
+   "start": "MAT.5.6",
+   "end": "MAT.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.1",
+   "at": 122,
+   "text": "I say unto you, that ye resist not evil; but whosoever shall smite thee on thy right cheek, turn to him the other also",
+   "start": "MAT.5.39",
+   "end": "MAT.5.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.1",
+   "at": 242,
+   "text": "And if any man will sue thee at the law, and take away thy coat",
+   "start": "MAT.5.40",
+   "end": "MAT.5.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.1",
+   "at": 358,
+   "text": "And whosoever shall compel thee to go a mile, go with him twain",
+   "start": "MAT.5.41",
+   "end": "MAT.5.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.1",
+   "at": 423,
+   "text": "Give to him that asketh thee, and from him that would borrow of thee turn not thou away",
+   "start": "MAT.5.42",
+   "end": "MAT.5.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.2",
+   "at": 43,
+   "text": "Ye have heard that it hath been said, Thou shalt love thy neighbour, and hate thine enemy",
+   "start": "MAT.5.43",
+   "end": "MAT.5.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.2",
+   "at": 149,
+   "text": "you, Love your enemies, do good to them that hate you, and pray for them which",
+   "start": "MAT.5.44",
+   "end": "MAT.5.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.2",
+   "at": 243,
+   "text": "that ye may be the children of your Father which is in",
+   "start": "MAT.5.45",
+   "end": "MAT.5.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.2",
+   "at": 324,
+   "text": "His sun to rise on the evil and on the good, and sendeth rain on the just and on the unjust",
+   "start": "MAT.5.45",
+   "end": "MAT.5.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.2",
+   "at": 417,
+   "text": "For if ye love them which love you, what reward have ye? Do not even the publicans the same",
+   "start": "MAT.5.46",
+   "end": "MAT.5.46",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.38.2",
+   "at": 510,
+   "text": "And if ye salute your brethren only, what do ye more than others? Do not even the Gentiles the",
+   "start": "MAT.5.47",
+   "end": "MAT.5.47",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.39.3",
+   "at": 319,
+   "text": "For ye suffer, if a man bring you into bondage, if a man devour you, if a man take of you, if a man exalt himself, if a man smite you on the face",
+   "start": "2CO.11.20",
+   "end": "2CO.11.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.39.4",
+   "at": 1243,
+   "text": "I wist not, brethren, that he was the high priest; for it is written, Thou",
+   "start": "ACT.23.5",
+   "end": "ACT.23.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.39.5",
+   "at": 908,
+   "text": "witness of the evil; but if well, why smitest thou me",
+   "start": "JHN.18.23",
+   "end": "JHN.18.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.1",
+   "at": 757,
+   "text": "Love your enemies, do good to them that hate you",
+   "start": "LUK.6.27",
+   "end": "LUK.6.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.1",
+   "at": 1052,
+   "text": "things worthy of stripes, shall be beaten with few stripes",
+   "start": "LUK.12.48",
+   "end": "LUK.12.48",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.4",
+   "at": 230,
+   "text": "to Satan for the destruction of the flesh, “that the spirit may be saved",
+   "start": "1CO.5.5",
+   "end": "1CO.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.5",
+   "at": 544,
+   "text": "Let his children be fatherless, and his wife a widow",
+   "start": "PSA.109.9",
+   "end": "PSA.109.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.8",
+   "at": 87,
+   "text": "If any man see his brother sin a sin which is not unto death, he shall ask, and",
+   "start": "1JN.5.16",
+   "end": "1JN.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.8",
+   "at": 216,
+   "text": "not unto death. There is a sin unto death: I do not say that he shall pray for it",
+   "start": "1JN.5.16",
+   "end": "1JN.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.8",
+   "at": 766,
+   "text": "For the unbelieving husband is sanctified in the wife, and the unbelieving wife is sanctified in the brother",
+   "start": "1CO.7.14",
+   "end": "1CO.7.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.8",
+   "at": 1074,
+   "text": "But if the unbelieving depart, let him depart: a brother or a sister is not under bondage in such cases",
+   "start": "1CO.7.15",
+   "end": "1CO.7.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.9",
+   "at": 58,
+   "text": "Father, forgive them; for they know not what they do",
+   "start": "LUK.23.34",
+   "end": "LUK.23.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.9",
+   "at": 779,
+   "text": "Alexander the coppersmith did me much evil: the Lord will reward him according to his works",
+   "start": "2TI.4.14",
+   "end": "2TI.4.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.9",
+   "at": 872,
+   "text": "Of whom be thou ware also; for he hath greatly withstood our words",
+   "start": "2TI.4.15",
+   "end": "2TI.4.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.9",
+   "at": 1014,
+   "text": "no man stood with me, but all men forsook me: I pray God that it may not be laid to their charge",
+   "start": "2TI.4.16",
+   "end": "2TI.4.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.10",
+   "at": 532,
+   "text": "I have sinned, in that I have betrayed the innocent blood",
+   "start": "MAT.27.4",
+   "end": "MAT.27.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.11",
+   "at": 539,
+   "text": "If they have called the Master of the house Beelzebub, how much more shall they call them of His household",
+   "start": "MAT.10.25",
+   "end": "MAT.10.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.11",
+   "at": 1004,
+   "text": "And whosoever speaketh a word against the Son of man, it shall be forgiven him; but whosoever speaketh",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.11",
+   "at": 1114,
+   "text": "against the Holy Ghost, it shall not be forgiven him, neither in this world, neither in the world to come",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.11",
+   "at": 1685,
+   "text": "neither in this world nor in the world to come",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.12",
+   "at": 175,
+   "text": "Either make the tree good, and his fruit good; or else make the tree corrupt, and his fruit corrupt",
+   "start": "MAT.12.33",
+   "end": "MAT.12.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.14",
+   "at": 1010,
+   "text": "So fight I, not as one that beateth the air",
+   "start": "1CO.9.26",
+   "end": "1CO.9.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.5.44.14",
+   "at": 1055,
+   "text": "but I keep under my body, and bring it into subjection",
+   "start": "1CO.9.27",
+   "end": "1CO.9.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.3",
+   "at": 510,
+   "text": "Ye are the light of the world. A city that is set on an hill cannot be hid",
+   "start": "MAT.5.14",
+   "end": "MAT.5.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.3",
+   "at": 586,
+   "text": "Neither do men light a candle, and put it under a bushel, but on a candlestick; and it giveth light unto all that are in the house",
+   "start": "MAT.5.15",
+   "end": "MAT.5.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.3",
+   "at": 718,
+   "text": "Let your light so shine before men, that they may see your good works",
+   "start": "MAT.5.16",
+   "end": "MAT.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.4",
+   "at": 31,
+   "text": "If I yet pleased men, I should not be the servant of Christ",
+   "start": "GAL.1.10",
+   "end": "GAL.1.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.4",
+   "at": 156,
+   "text": "even as I also please all men in all things",
+   "start": "1CO.10.33",
+   "end": "1CO.10.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.4",
+   "at": 1417,
+   "text": "Not because I desire a gift, but I desire fruit",
+   "start": "PHP.4.17",
+   "end": "PHP.4.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.6",
+   "at": 362,
+   "text": "Therefore, when thou doest thine alms, do not sound a trumpet before thee, as the hypocrites do in the synagogues and in the streets, that they may have glory of men",
+   "start": "MAT.6.2",
+   "end": "MAT.6.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.1.6",
+   "at": 1055,
+   "text": "let not thy left hand know what thy right hand doeth",
+   "start": "MAT.6.3",
+   "end": "MAT.6.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.2.3",
+   "at": 1786,
+   "text": "be in secret; and thy Father, who seeth in secret, shall",
+   "start": "MAT.6.4",
+   "end": "MAT.6.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.3.1",
+   "at": 1170,
+   "text": "If thine enemy be hungry, give him bread to eat; and if he be thirsty, give him water to drink",
+   "start": "PRO.25.21",
+   "end": "PRO.25.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.5.3",
+   "at": 53,
+   "text": "as the heathen do; for they think that they shall be heard for their much speaking",
+   "start": "MAT.6.7",
+   "end": "MAT.6.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.1",
+   "at": 224,
+   "text": "art in heaven, Hallowed be Thy name. Thy kingdom come. Thy will be done",
+   "start": "LUK.11.2",
+   "end": "LUK.11.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.1",
+   "at": 261,
+   "text": "Thy kingdom come. Thy will be done on earth, as it is in heaven",
+   "start": "MAT.6.10",
+   "end": "MAT.6.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.1",
+   "at": 360,
+   "text": "And forgive us our debts, as we forgive our debtors",
+   "start": "MAT.6.12",
+   "end": "MAT.6.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.1",
+   "at": 413,
+   "text": "And bring us not into temptation, but deliver us from evil",
+   "start": "MAT.6.13",
+   "end": "MAT.6.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.2",
+   "at": 293,
+   "text": "I have nourished and brought up children, and they have rebelled against me",
+   "start": "ISA.1.2",
+   "end": "ISA.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.2",
+   "at": 388,
+   "text": "I have said, Ye are gods; and all of you are children of the Most High",
+   "start": "PSA.82.6",
+   "end": "PSA.82.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.2",
+   "at": 478,
+   "text": "If then I be a Father, where is mine honour? and if I be a Master, where is my fear",
+   "start": "MAL.1.6",
+   "end": "MAL.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.2",
+   "at": 857,
+   "text": "To them gave He power to become the sons of God",
+   "start": "JHN.1.12",
+   "end": "JHN.1.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.2",
+   "at": 939,
+   "text": "The heir, as long as he is a child, differeth nothing from a servant",
+   "start": "GAL.4.1",
+   "end": "GAL.4.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.2",
+   "at": 1031,
+   "text": "have received the Spirit of adoption, “whereby we cry, Abba, Father",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.5",
+   "at": 643,
+   "text": "The Lord is nigh unto them that are of a broken heart",
+   "start": "PSA.34.19",
+   "end": "PSA.34.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.5",
+   "at": 936,
+   "text": "For the temple of God is holy, which temple ye are",
+   "start": "1CO.3.17",
+   "end": "1CO.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.9.7",
+   "at": 730,
+   "text": "In Judah is God known; His name is great in Israel",
+   "start": "PSA.76.2",
+   "end": "PSA.76.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.2",
+   "at": 89,
+   "text": "Thy will be done, as in heaven so in earth",
+   "start": "LUK.11.2",
+   "end": "LUK.11.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.2",
+   "at": 605,
+   "text": "Glory to God in the highest, and on earth peace to men of",
+   "start": "LUK.2.14",
+   "end": "LUK.2.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.2",
+   "at": 1169,
+   "text": "My meat is to do the will of Him that",
+   "start": "JHN.4.34",
+   "end": "JHN.4.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.2",
+   "at": 1237,
+   "text": "not to do mine own will, but the will of Him that",
+   "start": "JHN.6.38",
+   "end": "JHN.6.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.2",
+   "at": 1350,
+   "text": "For whosoever shall do the will of God, the same is my brother, and sister, and mother",
+   "start": "MRK.3.35",
+   "end": "MRK.3.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.4",
+   "at": 212,
+   "text": "With the mind I myself serve the law of God, but with the flesh the law of sin",
+   "start": "ROM.7.25",
+   "end": "ROM.7.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.4",
+   "at": 1118,
+   "text": "is present with me; but how to perform that which is good I find not",
+   "start": "ROM.7.18",
+   "end": "ROM.7.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.10.5",
+   "at": 410,
+   "text": "Thy will be done as in heaven so in earth",
+   "start": "LUK.11.2",
+   "end": "LUK.11.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.11.1",
+   "at": 1097,
+   "text": "Seek ye first the kingdom of God, and His righteousness; and all these things shall be added unto you",
+   "start": "MAT.6.33",
+   "end": "MAT.6.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.11.7",
+   "at": 738,
+   "text": "Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.11.7",
+   "at": 1402,
+   "text": "I see another law in my members, warring against the law of my mind;” and",
+   "start": "ROM.7.23",
+   "end": "ROM.7.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.11.7",
+   "at": 1518,
+   "text": "O wretched man that I am! who shall deliver me from the body of this death",
+   "start": "ROM.7.24",
+   "end": "ROM.7.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.1",
+   "at": 195,
+   "text": "Thou shalt by no means come out thence, till thou hast paid the uttermost farthing",
+   "start": "MAT.5.26",
+   "end": "MAT.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.1",
+   "at": 869,
+   "text": "If any man will sue thee at the law, and take away thy coat, let him have thy cloak also",
+   "start": "MAT.5.40",
+   "end": "MAT.5.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.5",
+   "at": 768,
+   "text": "prove) him, for He Himself knew what He would do",
+   "start": "JHN.6.6",
+   "end": "JHN.6.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.6",
+   "at": 1377,
+   "text": "The heaven is my throne, and the earth is my footstool",
+   "start": "ISA.66.1",
+   "end": "ISA.66.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.6",
+   "at": 1497,
+   "text": "Swear not at all: neither by heaven, for it is God’s throne",
+   "start": "MAT.5.34",
+   "end": "MAT.5.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.7",
+   "at": 117,
+   "text": "For when the Gentiles, which have not the law, do by nature the things contained in the law, these, having not the law, are a law unto themselves",
+   "start": "ROM.2.14",
+   "end": "ROM.2.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.7",
+   "at": 270,
+   "text": "show the work of the law written in their hearts, their conscience also bearing",
+   "start": "ROM.2.15",
+   "end": "ROM.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.8",
+   "at": 402,
+   "text": "Thou fool, this night thy soul shall be required of thee: then whose shall those things be which thou hast provided",
+   "start": "LUK.12.20",
+   "end": "LUK.12.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.8",
+   "at": 880,
+   "text": "Behold, Satan hath desired to have you, that he may sift you as wheat",
+   "start": "LUK.22.31",
+   "end": "LUK.22.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.8",
+   "at": 975,
+   "text": "But I have prayed for thee, that thy faith fail not.” And when",
+   "start": "LUK.22.32",
+   "end": "LUK.22.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.9",
+   "at": 834,
+   "text": "There hath no temptation taken you but such as is common to man",
+   "start": "1CO.10.13",
+   "end": "1CO.10.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.12.9",
+   "at": 933,
+   "text": "But God is faithful, who will not suffer you to be tempted above that ye are able; but will with the temptation also make a way to escape, that ye may be able to bear it",
+   "start": "1CO.10.13",
+   "end": "1CO.10.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.14.1",
+   "at": 642,
+   "text": "But if ye forgive not men their trespasses, neither will your Father forgive your trespasses",
+   "start": "MAT.6.15",
+   "end": "MAT.6.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.16.4",
+   "at": 26,
+   "text": "make you clean; put away the evil of your doings from before mine eyes",
+   "start": "ISA.1.16",
+   "end": "ISA.1.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.16.4",
+   "at": 199,
+   "text": "with open face beholding as in a glass the glory of the Lord, are changed into the same image",
+   "start": "2CO.3.18",
+   "end": "2CO.3.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.16.4",
+   "at": 902,
+   "text": "the end of the commandment is charity out of a pure heart, and of a good conscience, and of faith unfeigned",
+   "start": "1TI.1.5",
+   "end": "1TI.1.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.19.1",
+   "at": 253,
+   "text": "but lay up for yourselves treasures in heaven, where neither moth nor rust doth corrupt, and where thieves do not break through nor steal",
+   "start": "MAT.6.20",
+   "end": "MAT.6.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.22.1",
+   "at": 233,
+   "text": "But if thine eye be evil, thy whole body shall be full of darkness. If, therefore, the light",
+   "start": "MAT.6.23",
+   "end": "MAT.6.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.22.1",
+   "at": 333,
+   "text": "that is in thee be darkness, how great is that darkness",
+   "start": "MAT.6.23",
+   "end": "MAT.6.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.22.1",
+   "at": 1130,
+   "text": "Mortify therefore your members which are upon the earth; fornication, uncleanness",
+   "start": "COL.3.5",
+   "end": "COL.3.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.24.1",
+   "at": 154,
+   "text": "For either he will hate the one, and love the other; or else he will",
+   "start": "LUK.16.13",
+   "end": "LUK.16.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.25.1",
+   "at": 60,
+   "text": "for your life, what ye shall eat; nor yet for your body, what ye shall put on",
+   "start": "LUK.12.22",
+   "end": "LUK.12.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.25.2",
+   "at": 650,
+   "text": "What is a man profited, if he shall gain the whole world, and lose his own soul",
+   "start": "MAT.16.26",
+   "end": "MAT.16.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.26.1",
+   "at": 330,
+   "text": "Which of you, by taking thought, can add one cubit unto his stature",
+   "start": "MAT.6.27",
+   "end": "MAT.6.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.28.1",
+   "at": 152,
+   "text": "how they grow; they toil not, neither do they spin",
+   "start": "LUK.12.27",
+   "end": "LUK.12.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.28.1",
+   "at": 204,
+   "text": "and yet I say unto you, that even Solomon in all his glory was not arrayed like one of these",
+   "start": "MAT.6.29",
+   "end": "MAT.6.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.28.1",
+   "at": 298,
+   "text": "Wherefore, if God so clothe the grass of the field, which to-day is, and to-morrow is cast into the oven; shall He not much more clothe you, O ye of little faith",
+   "start": "MAT.6.30",
+   "end": "MAT.6.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.1",
+   "at": 461,
+   "text": "Seek ye first the kingdom of God and His righteousness",
+   "start": "MAT.6.33",
+   "end": "MAT.6.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.3",
+   "at": 854,
+   "text": "Now concerning the collection for the saints, as I have given order to the",
+   "start": "1CO.16.1",
+   "end": "1CO.16.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.3",
+   "at": 972,
+   "text": "first day of the week let every one of you lay by him in store",
+   "start": "1CO.16.2",
+   "end": "1CO.16.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.3",
+   "at": 1107,
+   "text": "And when I come whomsoever ye shall approve by your letters, them will I send to bring your liberality unto Jerusalem",
+   "start": "1CO.16.3",
+   "end": "1CO.16.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.3",
+   "at": 1226,
+   "text": "And if it be meet that I go also, they shall go with me",
+   "start": "1CO.16.4",
+   "end": "1CO.16.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.3",
+   "at": 1283,
+   "text": "Now I will come unto you when I shall pass through Macedonia: for I",
+   "start": "1CO.16.5",
+   "end": "1CO.16.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.3",
+   "at": 1381,
+   "text": "And it may be that I will abide, yea, and winter with you, that ye may bring me on my journey whithersoever I go",
+   "start": "1CO.16.6",
+   "end": "1CO.16.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.3",
+   "at": 1495,
+   "text": "For I will not see you now by the way; but I trust to tarry a while with you, if the Lord permit",
+   "start": "1CO.16.7",
+   "end": "1CO.16.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.4",
+   "at": 154,
+   "text": "there stood up one of them named Agabus, and signified by the Spirit that there should be great dearth throughout all the world: which came to pass in the",
+   "start": "ACT.11.28",
+   "end": "ACT.11.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.4",
+   "at": 735,
+   "text": "Let him that stole steal no more: but rather let him labour, working with his hands the thing which is good, that he may have to give to him that needeth",
+   "start": "EPH.4.28",
+   "end": "EPH.4.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.4",
+   "at": 980,
+   "text": "Behold the fowls of the air; for they sow not, neither do they reap, nor gather into barns;” and",
+   "start": "MAT.6.26",
+   "end": "MAT.6.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.32.4",
+   "at": 1079,
+   "text": "Consider the lilies of the field, how they grow; they toil not, neither do they spin",
+   "start": "MAT.6.28",
+   "end": "MAT.6.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.1",
+   "at": 42,
+   "text": "saying, What shall we eat? or, What shall we drink? or, Wherewithal shall we be clothed",
+   "start": "MAT.6.31",
+   "end": "MAT.6.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.1",
+   "at": 132,
+   "text": "For after all these things do the Gentiles seek:) for your",
+   "start": "MAT.6.32",
+   "end": "MAT.6.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.1",
+   "at": 191,
+   "text": "Father knoweth that ye have need of all these things",
+   "start": "MAT.6.32",
+   "end": "MAT.6.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.1",
+   "at": 245,
+   "text": "But seek ye first the kingdom of God and His",
+   "start": "LUK.12.31",
+   "end": "LUK.12.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.1",
+   "at": 1227,
+   "text": "but seek ye first the kingdom of God and His",
+   "start": "LUK.12.31",
+   "end": "LUK.12.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.2",
+   "at": 473,
+   "text": "that they who preach the gospel should live of the gospel",
+   "start": "1CO.9.14",
+   "end": "1CO.9.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.2",
+   "at": 1654,
+   "text": "of the temple? and they which wait at the altar are partakers with the altar",
+   "start": "1CO.9.13",
+   "end": "1CO.9.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.2",
+   "at": 1732,
+   "text": "Even so hath the Lord ordained that they which preach the gospel should live of the gospel",
+   "start": "1CO.9.14",
+   "end": "1CO.9.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.3",
+   "at": 198,
+   "text": "Neither have I written these things, that it should be so done unto me: for it were better for me to die, than that any man should make my glorying void",
+   "start": "1CO.9.15",
+   "end": "1CO.9.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.4",
+   "at": 50,
+   "text": "I have a reward: but if against my will, a dispensation of the gospel is committed unto me",
+   "start": "1CO.9.17",
+   "end": "1CO.9.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.6",
+   "at": 461,
+   "text": "we glory in tribulations also; knowing that tribulation worketh patience",
+   "start": "ROM.5.3",
+   "end": "ROM.5.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.6.33.6",
+   "at": 581,
+   "text": "And hope maketh not ashamed, because the love of God is shed abroad in our hearts by the Holy Ghost which is given unto us",
+   "start": "ROM.5.5",
+   "end": "ROM.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.1",
+   "at": 345,
+   "text": "For with what judgment ye judge, ye shall be judged, and with what measure ye mete, it shall be measured to you again",
+   "start": "MAT.7.2",
+   "end": "MAT.7.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.1",
+   "at": 999,
+   "text": "For what have I to do to judge them also that are without? do not ye judge them that are within",
+   "start": "1CO.5.12",
+   "end": "1CO.5.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.1",
+   "at": 1435,
+   "text": "despise him that eateth not; and let not him which eateth not, judge him that eateth",
+   "start": "ROM.14.3",
+   "end": "ROM.14.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.1",
+   "at": 1568,
+   "text": "another man’s servant? to his own master he standeth or falleth",
+   "start": "ROM.14.4",
+   "end": "ROM.14.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.2",
+   "at": 369,
+   "text": "Therefore judge nothing before the time, until the Lord come, who both will bring to light the hidden things of darkness, and will make manifest the",
+   "start": "1CO.4.5",
+   "end": "1CO.4.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.2",
+   "at": 527,
+   "text": "of the hearts: and then shall every man have praise of God",
+   "start": "1CO.4.5",
+   "end": "1CO.4.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.2",
+   "at": 905,
+   "text": "will bring to light the hidden things of darkness, and will make manifest the counsels of the hearts",
+   "start": "1CO.4.5",
+   "end": "1CO.4.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.2",
+   "at": 1085,
+   "text": "beforehand, going before to judgment; and some men they follow after",
+   "start": "1TI.5.24",
+   "end": "1TI.5.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.2",
+   "at": 1514,
+   "text": "Likewise also the good works of some are manifest beforehand; and they that are otherwise cannot be hid",
+   "start": "1TI.5.25",
+   "end": "1TI.5.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.4",
+   "at": 44,
+   "text": "For with what judgment ye judge, ye shall be judged; and with what measure ye mete, it shall be measured to you again",
+   "start": "MAT.7.2",
+   "end": "MAT.7.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.1.5",
+   "at": 651,
+   "text": "For all they that take the sword shall perish with the sword",
+   "start": "MAT.26.52",
+   "end": "MAT.26.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.1",
+   "at": 644,
+   "text": "And why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye",
+   "start": "LUK.6.41",
+   "end": "LUK.6.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.2",
+   "at": 5,
+   "text": "Or how wilt thou say to thy brother, Let me pull out the mote out of thine eye; and, behold, a beam is in thine own eye",
+   "start": "MAT.7.4",
+   "end": "MAT.7.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.2",
+   "at": 126,
+   "text": "Thou hypocrite, first cast out the beam out of thine own eye; and then shalt thou see clearly to cast out the mote out of thy brother’s eye",
+   "start": "MAT.7.5",
+   "end": "MAT.7.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.3",
+   "at": 319,
+   "text": "Unto the Jews I became as a Jew, that I might gain the Jews; to them that are under the law, as under the law (not being",
+   "start": "1CO.9.20",
+   "end": "1CO.9.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.3",
+   "at": 440,
+   "text": "under the law), that I might gain them that are under the law",
+   "start": "1CO.9.20",
+   "end": "1CO.9.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.3",
+   "at": 503,
+   "text": "to them that are without law, as without law (being not without law to God, but under the law to Christ), that I might gain them that are without law",
+   "start": "1CO.9.21",
+   "end": "1CO.9.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.3",
+   "at": 654,
+   "text": "To the weak became I as weak, that I might gain the weak: I am made all things to all men, that I might",
+   "start": "1CO.9.22",
+   "end": "1CO.9.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.3",
+   "at": 1168,
+   "text": "I be free from all men, yet have I made myself servant unto all, that I might gain the more",
+   "start": "1CO.9.19",
+   "end": "1CO.9.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.3.3",
+   "at": 1479,
+   "text": "Brethren, ye have been called unto liberty; only use not liberty for an occasion to the flesh, but by love serve one another",
+   "start": "GAL.5.13",
+   "end": "GAL.5.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.6.1",
+   "at": 706,
+   "text": "I have yet many things to say unto you, but ye cannot bear them now",
+   "start": "JHN.16.12",
+   "end": "JHN.16.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.6.1",
+   "at": 810,
+   "text": "And I, brethren, could not speak unto you as unto spiritual, but as unto carnal, even as unto babes in Christ",
+   "start": "1CO.3.1",
+   "end": "1CO.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.6.1",
+   "at": 921,
+   "text": "I have fed you with milk, and not with meat: for hitherto ye were not able to bear it, neither yet now are ye able",
+   "start": "1CO.3.2",
+   "end": "1CO.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.6.6",
+   "at": 431,
+   "text": "Render therefore unto Cæsar the things which are Cæsar’s, and unto God the things that are God’s",
+   "start": "MAT.22.21",
+   "end": "MAT.22.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.7.1",
+   "at": 568,
+   "text": "Ask, and it shall be given you; seek, and ye shall find; knock, and it shall be opened unto you",
+   "start": "LUK.11.9",
+   "end": "LUK.11.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.8.1",
+   "at": 115,
+   "text": "Every one that asketh, receiveth; and he that seeketh, findeth; and to him that knocketh, it shall be opened",
+   "start": "LUK.11.10",
+   "end": "LUK.11.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.8.1",
+   "at": 643,
+   "text": "whom if his son ask bread, will he give him a stone",
+   "start": "MAT.7.9",
+   "end": "MAT.7.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.8.1",
+   "at": 663,
+   "text": "bread, will he give him a stone? Or if he ask a fish, will he",
+   "start": "LUK.11.11",
+   "end": "LUK.11.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.8.1",
+   "at": 745,
+   "text": "If ye then, being evil, know how to give good gifts unto your children, how much more shall your Father which is in",
+   "start": "MAT.7.11",
+   "end": "MAT.7.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.12.1",
+   "at": 285,
+   "text": "ye would that men should do to you, do ye",
+   "start": "LUK.6.31",
+   "end": "LUK.6.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.12.1",
+   "at": 467,
+   "text": "ye would that men should do to you, do ye",
+   "start": "LUK.6.31",
+   "end": "LUK.6.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.12.2",
+   "at": 737,
+   "text": "ye would that men should do to you, do ye",
+   "start": "LUK.6.31",
+   "end": "LUK.6.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.12.3",
+   "at": 1341,
+   "text": "are the pure in heart: for they shall see God",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.13.1",
+   "at": 512,
+   "text": "because strait is the gate, and narrow is the way, which leadeth unto life, and few there be that find it",
+   "start": "MAT.7.14",
+   "end": "MAT.7.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.13.1",
+   "at": 873,
+   "text": "Take my yoke upon you, and learn of me; for I am meek and lowly in heart",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.13.1",
+   "at": 947,
+   "text": "for my yoke is easy, and my burden is light",
+   "start": "MAT.11.30",
+   "end": "MAT.11.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.15.1",
+   "at": 734,
+   "text": "Do men gather grapes of thorns, or figs of thistles",
+   "start": "MAT.7.16",
+   "end": "MAT.7.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.15.1",
+   "at": 787,
+   "text": "Even so, every good tree bringeth forth good fruit; but a corrupt tree bringeth forth evil fruit",
+   "start": "MAT.7.17",
+   "end": "MAT.7.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.15.1",
+   "at": 885,
+   "text": "A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit",
+   "start": "MAT.7.18",
+   "end": "MAT.7.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.15.1",
+   "at": 979,
+   "text": "Every tree that bringeth not forth good fruit is hewn down, and cast into the fire",
+   "start": "MAT.7.19",
+   "end": "MAT.7.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.17.1",
+   "at": 714,
+   "text": "A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit",
+   "start": "MAT.7.18",
+   "end": "MAT.7.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.17.1",
+   "at": 1044,
+   "text": "A good tree cannot bring forth evil fruit, neither can a corrupt tree bring forth good fruit",
+   "start": "MAT.7.18",
+   "end": "MAT.7.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.17.3",
+   "at": 409,
+   "text": "Take heed that ye do not your righteousness before men, to be seen of them",
+   "start": "MAT.6.1",
+   "end": "MAT.6.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.17.4",
+   "at": 97,
+   "text": "Now the works of the flesh are manifest, which are these",
+   "start": "GAL.5.19",
+   "end": "GAL.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.17.4",
+   "at": 300,
+   "text": "envyings, murders, drunkenness, revellings, and such like: of the which I tell you before, as I have also told you in time past, that they which do such things shall not inherit the kingdom of God",
+   "start": "GAL.5.21",
+   "end": "GAL.5.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.17.4",
+   "at": 600,
+   "text": "But the fruit of the Spirit is love, joy, peace",
+   "start": "GAL.5.22",
+   "end": "GAL.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.17.4",
+   "at": 1017,
+   "text": "All things whatsoever ye would that men should do to you, do ye even so to them",
+   "start": "MAT.7.12",
+   "end": "MAT.7.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.21.1",
+   "at": 471,
+   "text": "in whom are hid all the treasures of wisdom and knowledge",
+   "start": "COL.2.3",
+   "end": "COL.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.21.2",
+   "at": 133,
+   "text": "No man speaking by the Spirit of God calleth Jesus accursed; and",
+   "start": "1CO.12.3",
+   "end": "1CO.12.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.21.2",
+   "at": 198,
+   "text": "no man can say that Jesus is the Lord, but by the Holy Ghost",
+   "start": "1CO.12.3",
+   "end": "1CO.12.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.21.2",
+   "at": 543,
+   "text": "say “that Jesus is the Lord, but by the Holy Ghost",
+   "start": "1CO.12.3",
+   "end": "1CO.12.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.21.3",
+   "at": 201,
+   "text": "can say that Jesus is the Lord, but by the Holy Ghost",
+   "start": "1CO.12.3",
+   "end": "1CO.12.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.22.1",
+   "at": 698,
+   "text": "unto them, I never knew you: depart from Me, ye that work iniquity",
+   "start": "MAT.7.23",
+   "end": "MAT.7.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.22.1",
+   "at": 1176,
+   "text": "that the unrighteous shall not inherit the kingdom of God",
+   "start": "1CO.6.9",
+   "end": "1CO.6.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.22.2",
+   "at": 559,
+   "text": "Then, if any man shall say unto you, Lo, here is Christ, or there; believe it not",
+   "start": "MAT.24.23",
+   "end": "MAT.24.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.22.2",
+   "at": 642,
+   "text": "For there shall arise false Christs, and false prophets, and shall show great signs and wonders",
+   "start": "MAT.24.24",
+   "end": "MAT.24.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.22.2",
+   "at": 1429,
+   "text": "And the servant of the Lord must not strive; but be gentle unto all men, apt to teach, patient",
+   "start": "2TI.2.24",
+   "end": "2TI.2.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.22.2",
+   "at": 1579,
+   "text": "if God peradventure will give them repentance to the acknowledging of the truth",
+   "start": "2TI.2.25",
+   "end": "2TI.2.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.22.2",
+   "at": 1684,
+   "text": "are the peacemakers: for they shall be called the children of God",
+   "start": "MAT.5.9",
+   "end": "MAT.5.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.24.1",
+   "at": 426,
+   "text": "The rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell not: for it was founded upon a rock",
+   "start": "MAT.7.25",
+   "end": "MAT.7.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.24.1",
+   "at": 1294,
+   "text": "And every one that heareth these sayings of Mine, and doeth them not, shall be",
+   "start": "MAT.7.26",
+   "end": "MAT.7.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.24.1",
+   "at": 1378,
+   "text": "unto a foolish man, which built his house upon the sand",
+   "start": "MAT.7.26",
+   "end": "MAT.7.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.24.1",
+   "at": 1435,
+   "text": "and the rain descended, and the floods came, and the winds blew, and beat upon that house; and it fell: and great was the fall of it",
+   "start": "MAT.7.27",
+   "end": "MAT.7.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.24.1",
+   "at": 1581,
+   "text": "to pass, when Jesus had ended these sayings, the people were astonished at His doctrine",
+   "start": "MAT.7.28",
+   "end": "MAT.7.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.24.1",
+   "at": 1670,
+   "text": "for He taught them as one having authority, and not as their scribes",
+   "start": "MAT.7.29",
+   "end": "MAT.7.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine-sermon-mount.MAT.7.24.2",
+   "at": 127,
+   "text": "The words of the Lord are pure words: as silver tried",
+   "start": "PSA.12.7",
+   "end": "PSA.12.7",
+   "found": "words",
+   "status": "detected"
+  }
+ ]
+}

@@ -309,6 +309,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-philippians.PHP.2.10.1",
+   "at": 525,
+   "text": "have not bowed the knee to the image of Baal",
+   "start": "ROM.11.4",
+   "end": "ROM.11.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-philippians.PHP.2.10.2",
    "at": 63,
    "text": "Romans 14:11",
@@ -378,6 +387,15 @@
    "start": "ISA.60.2",
    "end": "ISA.60.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-philippians.PHP.2.15.3",
+   "at": 696,
+   "text": "The Gentiles shall walk in thy light, and kings in the brightness of thy",
+   "start": "ISA.60.3",
+   "end": "ISA.60.3",
+   "found": "words",
    "status": "detected"
   },
   {

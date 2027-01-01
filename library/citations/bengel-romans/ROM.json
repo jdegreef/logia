@@ -3864,6 +3864,15 @@
    "status": "detected"
   },
   {
+   "in": "bengel-romans.ROM.4.6.1",
+   "at": 1199,
+   "text": "blessed is the man to whom the Lord hath not imputed sin",
+   "start": "ROM.4.8",
+   "end": "ROM.4.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bengel-romans.ROM.4.7-9.1",
    "at": 13,
    "text": "Ps. xxxii. 1",
@@ -7707,6 +7716,33 @@
    "status": "detected"
   },
   {
+   "in": "bengel-romans.ROM.8.31.2",
+   "at": 864,
+   "text": "His own Son, but delivered Him up for us all ... How shall He not also with Him",
+   "start": "ROM.8.32",
+   "end": "ROM.8.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "bengel-romans.ROM.8.31.2",
+   "at": 998,
+   "text": "WHO shall lay anything to the charge of God's elect",
+   "start": "ROM.8.33",
+   "end": "ROM.8.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "bengel-romans.ROM.8.31.2",
+   "at": 1810,
+   "text": "shall lay anything to the charge of God's elect",
+   "start": "ROM.8.33",
+   "end": "ROM.8.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bengel-romans.ROM.8.31.3",
    "at": 51,
    "text": "Isa. 1. 8, 9",
@@ -9129,6 +9165,24 @@
    "status": "detected"
   },
   {
+   "in": "bengel-romans.ROM.9.15.1",
+   "at": 992,
+   "text": "and I will proclaim the name of the Lord before",
+   "start": "EXO.33.19",
+   "end": "EXO.33.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "bengel-romans.ROM.9.15.1",
+   "at": 1061,
+   "text": "And will be gracious, to whom I will be gracious, and will",
+   "start": "EXO.33.19",
+   "end": "EXO.33.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bengel-romans.ROM.9.15.2",
    "at": 1235,
    "text": "xiii. 7",
@@ -10323,6 +10377,15 @@
    "start": "1KI.19.14",
    "end": "1KI.19.14",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bengel-romans.ROM.11.2-3.1",
+   "at": 307,
+   "text": "The children of Israel have forsaken Thy covenant, thrown down Thine altars, and slain Thy prophets with the sword, and I, even I only, am left, and they seek my life to take it away",
+   "start": "1KI.19.10",
+   "end": "1KI.19.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -14040,6 +14103,15 @@
    "start": "PHP.3.19",
    "end": "PHP.3.19",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bengel-romans.ROM.16.19.1",
+   "at": 700,
+   "text": "they are wise to do evil, but to do good they have no knowledge",
+   "start": "JER.4.22",
+   "end": "JER.4.22",
+   "found": "words",
    "status": "detected"
   },
   {

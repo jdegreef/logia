@@ -75,6 +75,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-2corinthians.2CO.6.16.1",
+   "at": 444,
+   "text": "And I will be to them a God, and they shall be to me a people",
+   "start": "HEB.8.10",
+   "end": "HEB.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-2corinthians.2CO.6.17.1",
    "at": 124,
    "text": "Isaiah lii, 11",
@@ -135,6 +144,15 @@
    "start": "2CO.12.6",
    "end": "2CO.12.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-2corinthians.2CO.12.2.1",
+   "at": 158,
+   "text": "Whether in the body or out of the body I know not",
+   "start": "2CO.12.3",
+   "end": "2CO.12.3",
+   "found": "words",
    "status": "detected"
   }
  ]

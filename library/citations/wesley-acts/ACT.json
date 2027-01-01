@@ -66,12 +66,30 @@
    "status": "detected"
   },
   {
+   "in": "wesley-acts.ACT.5.1.1",
+   "at": 76,
+   "text": "that believed were of one heart and of one soul",
+   "start": "ACT.4.32",
+   "end": "ACT.4.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-acts.ACT.7.16.1",
    "at": 498,
    "text": "Gen. xxiii, 1-20",
    "start": "GEN.23.1",
    "end": "GEN.23.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.16.1",
+   "at": 1185,
+   "text": "So Jacob went down into Egypt and died, he and our fathers",
+   "start": "ACT.7.15",
+   "end": "ACT.7.15",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -147,6 +165,24 @@
    "status": "detected"
   },
   {
+   "in": "wesley-acts.ACT.7.58.1",
+   "at": 42,
+   "text": "at the feet of a young man, whose name was Saul",
+   "start": "ACT.7.57",
+   "end": "ACT.7.57",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.7.59.1",
+   "at": 4,
+   "text": "And they stoned Stephen, invoking and saying, Lord Jesus, receive my spirit",
+   "start": "ACT.7.58",
+   "end": "ACT.7.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-acts.ACT.8.21.1",
    "at": 610,
    "text": "Phil. ii, 25-27",
@@ -216,6 +252,24 @@
    "start": "MAT.4.10",
    "end": "MAT.4.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.10.38.1",
+   "at": 416,
+   "text": "The disciples were filled with joy, and with the Holy Ghost",
+   "start": "ACT.13.52",
+   "end": "ACT.13.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-acts.ACT.10.47.1",
+   "at": 473,
+   "text": "and ye shall receive the gift of the Holy Ghost",
+   "start": "ACT.2.38",
+   "end": "ACT.2.38",
+   "found": "words",
    "status": "detected"
   },
   {

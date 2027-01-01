@@ -102,6 +102,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.1.4.1",
+   "at": 209,
+   "text": "For out of much affliction and anguish of heart I wrote unto you with many tears",
+   "start": "2CO.2.4",
+   "end": "2CO.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.1.5.1",
    "at": 0,
    "text": "Ver. 5",
@@ -174,6 +183,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.1.8.1",
+   "at": 88,
+   "text": "And this I pray, that your love may abound yet more and more in knowledge and all discernment",
+   "start": "PHP.1.9",
+   "end": "PHP.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.8.1",
+   "at": 183,
+   "text": "that ye may approve the things that are excellent; that ye may be sincere and void of",
+   "start": "PHP.1.10",
+   "end": "PHP.1.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.8.1",
+   "at": 301,
+   "text": "being filled with the fruits of righteousness, which are through Jesus Christ, unto the glory and praise of God",
+   "start": "PHP.1.11",
+   "end": "PHP.1.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.1.9-10.1",
    "at": 0,
    "text": "Ver. 9",
@@ -207,6 +243,15 @@
    "start": "MAT.5.29",
    "end": "MAT.5.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.9-10.2",
+   "at": 123,
+   "text": "eye causeth thee to stumble, pluck it out, and cast it from thee",
+   "start": "MAT.18.9",
+   "end": "MAT.18.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -273,6 +318,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.1.18-19.1",
+   "at": 168,
+   "text": "according to my earnest expectation and hope, that in nothing shall I be put to shame, but that with all boldness, as always, so now also Christ shall be magnified in my body, whether by life, or by death",
+   "start": "PHP.1.20",
+   "end": "PHP.1.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.1.18-19.2",
    "at": 576,
    "text": "2 Tim. iv. 16",
@@ -318,12 +372,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.1.19.1",
+   "at": 627,
+   "text": "Branded in their own conscience as with a hot iron",
+   "start": "1TI.4.2",
+   "end": "1TI.4.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.1.20.1",
    "at": 767,
    "text": "2 Cor. i. 9",
    "start": "2CO.1.9",
    "end": "2CO.1.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.20.2",
+   "at": 224,
+   "text": "And having this confidence I know that I shall abide, yea and abide with you all",
+   "start": "PHP.1.25",
+   "end": "PHP.1.25",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -426,6 +498,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.1.22.1",
+   "at": 752,
+   "text": "which I now live in the flesh, I live in faith",
+   "start": "GAL.2.20",
+   "end": "GAL.2.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.1",
+   "at": 149,
+   "text": "yet to abide in the flesh is more needful for your sake",
+   "start": "PHP.1.24",
+   "end": "PHP.1.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.1",
+   "at": 206,
+   "text": "And having this confidence, I know that I shall abide, yea and abide with you all, for your progress and joy in the faith",
+   "start": "PHP.1.25",
+   "end": "PHP.1.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.1.22-23.2",
    "at": 1326,
    "text": "2 Cor. xi. 23, 29",
@@ -450,6 +549,24 @@
    "start": "2CO.6.5",
    "end": "2CO.6.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.2",
+   "at": 1670,
+   "text": "in perils of waters, in perils of robbers, in perils",
+   "start": "2CO.11.26",
+   "end": "2CO.11.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.1.22-23.2",
+   "at": 1713,
+   "text": "in perils in the city, in perils in the wilderness, in perils",
+   "start": "2CO.11.26",
+   "end": "2CO.11.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -723,6 +840,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.1.30.1",
+   "at": 1572,
+   "text": "and “your zeal hath stirred up very many of them",
+   "start": "2CO.9.2",
+   "end": "2CO.9.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.1.30.3",
    "at": 1364,
    "text": "Wisd. xi. 23",
@@ -909,6 +1035,33 @@
    "start": "PRO.20.6",
    "end": "PRO.20.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.1.1",
+   "at": 146,
+   "text": "fulfil ye my joy, that ye be of the same mind, having the same love, being of one accord, of one mind",
+   "start": "PHP.2.2",
+   "end": "PHP.2.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.1.1",
+   "at": 249,
+   "text": "doing nothing through faction or through vainglory; but in lowliness of mind, each counting other better than himself",
+   "start": "PHP.2.3",
+   "end": "PHP.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.1.1",
+   "at": 368,
+   "text": "not looking each of you to his own things, but each of you also to the things of others",
+   "start": "PHP.2.4",
+   "end": "PHP.2.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1110,6 +1263,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.2.3-4.7",
+   "at": 1278,
+   "text": "Dare any of you, having a matter against his neighbor, go to law before the unrighteous, and not before the saints",
+   "start": "1CO.6.1",
+   "end": "1CO.6.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.2.3-4.8",
    "at": 102,
    "text": "John xix. 15",
@@ -1227,6 +1389,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 141,
+   "text": "but emptied Himself, taking the form of a servant, being made in the likeness of men; and",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.1",
+   "at": 227,
+   "text": "and being found in fashion as a man, He humbled Himself, becoming obedient even unto death, yea, the death of the cross",
+   "start": "PHP.2.8",
+   "end": "PHP.2.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.2.5-6.2",
    "at": 5,
    "text": "Philip. ii. 5–7",
@@ -1251,6 +1431,51 @@
    "start": "REV.1.16",
    "end": "REV.1.16",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.5",
+   "at": 168,
+   "text": "upon Him the form of a servant, being made in the likeness of men: and",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.5",
+   "at": 235,
+   "text": "and being found in fashion as a man, He humbled Himself, becoming obedient unto death",
+   "start": "PHP.2.8",
+   "end": "PHP.2.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.5",
+   "at": 439,
+   "text": "that in the Name of Jesus every knee should bow, of things in heaven, and things on earth, and things under the earth",
+   "start": "PHP.2.10",
+   "end": "PHP.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.5",
+   "at": 558,
+   "text": "and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.5-6.7",
+   "at": 863,
+   "text": "taking “the form of a servant, being made in the likeness of men, and",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1389,6 +1614,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.2.8.3",
+   "at": 1155,
+   "text": "For we preach not ourselves, but Christ Jesus as Lord, and ourselves as your servants for Jesus’ sake",
+   "start": "2CO.4.5",
+   "end": "2CO.4.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.8.5",
+   "at": 1166,
+   "text": "there is one God, one Mediator also between God and men, Himself man, Christ Jesus",
+   "start": "1TI.2.5",
+   "end": "1TI.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.8.6",
+   "at": 292,
+   "text": "emptied Himself, taking the form of a servant, being made in the likeness of men",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.2.8.7",
    "at": 1343,
    "text": "Deut. xxi. 23",
@@ -1422,6 +1674,24 @@
    "start": "PHP.2.9",
    "end": "PHP.2.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.12-13.1",
+   "at": 314,
+   "text": "blameless and harmless, children of God without blemish in the midst of a crooked and perverse generation, among whom ye are seen as lights in the world",
+   "start": "PHP.2.15",
+   "end": "PHP.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.2.12-13.1",
+   "at": 468,
+   "text": "holding forth the word of life; that I may have whereof to glory in the day of Christ",
+   "start": "PHP.2.16",
+   "end": "PHP.2.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1758,6 +2028,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.3.1-6.2",
+   "at": 1679,
+   "text": "Yea, Lord: for even the dogs eat of the crumbs which fall from their masters’ table",
+   "start": "MAT.15.27",
+   "end": "MAT.15.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.3.1-6.5",
    "at": 328,
    "text": "Jerem. iv. 4",
@@ -1803,6 +2082,51 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.3.1-6.8",
+   "at": 490,
+   "text": "howbeit what things were gain to me, these have I counted loss for Christ",
+   "start": "PHP.3.7",
+   "end": "PHP.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.7.1",
+   "at": 102,
+   "text": "all things to be loss for the excellency of the knowledge of Christ Jesus my Lord: for whom I suffered the loss of all things, and do count them but dung, that I may",
+   "start": "PHP.3.8",
+   "end": "PHP.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.7.1",
+   "at": 280,
+   "text": "and be found in Him, not having a righteousness of mine own, even that which is of the law, but that which is through faith in Christ, the righteousness which is of God",
+   "start": "PHP.3.9",
+   "end": "PHP.3.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.7.1",
+   "at": 829,
+   "text": "to be loss for the excellency of the knowledge of Christ Jesus my Lord; for whom I suffered the loss of all things, and do count them but dung, that I may",
+   "start": "PHP.3.8",
+   "end": "PHP.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.7.4",
+   "at": 972,
+   "text": "For whom I suffered the loss of all things, and do count them",
+   "start": "PHP.3.8",
+   "end": "PHP.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.3.10-11.1",
    "at": 1188,
    "text": "2 Tim. ii. 12",
@@ -1818,6 +2142,15 @@
    "start": "COL.1.24",
    "end": "COL.1.24",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.2",
+   "at": 94,
+   "text": "And may be found in Him, not having a righteousness of mine own, even that which is of the law, but that which is through faith in Christ, the righteousness which is of God by faith",
+   "start": "PHP.3.9",
+   "end": "PHP.3.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1854,6 +2187,15 @@
    "start": "1CO.10.12",
    "end": "1CO.10.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.3.10-11.4",
+   "at": 1076,
+   "text": "lest by any means, after that I have preached to others, I myself should be rejected",
+   "start": "1CO.9.27",
+   "end": "1CO.9.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2046,6 +2388,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.3.18-21.5",
+   "at": 1273,
+   "text": "Let us eat and drink, for to-morrow we die",
+   "start": "1CO.15.32",
+   "end": "1CO.15.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.4.1.1",
    "at": 0,
    "text": "Chap. iv. ver. 1",
@@ -2136,6 +2487,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.4.4.1",
+   "at": 55,
+   "text": "Let your forbearance be known unto all men. The Lord is at hand",
+   "start": "PHP.4.5",
+   "end": "PHP.4.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.4.1",
+   "at": 120,
+   "text": "In nothing be anxious; but in everything by prayer and supplication with thanksgiving let your requests be made known unto God",
+   "start": "PHP.4.6",
+   "end": "PHP.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.4.1",
+   "at": 248,
+   "text": "And the peace of God, which passeth all understanding, shall guard your hearts and your thoughts",
+   "start": "PHP.4.7",
+   "end": "PHP.4.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.4.5-7.1",
    "at": 160,
    "text": "Philip. iii. 19",
@@ -2181,12 +2559,57 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-philippians.PHP.4.9.1",
+   "at": 574,
+   "text": "whatsoever things are of good report.” “If there be any virtue, if",
+   "start": "PHP.4.8",
+   "end": "PHP.4.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-philippians.PHP.4.10.1",
    "at": 1403,
    "text": "Acts xx. 35",
    "start": "ACT.20.35",
    "end": "ACT.20.35",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.1",
+   "at": 155,
+   "text": "Not that I speak in respect of want: for I have learned, in whatsoever state I am, therein to be content",
+   "start": "PHP.4.11",
+   "end": "PHP.4.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.1",
+   "at": 286,
+   "text": "and I know also how to abound: in everything and in all things have I learned the secret both to be filled and to be hungry, both to abound and to be in want",
+   "start": "PHP.4.12",
+   "end": "PHP.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.1",
+   "at": 445,
+   "text": "I can do all things in him that strengtheneth me",
+   "start": "PHP.4.13",
+   "end": "PHP.4.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.1",
+   "at": 495,
+   "text": "Howbeit, ye did well, that ye had fellowship with my affliction",
+   "start": "PHP.4.14",
+   "end": "PHP.4.14",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2241,6 +2664,15 @@
    "start": "2CO.11.8",
    "end": "2CO.11.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-philippians.PHP.4.10.3",
+   "at": 43,
+   "text": "said, “It is more blessed to give than to receive",
+   "start": "ACT.20.35",
+   "end": "ACT.20.35",
+   "found": "words",
    "status": "detected"
   },
   {

@@ -30,6 +30,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.1.1.1",
+   "at": 1209,
+   "text": "Because ye are sons, God sent forth the Spirit of His Son into our hearts, crying, Abba, Father",
+   "start": "GAL.4.6",
+   "end": "GAL.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.1.3.1",
    "at": 0,
    "text": "Ver. 3",
@@ -180,6 +189,33 @@
    "start": "COL.3.3",
    "end": "COL.3.3",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.3",
+   "at": 602,
+   "text": "and the floods came, and the winds blew, and beat upon that house, and it fell",
+   "start": "MAT.7.27",
+   "end": "MAT.7.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.4",
+   "at": 226,
+   "text": "And Moses indeed was faithful in all his house as a servant, for a testimony of those things which were afterward to be spoken",
+   "start": "HEB.3.5",
+   "end": "HEB.3.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.3.4",
+   "at": 354,
+   "text": "but Christ as a Son over His house, whose house are we",
+   "start": "HEB.3.6",
+   "end": "HEB.3.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -336,6 +372,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.1.10.1",
+   "at": 910,
+   "text": "having foreordained us unto adoption as sons through Jesus Christ",
+   "start": "EPH.1.5",
+   "end": "EPH.1.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.10.1",
+   "at": 995,
+   "text": "to the praise of the glory of His grace, in",
+   "start": "EPH.1.6",
+   "end": "EPH.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.1.11.1",
    "at": 489,
    "text": "Rom. xi. 33",
@@ -399,12 +453,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.1.12.1",
+   "at": 511,
+   "text": "hath at the end of these days spoken unto us in His Son",
+   "start": "HEB.1.2",
+   "end": "HEB.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.1.14.1",
    "at": 0,
    "text": "Ver. 14",
    "start": "EPH.1.14",
    "end": "EPH.1.14",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.14.1",
+   "at": 10,
+   "text": "In whom having also believed, ye were sealed with the Holy Spirit of promise",
+   "start": "EPH.1.13",
+   "end": "EPH.1.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -444,6 +516,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.1.14.2",
+   "at": 64,
+   "text": "My spirit upon all flesh, and your sons and your",
+   "start": "ACT.2.17",
+   "end": "ACT.2.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.1.14.4",
    "at": 0,
    "text": "Ver. 14",
@@ -477,6 +558,51 @@
    "start": "ISA.48.11",
    "end": "ISA.48.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.15.1",
+   "at": 130,
+   "text": "cease not to give thanks for you, making mention of you in my prayers",
+   "start": "EPH.1.16",
+   "end": "EPH.1.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.15.1",
+   "at": 201,
+   "text": "that the God of our Lord Jesus Christ, the Father of glory, may give unto you a spirit of wisdom and revelation in the knowledge of Him",
+   "start": "EPH.1.17",
+   "end": "EPH.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.15.1",
+   "at": 338,
+   "text": "having the eyes of your heart enlightened; that ye may know what is the hope of His calling, what the riches of the glory of His inheritance in the saints",
+   "start": "EPH.1.18",
+   "end": "EPH.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.15.1",
+   "at": 494,
+   "text": "and what the exceeding greatness of His power to us-ward who believe, according to that working of the strength of His might",
+   "start": "EPH.1.19",
+   "end": "EPH.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.15.1",
+   "at": 620,
+   "text": "which He wrought in Christ, when He raised Him from the dead",
+   "start": "EPH.1.20",
+   "end": "EPH.1.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -522,6 +648,24 @@
    "start": "ACT.7.2",
    "end": "ACT.7.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.1",
+   "at": 14,
+   "text": "And made Him to sit at His right hand, in the Heavenly places",
+   "start": "EPH.1.20",
+   "end": "EPH.1.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.1",
+   "at": 272,
+   "text": "which is His body, the fulness of Him that filleth all in all",
+   "start": "EPH.1.23",
+   "end": "EPH.1.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -576,6 +720,33 @@
    "start": "MAT.23.37",
    "end": "MAT.23.37",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.3",
+   "at": 84,
+   "text": "the riches of the glory of His inheritance in the saints",
+   "start": "EPH.1.18",
+   "end": "EPH.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.1.21.3",
+   "at": 1398,
+   "text": "The exceeding greatness of His power to us-ward who believe",
+   "start": "EPH.1.19",
+   "end": "EPH.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.1-2.1",
+   "at": 254,
+   "text": "among whom we also all once lived, in the lusts of our flesh, doing the desires of the flesh, and of the mind; and were by nature children of wrath even as the rest",
+   "start": "EPH.2.3",
+   "end": "EPH.2.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -687,6 +858,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.2.6.1",
+   "at": 935,
+   "text": "if we be dead with Him we shall also live with Him",
+   "start": "2TI.2.11",
+   "end": "2TI.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.2.7.1",
    "at": 0,
    "text": "Ver. 7",
@@ -714,12 +894,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.2.7.1",
+   "at": 1226,
+   "text": "But to sit on My right hand and on My left hand is not Mine to give, but it is for them for whom it hath been prepared",
+   "start": "MRK.10.40",
+   "end": "MRK.10.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.2.7.2",
    "at": 160,
    "text": "John. xii. 26",
    "start": "JHN.12.26",
    "end": "JHN.12.26",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.7.2",
+   "at": 538,
+   "text": "the depth of the riches both of the wisdom and the knowledge of God",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -783,6 +981,33 @@
    "start": "MAT.25.42",
    "end": "MAT.25.42",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.2",
+   "at": 659,
+   "text": "teaching them to observe all things whatsoever I commanded you",
+   "start": "MAT.28.20",
+   "end": "MAT.28.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.2",
+   "at": 1262,
+   "text": "ye cursed, into the eternal fire, which is prepared for the Devil and his angels",
+   "start": "MAT.25.41",
+   "end": "MAT.25.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.10.2",
+   "at": 1716,
+   "text": "and the sanctification, without which no man shall see the Lord",
+   "start": "HEB.12.14",
+   "end": "HEB.12.14",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -966,6 +1191,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.2.17-19.1",
+   "at": 285,
+   "text": "being built upon the foundation of the Apostles and Prophets, Christ Jesus Himself being the chief corner-stone",
+   "start": "EPH.2.20",
+   "end": "EPH.2.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.1",
+   "at": 398,
+   "text": "In whom each several building, fitly framed together, groweth into a holy temple in the Lord",
+   "start": "EPH.2.21",
+   "end": "EPH.2.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.1",
+   "at": 492,
+   "text": "In whom ye also are builded together for a habitation of God in the Spirit",
+   "start": "EPH.2.22",
+   "end": "EPH.2.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.2.17-19.2",
    "at": 163,
    "text": "John xiv. 27",
@@ -1017,6 +1269,15 @@
    "start": "JHN.8.35",
    "end": "JHN.8.35",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.2.17-19.2",
+   "at": 264,
+   "text": "Whatsoever ye shall ask in my name that will I do",
+   "start": "JHN.14.13",
+   "end": "JHN.14.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1425,6 +1686,42 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.3.8.1",
+   "at": 137,
+   "text": "and to make all men see what is the dispensation of the mystery, which",
+   "start": "EPH.3.9",
+   "end": "EPH.3.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.1",
+   "at": 217,
+   "text": "ages hath been hid in God, who created all things",
+   "start": "EPH.3.9",
+   "end": "EPH.3.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.1",
+   "at": 267,
+   "text": "to the intent that now unto the principalities and the powers in the heavenly places might be made known through the Church the manifold wisdom of God",
+   "start": "EPH.3.10",
+   "end": "EPH.3.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.1",
+   "at": 419,
+   "text": "according to the eternal purpose, which He purposed in Christ Jesus our Lord",
+   "start": "EPH.3.11",
+   "end": "EPH.3.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.3.8.2",
    "at": 672,
    "text": "1 Tim. i. 13",
@@ -1449,6 +1746,33 @@
    "start": "1CO.15.9",
    "end": "1CO.15.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.2",
+   "at": 1465,
+   "text": "and to make all men see what is the dispensation of the mystery, which",
+   "start": "EPH.3.9",
+   "end": "EPH.3.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.2",
+   "at": 1545,
+   "text": "ages hath been hid in God, who created all things",
+   "start": "EPH.3.9",
+   "end": "EPH.3.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.8.2",
+   "at": 1596,
+   "text": "to the intent that now unto the principalities and the powers in the heavenly places, might be made known through the Church the manifold wisdom of God",
+   "start": "EPH.3.10",
+   "end": "EPH.3.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1569,6 +1893,51 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.3.18.1",
+   "at": 14,
+   "text": "To the end that ye being rooted and grounded in love",
+   "start": "EPH.3.17",
+   "end": "EPH.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.18.1",
+   "at": 124,
+   "text": "the breadth, and length, and height, and depth, and to know the love of",
+   "start": "EPH.3.14",
+   "end": "EPH.3.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.18.1",
+   "at": 335,
+   "text": "That the God of our Lord Jesus Christ, the Father of glory may give unto you a Spirit of wisdom and revelation in the knowledge of Him",
+   "start": "EPH.1.17",
+   "end": "EPH.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.18.1",
+   "at": 471,
+   "text": "having the eyes of your heart enlightened, that ye may know what is the hope of His calling, what the riches of the glory of His inheritance in the saints",
+   "start": "EPH.1.18",
+   "end": "EPH.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.3.18.1",
+   "at": 627,
+   "text": "and what the exceeding greatness of His power to us-ward who believe",
+   "start": "EPH.1.19",
+   "end": "EPH.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.3.20.1",
    "at": 0,
    "text": "Ver. 20",
@@ -1629,6 +1998,15 @@
    "start": "ACT.5.11",
    "end": "ACT.5.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.3",
+   "at": 665,
+   "text": "they departed from the presence of the council, rejoicing that they were counted worthy to suffer dishonor for the Name",
+   "start": "ACT.5.41",
+   "end": "ACT.5.41",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1812,6 +2190,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.4.1-2.14",
+   "at": 1674,
+   "text": "But, that ye may know that the Son of Man hath power on earth to forgive sins, (then",
+   "start": "MRK.2.10",
+   "end": "MRK.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.14",
+   "at": 1795,
+   "text": "Arise, and take up thy bed, and go unto thy house",
+   "start": "MRK.2.11",
+   "end": "MRK.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.4.1-2.15",
    "at": 178,
    "text": "Luke xix. 22",
@@ -1827,6 +2223,33 @@
    "start": "MAT.9.6",
    "end": "MAT.9.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.15",
+   "at": 588,
+   "text": "But that ye may know that the Son of Man hath power on earth to forgive sins; then",
+   "start": "MRK.2.10",
+   "end": "MRK.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.15",
+   "at": 706,
+   "text": "Arise, and take up thy bed, and go unto thy house",
+   "start": "MRK.2.11",
+   "end": "MRK.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.16",
+   "at": 650,
+   "text": "with a loud voice, saying, Do thyself no harm, for we are all here",
+   "start": "ACT.16.28",
+   "end": "ACT.16.28",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1875,6 +2298,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.4.1-2.20",
+   "at": 136,
+   "text": "before them, and rejoiced greatly with all his house, having believed in God",
+   "start": "ACT.16.34",
+   "end": "ACT.16.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.4.1-2.21",
    "at": 856,
    "text": "Acts xii. 7",
@@ -1899,6 +2331,15 @@
    "start": "ACT.12.18",
    "end": "ACT.12.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-2.23",
+   "at": 1617,
+   "text": "they were much perplexed concerning them whereunto this would grow",
+   "start": "ACT.5.24",
+   "end": "ACT.5.24",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1983,6 +2424,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.4.1-3.4",
+   "at": 1374,
+   "text": "They shall bear thee up in their hands, lest thou dash thy foot against a stone",
+   "start": "PSA.91.12",
+   "end": "PSA.91.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.4",
+   "at": 1662,
+   "text": "I am with you alway, even unto the end of the world",
+   "start": "MAT.28.20",
+   "end": "MAT.28.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.4.1-3.5",
    "at": 141,
    "text": "Acts xviii. 9, 10",
@@ -2034,6 +2493,15 @@
    "start": "1CO.4.7",
    "end": "1CO.4.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.1-3.6",
+   "at": 1579,
+   "text": "I labored more abundantly than they all; yet not I, but the grace of God which was with me",
+   "start": "1CO.15.10",
+   "end": "1CO.15.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2154,6 +2622,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.4.5.7",
+   "at": 1657,
+   "text": "covered my transgressions\n\nBy hiding mine iniquity in my bosom",
+   "start": "JOB.31.33",
+   "end": "JOB.31.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.4.5.8",
    "at": 271,
    "text": "Isa. xliii. 26",
@@ -2169,6 +2646,15 @@
    "start": "JON.3.4",
    "end": "JON.3.4",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.5.9",
+   "at": 1013,
+   "text": "that they turned from their evil way, and God repented of the evil which He said He would do unto them",
+   "start": "JON.3.10",
+   "end": "JON.3.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2226,6 +2712,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.4.9.1",
+   "at": 917,
+   "text": "Then shall ye bring down my gray hairs with sorrow to the grave",
+   "start": "GEN.42.38",
+   "end": "GEN.42.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.4.11.1",
    "at": 0,
    "text": "Ver. 11, 12",
@@ -2241,6 +2736,24 @@
    "start": "PHP.2.9",
    "end": "PHP.2.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.11.1",
+   "at": 1340,
+   "text": "hath made you bishops to feed the Church of God",
+   "start": "ACT.20.28",
+   "end": "ACT.20.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.11.1",
+   "at": 1638,
+   "text": "Now he that planteth and he that watereth are one: but each shall receive his own reward according to his own labor",
+   "start": "1CO.3.8",
+   "end": "1CO.3.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2268,6 +2781,15 @@
    "start": "EPH.4.13",
    "end": "EPH.4.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.13.1",
+   "at": 50,
+   "text": "the unity of the faith and of the knowledge of the Son of God",
+   "start": "EPH.4.11",
+   "end": "EPH.4.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2322,6 +2844,15 @@
    "start": "EPH.4.15",
    "end": "EPH.4.16",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.15-16.4",
+   "at": 367,
+   "text": "For the perfecting of the saints, for the work of the ministry",
+   "start": "EPH.4.12",
+   "end": "EPH.4.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2559,6 +3090,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.4.25.1",
+   "at": 114,
+   "text": "Be ye angry, and sin not; let not the sun go down upon your wrath",
+   "start": "EPH.4.26",
+   "end": "EPH.4.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.4.28.1",
    "at": 0,
    "text": "Ver. 28",
@@ -2721,6 +3261,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.4.32.1",
+   "at": 165,
+   "text": "and walk in love, even as Christ also loved you, and gave Himself up for us, an offering and a sacrifice to God for an odor of a sweet smell",
+   "start": "EPH.5.2",
+   "end": "EPH.5.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.32.2",
+   "at": 724,
+   "text": "and walk in love, even as Christ also loved you, and gave Himself up for us an offering and",
+   "start": "EPH.5.2",
+   "end": "EPH.5.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.4.32.2",
+   "at": 816,
+   "text": "sacrifice to God for an odor of a sweet smell",
+   "start": "EPH.5.2",
+   "end": "EPH.5.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.5.2.1",
    "at": 0,
    "text": "Ver. 2",
@@ -2847,6 +3414,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.5.5.1",
+   "at": 166,
+   "text": "Let no man deceive you with empty words: for because of these things cometh the wrath of God upon the sons of disobedience",
+   "start": "EPH.5.6",
+   "end": "EPH.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.6.1",
+   "at": 25,
+   "text": "cometh the wrath of God upon the sons of disobedience",
+   "start": "COL.3.6",
+   "end": "COL.3.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.5.7-8.1",
    "at": 0,
    "text": "Ver. 7, 8",
@@ -2907,6 +3492,15 @@
    "start": "MAT.7.3",
    "end": "MAT.7.3",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.11-13.1",
+   "at": 926,
+   "text": "Why beholdest thou the mote that is in thy brother’s eye, but considerest not the beam that is in thine own eye",
+   "start": "LUK.6.41",
+   "end": "LUK.6.41",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3000,6 +3594,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.5.14.10",
+   "at": 626,
+   "text": "with the unfruitful works of darkness, but rather even reprove them",
+   "start": "EPH.5.11",
+   "end": "EPH.5.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.10",
+   "at": 695,
+   "text": "for the things which are done by them in secret, it is a shame even to speak of",
+   "start": "EPH.5.12",
+   "end": "EPH.5.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.14.10",
+   "at": 776,
+   "text": "but all things when they are reproved are made manifest by the light",
+   "start": "EPH.5.13",
+   "end": "EPH.5.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.5.15-16.1",
    "at": 472,
    "text": "Matt. x. 16",
@@ -3024,6 +3645,24 @@
    "start": "ROM.13.7",
    "end": "ROM.13.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.15-16.1",
+   "at": 109,
+   "text": "Wherefore be ye not foolish, but understand what the will of the Lord is",
+   "start": "EPH.5.17",
+   "end": "EPH.5.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.15-16.1",
+   "at": 982,
+   "text": "divided, father against son, and son against father, mother against daughter, and daughter against",
+   "start": "LUK.12.53",
+   "end": "LUK.12.53",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3060,6 +3699,15 @@
    "start": "PSA.104.15",
    "end": "PSA.104.15",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.17.1",
+   "at": 1677,
+   "text": "Use a little wine for thy stomach’s sake, and thine often infirmities",
+   "start": "1TI.5.23",
+   "end": "1TI.5.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3126,6 +3774,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.5.20-21.3",
+   "at": 1310,
+   "text": "If ye then, being evil, know how to give good gifts unto your children, how much more shall your",
+   "start": "LUK.11.13",
+   "end": "LUK.11.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.5.20-21.4",
    "at": 194,
    "text": "Ps. xvi. 2",
@@ -3186,6 +3843,33 @@
    "start": "2SA.1.26",
    "end": "2SA.1.26",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.1",
+   "at": 67,
+   "text": "For the husband is the head of the wife, as Christ also is the head of the Church: being Himself the Saviour of the body",
+   "start": "EPH.5.23",
+   "end": "EPH.5.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.1",
+   "at": 189,
+   "text": "But as the Church is subject to Christ, so let the wives also be to their husbands in everything",
+   "start": "EPH.5.24",
+   "end": "EPH.5.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.22.2",
+   "at": 1293,
+   "text": "made them from the beginning, made them male and female",
+   "start": "MAT.19.4",
+   "end": "MAT.19.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3297,6 +3981,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.5.26-27.2",
+   "at": 1630,
+   "text": "to be rich, fall into a temptation and a snare, and many foolish and hurtful lusts",
+   "start": "1TI.6.9",
+   "end": "1TI.6.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.5.28.1",
    "at": 0,
    "text": "Ver. 28",
@@ -3402,6 +4095,15 @@
    "start": "EPH.5.31",
    "end": "EPH.5.31",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.5.33.3",
+   "at": 405,
+   "text": "submitting yourselves one to another in the fear of Christ",
+   "start": "EPH.5.21",
+   "end": "EPH.5.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3522,6 +4224,42 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.6.5-7.1",
+   "at": 330,
+   "text": "knowing that whatsoever good thing each one doeth, the same shall he receive again from the Lord, whether he be bond or free",
+   "start": "EPH.6.8",
+   "end": "EPH.6.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.5-7.1",
+   "at": 1031,
+   "text": "thing each one doeth, the same shall he receive of the Lord",
+   "start": "EPH.6.8",
+   "end": "EPH.6.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.5-7.2",
+   "at": 111,
+   "text": "and let the wife see that she fear her husband",
+   "start": "EPH.5.33",
+   "end": "EPH.5.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.5-7.2",
+   "at": 839,
+   "text": "submitting yourselves one to another in the fear of Christ",
+   "start": "EPH.5.21",
+   "end": "EPH.5.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.6.5-7.3",
    "at": 1284,
    "text": "Matt. v. 39",
@@ -3576,6 +4314,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.6.9.2",
+   "at": 1341,
+   "text": "Finally, be strong in the Lord and in the strength of His might",
+   "start": "EPH.6.10",
+   "end": "EPH.6.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.6.10.1",
    "at": 0,
    "text": "Ver. 10",
@@ -3591,6 +4338,15 @@
    "start": "EPH.6.11",
    "end": "EPH.6.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.11.1",
+   "at": 17,
+   "text": "the whole armor of God, that ye may be able to",
+   "start": "EPH.6.13",
+   "end": "EPH.6.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3645,6 +4401,15 @@
    "start": "GAL.1.4",
    "end": "GAL.1.4",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.13.1",
+   "at": 41,
+   "text": "the whole armor of God, that ye may be able to",
+   "start": "EPH.6.11",
+   "end": "EPH.6.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3810,6 +4575,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-ephesians.EPH.6.14.9",
+   "at": 103,
+   "text": "and having shod your feet with the preparation of the gospel of peace",
+   "start": "EPH.6.15",
+   "end": "EPH.6.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.9",
+   "at": 174,
+   "text": "withal taking up the shield of faith, wherewith ye shall be able to quench all the fiery darts of the evil one",
+   "start": "EPH.6.16",
+   "end": "EPH.6.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.14.9",
+   "at": 286,
+   "text": "And take the helmet of salvation, and the sword of the Spirit, which is the word of God",
+   "start": "EPH.6.17",
+   "end": "EPH.6.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-ephesians.EPH.6.15.1",
    "at": 656,
    "text": "Ps. x. 17",
@@ -3861,6 +4653,15 @@
    "start": "MAT.10.19",
    "end": "MAT.10.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.18-20.1",
+   "at": 256,
+   "text": "to make known with boldness the mystery of the gospel, for",
+   "start": "EPH.6.17",
+   "end": "EPH.6.17",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3924,6 +4725,15 @@
    "start": "ISA.52.7",
    "end": "ISA.52.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.1",
+   "at": 49,
+   "text": "for this very purpose, that ye may know our state, and that he may comfort your hearts",
+   "start": "COL.4.8",
+   "end": "COL.4.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4014,6 +4824,15 @@
    "start": "MRK.7.25",
    "end": "MRK.7.30",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.5",
+   "at": 215,
+   "text": "With all prayer and supplication, praying at all seasons in the Spirit, and watching thereunto in all perseverance",
+   "start": "EPH.6.18",
+   "end": "EPH.6.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4140,6 +4959,42 @@
    "start": "GEN.25.21",
    "end": "GEN.25.21",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.9",
+   "at": 1245,
+   "text": "that utterance may be given unto me, in opening my mouth, to make known with boldness the mystery of the gospel",
+   "start": "EPH.6.19",
+   "end": "EPH.6.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.10",
+   "at": 1,
+   "text": "But that ye also may know my affairs, how I do, Tychicus, the beloved brother, and faithful minister in the Lord, shall make known to you all things",
+   "start": "EPH.6.21",
+   "end": "EPH.6.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.10",
+   "at": 234,
+   "text": "whom I have sent unto you for this very purpose, that ye",
+   "start": "COL.4.8",
+   "end": "COL.4.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-ephesians.EPH.6.22.10",
+   "at": 297,
+   "text": "know our state, and that he may comfort your hearts",
+   "start": "COL.4.8",
+   "end": "COL.4.8",
+   "found": "words",
    "status": "detected"
   },
   {

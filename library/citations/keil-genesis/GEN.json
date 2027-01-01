@@ -498,6 +498,24 @@
    "status": "detected"
   },
   {
+   "in": "keil-genesis.GEN.4.11-12.1",
+   "at": 1177,
+   "text": "face of the earth, and from Thy face shall I be hid; . . . and",
+   "start": "GEN.4.14",
+   "end": "GEN.4.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "keil-genesis.GEN.4.11-12.1",
+   "at": 1257,
+   "text": "pass that every one that findeth me shall slay me",
+   "start": "GEN.4.14",
+   "end": "GEN.4.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "keil-genesis.GEN.4.26.1",
    "at": 78,
    "text": "xii. 8",
@@ -648,6 +666,24 @@
    "start": "HEB.11.7",
    "end": "HEB.11.7",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "keil-genesis.GEN.6.16.1",
+   "at": 758,
+   "text": "and of every living thing, of all flesh, two of every sort",
+   "start": "GEN.6.19",
+   "end": "GEN.6.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "keil-genesis.GEN.6.16.1",
+   "at": 958,
+   "text": "Thus did Noah, according to all that God commanded him",
+   "start": "GEN.6.22",
+   "end": "GEN.6.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1245,6 +1281,15 @@
    "status": "detected"
   },
   {
+   "in": "keil-genesis.GEN.12.14-18.1",
+   "at": 928,
+   "text": "walk through the land in the length of it and",
+   "start": "GEN.13.17",
+   "end": "GEN.13.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "keil-genesis.GEN.13.1-12.1",
    "at": 581,
    "text": "ver. 1",
@@ -1767,6 +1812,15 @@
    "status": "detected"
   },
   {
+   "in": "keil-genesis.GEN.21.9.1",
+   "at": 1075,
+   "text": "took bread and a bottle of water and gave it",
+   "start": "GEN.21.14",
+   "end": "GEN.21.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "keil-genesis.GEN.21.20.1",
    "at": 504,
    "text": "Num. x. 12",
@@ -1836,6 +1890,15 @@
    "start": "GEN.21.32",
    "end": "GEN.21.32",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "keil-genesis.GEN.22.1-19.1",
+   "at": 1766,
+   "text": "accounting that God was able to raise him up, even from the dead",
+   "start": "HEB.11.19",
+   "end": "HEB.11.19",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3348,6 +3411,33 @@
    "start": "PSA.28.9",
    "end": "PSA.28.9",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "keil-genesis.GEN.47.14-15.1",
+   "at": 33,
+   "text": "stretched out his right hand and laid it upon Ephraim' s head",
+   "start": "GEN.48.14",
+   "end": "GEN.48.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "keil-genesis.GEN.47.14-15.1",
+   "at": 884,
+   "text": "before whom my fathers Abraham and Isaac did walk, the God",
+   "start": "GEN.48.15",
+   "end": "GEN.48.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "keil-genesis.GEN.47.14-15.1",
+   "at": 1088,
+   "text": "the Angel which redeemed me from all evil, bless the lads",
+   "start": "GEN.48.16",
+   "end": "GEN.48.16",
+   "found": "words",
    "status": "detected"
   },
   {

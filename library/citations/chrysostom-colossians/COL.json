@@ -48,6 +48,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.1.1.1",
+   "at": 42,
+   "text": "the will of God, and Timothy our brother, to the",
+   "start": "2CO.1.1",
+   "end": "2CO.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.1",
+   "at": 84,
+   "text": "to the saints and faithful brethren in Christ which are at",
+   "start": "COL.1.2",
+   "end": "COL.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.1.1.2",
    "at": 341,
    "text": "Ver. 10",
@@ -126,6 +144,15 @@
    "start": "GAL.4.18",
    "end": "GAL.4.18",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.1.2",
+   "at": 1629,
+   "text": "an Apostle of Jesus Christ through the will of God",
+   "start": "1CO.1.1",
+   "end": "1CO.1.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -255,6 +282,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.1.9-11.4",
+   "at": 1321,
+   "text": "If possible, ye would have plucked out your eyes, and given them to me",
+   "start": "GAL.4.15",
+   "end": "GAL.4.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.9-11.5",
+   "at": 441,
+   "text": "Or despisest thou the riches of His goodness, and forbearance, and longsuffering",
+   "start": "ROM.2.4",
+   "end": "ROM.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.1.9-11.6",
    "at": 785,
    "text": "ver. 12",
@@ -282,12 +327,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.1.9-11.7",
+   "at": 691,
+   "text": "who made us meet to be partakers of the inheritance of the saints in light",
+   "start": "COL.1.12",
+   "end": "COL.1.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.1.12.1",
    "at": 1222,
    "text": "Luke xvii. 10",
    "start": "LUK.17.10",
    "end": "LUK.17.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.12.1",
+   "at": 1773,
+   "text": "peradventure for the good man some one would even dare to die",
+   "start": "ROM.5.7",
+   "end": "ROM.5.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -342,6 +405,24 @@
    "start": "1CO.15.32",
    "end": "1CO.15.32",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15-16.1",
+   "at": 294,
+   "text": "and He is before all things, and in Him all things consist",
+   "start": "COL.1.17",
+   "end": "COL.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.15-16.1",
+   "at": 354,
+   "text": "And He is the head of the body, the Church",
+   "start": "COL.1.18",
+   "end": "COL.1.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -507,12 +588,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.1.19-20.4",
+   "at": 907,
+   "text": "Glory to God in the highest, and on earth peace, good will",
+   "start": "LUK.2.14",
+   "end": "LUK.2.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.1.21.1",
    "at": 416,
    "text": "v. 13",
    "start": "COL.1.13",
    "end": "COL.1.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.21.1",
+   "at": 85,
+   "text": "yet now hath He reconciled in the body of His flesh through death, to present you holy and without blemish and",
+   "start": "COL.1.22",
+   "end": "COL.1.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -696,12 +795,66 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.1.26.1",
+   "at": 116,
+   "text": "to whom God was pleased to make known what is the riches of the glory of this mystery among the Gentiles, which is Christ in you, the hope of glory",
+   "start": "COL.1.27",
+   "end": "COL.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.1",
+   "at": 265,
+   "text": "whom we proclaim, admonishing every man, and teaching every man in all wisdom, that we may present every man perfect in Christ",
+   "start": "COL.1.28",
+   "end": "COL.1.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.1.26.2",
    "at": 897,
    "text": "Rom. xv. 9",
    "start": "ROM.15.9",
    "end": "ROM.15.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.2",
+   "at": 414,
+   "text": "was pleased to make known.” “What is the riches of the glory of this mystery among the Gentiles",
+   "start": "COL.1.27",
+   "end": "COL.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.2",
+   "at": 700,
+   "text": "The riches of the glory of this mystery among the Gentiles",
+   "start": "COL.1.27",
+   "end": "COL.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.3",
+   "at": 1775,
+   "text": "What is the riches of the glory of this mystery",
+   "start": "COL.1.27",
+   "end": "COL.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.1.26.4",
+   "at": 214,
+   "text": "of the glory of this mystery among the Gentiles, which is Christ in you",
+   "start": "COL.1.27",
+   "end": "COL.1.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -984,6 +1137,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.2.12.1",
+   "at": 579,
+   "text": "dead through your trespasses and the uncircumcision of your flesh, you, I say, did He",
+   "start": "COL.2.13",
+   "end": "COL.2.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.2.13-15.1",
    "at": 0,
    "text": "Ver. 13, 14, 15",
@@ -1035,6 +1197,15 @@
    "start": "MAT.26.63",
    "end": "MAT.26.64",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.3",
+   "at": 1624,
+   "text": "That deceiver said, while he was yet alive, After three days I rise again",
+   "start": "MAT.27.63",
+   "end": "MAT.27.63",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1098,6 +1269,15 @@
    "start": "JHN.1.12",
    "end": "JHN.1.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.2.13-15.6",
+   "at": 1364,
+   "text": "Thy will be done, as in Heaven, so on earth",
+   "start": "MAT.6.10",
+   "end": "MAT.6.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1236,12 +1416,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.3.5-6.1",
+   "at": 157,
+   "text": "cometh the wrath of God upon the sons of disobedience",
+   "start": "EPH.5.6",
+   "end": "EPH.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.3.5-6.2",
    "at": 255,
    "text": "Rom. vi. 4",
    "start": "ROM.6.4",
    "end": "ROM.6.4",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.5-6.2",
+   "at": 1544,
+   "text": "cometh the wrath of God upon the sons of disobedience",
+   "start": "EPH.5.6",
+   "end": "EPH.5.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1314,6 +1512,15 @@
    "start": "MAT.6.25",
    "end": "MAT.6.25",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.16.1",
+   "at": 181,
+   "text": "And whatsoever ye do in word or in deed, do all in the name of the",
+   "start": "COL.3.17",
+   "end": "COL.3.17",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1596,6 +1803,69 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 70,
+   "text": "Husbands, love your wives, and be not bitter against them",
+   "start": "COL.3.19",
+   "end": "COL.3.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 129,
+   "text": "Children, obey your parents in all things, for this is well-pleasing",
+   "start": "COL.3.20",
+   "end": "COL.3.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 210,
+   "text": "Fathers, provoke not your children, that they be not discouraged",
+   "start": "COL.3.21",
+   "end": "COL.3.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 276,
+   "text": "Servants, obey in all things them that are your masters according to the flesh; not with eyeservice, as menpleasers, but in singleness of heart, fearing the Lord",
+   "start": "COL.3.22",
+   "end": "COL.3.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 439,
+   "text": "whatsoever ye do, work heartily, as unto the Lord, and not unto men",
+   "start": "COL.3.23",
+   "end": "COL.3.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 508,
+   "text": "knowing that from the Lord ye shall receive the recompense of the inheritance: ye serve the Lord Christ",
+   "start": "COL.3.24",
+   "end": "COL.3.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.18.1",
+   "at": 613,
+   "text": "For he that doeth wrong shall receive again for the wrong that he hath done: and there is no respect of persons with God",
+   "start": "COL.3.25",
+   "end": "COL.3.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.3.19.1",
    "at": 0,
    "text": "Ver. 19",
@@ -1638,6 +1908,15 @@
    "start": "MAT.7.9",
    "end": "MAT.7.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.3.21.1",
+   "at": 667,
+   "text": "bread, will he give him a stone? or if he ask a fish, will he",
+   "start": "LUK.11.11",
+   "end": "LUK.11.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1710,6 +1989,15 @@
    "start": "MAT.7.2",
    "end": "MAT.7.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.1.1",
+   "at": 489,
+   "text": "with what measure ye mete, it shall be measured unto you",
+   "start": "MRK.4.24",
+   "end": "MRK.4.24",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1845,6 +2133,15 @@
    "start": "MAT.10.16",
    "end": "MAT.10.16",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.5.1",
+   "at": 66,
+   "text": "Let your speech be always with grace, seasoned with salt, that ye may know how ye ought to answer each one",
+   "start": "COL.4.6",
+   "end": "COL.4.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2010,6 +2307,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.4.11.3",
+   "at": 186,
+   "text": "Let your speech be always with grace, seasoned with salt, that ye may know how ye ought to answer each one",
+   "start": "COL.4.6",
+   "end": "COL.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.4.11.4",
    "at": 1489,
    "text": "Acts xvii. 22",
@@ -2055,6 +2361,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.4.12-13.1",
+   "at": 1390,
+   "text": "Cause that it be read also in the church of the Laodiceans",
+   "start": "COL.4.16",
+   "end": "COL.4.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.12-13.2",
+   "at": 456,
+   "text": "For I am jealous over you with a godly jealousy",
+   "start": "2CO.11.2",
+   "end": "2CO.11.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.4.14.1",
    "at": 0,
    "text": "Ver. 14",
@@ -2070,6 +2394,15 @@
    "start": "COL.4.14",
    "end": "COL.4.14",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.14-15.1",
+   "at": 10,
+   "text": "And when this Epistle hath been read among you, cause that it be read also in the church of the Laodiceans",
+   "start": "COL.4.16",
+   "end": "COL.4.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2118,6 +2451,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-colossians.COL.4.18.1",
+   "at": 510,
+   "text": "Epaphras, “who is [one] of you, a servant of Christ",
+   "start": "COL.4.12",
+   "end": "COL.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.1",
+   "at": 1450,
+   "text": "for you, and for them in Laodicea, and for them in Hierapolis",
+   "start": "COL.4.13",
+   "end": "COL.4.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-colossians.COL.4.18.2",
    "at": 497,
    "text": "Philip. iii. 2",
@@ -2151,6 +2502,24 @@
    "start": "1CO.9.17",
    "end": "1CO.9.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.2",
+   "at": 1,
+   "text": "And say to Archippus, Take heed to the ministry which thou hast received in the Lord",
+   "start": "COL.4.17",
+   "end": "COL.4.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-colossians.COL.4.18.2",
+   "at": 783,
+   "text": "to the ministry which thou hast received in the Lord, that thou",
+   "start": "COL.4.17",
+   "end": "COL.4.17",
+   "found": "words",
    "status": "detected"
   },
   {

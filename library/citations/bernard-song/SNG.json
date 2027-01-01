@@ -93,6 +93,15 @@
    "status": "detected"
   },
   {
+   "in": "bernard-song.SNG.1.3.2",
+   "at": 347,
+   "text": "with them that do rejoice, and weep with them that weep",
+   "start": "ROM.12.15",
+   "end": "ROM.12.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bernard-song.SNG.1.3.3",
    "at": 645,
    "text": "Ps. lxxxiv. 5",
@@ -255,6 +264,24 @@
    "status": "detected"
   },
   {
+   "in": "bernard-song.SNG.1.7.1",
+   "at": 450,
+   "text": "I will smite the Shepherd, and the sheep shall be scattered",
+   "start": "MRK.14.27",
+   "end": "MRK.14.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "bernard-song.SNG.1.7.1",
+   "at": 586,
+   "text": "My life is cut off, as by a weaver: whilst I was yet but beginning, He cut me off",
+   "start": "ISA.38.12",
+   "end": "ISA.38.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bernard-song.SNG.1.8.1",
    "at": 179,
    "text": "1 John iii. 2",
@@ -270,6 +297,24 @@
    "start": "MAT.20.9",
    "end": "MAT.20.9",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bernard-song.SNG.1.8.2",
+   "at": 1285,
+   "text": "we have received, not the spirit of this world, but the Spirit",
+   "start": "1CO.2.12",
+   "end": "1CO.2.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "bernard-song.SNG.1.8.2",
+   "at": 1326,
+   "text": "world, but the Spirit which is of God, that we may know the things",
+   "start": "1CO.2.12",
+   "end": "1CO.2.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -306,6 +351,15 @@
    "start": "JAS.4.6",
    "end": "JAS.4.6",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bernard-song.SNG.1.9.1",
+   "at": 1503,
+   "text": "God resisteth the proud and giveth grace to the humble",
+   "start": "1PE.5.5",
+   "end": "1PE.5.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -444,6 +498,24 @@
    "status": "detected"
   },
   {
+   "in": "bernard-song.SNG.2.4.1",
+   "at": 1197,
+   "text": "come to pass in the last days, saith God, I will pour out of My Spirit upon all flesh ; and your sons and your",
+   "start": "ACT.2.17",
+   "end": "ACT.2.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "bernard-song.SNG.2.4.2",
+   "at": 1723,
+   "text": "that every mouth may be stopped and all the world may be made subject to God",
+   "start": "ROM.3.19",
+   "end": "ROM.3.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bernard-song.SNG.2.8.2",
    "at": 177,
    "text": "Matt. xx. 28",
@@ -462,12 +534,30 @@
    "status": "detected"
   },
   {
+   "in": "bernard-song.SNG.2.8.2",
+   "at": 86,
+   "text": "came ', not to be ministered unto, but to minister, and to give",
+   "start": "MRK.10.45",
+   "end": "MRK.10.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bernard-song.SNG.2.9.1",
    "at": 1601,
    "text": "John xiii. 18",
    "start": "JHN.13.18",
    "end": "JHN.13.18",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bernard-song.SNG.2.9.1",
+   "at": 1402,
+   "text": "to be saved and come to the knowledge of the truth",
+   "start": "1TI.2.4",
+   "end": "1TI.2.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -588,6 +678,15 @@
    "status": "detected"
   },
   {
+   "in": "bernard-song.SNG.2.16.1",
+   "at": 605,
+   "text": "I waited patiently for the Lord, and He inclined unto me",
+   "start": "PSA.40.2",
+   "end": "PSA.40.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bernard-song.SNG.2.16.2",
    "at": 355,
    "text": "Matt. vi. 28-30",
@@ -597,12 +696,30 @@
    "status": "detected"
   },
   {
+   "in": "bernard-song.SNG.2.16.2",
+   "at": 291,
+   "text": "the field which to-day is, and to-morrow is cast into the oven",
+   "start": "LUK.12.28",
+   "end": "LUK.12.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "bernard-song.SNG.2.16.3",
    "at": 1299,
    "text": "Matt i. 25",
    "start": "MAT.1.25",
    "end": "MAT.1.25",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "bernard-song.SNG.2.16.3",
+   "at": 1378,
+   "text": "Our eyes wait upon the Lord our God, until that He have mercy upon us",
+   "start": "PSA.123.2",
+   "end": "PSA.123.2",
+   "found": "words",
    "status": "detected"
   },
   {

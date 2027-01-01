@@ -3,12 +3,1983 @@
  "book": "JHN",
  "citations": [
   {
+   "in": "augustine.JHN.1.4.1",
+   "at": 444,
+   "text": "That was the true light, which lighteth every man that cometh into the world",
+   "start": "JHN.1.9",
+   "end": "JHN.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.4.1",
+   "at": 721,
+   "text": "me, whose shoe’s latchet I am not worthy to unloose",
+   "start": "JHN.1.27",
+   "end": "JHN.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.4.1",
+   "at": 824,
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.5.1",
+   "at": 1232,
+   "text": "Blessed are the pure in heart; for they shall see God",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.18.2",
+   "at": 215,
+   "text": "Blessed are the pure in heart; for they shall see God",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.22-23.1",
+   "at": 4,
+   "text": "And they asked him, What then? Art thou Elias? And he said",
+   "start": "JHN.1.21",
+   "end": "JHN.1.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.24-25.1",
+   "at": 794,
+   "text": "What went ye out into the wilderness to see? A reed shaken with the wind",
+   "start": "MAT.11.7",
+   "end": "MAT.11.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.28-29.1",
+   "at": 788,
+   "text": "Behold, I was shapen in iniquity; and in sin did my mother conceive me",
+   "start": "PSA.51.7",
+   "end": "PSA.51.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.29-30.1",
+   "at": 1143,
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.31.1",
+   "at": 121,
+   "text": "And John bare record, saying, I saw the Spirit descending from heaven like a dove, and it abode upon Him",
+   "start": "JHN.1.32",
+   "end": "JHN.1.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.31.1",
+   "at": 227,
+   "text": "And I knew Him not: but He that sent me to baptize with water, the same said unto me, Upon whom thou shalt see the Spirit descending, and abiding upon Him, the same is He",
+   "start": "JHN.1.33",
+   "end": "JHN.1.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.31.1",
+   "at": 433,
+   "text": "And I saw, and bare record that this is the Son of God",
+   "start": "JHN.1.34",
+   "end": "JHN.1.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.33.1",
+   "at": 250,
+   "text": "I have need to be baptized of Thee, and comest Thou to me",
+   "start": "MAT.3.14",
+   "end": "MAT.3.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.35-36.1",
+   "at": 395,
+   "text": "That was the true light, which lighteth every man that cometh into the world",
+   "start": "JHN.1.9",
+   "end": "JHN.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.37-39.1",
+   "at": 629,
+   "text": "Come ye after me, and I will make you fishers of men",
+   "start": "MAT.4.19",
+   "end": "MAT.4.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.46.1",
+   "at": 458,
+   "text": "We have found Him, of whom Moses in the law, and the prophets, did write, Jesus of Nazareth, the son of Joseph",
+   "start": "JHN.1.45",
+   "end": "JHN.1.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.47.1",
+   "at": 613,
+   "text": "Nathanael said unto him, Can any good thing come out of Nazareth? Philip",
+   "start": "JHN.1.46",
+   "end": "JHN.1.46",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.48-49.1",
+   "at": 730,
+   "text": "for flesh and blood hath not revealed it unto thee, but my Father which is in",
+   "start": "MAT.16.17",
+   "end": "MAT.16.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.50-51.1",
+   "at": 70,
+   "text": "said to him, “Before that Philip called thee, when thou wast under the fig-tree, I saw thee",
+   "start": "JHN.1.48",
+   "end": "JHN.1.48",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.1.51.1",
+   "at": 908,
+   "text": "stone, elect, precious: and he that believeth on Him shall not be confounded",
+   "start": "1PE.2.6",
+   "end": "1PE.2.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.2.1-2.2",
+   "at": 402,
+   "text": "lawful for a man to put away his wife for",
+   "start": "MAT.19.3",
+   "end": "MAT.19.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.2.6.1",
+   "at": 78,
+   "text": "and in the prophets, and in the Psalms concerning me",
+   "start": "LUK.24.44",
+   "end": "LUK.24.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.2.23-24.1",
+   "at": 439,
+   "text": "to Him, Rabbi, we know that Thou art a teacher come from God",
+   "start": "JHN.3.2",
+   "end": "JHN.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.2.23-24.1",
+   "at": 831,
+   "text": "answered and said unto him, Verily, verily, I say unto",
+   "start": "JHN.3.3",
+   "end": "JHN.3.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.2.23-24.1",
+   "at": 867,
+   "text": "verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God",
+   "start": "JHN.3.3",
+   "end": "JHN.3.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.1-2.1",
+   "at": 314,
+   "text": "darkness, but now light in the Lord; walk as children of light",
+   "start": "EPH.5.8",
+   "end": "EPH.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.5.1",
+   "at": 61,
+   "text": "verily, I say unto thee, Except a man be born again",
+   "start": "JHN.3.3",
+   "end": "JHN.3.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.12.1",
+   "at": 971,
+   "text": "So is every one that is born of the Spirit",
+   "start": "JHN.3.8",
+   "end": "JHN.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.13.1",
+   "at": 672,
+   "text": "Destroy this temple, and in three days I will raise it up",
+   "start": "JHN.2.19",
+   "end": "JHN.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.22.1",
+   "at": 1300,
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.22.1",
+   "at": 1421,
+   "text": "And the Word was made flesh, and dwelt among us",
+   "start": "JHN.1.14",
+   "end": "JHN.1.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.29.2",
+   "at": 762,
+   "text": "For the invisible things of Him from the creation of the world are",
+   "start": "ROM.1.20",
+   "end": "ROM.1.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.29.2",
+   "at": 829,
+   "text": "seen, being understood by the things that are made, His eternal power",
+   "start": "ROM.1.20",
+   "end": "ROM.1.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.29.2",
+   "at": 1079,
+   "text": "were thankful; but became vain in their imaginations, and their foolish heart was darkened",
+   "start": "ROM.1.21",
+   "end": "ROM.1.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.30.1",
+   "at": 839,
+   "text": "if thou didst receive it, why dost thou glory as if thou",
+   "start": "1CO.4.7",
+   "end": "1CO.4.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.31.1",
+   "at": 1509,
+   "text": "I live; yet not I, but Christ liveth in me",
+   "start": "GAL.2.20",
+   "end": "GAL.2.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.3.36.1",
+   "at": 975,
+   "text": "were by nature the children of wrath, even as the rest",
+   "start": "EPH.2.3",
+   "end": "EPH.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.6.1",
+   "at": 1002,
+   "text": "in the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.6.1",
+   "at": 1173,
+   "text": "All things were made by Him, and without Him was",
+   "start": "JHN.1.3",
+   "end": "JHN.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.15.1",
+   "at": 389,
+   "text": "Come unto me, all ye that labor and are heavy laden, and I will",
+   "start": "MAT.11.28",
+   "end": "MAT.11.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.20-21.1",
+   "at": 101,
+   "text": "The woman saith unto Him, Sir, I perceive that thou art a prophet",
+   "start": "JHN.4.19",
+   "end": "JHN.4.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.20-21.1",
+   "at": 1128,
+   "text": "When the true worshippers shall worship the Father in spirit and in truth",
+   "start": "JHN.4.23",
+   "end": "JHN.4.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.20-21.1",
+   "at": 1249,
+   "text": "in spirit and in truth. “For the Father seeketh such to worship Him",
+   "start": "JHN.4.23",
+   "end": "JHN.4.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.20-21.1",
+   "at": 1641,
+   "text": "Spirit; and they that worship Him, must worship in spirit and",
+   "start": "JHN.4.24",
+   "end": "JHN.4.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.44.1",
+   "at": 424,
+   "text": "all things were made by Him, and without Him was",
+   "start": "JHN.1.3",
+   "end": "JHN.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.44.1",
+   "at": 531,
+   "text": "One Mediator of God and men, the man Christ Jesus",
+   "start": "1TI.2.5",
+   "end": "1TI.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.48.1",
+   "at": 146,
+   "text": "I am not worthy that thou shouldest come under my roof; but only",
+   "start": "MAT.8.8",
+   "end": "MAT.8.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.48.1",
+   "at": 281,
+   "text": "under authority, having soldiers under me; and I say to",
+   "start": "MAT.8.9",
+   "end": "MAT.8.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.48.1",
+   "at": 324,
+   "text": "and I say to one, Go, and he goeth; and to another, Come, and he cometh; and to my servant, Do this, and he doeth it",
+   "start": "LUK.7.8",
+   "end": "LUK.7.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.4.48.1",
+   "at": 499,
+   "text": "I say unto you, I have not found so great faith in Israel",
+   "start": "MAT.8.10",
+   "end": "MAT.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.2-4.2",
+   "at": 1171,
+   "text": "given which could have given life, verily righteousness should have been by the law",
+   "start": "GAL.3.21",
+   "end": "GAL.3.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.2-4.2",
+   "at": 1307,
+   "text": "But the Scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe",
+   "start": "GAL.3.22",
+   "end": "GAL.3.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.2-4.2",
+   "at": 1640,
+   "text": "if there had been a law given which could have given life, verily righteousness should have been by the law",
+   "start": "GAL.3.21",
+   "end": "GAL.3.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.2-4.2",
+   "at": 1824,
+   "text": "the Scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe",
+   "start": "GAL.3.22",
+   "end": "GAL.3.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.8.1",
+   "at": 694,
+   "text": "For there is one God, and one Mediator between God and",
+   "start": "1TI.2.5",
+   "end": "1TI.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.8.2",
+   "at": 495,
+   "text": "and with all thy mind; and thy neighbor as thyself",
+   "start": "LUK.10.27",
+   "end": "LUK.10.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.8.2",
+   "at": 1436,
+   "text": "God is love; and he that dwelleth in love dwelleth in God",
+   "start": "1JN.4.16",
+   "end": "1JN.4.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.9-10.1",
+   "at": 703,
+   "text": "He that made me whole, the same said unto me, Take up thy bed, and",
+   "start": "JHN.5.11",
+   "end": "JHN.5.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.9-10.1",
+   "at": 861,
+   "text": "Who is the man that said unto thee, Take up thy bed, and",
+   "start": "JHN.5.12",
+   "end": "JHN.5.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.17.1",
+   "at": 315,
+   "text": "If ye believed Moses, ye would believe me; for He wrote of me",
+   "start": "JHN.5.46",
+   "end": "JHN.5.46",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.18.2",
+   "at": 745,
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.19.2",
+   "at": 222,
+   "text": "in the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.19.2",
+   "at": 643,
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.21.1",
+   "at": 1207,
+   "text": "all things were made by Him, and without Him was",
+   "start": "JHN.1.3",
+   "end": "JHN.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.22.1",
+   "at": 198,
+   "text": "The Father loveth the Son, and showeth Him all things that Himself doeth",
+   "start": "JHN.5.20",
+   "end": "JHN.5.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.24.1",
+   "at": 189,
+   "text": "as the Father raiseth up the dead, and quickeneth them",
+   "start": "JHN.5.21",
+   "end": "JHN.5.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.24.2",
+   "at": 112,
+   "text": "We must all appear before the judgment-seat of Christ, that every one may",
+   "start": "2CO.5.10",
+   "end": "2CO.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.24.2",
+   "at": 272,
+   "text": "We must all appear before the judgment-seat of Christ",
+   "start": "2CO.5.10",
+   "end": "2CO.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.24.2",
+   "at": 1208,
+   "text": "We must all appear before the judgment-seat of Christ",
+   "start": "2CO.5.10",
+   "end": "2CO.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.25.1",
+   "at": 756,
+   "text": "eternal life, and cometh not into judgment, but is passed from death",
+   "start": "JHN.5.24",
+   "end": "JHN.5.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.27.1",
+   "at": 219,
+   "text": "hath He given to the Son to have life in Himself",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.27.1",
+   "at": 767,
+   "text": "any man, but hath given all judgment to the Son",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.27.1",
+   "at": 1109,
+   "text": "in the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.28.1",
+   "at": 339,
+   "text": "And hath given Him authority to execute judgment, because He is",
+   "start": "JHN.5.27",
+   "end": "JHN.5.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.28-29.1",
+   "at": 369,
+   "text": "The dead shall hear the voice of the Son of God; and they that hear shall live",
+   "start": "JHN.5.25",
+   "end": "JHN.5.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.28-29.1",
+   "at": 957,
+   "text": "The dead shall hear the voice of the Son of God; and",
+   "start": "JHN.5.25",
+   "end": "JHN.5.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.30.2",
+   "at": 548,
+   "text": "not to do mine own will, but the will of Him that",
+   "start": "JHN.6.38",
+   "end": "JHN.6.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.33-39.1",
+   "at": 273,
+   "text": "And the Father that sent me beareth witness of me",
+   "start": "JHN.8.18",
+   "end": "JHN.8.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.35.1",
+   "at": 710,
+   "text": "heed, as unto a lamp shining in a dark place, until the day dawn, and the day-star arise in your hearts",
+   "start": "2PE.1.19",
+   "end": "2PE.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.5.35.1",
+   "at": 1025,
+   "text": "as the Father hath life in Himself, so hath He given to the Son to have life in Himself",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.15.1",
+   "at": 1422,
+   "text": "When He shall have delivered up the kingdom to God, even the Father",
+   "start": "1CO.15.24",
+   "end": "1CO.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.27.1",
+   "at": 599,
+   "text": "Whom do men say that I, the Son of man, am",
+   "start": "MAT.16.13",
+   "end": "MAT.16.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.27.1",
+   "at": 724,
+   "text": "And He said unto them, But whom say ye that I am? Peter",
+   "start": "LUK.9.20",
+   "end": "LUK.9.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.28-31.1",
+   "at": 121,
+   "text": "not for the meat which perisheth, but for that which endureth unto",
+   "start": "JHN.6.27",
+   "end": "JHN.6.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.28-31.1",
+   "at": 659,
+   "text": "that a man is justified by faith without the works of the law",
+   "start": "ROM.3.28",
+   "end": "ROM.3.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.28-31.1",
+   "at": 874,
+   "text": "for Christ is the end of the law for righteousness to every one that believeth",
+   "start": "ROM.10.4",
+   "end": "ROM.10.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.32-34.1",
+   "at": 359,
+   "text": "not for the meat which perisheth, but for that which endureth unto",
+   "start": "JHN.6.27",
+   "end": "JHN.6.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.38.1",
+   "at": 419,
+   "text": "take my yoke upon you, and learn of me; for I am meek and lowly",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.39-40.1",
+   "at": 1331,
+   "text": "as the Father hath life in Himself, so hath He given",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.41-42.1",
+   "at": 580,
+   "text": "Blessed are they that hunger and thirst after righteousness, for they shall be",
+   "start": "MAT.5.6",
+   "end": "MAT.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.44.1",
+   "at": 616,
+   "text": "in the Lord, and He shall give thee the desires of thy heart",
+   "start": "PSA.37.4",
+   "end": "PSA.37.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.45.1",
+   "at": 751,
+   "text": "nor he that watereth; but God that giveth the increase",
+   "start": "1CO.3.7",
+   "end": "1CO.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.50.1",
+   "at": 307,
+   "text": "that all our fathers were under the cloud, and all passed through the sea",
+   "start": "1CO.10.1",
+   "end": "1CO.10.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.50.1",
+   "at": 382,
+   "text": "and were all baptized unto Moses in the cloud and in the sea",
+   "start": "1CO.10.2",
+   "end": "1CO.10.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.50.1",
+   "at": 1030,
+   "text": "of the spiritual Rock that followed them, and that Rock was Christ",
+   "start": "1CO.10.4",
+   "end": "1CO.10.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.51.1",
+   "at": 5,
+   "text": "I am the living bread, which came down from heaven",
+   "start": "JHN.6.41",
+   "end": "JHN.6.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.51.1",
+   "at": 208,
+   "text": "If any man eat of this bread, he shall live for ever: and the bread that I will give is my flesh, for the life of the world",
+   "start": "JHN.6.52",
+   "end": "JHN.6.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.52-53.1",
+   "at": 612,
+   "text": "eat the flesh of the Son of man, and drink His blood",
+   "start": "JHN.6.54",
+   "end": "JHN.6.54",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.52-53.1",
+   "at": 818,
+   "text": "eat the flesh of the Son of man, and drink His blood",
+   "start": "JHN.6.54",
+   "end": "JHN.6.54",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.56.1",
+   "at": 837,
+   "text": "Blessed are the pure in heart, for they shall see God",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.57.1",
+   "at": 52,
+   "text": "and I live by the Father; so he that eateth me",
+   "start": "JHN.6.58",
+   "end": "JHN.6.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.57.1",
+   "at": 165,
+   "text": "live by the Father; so he that eateth me, the same",
+   "start": "JHN.6.58",
+   "end": "JHN.6.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.58.1",
+   "at": 153,
+   "text": "as your fathers did eat manna, and are dead: he that eateth this bread shall live",
+   "start": "JHN.6.59",
+   "end": "JHN.6.59",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.62-63.1",
+   "at": 17,
+   "text": "It is the Spirit that quickeneth; the flesh profiteth nothing",
+   "start": "JHN.6.64",
+   "end": "JHN.6.64",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.62-63.1",
+   "at": 1053,
+   "text": "came down from heaven, the Son of man who is in heaven",
+   "start": "JHN.3.13",
+   "end": "JHN.3.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.63.1",
+   "at": 36,
+   "text": "It is the Spirit that quickeneth; the flesh profiteth nothing",
+   "start": "JHN.6.64",
+   "end": "JHN.6.64",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.63.2",
+   "at": 1537,
+   "text": "have not the Spirit of Christ, he is none of His",
+   "start": "ROM.8.9",
+   "end": "ROM.8.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.66.1",
+   "at": 19,
+   "text": "many of His disciples went back, and walked no more with Him",
+   "start": "JHN.6.67",
+   "end": "JHN.6.67",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.6.66.1",
+   "at": 391,
+   "text": "not the things that be of God, but the things that be of men",
+   "start": "MRK.8.33",
+   "end": "MRK.8.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.6.2",
+   "at": 1131,
+   "text": "shall sit upon twelve thrones, judging the twelve tribes of Israel",
+   "start": "MAT.19.28",
+   "end": "MAT.19.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.7-8.1",
+   "at": 818,
+   "text": "When He had said these words unto them, He abode still in Galilee",
+   "start": "JHN.7.9",
+   "end": "JHN.7.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.7-8.1",
+   "at": 885,
+   "text": "But when His brethren were gone up, then went He also up unto the feast, not openly, but as it were in secret",
+   "start": "JHN.7.10",
+   "end": "JHN.7.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.12.1",
+   "at": 1369,
+   "text": "the axe is laid to the root of the trees: every tree, therefore, that bringeth not forth good fruit shall be cut down, and cast into the fire",
+   "start": "LUK.3.9",
+   "end": "LUK.3.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.16.1",
+   "at": 936,
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.18.1",
+   "at": 314,
+   "text": "I am come in my Father’s name, and ye",
+   "start": "JHN.5.43",
+   "end": "JHN.5.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.18.1",
+   "at": 708,
+   "text": "in the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.18.1",
+   "at": 884,
+   "text": "not known me, Philip? He that hath seen me hath seen the Father",
+   "start": "JHN.14.9",
+   "end": "JHN.14.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.22-23.1",
+   "at": 553,
+   "text": "by one man sin entered into the world, and death by sin",
+   "start": "ROM.5.12",
+   "end": "ROM.5.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.22-23.1",
+   "at": 1510,
+   "text": "be risen with Christ, seek those things which are above, where Christ",
+   "start": "COL.3.1",
+   "end": "COL.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.22-23.1",
+   "at": 1618,
+   "text": "set your affection on things above, not on things on the earth",
+   "start": "COL.3.2",
+   "end": "COL.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.27-28.1",
+   "at": 1310,
+   "text": "the only-begotten Son, who is in the bosom of the Father, He hath declared Him",
+   "start": "JHN.1.18",
+   "end": "JHN.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.30.1",
+   "at": 38,
+   "text": "no man laid hands on Him, because His hour was not yet come",
+   "start": "JHN.8.20",
+   "end": "JHN.8.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.30.2",
+   "at": 779,
+   "text": "gall for my meat; and in my thirst they gave me vinegar to drink",
+   "start": "PSA.69.22",
+   "end": "PSA.69.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.33-34.1",
+   "at": 4,
+   "text": "Ye shall seek me, and shall not find me: and where I am, thither ye cannot come",
+   "start": "JHN.7.36",
+   "end": "JHN.7.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.33-34.1",
+   "at": 1174,
+   "text": "said, “Father, forgive them; for they know not what they do",
+   "start": "LUK.23.34",
+   "end": "LUK.23.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.35-36.1",
+   "at": 548,
+   "text": "Ye shall seek me, and shall not find me: and where I am, thither ye cannot come",
+   "start": "JHN.7.34",
+   "end": "JHN.7.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.37-38.1",
+   "at": 536,
+   "text": "But this spake He of the Spirit which they that believe on Him should receive. For the",
+   "start": "JHN.7.39",
+   "end": "JHN.7.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.39.1",
+   "at": 572,
+   "text": "For what man knoweth the things of a man, but the spirit of",
+   "start": "1CO.2.11",
+   "end": "1CO.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.39.1",
+   "at": 690,
+   "text": "the things of God knoweth no man, but the Spirit of God",
+   "start": "1CO.2.11",
+   "end": "1CO.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.7.39.1",
+   "at": 1025,
+   "text": "the things of God knoweth no man, but the Spirit of God",
+   "start": "1CO.2.11",
+   "end": "1CO.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.11.1",
+   "at": 678,
+   "text": "after thy hardness and impenitent heart, treasurest up for thyself wrath",
+   "start": "ROM.2.5",
+   "end": "ROM.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.12.1",
+   "at": 1357,
+   "text": "all things were made by Him, and without Him was",
+   "start": "JHN.1.3",
+   "end": "JHN.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.12.3",
+   "at": 1559,
+   "text": "All my desire is before Thee; and my groaning is not hid from Thee",
+   "start": "PSA.38.10",
+   "end": "PSA.38.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.13.1",
+   "at": 376,
+   "text": "Among them that are born of women, there hath not risen a greater than John the Baptist.” Yet",
+   "start": "MAT.11.11",
+   "end": "MAT.11.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.13.1",
+   "at": 842,
+   "text": "and ye were willing for a season to rejoice in his light",
+   "start": "JHN.5.35",
+   "end": "JHN.5.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.14.1",
+   "at": 644,
+   "text": "the only-begotten Son, who is in the bosom of the Father, He hath declared Him",
+   "start": "JHN.1.18",
+   "end": "JHN.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.14.1",
+   "at": 928,
+   "text": "Lo, I am with you always, even unto the end of the world",
+   "start": "MAT.28.20",
+   "end": "MAT.28.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.15.1",
+   "at": 325,
+   "text": "With the heart man believeth unto righteousness, and with the mouth confession is made unto salvation",
+   "start": "ROM.10.10",
+   "end": "ROM.10.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.19.1",
+   "at": 121,
+   "text": "I am not alone, but I and the Father that sent me",
+   "start": "JHN.8.16",
+   "end": "JHN.8.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.19.2",
+   "at": 854,
+   "text": "And I think that I also have the Spirit of God",
+   "start": "1CO.7.40",
+   "end": "1CO.7.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.20.2",
+   "at": 543,
+   "text": "meat, and in my thirst they gave me vinegar to drink",
+   "start": "PSA.69.22",
+   "end": "PSA.69.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.23.1",
+   "at": 1612,
+   "text": "In the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.24.1",
+   "at": 1203,
+   "text": "said, “Father, forgive them, for they know not what they do.” And",
+   "start": "LUK.23.34",
+   "end": "LUK.23.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.24.2",
+   "at": 1348,
+   "text": "to the children of Israel, He who is hath sent me to you",
+   "start": "EXO.3.14",
+   "end": "EXO.3.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.26-27.1",
+   "at": 1276,
+   "text": "I am the way, and the truth, and the life",
+   "start": "JHN.14.6",
+   "end": "JHN.14.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.32.1",
+   "at": 1130,
+   "text": "and he that loveth me shall be loved of my Father, and I will love him, and will manifest myself to him",
+   "start": "JHN.14.21",
+   "end": "JHN.14.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.36.1",
+   "at": 267,
+   "text": "For this corruptible must put on incorruption, and this mortal must put on immortality",
+   "start": "1CO.15.53",
+   "end": "1CO.15.53",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.36.1",
+   "at": 364,
+   "text": "this mortal shall have put on immortality, then shall be brought to pass the saying that is written, Death is swallowed up in victory",
+   "start": "1CO.15.54",
+   "end": "1CO.15.54",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.36.1",
+   "at": 581,
+   "text": "The flesh lusteth against the spirit, and the spirit against the flesh",
+   "start": "GAL.5.17",
+   "end": "GAL.5.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.36.1",
+   "at": 846,
+   "text": "live, should no longer live unto themselves, but unto Him who died for them and rose again",
+   "start": "2CO.5.15",
+   "end": "2CO.5.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.8.39-40.1",
    "at": 490,
    "text": "ver. 58",
    "start": "JHN.8.58",
    "end": "JHN.8.58",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.44.1",
+   "at": 1268,
+   "text": "The sons of men, whose teeth are spears and arrows, and their tongue a sharp sword",
+   "start": "PSA.57.5",
+   "end": "PSA.57.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.45-46.1",
+   "at": 309,
+   "text": "was a murderer from the beginning, and abode not in the truth, because there is no truth in him; when he speaketh a lie, he speaketh of his own, for he is a liar,”—and",
+   "start": "JHN.8.44",
+   "end": "JHN.8.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.48.1",
+   "at": 962,
+   "text": "a certain man went down from Jerusalem to Jericho, and fell among thieves",
+   "start": "LUK.10.30",
+   "end": "LUK.10.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.49-50.1",
+   "at": 525,
+   "text": "The Father judgeth no man, but hath committed all judgment unto the Son",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.49-50.1",
+   "at": 735,
+   "text": "judgeth no man, but hath committed all judgment unto the Son",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.50.1",
+   "at": 246,
+   "text": "and shall come forth; they that have done good, unto the resurrection of life; and they that have done evil, unto the resurrection of judgment",
+   "start": "JHN.5.29",
+   "end": "JHN.5.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.50.1",
+   "at": 1362,
+   "text": "glory which I had with Thee before the world was",
+   "start": "JHN.17.5",
+   "end": "JHN.17.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.51.1",
+   "at": 383,
+   "text": "Now we know that thou hast a devil. Abraham is dead, and the prophets; and thou sayest, If a man keep my saying, he shall never taste of death",
+   "start": "JHN.8.52",
+   "end": "JHN.8.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.52-53.1",
+   "at": 505,
+   "text": "But as touching the resurrection of the dead, have ye not read",
+   "start": "MAT.22.31",
+   "end": "MAT.22.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.52-53.1",
+   "at": 657,
+   "text": "and the God of Jacob? He is not the God of the dead, but of the living",
+   "start": "MAT.22.32",
+   "end": "MAT.22.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.8.57-58.1",
+   "at": 559,
+   "text": "In the beginning God created the heaven and the earth",
+   "start": "GEN.1.1",
+   "end": "GEN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.9.4.1",
+   "at": 738,
+   "text": "God said, “Let there be light, and there was light",
+   "start": "GEN.1.3",
+   "end": "GEN.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.9.4.1",
+   "at": 869,
+   "text": "All things were made by Him; and without Him was",
+   "start": "JHN.1.3",
+   "end": "JHN.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.9.40-41.1",
+   "at": 1827,
+   "text": "to judge the world, but that the world through Him might be saved",
+   "start": "JHN.3.17",
+   "end": "JHN.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.6.1",
+   "at": 1565,
+   "text": "ye be otherwise minded, God shall reveal even this unto you",
+   "start": "PHP.3.15",
+   "end": "PHP.3.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.8.1",
+   "at": 1210,
+   "text": "we having the same spirit of faith, according as it is written, I believed, and therefore have I spoken; we also believe, and therefore speak",
+   "start": "2CO.4.13",
+   "end": "2CO.4.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.9.1",
+   "at": 445,
+   "text": "He that entereth in by the door is the Shepherd of the sheep",
+   "start": "JHN.10.2",
+   "end": "JHN.10.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.9.1",
+   "at": 507,
+   "text": "To Him the porter openeth: and the sheep hear His voice: and He calleth His own sheep by name, and leadeth them out",
+   "start": "JHN.10.3",
+   "end": "JHN.10.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.9.1",
+   "at": 624,
+   "text": "And when He putteth forth His own sheep, He goeth before them, and the sheep follow Him: for they know His voice",
+   "start": "JHN.10.4",
+   "end": "JHN.10.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.9.1",
+   "at": 1389,
+   "text": "Father, I will that they also whom Thou hast given me be with me where I am",
+   "start": "JHN.17.24",
+   "end": "JHN.17.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.9-10.1",
+   "at": 222,
+   "text": "They went out from us, but they were not of us",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.11.2",
+   "at": 1173,
+   "text": "Behold the Lamb of God, that taketh away the sin of the world",
+   "start": "JHN.1.29",
+   "end": "JHN.1.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.12.1",
+   "at": 799,
+   "text": "seek their own, not the things that are Jesus Christ’s",
+   "start": "PHP.2.21",
+   "end": "PHP.2.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.12.1",
+   "at": 1363,
+   "text": "But I trust in the Lord Jesus to send Timothy shortly unto you, that I also may be of good comfort, when I know your",
+   "start": "PHP.2.19",
+   "end": "PHP.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.12.1",
+   "at": 1559,
+   "text": "For all seek their own, not the things which are Jesus Christ’s",
+   "start": "PHP.2.21",
+   "end": "PHP.2.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.13.1",
+   "at": 1130,
+   "text": "Though I be absent in the flesh, yet am I with you in the spirit",
+   "start": "COL.2.5",
+   "end": "COL.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.14.1",
+   "at": 893,
+   "text": "the sight of the Lord is the death of His saints",
+   "start": "PSA.116.15",
+   "end": "PSA.116.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.15.1",
+   "at": 388,
+   "text": "the only-begotten Son, who is in the bosom of the Father, He hath declared Him",
+   "start": "JHN.1.18",
+   "end": "JHN.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.15.1",
+   "at": 577,
+   "text": "No one knoweth the Son, but the Father; neither knoweth any",
+   "start": "MAT.11.27",
+   "end": "MAT.11.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.15.1",
+   "at": 641,
+   "text": "the Father, save the Son, and he to whomsoever the Son will reveal Him",
+   "start": "MAT.11.27",
+   "end": "MAT.11.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.17-18.1",
+   "at": 700,
+   "text": "to them, “I am He, they went backward, and fell to the ground",
+   "start": "JHN.18.6",
+   "end": "JHN.18.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.18.1",
+   "at": 825,
+   "text": "in the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.18-21.1",
+   "at": 291,
+   "text": "As the Father hath life in Himself, so hath He given to the Son to have life in Himself",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.28-29.1",
+   "at": 533,
+   "text": "whom He did predestinate, them He also called; and whom He called, them He also justified; and whom He justified, them He also glorified",
+   "start": "ROM.8.30",
+   "end": "ROM.8.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.29.1",
+   "at": 411,
+   "text": "And to whom is the arm of the Lord revealed",
+   "start": "ISA.53.1",
+   "end": "ISA.53.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.34-36.1",
+   "at": 461,
+   "text": "On these two commandments hang all the law and the prophets",
+   "start": "MAT.22.40",
+   "end": "MAT.22.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.10.34-36.1",
+   "at": 612,
+   "text": "All things must be fulfilled which were written in the law",
+   "start": "LUK.24.44",
+   "end": "LUK.24.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.2-3.1",
+   "at": 819,
+   "text": "I am not worthy that Thou shouldest enter under my roof",
+   "start": "LUK.7.6",
+   "end": "LUK.7.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.2-3.1",
+   "at": 861,
+   "text": "under my roof; but speak the word only, and my servant shall be healed",
+   "start": "MAT.8.8",
+   "end": "MAT.8.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.8-10.1",
+   "at": 1543,
+   "text": "not the things that be of God, but those that be of men",
+   "start": "MAT.16.23",
+   "end": "MAT.16.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.11.1",
+   "at": 530,
+   "text": "But I would not have you to be ignorant, brethren, concerning",
+   "start": "1TH.4.13",
+   "end": "1TH.4.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.15-16.1",
+   "at": 175,
+   "text": "found that he had [lain] in the grave four days already",
+   "start": "JHN.11.17",
+   "end": "JHN.11.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.15-16.1",
+   "at": 803,
+   "text": "By one man sin entered into the world, and death by sin; and so",
+   "start": "ROM.5.12",
+   "end": "ROM.5.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.17-22.1",
+   "at": 236,
+   "text": "Lord, if Thou hadst been here, my brother had not died",
+   "start": "JHN.11.32",
+   "end": "JHN.11.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.25-27.1",
+   "at": 242,
+   "text": "for He is not the God of the dead, but of the living",
+   "start": "LUK.20.38",
+   "end": "LUK.20.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.25-27.1",
+   "at": 472,
+   "text": "and the God of Jacob: He is not the God of the dead, but of the living",
+   "start": "MAT.22.32",
+   "end": "MAT.22.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.25-27.1",
+   "at": 494,
+   "text": "He is not the God of the dead, but of the living; for all live unto Him",
+   "start": "LUK.20.38",
+   "end": "LUK.20.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.30-31.1",
+   "at": 5,
+   "text": "As soon as she heard that, she arose quickly, and came unto Him",
+   "start": "JHN.11.29",
+   "end": "JHN.11.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.32-34.1",
+   "at": 103,
+   "text": "Lord, if Thou hadst been here, my brother had not died",
+   "start": "JHN.11.21",
+   "end": "JHN.11.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.38-39.1",
+   "at": 661,
+   "text": "of the New Testament, not of the letter, but of the spirit; “for the letter",
+   "start": "2CO.3.6",
+   "end": "2CO.3.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.38-39.1",
+   "at": 931,
+   "text": "For if there had been a law given, which could have given life, verily righteousness should",
+   "start": "GAL.3.21",
+   "end": "GAL.3.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.38-39.1",
+   "at": 1038,
+   "text": "But the Scripture hath concluded all under sin, that the promise by faith of Jesus Christ might be given to them that believe",
+   "start": "GAL.3.22",
+   "end": "GAL.3.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.39-40.1",
+   "at": 381,
+   "text": "For all have sinned, and come short of the glory of God",
+   "start": "ROM.3.23",
+   "end": "ROM.3.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.41-44.1",
+   "at": 1818,
+   "text": "soever ye shall loose on earth shall be loosed in heaven",
+   "start": "MAT.18.18",
+   "end": "MAT.18.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.49-52.1",
+   "at": 962,
+   "text": "it came to pass that, while he executed the priest’s office before God in the order of his course",
+   "start": "LUK.1.8",
+   "end": "LUK.1.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.49-52.1",
+   "at": 1071,
+   "text": "to the custom of the priest’s office, his lot was to burn incense when he went into the temple of the",
+   "start": "LUK.1.9",
+   "end": "LUK.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.56.1",
+   "at": 442,
+   "text": "Let them be confounded and put to shame that seek after my soul",
+   "start": "PSA.35.4",
+   "end": "PSA.35.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.11.57.1",
+   "at": 34,
+   "text": "Pharisees had given a commandment, that, if any man knew where He",
+   "start": "JHN.11.56",
+   "end": "JHN.11.56",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.3.2",
+   "at": 651,
+   "text": "in them that are saved, and in them that perish",
+   "start": "2CO.2.15",
+   "end": "2CO.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.7-8.1",
+   "at": 757,
+   "text": "I will give unto thee the keys of the kingdom of heaven",
+   "start": "MAT.16.19",
+   "end": "MAT.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.7-8.1",
+   "at": 814,
+   "text": "whatsoever thou shalt loose on earth shall be loosed in heaven",
+   "start": "MAT.16.19",
+   "end": "MAT.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.7-8.1",
+   "at": 867,
+   "text": "in heaven; and whatsoever thou shalt bind on earth shall be bound in heaven",
+   "start": "MAT.16.19",
+   "end": "MAT.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.13.1",
+   "at": 467,
+   "text": "I am come in my Father’s name, and ye receive me not",
+   "start": "JHN.5.43",
+   "end": "JHN.5.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.13.1",
+   "at": 630,
+   "text": "humbled Himself, and became obedient unto death, even the death of the cross",
+   "start": "PHP.2.8",
+   "end": "PHP.2.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.20-23.1",
+   "at": 1564,
+   "text": "Be Thou exalted, O God, above the heavens, and Thy glory above all the earth",
+   "start": "PSA.108.6",
+   "end": "PSA.108.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.24.1",
+   "at": 217,
+   "text": "alone; but if it die, it bringeth forth much fruit",
+   "start": "JHN.12.25",
+   "end": "JHN.12.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.31.1",
+   "at": 697,
+   "text": "O the depth of the riches of the wisdom and",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.31.1",
+   "at": 723,
+   "text": "of the wisdom and the knowledge of God! how unsearchable are His judgments",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.32-33.1",
+   "at": 32,
+   "text": "Now shall the prince of this world be cast out",
+   "start": "JHN.12.31",
+   "end": "JHN.12.31",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -21,12 +1992,255 @@
    "status": "detected"
   },
   {
+   "in": "augustine.JHN.12.38.1",
+   "at": 659,
+   "text": "nor he that watereth; but God that giveth the increase",
+   "start": "1CO.3.7",
+   "end": "1CO.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.39-40.1",
+   "at": 311,
+   "text": "understand with their heart, and be converted, and I should heal them",
+   "start": "MAT.13.15",
+   "end": "MAT.13.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.39-40.1",
+   "at": 1411,
+   "text": "Israel hath not obtained that which he seeketh for; but the election hath obtained it, and the rest were blinded",
+   "start": "ROM.11.7",
+   "end": "ROM.11.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.39-40.1",
+   "at": 1525,
+   "text": "according as it is written, God hath given them the spirit of",
+   "start": "ROM.11.8",
+   "end": "ROM.11.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.39-40.1",
+   "at": 1596,
+   "text": "eyes that they should not see, and ears that they should not hear, unto this day",
+   "start": "ROM.11.8",
+   "end": "ROM.11.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.40.1",
+   "at": 690,
+   "text": "eyes that they should not see, and ears that they should not hear",
+   "start": "ROM.11.8",
+   "end": "ROM.11.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.40.1",
+   "at": 1219,
+   "text": "What shall we say then? is there unrighteousness with God? God forbid",
+   "start": "ROM.9.14",
+   "end": "ROM.9.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.41.1",
+   "at": 608,
+   "text": "beloved, [now] are we the sons of God; and it hath not yet",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.41.1",
+   "at": 709,
+   "text": "we know that, when He shall appear, we shall be like Him; for we shall see Him as He is",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.42-43.1",
+   "at": 490,
+   "text": "God forbid that I should glory, save in the cross of our Lord Jesus Christ, by whom the world is crucified unto me, and I unto the world",
+   "start": "GAL.6.14",
+   "end": "GAL.6.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.44-45.1",
+   "at": 291,
+   "text": "My doctrine is not mine, but His that sent me",
+   "start": "JHN.7.16",
+   "end": "JHN.7.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.44-45.1",
+   "at": 452,
+   "text": "My doctrine is not mine, but His that sent me",
+   "start": "JHN.7.16",
+   "end": "JHN.7.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.46.1",
+   "at": 170,
+   "text": "Ye are the light of the world. A city that is set on",
+   "start": "MAT.5.14",
+   "end": "MAT.5.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.46.1",
+   "at": 245,
+   "text": "Neither do men light a candle, and put it under a bushel, but on a candlestick",
+   "start": "MAT.5.15",
+   "end": "MAT.5.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.46.1",
+   "at": 378,
+   "text": "so let your light shine before men, that they may see your good works, and glorify your Father who is in",
+   "start": "MAT.5.16",
+   "end": "MAT.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.47.1",
+   "at": 330,
+   "text": "The Father judgeth no man, but hath committed all judgment unto the Son",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.48.1",
+   "at": 431,
+   "text": "The Father judgeth no man, but hath committed all judgment unto the Son",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.12.48.1",
+   "at": 1165,
+   "text": "shall also perish without law; and as many as have sinned in the law, shall be judged by the law",
+   "start": "ROM.2.12",
+   "end": "ROM.2.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.12.49.1",
    "at": 1241,
    "text": "ver. 29",
    "start": "JHN.12.29",
    "end": "JHN.12.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.1.1",
+   "at": 1568,
+   "text": "Who hath delivered us from the power of darkness, and hath translated us into the kingdom of the Son of His love",
+   "start": "COL.1.13",
+   "end": "COL.1.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.1.2",
+   "at": 1552,
+   "text": "Greater love hath no man than this, that a man lay down his life for his friends",
+   "start": "JHN.15.13",
+   "end": "JHN.15.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.2-3.1",
+   "at": 263,
+   "text": "He riseth from supper, and layeth aside His garments; and",
+   "start": "JHN.13.4",
+   "end": "JHN.13.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.2-3.1",
+   "at": 297,
+   "text": "aside His garments; and took a towel, and girded Himself",
+   "start": "JHN.13.4",
+   "end": "JHN.13.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.2-3.1",
+   "at": 377,
+   "text": "water into a basin, and began to wash the disciples’ feet, and to wipe them with the towel wherewith He was girded",
+   "start": "JHN.13.5",
+   "end": "JHN.13.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.4-5.1",
+   "at": 504,
+   "text": "Jesus knowing that the Father had given all things into His hands, and that He",
+   "start": "JHN.13.3",
+   "end": "JHN.13.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.4-5.2",
+   "at": 210,
+   "text": "took upon Him the form of a servant, and was",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.4-5.2",
+   "at": 1504,
+   "text": "For the Son of man came to seek and to save that which was lost",
+   "start": "LUK.19.10",
+   "end": "LUK.19.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.6.1",
+   "at": 727,
+   "text": "began to wash the disciples’ feet, and to wipe them with the towel wherewith He was girded",
+   "start": "JHN.13.5",
+   "end": "JHN.13.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -39,12 +2253,516 @@
    "status": "detected"
   },
   {
+   "in": "augustine.JHN.13.14-15.2",
+   "at": 564,
+   "text": "forgive us our debts, as we also forgive our debtors",
+   "start": "MAT.6.12",
+   "end": "MAT.6.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.14-15.2",
+   "at": 1395,
+   "text": "Confess your faults one to another, and pray one for another",
+   "start": "JAS.5.16",
+   "end": "JAS.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.16-18.1",
+   "at": 95,
+   "text": "unto you, The servant is not greater than his lord",
+   "start": "JHN.15.20",
+   "end": "JHN.15.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.20.1",
+   "at": 98,
+   "text": "receiveth me; and he that receiveth me, receiveth Him that sent me",
+   "start": "MAT.10.40",
+   "end": "MAT.10.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.20.2",
+   "at": 158,
+   "text": "receiveth me; and he that receiveth me, receiveth Him that sent me",
+   "start": "MAT.10.40",
+   "end": "MAT.10.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.21.1",
+   "at": 196,
+   "text": "I say unto you, that one of you shall betray me",
+   "start": "MAT.26.21",
+   "end": "MAT.26.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.21.1",
+   "at": 1072,
+   "text": "I say unto you, that one of you shall betray me",
+   "start": "MAT.26.21",
+   "end": "MAT.26.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.21.3",
+   "at": 89,
+   "text": "I say unto you, that one of you shall betray me",
+   "start": "MAT.26.21",
+   "end": "MAT.26.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.21.3",
+   "at": 562,
+   "text": "They went out from us, but they were not of us; for if they had been of us, they would no doubt have continued with us",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.21.3",
+   "at": 922,
+   "text": "If they had been of us, they would no doubt have continued with us",
+   "start": "1JN.2.19",
+   "end": "1JN.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.23.1",
+   "at": 1263,
+   "text": "a man in Christ fourteen years ago, (whether in the body",
+   "start": "2CO.12.2",
+   "end": "2CO.12.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.23.1",
+   "at": 1321,
+   "text": "or whether out of the body, I cannot tell: God knoweth;) such an one caught up",
+   "start": "2CO.12.2",
+   "end": "2CO.12.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.26-27.1",
+   "at": 1447,
+   "text": "and He said unto me, My grace is sufficient for thee: for",
+   "start": "2CO.12.9",
+   "end": "2CO.12.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.31.1",
+   "at": 733,
+   "text": "The Spirit was not yet given, because that Jesus was not yet glorified",
+   "start": "JHN.7.39",
+   "end": "JHN.7.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.33.1",
+   "at": 233,
+   "text": "Now is the Son of man glorified, and God is glorified in Him",
+   "start": "JHN.13.31",
+   "end": "JHN.13.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.33.1",
+   "at": 553,
+   "text": "glorified in Him, God shall also glorify Him in Himself, and shall straightway glorify Him",
+   "start": "JHN.13.32",
+   "end": "JHN.13.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.33.3",
+   "at": 381,
+   "text": "These are the words which I spake unto you, while I was yet with you",
+   "start": "LUK.24.44",
+   "end": "LUK.24.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.13.33.4",
    "at": 540,
    "text": "ver. 36",
    "start": "JHN.13.36",
    "end": "JHN.13.36",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.38.1",
+   "at": 637,
+   "text": "For there is one God, and one Mediator between God and men, the man Christ Jesus",
+   "start": "1TI.2.5",
+   "end": "1TI.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.38.1",
+   "at": 766,
+   "text": "for as by the disobedience of one man, many were made sinners; so also by the obedience of one",
+   "start": "ROM.5.19",
+   "end": "ROM.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.13.38.1",
+   "at": 1047,
+   "text": "for as in Adam all die, even so in Christ shall all be made alive",
+   "start": "1CO.15.22",
+   "end": "1CO.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.1-2.1",
+   "at": 333,
+   "text": "The cock shall not crow till thou hast denied me thrice",
+   "start": "JHN.13.38",
+   "end": "JHN.13.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.1-2.1",
+   "at": 1575,
+   "text": "another glory of the moon, and another glory of the stars: for one star differeth from another star in glory",
+   "start": "1CO.15.41",
+   "end": "1CO.15.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.2.1",
+   "at": 1024,
+   "text": "we have a building of God, a house not made with hands, eternal in the heavens",
+   "start": "2CO.5.1",
+   "end": "2CO.5.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.2.2",
+   "at": 295,
+   "text": "For the temple of God is holy, which [temple] ye are",
+   "start": "1CO.3.17",
+   "end": "1CO.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.2.2",
+   "at": 539,
+   "text": "then [cometh] the end, when He shall have delivered up the kingdom to God, even the Father",
+   "start": "1CO.15.24",
+   "end": "1CO.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.2.2",
+   "at": 883,
+   "text": "the good seed are the children of the kingdom;” and",
+   "start": "MAT.13.38",
+   "end": "MAT.13.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.2.2",
+   "at": 1005,
+   "text": "shall send forth His angels, “and they shall gather out of His kingdom all things that offend",
+   "start": "MAT.13.41",
+   "end": "MAT.13.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.2.2",
+   "at": 1100,
+   "text": "Then shall the righteous shine forth as the sun in the kingdom of their Father",
+   "start": "MAT.13.43",
+   "end": "MAT.13.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.3-4.2",
+   "at": 494,
+   "text": "blessed are the pure in heart, for they shall see God",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.4-5.1",
+   "at": 1058,
+   "text": "and prepare a place for you, I will come again, and receive you",
+   "start": "JHN.14.3",
+   "end": "JHN.14.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.6.1",
+   "at": 245,
+   "text": "And if I go and prepare a place for you, I will come again and receive you unto myself; that where I am, there ye may be also",
+   "start": "JHN.14.3",
+   "end": "JHN.14.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.6.1",
+   "at": 394,
+   "text": "And whither I go ye know, and the way ye know",
+   "start": "JHN.14.4",
+   "end": "JHN.14.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.6.1",
+   "at": 1292,
+   "text": "so hath He given to the Son to have life in Himself",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.7.1",
+   "at": 462,
+   "text": "to him, “Have I been so long time with you, and yet",
+   "start": "JHN.14.9",
+   "end": "JHN.14.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.7.1",
+   "at": 709,
+   "text": "And whither I go ye know, and the way ye know",
+   "start": "JHN.14.4",
+   "end": "JHN.14.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.7.1",
+   "at": 861,
+   "text": "I am the way, and the truth, and the life",
+   "start": "JHN.14.6",
+   "end": "JHN.14.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.7.1",
+   "at": 1281,
+   "text": "And whither I go ye know, and the way ye know",
+   "start": "JHN.14.4",
+   "end": "JHN.14.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.7.1",
+   "at": 1418,
+   "text": "to him, “Have I been so long time with you, and",
+   "start": "JHN.14.9",
+   "end": "JHN.14.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.8-9.1",
+   "at": 1550,
+   "text": "Believest thou not that I am in the Father, and the Father in me",
+   "start": "JHN.14.10",
+   "end": "JHN.14.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.12.1",
+   "at": 201,
+   "text": "And whatsoever ye shall ask in my name, that will I do, that the Father may be glorified in the Son",
+   "start": "JHN.14.13",
+   "end": "JHN.14.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.12.1",
+   "at": 1189,
+   "text": "The words that I speak unto you, I speak not of myself; but the Father that dwelleth in me, He doeth the works",
+   "start": "JHN.14.10",
+   "end": "JHN.14.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.12.3",
+   "at": 682,
+   "text": "heareth these sayings of mine and doeth them, I will liken him unto a wise man",
+   "start": "MAT.7.24",
+   "end": "MAT.7.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.12.3",
+   "at": 1528,
+   "text": "believeth on Him that justifieth the ungodly, his faith is counted for righteousness",
+   "start": "ROM.4.5",
+   "end": "ROM.4.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.12.4",
+   "at": 1298,
+   "text": "mystery of godliness which was manifested in the flesh, justified in the Spirit, seen of angels, preached unto the Gentiles, believed on in the world, received up into glory",
+   "start": "1TI.3.16",
+   "end": "1TI.3.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.13-14.1",
+   "at": 603,
+   "text": "Ye ask and receive not, because ye ask amiss, that ye may consume it upon your lusts",
+   "start": "JAS.4.3",
+   "end": "JAS.4.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.13-14.2",
+   "at": 368,
+   "text": "He that believeth in me, the works that I do shall he do also; and greater works than these shall he do",
+   "start": "JHN.14.12",
+   "end": "JHN.14.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.15-17.1",
+   "at": 1399,
+   "text": "The love of God is shed abroad in our hearts by the Holy",
+   "start": "ROM.5.5",
+   "end": "ROM.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.16-17.1",
+   "at": 219,
+   "text": "We have an advocate with the Father, Jesus Christ the righteous",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.16-17.1",
+   "at": 403,
+   "text": "of the flesh is enmity against God: for it is not subject to the law of God; neither indeed can be",
+   "start": "ROM.8.7",
+   "end": "ROM.8.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.18.1",
+   "at": 920,
+   "text": "time will come, when the bridegroom shall be taken away from",
+   "start": "MAT.9.15",
+   "end": "MAT.9.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.19.1",
+   "at": 229,
+   "text": "Whom the world cannot receive, because it seeth Him not, neither knoweth Him",
+   "start": "JHN.14.17",
+   "end": "JHN.14.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.19.2",
+   "at": 938,
+   "text": "For as in Adam all die, even so in Christ shall all be made alive",
+   "start": "1CO.15.22",
+   "end": "1CO.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.20.1",
+   "at": 692,
+   "text": "And if Christ be in you, the body is dead",
+   "start": "ROM.8.10",
+   "end": "ROM.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.20.1",
+   "at": 741,
+   "text": "because of sin; but the spirit is life because of righteousness",
+   "start": "ROM.8.10",
+   "end": "ROM.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.22.1",
+   "at": 220,
+   "text": "Yet a little while, and the world seeth me no more; but ye",
+   "start": "JHN.14.19",
+   "end": "JHN.14.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.23.1",
+   "at": 513,
+   "text": "Judge me, O God, and plead my cause against an",
+   "start": "PSA.43.1",
+   "end": "PSA.43.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -57,6 +2775,15 @@
    "status": "detected"
   },
   {
+   "in": "augustine.JHN.14.24.2",
+   "at": 776,
+   "text": "in the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.14.25.1",
    "at": 346,
    "text": "ver. 17",
@@ -66,12 +2793,498 @@
    "status": "detected"
   },
   {
+   "in": "augustine.JHN.14.26.1",
+   "at": 1017,
+   "text": "that hath heard, and hath learned of the Father, cometh unto me",
+   "start": "JHN.6.45",
+   "end": "JHN.6.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.27.2",
+   "at": 884,
+   "text": "delight in the law of God after the inward man",
+   "start": "ROM.7.22",
+   "end": "ROM.7.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.28.1",
+   "at": 96,
+   "text": "Let not your heart be troubled, neither let it be afraid",
+   "start": "JHN.14.27",
+   "end": "JHN.14.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.28-29.1",
+   "at": 434,
+   "text": "you before it come to pass, that, when it is come to pass, ye",
+   "start": "JHN.13.19",
+   "end": "JHN.13.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.14.28-29.1",
+   "at": 1340,
+   "text": "you before it come to pass, that, when it is come to pass, ye",
+   "start": "JHN.13.19",
+   "end": "JHN.13.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.1-2.1",
+   "at": 580,
+   "text": "neither is he that planteth anything, neither he that watereth; but God that giveth the increase",
+   "start": "1CO.3.7",
+   "end": "1CO.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.1-2.1",
+   "at": 1127,
+   "text": "Now ye are clean through the word which I have spoken unto you",
+   "start": "JHN.15.3",
+   "end": "JHN.15.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.1-2.1",
+   "at": 1583,
+   "text": "but ministers by whom ye believed, even as the Lord gave to every man",
+   "start": "1CO.3.5",
+   "end": "1CO.3.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.3.1",
+   "at": 526,
+   "text": "He that is washed needeth not, save to wash his feet, but is clean every whit.” And",
+   "start": "JHN.13.10",
+   "end": "JHN.13.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.3.1",
+   "at": 1013,
+   "text": "and shalt believe in thine heart that God hath raised Him from the dead, thou shalt be saved",
+   "start": "ROM.10.9",
+   "end": "ROM.10.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.3.1",
+   "at": 1107,
+   "text": "For with the heart man believeth unto righteousness, and with the mouth confession is made unto salvation",
+   "start": "ROM.10.10",
+   "end": "ROM.10.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.3.1",
+   "at": 1353,
+   "text": "baptism doth also now save us, not the putting away of the filth of the flesh, but the answer of a good conscience",
+   "start": "1PE.3.21",
+   "end": "1PE.3.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.4.2",
+   "at": 311,
+   "text": "ignorant of God’s righteousness, and going about to establish their own",
+   "start": "ROM.10.3",
+   "end": "ROM.10.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.8.1",
+   "at": 1095,
+   "text": "Let your light so shine before men that they may see your good works",
+   "start": "MAT.5.16",
+   "end": "MAT.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.8.1",
+   "at": 1477,
+   "text": "For we are His workmanship, created in Christ Jesus unto good works",
+   "start": "EPH.2.10",
+   "end": "EPH.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.12.1",
+   "at": 39,
+   "text": "that ye love one another, as I have loved you",
+   "start": "JHN.13.34",
+   "end": "JHN.13.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.12.1",
+   "at": 379,
+   "text": "A new commandment I give unto you, that ye love one another; as I have loved you, that ye also love one another",
+   "start": "JHN.13.34",
+   "end": "JHN.13.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.12.2",
+   "at": 487,
+   "text": "faith, hope, charity, these three; but the greatest of these is charity",
+   "start": "1CO.13.13",
+   "end": "1CO.13.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.13.1",
+   "at": 243,
+   "text": "This is my commandment, that ye love one another, as I have loved you",
+   "start": "JHN.15.12",
+   "end": "JHN.15.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.14.1",
+   "at": 108,
+   "text": "Greater love hath no man than this, that a man lay down his life for his friends",
+   "start": "JHN.15.13",
+   "end": "JHN.15.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.14.1",
+   "at": 791,
+   "text": "And why call ye me, Lord, Lord, and do not the things",
+   "start": "LUK.6.46",
+   "end": "LUK.6.46",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.14.1",
+   "at": 1000,
+   "text": "Well done, thou good servant; because thou hast been faithful",
+   "start": "LUK.19.17",
+   "end": "LUK.19.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.15.1",
+   "at": 1233,
+   "text": "Ye are my friends, if ye do whatsoever I command you",
+   "start": "JHN.15.14",
+   "end": "JHN.15.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.15.2",
+   "at": 1465,
+   "text": "The servant abideth not in the house for ever, but the Son abideth ever",
+   "start": "JHN.8.35",
+   "end": "JHN.8.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.15.3",
+   "at": 622,
+   "text": "I have yet many things to say unto you, but ye cannot bear them now",
+   "start": "JHN.16.12",
+   "end": "JHN.16.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.15.3",
+   "at": 1391,
+   "text": "But when that which is perfect is come, then that which is in part shall be done away",
+   "start": "1CO.13.10",
+   "end": "1CO.13.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.15.3",
+   "at": 1511,
+   "text": "Now I know in part, but then shall I know, even as also I am known",
+   "start": "1CO.13.12",
+   "end": "1CO.13.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.16-17.1",
+   "at": 1219,
+   "text": "Out of a pure heart, and a good conscience, and faith unfeigned",
+   "start": "1TI.1.5",
+   "end": "1TI.1.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.18-19.1",
+   "at": 279,
+   "text": "These things I command you, that ye love one another",
+   "start": "JHN.15.17",
+   "end": "JHN.15.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.18-19.1",
+   "at": 875,
+   "text": "not to condemn the world, but that the world through Him might be saved",
+   "start": "JHN.3.17",
+   "end": "JHN.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.18-19.1",
+   "at": 980,
+   "text": "We have an advocate with the Father, Jesus Christ the righteous",
+   "start": "1JN.2.1",
+   "end": "1JN.2.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.18-19.1",
+   "at": 1045,
+   "text": "and He is the propitiation for our sins; and not for ours only, but also [for those] of the whole world",
+   "start": "1JN.2.2",
+   "end": "1JN.2.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.19.1",
+   "at": 1132,
+   "text": "there is a remnant saved according to the election of grace",
+   "start": "ROM.11.5",
+   "end": "ROM.11.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.19.1",
+   "at": 1221,
+   "text": "then is it no more of works: otherwise grace is no more grace",
+   "start": "ROM.11.6",
+   "end": "ROM.11.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.20.1",
+   "at": 599,
+   "text": "unto you, The servant is not greater than his lord",
+   "start": "JHN.13.16",
+   "end": "JHN.13.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.21.1",
+   "at": 1181,
+   "text": "that, according as it is written, He that glorieth, let him glory in the Lord",
+   "start": "1CO.1.31",
+   "end": "1CO.1.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.15.21.3",
    "at": 401,
    "text": "ver. 19",
    "start": "JHN.15.19",
    "end": "JHN.15.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.22.1",
+   "at": 46,
+   "text": "If they have persecuted me, they will also persecute you; if they have kept my saying, they will keep yours also",
+   "start": "JHN.15.20",
+   "end": "JHN.15.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.22.1",
+   "at": 160,
+   "text": "But all these things will they do unto you for my name’s sake, because they know not Him that sent me",
+   "start": "JHN.15.21",
+   "end": "JHN.15.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.22.1",
+   "at": 799,
+   "text": "If they have persecuted me, they will also persecute you; if they have kept my saying, they will keep yours also",
+   "start": "JHN.15.20",
+   "end": "JHN.15.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.22.1",
+   "at": 913,
+   "text": "but all these things will they do unto you for my name’s sake, because they know not Him that sent me",
+   "start": "JHN.15.21",
+   "end": "JHN.15.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.23.1",
+   "at": 151,
+   "text": "If I had not come and spoken unto them, they had not had sin",
+   "start": "JHN.15.22",
+   "end": "JHN.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.24.1",
+   "at": 435,
+   "text": "If I had not come and spoken unto them, they had not had sin",
+   "start": "JHN.15.22",
+   "end": "JHN.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.24.3",
+   "at": 484,
+   "text": "set, they brought unto Him all that were diseased, and them that were possessed with devils",
+   "start": "MRK.1.32",
+   "end": "MRK.1.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.24.3",
+   "at": 577,
+   "text": "And all the city was gathered together at the door",
+   "start": "MRK.1.33",
+   "end": "MRK.1.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.24.3",
+   "at": 629,
+   "text": "And He healed many that were sick of divers diseases, and cast out many devils.” And",
+   "start": "MRK.1.34",
+   "end": "MRK.1.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.24.3",
+   "at": 856,
+   "text": "Isaiah the prophet, saying, Himself took our infirmities, and bare our",
+   "start": "MAT.8.17",
+   "end": "MAT.8.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.24.3",
+   "at": 983,
+   "text": "And whithersoever He entered, into villages, or cities, or country, they laid the sick in the streets, and besought Him that they might touch if it were but the border of His garment: and as many as touched Him were made whole",
+   "start": "MRK.6.56",
+   "end": "MRK.6.56",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.26.1",
+   "at": 1112,
+   "text": "This cometh to pass, that the word might be fulfilled that is written in their law, They hated me without a cause",
+   "start": "JHN.15.25",
+   "end": "JHN.15.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.15.26.1",
+   "at": 1501,
+   "text": "and ye also shall bear witness, because ye have been with me from the beginning",
+   "start": "JHN.15.27",
+   "end": "JHN.15.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.1.1",
+   "at": 961,
+   "text": "The servant is not greater than his lord: if they have persecuted me, they will also persecute you",
+   "start": "JHN.15.20",
+   "end": "JHN.15.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.2.1",
+   "at": 1326,
+   "text": "not confess Him, lest they should be put out of the synagogue",
+   "start": "JHN.12.42",
+   "end": "JHN.12.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.2.1",
+   "at": 1389,
+   "text": "for they loved the praise of men more than the praise of God",
+   "start": "JHN.12.43",
+   "end": "JHN.12.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.2.2",
+   "at": 480,
+   "text": "They have a zeal for God, but not according to knowledge",
+   "start": "ROM.10.2",
+   "end": "ROM.10.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.4.1",
+   "at": 213,
+   "text": "but now I go my way to Him that sent me.” And",
+   "start": "JHN.16.5",
+   "end": "JHN.16.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -93,6 +3306,537 @@
    "status": "detected"
   },
   {
+   "in": "augustine.JHN.16.8.2",
+   "at": 263,
+   "text": "If I had not come and spoken unto them, they had not had sin; but now they have no",
+   "start": "JHN.15.22",
+   "end": "JHN.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.8.2",
+   "at": 511,
+   "text": "If ye were of the world, the world would love his own",
+   "start": "JHN.15.19",
+   "end": "JHN.15.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.8.2",
+   "at": 785,
+   "text": "into everlasting fire, prepared for the devil and his angels",
+   "start": "MAT.25.41",
+   "end": "MAT.25.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.8.2",
+   "at": 1477,
+   "text": "It is not for you to know the times or the",
+   "start": "ACT.1.7",
+   "end": "ACT.1.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.8.2",
+   "at": 1520,
+   "text": "moments, which the Father hath put in His own power",
+   "start": "ACT.1.7",
+   "end": "ACT.1.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.9-10.1",
+   "at": 870,
+   "text": "There is not a just man upon earth, that doeth good, and sinneth not",
+   "start": "ECC.7.20",
+   "end": "ECC.7.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.10.1",
+   "at": 1581,
+   "text": "Though we have known Christ after the flesh, yet now henceforth know we Him no more",
+   "start": "2CO.5.16",
+   "end": "2CO.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.11.1",
+   "at": 936,
+   "text": "to judge the world, but that the world through Him might be saved",
+   "start": "JHN.3.17",
+   "end": "JHN.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.12.1",
+   "at": 244,
+   "text": "All things that I have heard of my Father I have made known unto you",
+   "start": "JHN.15.15",
+   "end": "JHN.15.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.12.4",
+   "at": 820,
+   "text": "could not speak unto you as unto spiritual, but as unto carnal. As unto babes in Christ",
+   "start": "1CO.3.1",
+   "end": "1CO.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.12.5",
+   "at": 1359,
+   "text": "heard unspeakable words “which it is not lawful for a man to utter",
+   "start": "2CO.12.4",
+   "end": "2CO.12.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.12.5",
+   "at": 1584,
+   "text": "which it is not lawful for a man to utter",
+   "start": "2CO.12.4",
+   "end": "2CO.12.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.13.1",
+   "at": 291,
+   "text": "I can of mine own self do nothing: as I hear, I judge",
+   "start": "JHN.5.30",
+   "end": "JHN.5.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.13.1",
+   "at": 748,
+   "text": "The Father judgeth no man, but hath committed all judgment unto the Son",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.13.1",
+   "at": 1206,
+   "text": "hath given Him authority to execute judgment also, because He is the Son of man",
+   "start": "JHN.5.27",
+   "end": "JHN.5.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.13.4",
+   "at": 741,
+   "text": "the children of Israel, He Who Is hath sent me",
+   "start": "EXO.3.14",
+   "end": "EXO.3.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.14.1",
+   "at": 1349,
+   "text": "hath given to the Son also to have life in Himself",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.14-15.1",
+   "at": 1165,
+   "text": "Thou art ever with me; and all that I have is thine",
+   "start": "LUK.15.31",
+   "end": "LUK.15.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.16.1",
+   "at": 383,
+   "text": "Then said some of His disciples among themselves, What is this that He saith unto us, A little while, and ye shall not see me: and again a little while, and ye shall see me; and, Because I go to the",
+   "start": "JHN.16.17",
+   "end": "JHN.16.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.16.1",
+   "at": 590,
+   "text": "They said therefore, What is this that He saith, A little while? we know not what He saith",
+   "start": "JHN.16.18",
+   "end": "JHN.16.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.16.1",
+   "at": 716,
+   "text": "said, “A little while, and ye shall not see me: and again a little while, and ye shall see me",
+   "start": "JHN.16.19",
+   "end": "JHN.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.17-20.1",
+   "at": 157,
+   "text": "A little while, and ye shall not see me: and again a little while, and ye shall see me",
+   "start": "JHN.16.16",
+   "end": "JHN.16.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.22.1",
+   "at": 295,
+   "text": "He that loveth me, shall be loved of my Father; and I will love him, and will manifest myself to him",
+   "start": "JHN.14.21",
+   "end": "JHN.14.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.22.1",
+   "at": 608,
+   "text": "Beloved, now are we the sons of God; and it doth not yet appear what we shall be: but we know that, when He shall",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.22.1",
+   "at": 949,
+   "text": "that they might know Thee the only true God, and Jesus Christ, whom Thou hast sent",
+   "start": "JHN.17.3",
+   "end": "JHN.17.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.22.1",
+   "at": 1123,
+   "text": "but then face to face: now I know in part; but then shall I know even as also I am known",
+   "start": "1CO.13.12",
+   "end": "1CO.13.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.24.1",
+   "at": 1071,
+   "text": "I say unto you, if ye shall ask anything of the Father",
+   "start": "JHN.16.23",
+   "end": "JHN.16.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.25.1",
+   "at": 645,
+   "text": "Neither knoweth any man the Father, save the Son, and [he] to whom",
+   "start": "MAT.11.27",
+   "end": "MAT.11.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.25.1",
+   "at": 925,
+   "text": "we shall be like Him, for we shall see Him as He is",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.26.1",
+   "at": 368,
+   "text": "could not speak unto you as unto spiritual, but as unto carnal",
+   "start": "1CO.3.1",
+   "end": "1CO.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.26.1",
+   "at": 439,
+   "text": "We have received, not the spirit of the world, but the Spirit",
+   "start": "1CO.2.12",
+   "end": "1CO.2.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.26.1",
+   "at": 505,
+   "text": "is of God; that we might know the things that are freely given to us of God",
+   "start": "1CO.2.12",
+   "end": "1CO.2.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.26.1",
+   "at": 582,
+   "text": "Which things also we speak, not in the words which man’s wisdom teacheth, but which the Spirit teacheth",
+   "start": "1CO.2.13",
+   "end": "1CO.2.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.29-30.1",
+   "at": 877,
+   "text": "you in proverbs: the hour cometh, when I shall no more speak",
+   "start": "JHN.16.25",
+   "end": "JHN.16.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.29-30.1",
+   "at": 1302,
+   "text": "you in proverbs: the hour cometh, when I shall no more speak unto you in proverbs, but I shall",
+   "start": "JHN.16.25",
+   "end": "JHN.16.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.29-30.1",
+   "at": 1428,
+   "text": "At that day ye shall ask in my name: and I say not unto you, that I will pray the Father for you",
+   "start": "JHN.16.26",
+   "end": "JHN.16.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.29-30.1",
+   "at": 1526,
+   "text": "for the Father Himself loveth you, because ye have loved me, and have believed that I came out from God",
+   "start": "JHN.16.27",
+   "end": "JHN.16.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.16.33.1",
+   "at": 554,
+   "text": "Behold, the hour cometh, yea, is now come, that ye shall be scattered, every man to his own",
+   "start": "JHN.16.32",
+   "end": "JHN.16.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.1.2",
+   "at": 387,
+   "text": "He humbled Himself, and became obedient unto death, even the death of the cross",
+   "start": "PHP.2.8",
+   "end": "PHP.2.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.1.2",
+   "at": 519,
+   "text": "Wherefore God also hath highly exalted Him, and given Him a name which is above every name",
+   "start": "PHP.2.9",
+   "end": "PHP.2.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.1.2",
+   "at": 611,
+   "text": "that in the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth",
+   "start": "PHP.2.10",
+   "end": "PHP.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.1.2",
+   "at": 730,
+   "text": "and that every tongue should confess that the Lord Jesus Christ is in the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.1.2",
+   "at": 1044,
+   "text": "and took upon Him the form of a servant;” and",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.4.1",
+   "at": 1315,
+   "text": "All things that I have heard of my Father, I have made known unto you",
+   "start": "JHN.15.15",
+   "end": "JHN.15.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.4.1",
+   "at": 1419,
+   "text": "I have yet many things to say unto you, but ye cannot bear them now",
+   "start": "JHN.16.12",
+   "end": "JHN.16.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.1",
+   "at": 196,
+   "text": "Father, the hour is come; glorify Thy Son, that Thy Son may glorify Thee",
+   "start": "JHN.17.1",
+   "end": "JHN.17.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.1",
+   "at": 438,
+   "text": "I have glorified Thee on the earth: I have finished the work which Thou gavest me to do",
+   "start": "JHN.17.4",
+   "end": "JHN.17.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.1",
+   "at": 945,
+   "text": "I have glorified Thee on the earth: I have finished the work which Thou gavest me to do",
+   "start": "JHN.17.4",
+   "end": "JHN.17.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.3",
+   "at": 553,
+   "text": "According as He hath chosen us in Him before the foundation of the world",
+   "start": "EPH.1.4",
+   "end": "EPH.1.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.3",
+   "at": 1362,
+   "text": "And we know that all things work together for good to them that love God, to them who are the called according to His purpose",
+   "start": "ROM.8.28",
+   "end": "ROM.8.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.3",
+   "at": 1489,
+   "text": "For whom He did foreknow, He also did predestinate to be conformed to the image of His Son, that He might be the",
+   "start": "ROM.8.29",
+   "end": "ROM.8.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.4",
+   "at": 1090,
+   "text": "Paul, a servant of Jesus Christ, called [to be] an apostle, separated unto the gospel of God",
+   "start": "ROM.1.1",
+   "end": "ROM.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.4",
+   "at": 1184,
+   "text": "which He had promised afore by His prophets in the Holy Scriptures",
+   "start": "ROM.1.2",
+   "end": "ROM.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.4",
+   "at": 1289,
+   "text": "Him of the seed of David according to the flesh",
+   "start": "ROM.1.3",
+   "end": "ROM.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.4",
+   "at": 1338,
+   "text": "who was predestinated the Son of God in power, according to the Spirit of holiness, by the resurrection from the dead",
+   "start": "ROM.1.4",
+   "end": "ROM.1.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.5",
+   "at": 60,
+   "text": "lifted up His eyes to heaven, and said, Father, the hour is come; glorify Thy Son, that Thy Son also may glorify Thee",
+   "start": "JHN.17.1",
+   "end": "JHN.17.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.5",
+   "at": 554,
+   "text": "As Thou hast given Him power over all flesh, that He should give eternal life to as many as Thou hast given Him",
+   "start": "JHN.17.2",
+   "end": "JHN.17.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.5",
+   "at": 667,
+   "text": "and this is life eternal, that they might know Thee the only true God, and Jesus Christ, whom Thou hast sent",
+   "start": "JHN.17.3",
+   "end": "JHN.17.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.5.5",
+   "at": 1225,
+   "text": "As Thou hast given Him power over all flesh, that He should give eternal life to as many as Thou hast given Him",
+   "start": "JHN.17.2",
+   "end": "JHN.17.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.17.6.1",
    "at": 1313,
    "text": "ver. 4",
@@ -111,6 +3855,150 @@
    "status": "detected"
   },
   {
+   "in": "augustine.JHN.17.6.2",
+   "at": 349,
+   "text": "Now they have known that all things, whatsoever Thou hast given me, are of Thee",
+   "start": "JHN.17.7",
+   "end": "JHN.17.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.6.2",
+   "at": 430,
+   "text": "for I have given unto them the words which Thou gavest me; and they have received them, and have known surely that I came out from Thee, and they have believed that Thou didst send me",
+   "start": "JHN.17.8",
+   "end": "JHN.17.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.6-8.1",
+   "at": 1339,
+   "text": "is now come, that ye shall be scattered, every man to his own, and shall leave me alone",
+   "start": "JHN.16.32",
+   "end": "JHN.16.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.10.1",
+   "at": 478,
+   "text": "Thou art ever with me; and all that I have is thine",
+   "start": "LUK.15.31",
+   "end": "LUK.15.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.10.1",
+   "at": 1247,
+   "text": "I pray not for the world, but for those whom Thou hast given me: for they are Thine",
+   "start": "JHN.17.9",
+   "end": "JHN.17.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.10.2",
+   "at": 275,
+   "text": "And now, O Father, glorify Thou me with Thine own self with the glory which I had with Thee before the world was",
+   "start": "JHN.17.5",
+   "end": "JHN.17.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.12.1",
+   "at": 485,
+   "text": "verily, I say unto you, whatsoever ye shall ask the Father in my name, He will give it you",
+   "start": "JHN.16.23",
+   "end": "JHN.16.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.14.1",
+   "at": 434,
+   "text": "they are not of the world, even as I am not of the world",
+   "start": "JHN.17.16",
+   "end": "JHN.17.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.15-16.1",
+   "at": 256,
+   "text": "They are not of the world, even as I am not of the world",
+   "start": "JHN.17.14",
+   "end": "JHN.17.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.15-16.1",
+   "at": 890,
+   "text": "He who hath begun a good work in you, will perform it until the day of Jesus Christ",
+   "start": "PHP.1.6",
+   "end": "PHP.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.15-16.1",
+   "at": 1219,
+   "text": "I am the way, and the truth, and the life",
+   "start": "JHN.14.6",
+   "end": "JHN.14.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.15-16.1",
+   "at": 1372,
+   "text": "the Son shall make you free, ye shall be free indeed",
+   "start": "JHN.8.36",
+   "end": "JHN.8.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.19.1",
+   "at": 533,
+   "text": "And if ye be Christ’s, then are ye Abraham’s seed",
+   "start": "GAL.3.29",
+   "end": "GAL.3.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.19.1",
+   "at": 917,
+   "text": "Now I rejoice in my sufferings for you, and fill up that which is",
+   "start": "COL.1.24",
+   "end": "COL.1.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.20.1",
+   "at": 927,
+   "text": "And ye also shall bear witness, because ye have been with me from the beginning",
+   "start": "JHN.15.27",
+   "end": "JHN.15.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.20.3",
+   "at": 360,
+   "text": "did I learn it, but by the revelation of Jesus Christ",
+   "start": "GAL.1.12",
+   "end": "GAL.1.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.17.20-21.1",
    "at": 645,
    "text": "ver. 11",
@@ -120,12 +4008,678 @@
    "status": "detected"
   },
   {
+   "in": "augustine.JHN.17.22.1",
+   "at": 772,
+   "text": "As the Father raiseth up the dead, and quickeneth them, even so the Son quickeneth whom He will",
+   "start": "JHN.5.21",
+   "end": "JHN.5.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.22.1",
+   "at": 1136,
+   "text": "Destroy this temple, and in three days I will raise it up again",
+   "start": "JHN.2.19",
+   "end": "JHN.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.23.1",
+   "at": 299,
+   "text": "We will come unto him, and make our abode with him",
+   "start": "JHN.14.23",
+   "end": "JHN.14.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.23.1",
+   "at": 1335,
+   "text": "that I came out from Thee, and they have believed that Thou didst send me",
+   "start": "JHN.17.8",
+   "end": "JHN.17.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.23.2",
+   "at": 1093,
+   "text": "As Thou hast sent me into the world, even so have I",
+   "start": "JHN.17.18",
+   "end": "JHN.17.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.1",
+   "at": 911,
+   "text": "God commendeth His love toward us, in that, while we were yet sinners, Christ died for us",
+   "start": "ROM.5.8",
+   "end": "ROM.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.3",
+   "at": 382,
+   "text": "was made of the seed of David according to the flesh",
+   "start": "ROM.1.3",
+   "end": "ROM.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.3",
+   "at": 818,
+   "text": "He that came down from heaven, even the Son of man who is in heaven",
+   "start": "JHN.3.13",
+   "end": "JHN.3.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.3",
+   "at": 1246,
+   "text": "But God, who is rich in mercy, for His great love wherewith He loved us",
+   "start": "EPH.2.4",
+   "end": "EPH.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.3",
+   "at": 1319,
+   "text": "even when we were dead in sins, hath quickened us together with Christ; by",
+   "start": "EPH.2.5",
+   "end": "EPH.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.3",
+   "at": 1420,
+   "text": "and hath raised us up together, and made us sit together in heavenly places in Christ Jesus",
+   "start": "EPH.2.6",
+   "end": "EPH.2.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.4",
+   "at": 1248,
+   "text": "blessed are the pure in heart, for they shall see God",
+   "start": "MAT.5.8",
+   "end": "MAT.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.5",
+   "at": 280,
+   "text": "be risen with Christ, seek those things which are above, where Christ sitteth on the right hand",
+   "start": "COL.3.1",
+   "end": "COL.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.17.24.5",
+   "at": 874,
+   "text": "life, shall appear, then shall ye also appear with Him in glory",
+   "start": "COL.3.4",
+   "end": "COL.3.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.1.1",
+   "at": 463,
+   "text": "And Judas also, who betrayed Him, knew the place; for Jesus oft-times resorted thither with His disciples",
+   "start": "JHN.18.2",
+   "end": "JHN.18.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.10-11.1",
+   "at": 1510,
+   "text": "If God be for us, who can be against us",
+   "start": "ROM.8.31",
+   "end": "ROM.8.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.10-11.1",
+   "at": 1747,
+   "text": "Himself for us an offering and a sacrifice to God",
+   "start": "EPH.5.2",
+   "end": "EPH.5.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.15-16.1",
+   "at": 667,
+   "text": "Then saith the damsel that kept the door unto Peter, Art",
+   "start": "JHN.18.17",
+   "end": "JHN.18.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.15-16.1",
+   "at": 708,
+   "text": "unto Peter, Art thou also one of this man’s disciples? He saith, I am not",
+   "start": "JHN.18.17",
+   "end": "JHN.18.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.15-16.1",
+   "at": 1021,
+   "text": "Why cannot I follow Thee now? I will lay down my life for Thy sake",
+   "start": "JHN.13.37",
+   "end": "JHN.13.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.18-21.1",
+   "at": 980,
+   "text": "the hour cometh, when I shall no more speak unto you in proverbs, but I shall",
+   "start": "JHN.16.25",
+   "end": "JHN.16.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.31-32.1",
+   "at": 1067,
+   "text": "of man shall be delivered unto the chief priests, and unto the scribes; and they shall condemn Him to death, and shall deliver Him to the Gentiles",
+   "start": "MRK.10.33",
+   "end": "MRK.10.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.31-32.1",
+   "at": 1215,
+   "text": "and they shall mock Him, and shall spit upon Him, and shall scourge Him, and shall",
+   "start": "MRK.10.34",
+   "end": "MRK.10.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.33-35.1",
+   "at": 173,
+   "text": "Take ye him, and judge him according to your law",
+   "start": "JHN.18.31",
+   "end": "JHN.18.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.33-35.1",
+   "at": 251,
+   "text": "It is not lawful for us to put any man to death",
+   "start": "JHN.18.31",
+   "end": "JHN.18.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.33-35.1",
+   "at": 857,
+   "text": "Jesus answered, My kingdom is not of this world. If my kingdom were of this world, then would my servants fight, that I should not be delivered to the Jews: but now is my kingdom not from hence",
+   "start": "JHN.18.36",
+   "end": "JHN.18.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.36.1",
+   "at": 1048,
+   "text": "I pray not that Thou shouldest take them out of the world, but that Thou shouldest keep them from the evil",
+   "start": "JHN.17.15",
+   "end": "JHN.17.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.37.2",
+   "at": 1210,
+   "text": "We know that all things work together for good to them that love God, to",
+   "start": "ROM.8.28",
+   "end": "ROM.8.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.18.37.2",
+   "at": 1565,
+   "text": "His holy calling, not according to our works, but according to His own purpose and grace",
+   "start": "2TI.1.9",
+   "end": "2TI.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.12.2",
+   "at": 327,
+   "text": "the law he ought to die, because he made himself the Son of God",
+   "start": "JHN.19.7",
+   "end": "JHN.19.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.13-15.1",
+   "at": 407,
+   "text": "And it was the third hour, and they crucified Him",
+   "start": "MRK.15.25",
+   "end": "MRK.15.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.15-16.1",
+   "at": 594,
+   "text": "Take ye him, and judge him according to your law",
+   "start": "JHN.18.31",
+   "end": "JHN.18.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.15-16.1",
+   "at": 705,
+   "text": "It is not lawful for us to put any man to death",
+   "start": "JHN.18.31",
+   "end": "JHN.18.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "augustine.JHN.19.17.1",
    "at": 1514,
    "text": "verse 6",
    "start": "JHN.19.6",
    "end": "JHN.19.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.17.1",
+   "at": 329,
+   "text": "And it was the third hour, and they crucified Him",
+   "start": "MRK.15.25",
+   "end": "MRK.15.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.17-18.1",
+   "at": 898,
+   "text": "But God forbid that I should glory, save in the cross of our Lord Jesus Christ",
+   "start": "GAL.6.14",
+   "end": "GAL.6.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.23-24.2",
+   "at": 384,
+   "text": "And they crucified Him, and parted His garments, casting lots",
+   "start": "MAT.27.35",
+   "end": "MAT.27.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.23-24.2",
+   "at": 412,
+   "text": "parted His garments, casting lots upon them, what every man should take",
+   "start": "MRK.15.24",
+   "end": "MRK.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.25-27.1",
+   "at": 725,
+   "text": "I to do with thee? mine hour is not yet come",
+   "start": "JHN.2.4",
+   "end": "JHN.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.27.1",
+   "at": 564,
+   "text": "for those of his own house, he hath denied the faith, and is worse than an infidel",
+   "start": "1TI.5.8",
+   "end": "1TI.5.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.27.2",
+   "at": 124,
+   "text": "said unto Him, “Lo, we have left all, and followed Thee",
+   "start": "MAT.19.27",
+   "end": "MAT.19.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.27.2",
+   "at": 977,
+   "text": "For as many as were possessors of lands or houses sold them, and brought the prices of",
+   "start": "ACT.4.34",
+   "end": "ACT.4.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.27.2",
+   "at": 1070,
+   "text": "and laid them down at the apostles’ feet: and distribution was made unto every man according as he had need",
+   "start": "ACT.4.35",
+   "end": "ACT.4.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.28-29.1",
+   "at": 273,
+   "text": "When Jesus therefore had received the vinegar, He said, It is finished: and He bowed His head, and gave up the ghost",
+   "start": "JHN.19.30",
+   "end": "JHN.19.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.28-29.1",
+   "at": 1041,
+   "text": "And in my thirst they gave me vinegar to drink",
+   "start": "PSA.69.22",
+   "end": "PSA.69.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.19.35-37.1",
+   "at": 761,
+   "text": "But when they came to Jesus, and saw that He was dead already, they brake not His legs",
+   "start": "JHN.19.33",
+   "end": "JHN.19.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.20.17.1",
+   "at": 952,
+   "text": "Handle me, and see; for a spirit hath not flesh and bones, as ye see me have",
+   "start": "LUK.24.39",
+   "end": "LUK.24.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.20.30-31.1",
+   "at": 1165,
+   "text": "Himself again to the disciples at the sea of Tiberias; and on this wise",
+   "start": "JHN.21.1",
+   "end": "JHN.21.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.20.30-31.1",
+   "at": 1258,
+   "text": "There were together Simon Peter, and Thomas called Didymus, and Nathanael of Cana in Galilee, and the sons of Zebedee, and two other of His disciples",
+   "start": "JHN.21.2",
+   "end": "JHN.21.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.20.30-31.1",
+   "at": 1409,
+   "text": "Simon Peter saith unto them, I go a fishing. They say unto him, We also go with thee",
+   "start": "JHN.21.3",
+   "end": "JHN.21.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.2.1",
+   "at": 205,
+   "text": "said to them, “Come after me, and I will make you",
+   "start": "MRK.1.17",
+   "end": "MRK.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.2.1",
+   "at": 493,
+   "text": "sell that thou hast, and give to the poor, and thou shalt have treasure in heaven, and come follow me",
+   "start": "MAT.19.21",
+   "end": "MAT.19.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.2.1",
+   "at": 866,
+   "text": "No man, putting his hand to the plough, and looking back, is fit for the kingdom of",
+   "start": "LUK.9.62",
+   "end": "LUK.9.62",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.3-6.1",
+   "at": 554,
+   "text": "Therefore that disciple whom Jesus loved saith unto Peter, It is the Lord",
+   "start": "JHN.21.7",
+   "end": "JHN.21.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.3-6.1",
+   "at": 629,
+   "text": "When Simon Peter heard that it was the Lord, he girt his coat",
+   "start": "JHN.21.7",
+   "end": "JHN.21.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.3-6.1",
+   "at": 686,
+   "text": "coat unto him, for he was naked, and did cast himself into the sea",
+   "start": "JHN.21.7",
+   "end": "JHN.21.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.3-6.1",
+   "at": 754,
+   "text": "And the other disciples came in a little ship (for they were not far from the land, but as it were two hundred cubits), dragging the net with fishes",
+   "start": "JHN.21.8",
+   "end": "JHN.21.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.3-6.1",
+   "at": 904,
+   "text": "As soon then as they were come to land, they saw a fire of coals",
+   "start": "JHN.21.9",
+   "end": "JHN.21.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.3-6.1",
+   "at": 1011,
+   "text": "Jesus saith unto them, Bring of the fish which ye have now caught",
+   "start": "JHN.21.10",
+   "end": "JHN.21.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.3-6.1",
+   "at": 1078,
+   "text": "Simon Peter went up, and drew the net to land full of great fishes, an hundred and fifty and three: and for all there were so many, yet was not the net broken",
+   "start": "JHN.21.11",
+   "end": "JHN.21.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.6.1",
+   "at": 501,
+   "text": "when the morning was come, Jesus stood on the shore",
+   "start": "JHN.21.4",
+   "end": "JHN.21.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.6-11.1",
+   "at": 808,
+   "text": "entered into one of the ships, which was Simon’s, and prayed him that he would thrust out a little from the land; and He sat down",
+   "start": "LUK.5.3",
+   "end": "LUK.5.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.6-11.1",
+   "at": 970,
+   "text": "And when He had left speaking, He said unto Simon, Launch out into the deep, and let down your nets for a draught",
+   "start": "LUK.5.4",
+   "end": "LUK.5.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.11.1",
+   "at": 526,
+   "text": "Whosoever therefore shall break one of these least commandments, and shall teach men so, he shall be called the least in the kingdom of heaven: but whosoever shall do and teach them, the same shall be called great in the kingdom of heaven",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.11.1",
+   "at": 1090,
+   "text": "heaven is like unto a net that was cast into the sea, and gathered of",
+   "start": "MAT.13.47",
+   "end": "MAT.13.47",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.15-17.1",
+   "at": 631,
+   "text": "verily, I say unto thee, When thou wast young thou girdedst thyself, and walkedst whither thou wouldest: but when thou shalt be old, thou shalt stretch forth thy hands, and another shall gird thee, and carry thee whither thou",
+   "start": "JHN.21.18",
+   "end": "JHN.21.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.15-17.1",
+   "at": 871,
+   "text": "this spake He, signifying by what death he should glorify God",
+   "start": "JHN.21.19",
+   "end": "JHN.21.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.15-17.2",
+   "at": 1031,
+   "text": "seek their own, not the things that are Jesus Christ’s",
+   "start": "PHP.2.21",
+   "end": "PHP.2.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.19-22.1",
+   "at": 191,
+   "text": "him to remain till I come, what is that to thee",
+   "start": "JHN.21.23",
+   "end": "JHN.21.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.19-22.1",
+   "at": 780,
+   "text": "him to remain till I come, what is that to thee",
+   "start": "JHN.21.23",
+   "end": "JHN.21.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.19-22.1",
+   "at": 845,
+   "text": "Then went this saying abroad among the brethren, that that disciple",
+   "start": "JHN.21.23",
+   "end": "JHN.21.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.19-22.1",
+   "at": 987,
+   "text": "him to remain till I come, what is that to thee",
+   "start": "JHN.21.23",
+   "end": "JHN.21.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.22-23.1",
+   "at": 627,
+   "text": "hope that is seen is not hope; for what a man seeth, why doth he yet hope for",
+   "start": "ROM.8.24",
+   "end": "ROM.8.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.22-23.1",
+   "at": 706,
+   "text": "But if we hope for that we see not, then do we with patience wait for it",
+   "start": "ROM.8.25",
+   "end": "ROM.8.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "augustine.JHN.21.22-23.2",
+   "at": 933,
+   "text": "what we shall be: but we know that, when He shall appear, we shall be like Him; for we shall see Him as He is",
+   "start": "1JN.3.2",
+   "end": "1JN.3.2",
+   "found": "words",
    "status": "detected"
   }
  ]

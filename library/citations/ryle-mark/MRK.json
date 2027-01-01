@@ -48,6 +48,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.1.1-8.5",
+   "at": 485,
+   "text": "If any man have not the Spirit of Christ he is none of his",
+   "start": "ROM.8.9",
+   "end": "ROM.8.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.1.9-20.1",
    "at": 749,
    "text": "John iii. 35",
@@ -93,12 +102,30 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.1.9-20.4",
+   "at": 115,
+   "text": "Come ye after me, and I will make you to",
+   "start": "MAT.4.19",
+   "end": "MAT.4.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.1.21-34.1",
    "at": 1268,
    "text": "James ii. 19",
    "start": "JAS.2.19",
    "end": "JAS.2.19",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.1.21-34.1",
+   "at": 436,
+   "text": "I know thee who thou art, the Holy One of God",
+   "start": "LUK.4.34",
+   "end": "LUK.4.34",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -135,6 +162,24 @@
    "start": "1PE.5.7",
    "end": "1PE.5.7",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.1.21-34.3",
+   "at": 876,
+   "text": "Cast thy burden upon the Lord, and he shall sustain thee",
+   "start": "PSA.55.23",
+   "end": "PSA.55.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.1.21-34.3",
+   "at": 970,
+   "text": "In everything by prayer and supplication with thanksgiving, let your requests be made known",
+   "start": "PHP.4.6",
+   "end": "PHP.4.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -201,6 +246,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.1.35-39.3",
+   "at": 426,
+   "text": "deliverance to the captives, and recovering of sight to the blind",
+   "start": "LUK.4.18",
+   "end": "LUK.4.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.1.35-39.4",
    "at": 1507,
    "text": "1 Thess. v. 20",
@@ -255,12 +309,30 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.2.1-12.1",
+   "at": 1367,
+   "text": "I say unto you, That it shall be more tolerable",
+   "start": "LUK.10.12",
+   "end": "LUK.10.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.2.1-12.3",
    "at": 930,
    "text": "Psal. cxix. 71",
    "start": "PSA.119.71",
    "end": "PSA.119.71",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.2.1-12.4",
+   "at": 414,
+   "text": "the Son of man hath power on earth to forgive sins",
+   "start": "MAT.9.6",
+   "end": "MAT.9.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -342,6 +414,15 @@
    "start": "MRK.14.43",
    "end": "MRK.14.43",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.2.23-28.3",
+   "at": 621,
+   "text": "which is not lawful to eat but for the priests",
+   "start": "LUK.6.4",
+   "end": "LUK.6.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -471,6 +552,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.3.22-30.2",
+   "at": 1681,
+   "text": "Through this man is preached unto you the forgiveness of sins",
+   "start": "ACT.13.38",
+   "end": "ACT.13.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.3.22-30.3",
    "at": 261,
    "text": "Isaiah i. 18",
@@ -513,6 +603,15 @@
    "start": "1JN.5.17",
    "end": "1JN.5.17",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.3.31-35.1",
+   "at": 141,
+   "text": "said, \" He hath Beelzebub, and by the prince of the devils casteth he out devils",
+   "start": "MRK.3.22",
+   "end": "MRK.3.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -576,6 +675,15 @@
    "start": "HOS.6.4",
    "end": "HOS.6.4",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.4.1-20.1",
+   "at": 1100,
+   "text": "which came up in a night and perished in a night",
+   "start": "JON.4.10",
+   "end": "JON.4.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -648,6 +756,24 @@
    "start": "PRO.19.15",
    "end": "PRO.19.15",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.4.21-25.3",
+   "at": 929,
+   "text": "He that hath, to him shall be given : and he",
+   "start": "MAT.13.12",
+   "end": "MAT.13.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.4.21-25.3",
+   "at": 979,
+   "text": "hath not, from him shall be taken even that which he",
+   "start": "LUK.8.18",
+   "end": "LUK.8.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -738,6 +864,15 @@
    "start": "PSA.103.13",
    "end": "PSA.103.13",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.5.1-17.2",
+   "at": 1504,
+   "text": "swine ran violently down a steep place into the sea",
+   "start": "MAT.8.32",
+   "end": "MAT.8.32",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -849,6 +984,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.6.7-13.1",
+   "at": 856,
+   "text": "no man can come to me, except the Father which hath sent me draw him",
+   "start": "JHN.6.44",
+   "end": "JHN.6.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.6.7-13.3",
    "at": 192,
    "text": "Eccles. iv. 9",
@@ -867,12 +1011,30 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.6.7-13.3",
+   "at": 598,
+   "text": "Woe to him that is alone when he falleth ; for he hath not another to help him up",
+   "start": "ECC.4.10",
+   "end": "ECC.4.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.6.7-13.4",
    "at": 1357,
    "text": "Heb. x. 24, 25",
    "start": "HEB.10.24",
    "end": "HEB.10.25",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.6.7-13.6",
+   "at": 365,
+   "text": "All have sinned and come short of the glory of God",
+   "start": "ROM.3.23",
+   "end": "ROM.3.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -891,6 +1053,15 @@
    "start": "2CO.4.17",
    "end": "2CO.4.17",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.6.14-29.5",
+   "at": 805,
+   "text": "The sufferings of this present time are not worthy to be compared with the glory which shall be revealed",
+   "start": "ROM.8.18",
+   "end": "ROM.8.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -927,6 +1098,24 @@
    "start": "COL.4.12",
    "end": "COL.4.12",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.6.47-56.2",
+   "at": 212,
+   "text": "in perils in the city — in perils in the wilderness",
+   "start": "2CO.11.26",
+   "end": "2CO.11.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.7.1-13.2",
+   "at": 1215,
+   "text": "This people honoreth me with their lips, but their heart is far from me",
+   "start": "MAT.15.8",
+   "end": "MAT.15.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -984,6 +1173,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.7.31-37.4",
+   "at": 1528,
+   "text": "Now we see through a glass darkly, but then face to face. Now",
+   "start": "1CO.13.12",
+   "end": "1CO.13.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.8.1-13.1",
    "at": 1852,
    "text": "Ephes. iii. 19",
@@ -1008,6 +1206,15 @@
    "start": "ROM.12.20",
    "end": "ROM.12.20",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.8.1-13.2",
+   "at": 1431,
+   "text": "It pleased the Father that in Him should all fulness dwell",
+   "start": "COL.1.19",
+   "end": "COL.1.19",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1065,6 +1272,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.8.22-26.3",
+   "at": 650,
+   "text": "The night is far spent. The day is at hand. Let us",
+   "start": "ROM.13.12",
+   "end": "ROM.13.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.8.27-33.1",
    "at": 1287,
    "text": "Cant. ii. 16",
@@ -1092,6 +1308,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.8.34-38.1",
+   "at": 527,
+   "text": "will come after me, let him deny himself, and take up his cross, and follow me",
+   "start": "MAT.16.24",
+   "end": "MAT.16.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.8.34-38.2",
    "at": 196,
    "text": "Phil. iv. 13",
@@ -1101,12 +1326,57 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.8.34-38.2",
+   "at": 1144,
+   "text": "if he shall gain the whole world, and lose his own soul",
+   "start": "MAT.16.26",
+   "end": "MAT.16.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.8.34-38.4",
+   "at": 489,
+   "text": "it profit a man if he gain the whole world, and lose his own soul",
+   "start": "MAT.16.26",
+   "end": "MAT.16.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.8.34-38.4",
+   "at": 676,
+   "text": "Whosoever shall be ashamed of me and of my words",
+   "start": "LUK.9.26",
+   "end": "LUK.9.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.8.34-38.4",
+   "at": 785,
+   "text": "the Son of Man be ashamed when He cometh in",
+   "start": "LUK.9.26",
+   "end": "LUK.9.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.8.34-38.5",
    "at": 130,
    "text": "Prov. xxix. 25",
    "start": "PRO.29.25",
    "end": "PRO.29.25",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.9.1-13.2",
+   "at": 1608,
+   "text": "When Christ, who is our life shall appear, then shall ye also appear with Him in glory",
+   "start": "COL.3.4",
+   "end": "COL.3.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1173,12 +1443,30 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.9.30-37.5",
+   "at": 288,
+   "text": "in my name, receiveth me, and whosoever shall receive me, receiveth Him that sent me",
+   "start": "LUK.9.48",
+   "end": "LUK.9.48",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.9.38-50.1",
    "at": 1333,
    "text": "Num. xi. 28",
    "start": "NUM.11.28",
    "end": "NUM.11.28",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.9.38-50.1",
+   "at": 123,
+   "text": "Master, we saw one casting out devils in Thy name, and",
+   "start": "LUK.9.49",
+   "end": "LUK.9.49",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1272,6 +1560,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.10.1-12.4",
+   "at": 850,
+   "text": "cleave to his wife : and they twain shall be one flesh",
+   "start": "MAT.19.5",
+   "end": "MAT.19.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.10.1-12.5",
    "at": 1694,
    "text": "Neh. xiii. 26",
@@ -1353,12 +1650,57 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.10.17-27.4",
+   "at": 1602,
+   "text": "It is easier for a camel to go through the eye of a needle than for a rich man to",
+   "start": "MAT.19.24",
+   "end": "MAT.19.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.10.17-27.5",
    "at": 353,
    "text": "Phil. iv. 11",
    "start": "PHP.4.11",
    "end": "PHP.4.11",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.10.28-34.1",
+   "at": 151,
+   "text": "I say unto you, There is no man that hath left house, or",
+   "start": "LUK.18.29",
+   "end": "LUK.18.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.10.28-34.1",
+   "at": 183,
+   "text": "that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands, for my",
+   "start": "MAT.19.29",
+   "end": "MAT.19.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.10.28-34.2",
+   "at": 1046,
+   "text": "may endure for a night, but joy cometh in the morning",
+   "start": "PSA.30.6",
+   "end": "PSA.30.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.10.28-34.2",
+   "at": 1365,
+   "text": "Many that are first shall be last, and the last",
+   "start": "MAT.19.30",
+   "end": "MAT.19.30",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1416,6 +1758,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.10.46-52.6",
+   "at": 1143,
+   "text": "One thing I know, that whereas I was blind, now I see",
+   "start": "JHN.9.25",
+   "end": "JHN.9.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.11.1-11.1",
    "at": 750,
    "text": "2 Sam. xix. 40",
@@ -1452,6 +1803,24 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.11.12-21.5",
+   "at": 1162,
+   "text": "repentance toward God, and faith toward our Lord Jesus Christ",
+   "start": "ACT.20.21",
+   "end": "ACT.20.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.11.12-21.6",
+   "at": 279,
+   "text": "them that sold and bought in the temple, and overthrew the tables of the money-changers, and the seats of them that sold doves",
+   "start": "MAT.21.12",
+   "end": "MAT.21.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.11.22-26.1",
    "at": 885,
    "text": "James i. 6",
@@ -1470,12 +1839,39 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.11.22-26.2",
+   "at": 303,
+   "text": "God must believe that He is, and that He is a rewarder of them that diligently seek Him",
+   "start": "HEB.11.6",
+   "end": "HEB.11.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.11.22-26.2",
+   "at": 534,
+   "text": "grow in grace, and in the knowledge of our Lord",
+   "start": "2PE.3.18",
+   "end": "2PE.3.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.11.27-33.2",
    "at": 820,
    "text": "Heb. v. 4",
    "start": "HEB.5.4",
    "end": "HEB.5.4",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.11.27-33.2",
+   "at": 411,
+   "text": "By what authority doest thou these things ? and who gave thee this authority",
+   "start": "MAT.21.23",
+   "end": "MAT.21.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1521,6 +1917,15 @@
    "start": "PRO.26.23",
    "end": "PRO.26.23",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.12.18-27.3",
+   "at": 1582,
+   "text": "they neither marry, nor are given in marriage ; but are as the angels",
+   "start": "MAT.22.30",
+   "end": "MAT.22.30",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1578,6 +1983,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.12.35-44.3",
+   "at": 1350,
+   "text": "is a discerner of the thoughts and intents of the heart",
+   "start": "HEB.4.12",
+   "end": "HEB.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.12.35-44.5",
    "at": 945,
    "text": "Luke xii. 21",
@@ -1587,12 +2001,30 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.13.1-8.2",
+   "at": 1037,
+   "text": "There shall not be left one stone upon another, that shall not be",
+   "start": "LUK.21.6",
+   "end": "LUK.21.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.13.1-8.3",
    "at": 1415,
    "text": "1 Cor. xiv. 40",
    "start": "1CO.14.40",
    "end": "1CO.14.40",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.1-8.4",
+   "at": 316,
+   "text": "when shall these things be ? and what shall be the sign when",
+   "start": "LUK.21.7",
+   "end": "LUK.21.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1611,6 +2043,15 @@
    "start": "MRK.13.14",
    "end": "MRK.13.14",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.1-8.5",
+   "at": 1714,
+   "text": "is the way which leadeth unto life, and few there",
+   "start": "MAT.7.14",
+   "end": "MAT.7.14",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1641,6 +2082,42 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.13.9-13.3",
+   "at": 716,
+   "text": "He that shall endure unto the end, the same shall be saved",
+   "start": "MAT.24.13",
+   "end": "MAT.24.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.9-13.3",
+   "at": 1675,
+   "text": "shall receive a crown of glory that fadeth not away",
+   "start": "1PE.5.4",
+   "end": "1PE.5.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.14-23.1",
+   "at": 235,
+   "text": "let him that is on the housetop not go down",
+   "start": "MAT.24.17",
+   "end": "MAT.24.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.14-23.1",
+   "at": 347,
+   "text": "pray ye that your flight be not in the winter",
+   "start": "MAT.24.20",
+   "end": "MAT.24.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.13.14-23.3",
    "at": 298,
    "text": "Gen. xxxii. 9",
@@ -1665,6 +2142,15 @@
    "start": "ACT.27.31",
    "end": "ACT.27.31",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.14-23.4",
+   "at": 242,
+   "text": "no flesh should be saved ; but for the elect's sake",
+   "start": "MAT.24.22",
+   "end": "MAT.24.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1731,6 +2217,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.13.24-31.5",
+   "at": 455,
+   "text": "There shall come in the last days scoffers, walking after their own lusts",
+   "start": "2PE.3.3",
+   "end": "2PE.3.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.13.32-37.1",
    "at": 1580,
    "text": "2 Peter i. 19",
@@ -1746,6 +2241,15 @@
    "start": "REV.1.3",
    "end": "REV.1.3",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.13.32-37.1",
+   "at": 368,
+   "text": "Of that day and hour knoweth no man, no, not the angels",
+   "start": "MAT.24.36",
+   "end": "MAT.24.36",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1782,6 +2286,33 @@
    "start": "PSA.76.11",
    "end": "PSA.76.11",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.14.1-9.1",
+   "at": 657,
+   "text": "They said, not on the feast day, lest there be an uproar",
+   "start": "MAT.26.5",
+   "end": "MAT.26.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.14.1-9.2",
+   "at": 405,
+   "text": "The kings of the earth set themselves, and the rulers take",
+   "start": "PSA.2.2",
+   "end": "PSA.2.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.14.1-9.2",
+   "at": 522,
+   "text": "He that sitteth in the heavens shall laugh : the Lord shall have them in derision",
+   "start": "PSA.2.4",
+   "end": "PSA.2.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1830,6 +2361,24 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.14.26-31.1",
+   "at": 148,
+   "text": "All ye shall be offended because of me this night",
+   "start": "MAT.26.31",
+   "end": "MAT.26.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.14.26-31.1",
+   "at": 284,
+   "text": "This night, before the cock crow, thou shalt deny me thrice",
+   "start": "MAT.26.34",
+   "end": "MAT.26.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.14.26-31.3",
    "at": 1202,
    "text": "Gen. xxi. 19",
@@ -1863,6 +2412,15 @@
    "start": "PRO.28.26",
    "end": "PRO.28.26",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.14.26-31.5",
+   "at": 429,
+   "text": "Pride goeth before destruction, and a haughty spirit before a fall",
+   "start": "PRO.16.18",
+   "end": "PRO.16.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1947,6 +2505,15 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.14.53-65.1",
+   "at": 1250,
+   "text": "in whom are hid all the treasures of wisdom and knowledge",
+   "start": "COL.2.3",
+   "end": "COL.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.14.53-65.3",
    "at": 1343,
    "text": "Prov. xviii. 8",
@@ -1983,12 +2550,39 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.14.53-65.4",
+   "at": 1066,
+   "text": "see the Son of Man sitting on the right hand of power, and coming in the clouds of heaven",
+   "start": "MAT.26.64",
+   "end": "MAT.26.64",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.14.66-72.1",
+   "at": 986,
+   "text": "I will give unto thee the keys of the kingdom of heaven",
+   "start": "MAT.16.19",
+   "end": "MAT.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.14.66-72.2",
    "at": 952,
    "text": "Prov. xxviii. 14",
    "start": "PRO.28.14",
    "end": "PRO.28.14",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.14.66-72.2",
+   "at": 391,
+   "text": "Let him that thinketh he standeth, take heed lest he fall",
+   "start": "1CO.10.12",
+   "end": "1CO.10.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2034,6 +2628,24 @@
    "start": "GEN.49.10",
    "end": "GEN.49.10",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.15.1-15.1",
+   "at": 76,
+   "text": "the Lamb of God, which taketh away the sin of the world",
+   "start": "JHN.1.29",
+   "end": "JHN.1.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.15.1-15.1",
+   "at": 1717,
+   "text": "There shall come in the last days scoffers, walking after their own lusts",
+   "start": "2PE.3.3",
+   "end": "2PE.3.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2208,6 +2820,24 @@
    "status": "detected"
   },
   {
+   "in": "ryle-mark.MRK.15.33-38.5",
+   "at": 683,
+   "text": "that walketh in darkness, and hath no light ? let him trust in the name of the",
+   "start": "ISA.50.10",
+   "end": "ISA.50.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.15.39-47.1",
+   "at": 1552,
+   "text": "the weak things of the world to confound the things",
+   "start": "1CO.1.27",
+   "end": "1CO.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "ryle-mark.MRK.15.39-47.3",
    "at": 1652,
    "text": "1 Kings xix. 18",
@@ -2277,6 +2907,33 @@
    "start": "REV.20.17",
    "end": "REV.20.17",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.16.15-18.1",
+   "at": 938,
+   "text": "God so loved the world that he gave his only begotten Son",
+   "start": "JHN.3.16",
+   "end": "JHN.3.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.16.15-18.1",
+   "at": 1406,
+   "text": "Whosoever will, let him take the water of life freely",
+   "start": "REV.22.17",
+   "end": "REV.22.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "ryle-mark.MRK.16.15-18.2",
+   "at": 613,
+   "text": "They understand neither what they say, nor whereof they affirm",
+   "start": "1TI.1.7",
+   "end": "1TI.1.7",
+   "found": "words",
    "status": "detected"
   },
   {

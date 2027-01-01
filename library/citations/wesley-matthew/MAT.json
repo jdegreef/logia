@@ -3,6 +3,15 @@
  "book": "MAT",
  "citations": [
   {
+   "in": "wesley-matthew.MAT.1.23.1",
+   "at": 253,
+   "text": "and his name shall be called Wonderful, Counsellor, the Mighty God, the",
+   "start": "ISA.9.5",
+   "end": "ISA.9.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-matthew.MAT.1.25.1",
    "at": 171,
    "text": "2 Sam. vi, 23",
@@ -75,12 +84,30 @@
    "status": "detected"
   },
   {
+   "in": "wesley-matthew.MAT.3.11.1",
+   "at": 4,
+   "text": "He shall baptize you with the Holy Ghost and with fire",
+   "start": "LUK.3.16",
+   "end": "LUK.3.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-matthew.MAT.4.1.1",
    "at": 260,
    "text": "Mark i, 12",
    "start": "MRK.1.12",
    "end": "MRK.1.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.4.4.1",
+   "at": 98,
+   "text": "By every word that proceedeth out of the mouth of",
+   "start": "DEU.8.3",
+   "end": "DEU.8.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -192,6 +219,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-matthew.MAT.5.22.1",
+   "at": 153,
+   "text": "one lawgiver, who is able to save and to destroy",
+   "start": "JAS.4.12",
+   "end": "JAS.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-matthew.MAT.5.31.1",
    "at": 120,
    "text": "Deut. xxiv, 1",
@@ -216,6 +252,24 @@
    "start": "MRK.10.2",
    "end": "MRK.10.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.6.9-13.1",
+   "at": 2216,
+   "text": "And lead us not into temptation, but deliver us from evil",
+   "start": "LUK.11.4",
+   "end": "LUK.11.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.6.29.1",
+   "at": 4,
+   "text": "Solomon in all his glory was not arrayed like one of these",
+   "start": "LUK.12.27",
+   "end": "LUK.12.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -288,6 +342,15 @@
    "start": "MRK.10.37",
    "end": "MRK.10.37",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.8.10.1",
+   "at": 4,
+   "text": "I have not found so great faith, no, not in Israel",
+   "start": "LUK.7.9",
+   "end": "LUK.7.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -669,6 +732,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-matthew.MAT.13.11.1",
+   "at": 22,
+   "text": "it is given to know the mysteries of the kingdom of",
+   "start": "LUK.8.10",
+   "end": "LUK.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-matthew.MAT.13.12.1",
    "at": 478,
    "text": "Matt. xxv, 29",
@@ -930,6 +1002,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-matthew.MAT.18.3.1",
+   "at": 372,
+   "text": "from darkness to light, and from the power of Satan to God",
+   "start": "ACT.26.18",
+   "end": "ACT.26.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-matthew.MAT.18.5-6.1",
    "at": 258,
    "text": "Matt. x, 40",
@@ -954,6 +1035,15 @@
    "start": "MAT.5.29",
    "end": "MAT.5.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.18.34.1",
+   "at": 999,
+   "text": "you, if ye from your hearts forgive not every one his brother their trespasses",
+   "start": "MAT.18.35",
+   "end": "MAT.18.35",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1026,6 +1116,15 @@
    "start": "EXO.20.12",
    "end": "EXO.20.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.19.24.1",
+   "at": 4,
+   "text": "It is easier for a camel to go through the eye of a needle",
+   "start": "MRK.10.25",
+   "end": "MRK.10.25",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1182,6 +1281,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-matthew.MAT.22.32.1",
+   "at": 58,
+   "text": "is not the God of the dead, but of the living: (for",
+   "start": "LUK.20.38",
+   "end": "LUK.20.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-matthew.MAT.23.5.1",
    "at": 146,
    "text": "Exod. xiii, 16",
@@ -1308,6 +1416,15 @@
    "status": "detected"
   },
   {
+   "in": "wesley-matthew.MAT.24.20.1",
+   "at": 4,
+   "text": "Pray ye that your flight be not in the winter",
+   "start": "MRK.13.18",
+   "end": "MRK.13.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-matthew.MAT.24.23.1",
    "at": 4,
    "text": "Mark xiii, 21",
@@ -1431,6 +1548,15 @@
    "start": "MRK.14.1",
    "end": "MRK.14.1",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.26.24.1",
+   "at": 170,
+   "text": "good for that man if he had not been born",
+   "start": "MRK.14.21",
+   "end": "MRK.14.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1620,6 +1746,15 @@
    "start": "LUK.23.33",
    "end": "LUK.23.33",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-matthew.MAT.27.51.1",
+   "at": 207,
+   "text": "was rent in two from the top to the bottom",
+   "start": "MRK.15.38",
+   "end": "MRK.15.38",
+   "found": "words",
    "status": "detected"
   },
   {

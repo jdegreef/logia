@@ -2631,6 +2631,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-joshua.JOS.21.41.1",
+   "at": 4,
+   "text": "All the cities of the Levites within the possession of the children",
+   "start": "JOS.21.39",
+   "end": "JOS.21.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-joshua.JOS.21.43-45.1",
    "at": 0,
    "text": "Jos 21:43-45",
@@ -2847,6 +2856,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-joshua.JOS.23.3.1",
+   "at": 42,
+   "text": "seen all that the Lord your God hath done unto",
+   "start": "DEU.3.21",
+   "end": "DEU.3.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-joshua.JOS.23.5-11.1",
    "at": 0,
    "text": "Jos 23:5-11",
@@ -3060,6 +3078,15 @@
    "start": "JOS.24.30",
    "end": "JOS.24.30",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-joshua.JOS.24.31.1",
+   "at": 386,
+   "text": "Lord all the days of Joshua, and all the days of the elders that",
+   "start": "JDG.2.7",
+   "end": "JDG.2.7",
+   "found": "words",
    "status": "detected"
   }
  ]

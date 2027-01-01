@@ -3,12 +3,5043 @@
  "book": "LUK",
  "citations": [
   {
+   "in": "cyril-luke.LUK.1.2.1",
+   "at": 203,
+   "text": "the glory as of the Only-begotten of the Father",
+   "start": "JHN.1.14",
+   "end": "JHN.1.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.1.2.1",
+   "at": 433,
+   "text": "That which was from the beginning, That which we have heard, That which we have seen with our eyes",
+   "start": "1JN.1.1",
+   "end": "1JN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.1.52.1",
+   "at": 266,
+   "text": "authority to tread upon serpents and scorpions, and upon all the power of the enemy:\" and",
+   "start": "LUK.10.19",
+   "end": "LUK.10.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "cyril-luke.LUK.2.4.1",
    "at": 0,
    "text": "Luke ii. 1",
    "start": "LUK.2.1",
    "end": "LUK.2.1",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.7.1",
+   "at": 749,
+   "text": "the First-begotten into the world, He saith, And let all the angels of God worship Him",
+   "start": "HEB.1.6",
+   "end": "HEB.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.8-18.4",
+   "at": 326,
+   "text": "of the law might be fulfilled in us, who walk not according to the flesh, but according to the Spirit",
+   "start": "ROM.8.4",
+   "end": "ROM.8.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.21-24.2",
+   "at": 615,
+   "text": "but when the fulness of the time came, God sent forth His Son, born of a woman, born under the law",
+   "start": "GAL.4.4",
+   "end": "GAL.4.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.21-24.4",
+   "at": 805,
+   "text": "nations, baptizing them into the Name of the Father, and of the Son, and of the Holy Ghost",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.21-24.5",
+   "at": 175,
+   "text": "circumcised with a circumcision not made with hands in the putting off of the",
+   "start": "COL.2.11",
+   "end": "COL.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.21-24.5",
+   "at": 758,
+   "text": "did no sin, neither was guile found in His mouth",
+   "start": "1PE.2.22",
+   "end": "1PE.2.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.21-24.5",
+   "at": 1422,
+   "text": "As for This man, we know not whence He is",
+   "start": "JHN.9.29",
+   "end": "JHN.9.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.21-24.6",
+   "at": 936,
+   "text": "in the spirit, and not in the letter: whose praise",
+   "start": "ROM.2.29",
+   "end": "ROM.2.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.21-24.7",
+   "at": 531,
+   "text": "O the depth of the riches both of the wisdom and knowledge of God",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.25-35.1",
+   "at": 253,
+   "text": "there is one God, and one Mediator of God and men, the Man",
+   "start": "1TI.2.5",
+   "end": "1TI.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.25-35.1",
+   "at": 1637,
+   "text": "Shew us Thy mercy, O Lord, and grant us Thy salvation",
+   "start": "PSA.85.8",
+   "end": "PSA.85.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.25-35.3",
+   "at": 406,
+   "text": "all the day, and in Thy righteousness shall they be exalted",
+   "start": "PSA.89.17",
+   "end": "PSA.89.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.25-35.4",
+   "at": 544,
+   "text": "a stone of stumbling and a rock of offence, and He that believeth on",
+   "start": "ROM.9.33",
+   "end": "ROM.9.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.25-35.5",
+   "at": 216,
+   "text": "is foolishness: but to us who are being saved, it is",
+   "start": "1CO.1.18",
+   "end": "1CO.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.2.42.1",
+   "at": 293,
+   "text": "in the temple sitting in the midst of the doctors both",
+   "start": "LUK.2.46",
+   "end": "LUK.2.46",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.4.2",
+   "at": 644,
+   "text": "and every mountain and hill shall be brought low: and the crooked",
+   "start": "LUK.3.5",
+   "end": "LUK.3.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.6.1",
+   "at": 553,
+   "text": "nations whom Thou hast made shall come and worship before Thee, O Lord",
+   "start": "PSA.86.9",
+   "end": "PSA.86.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.7-9.1",
+   "at": 78,
+   "text": "Generation of vipers, who hath warned you to flee from the",
+   "start": "MAT.3.7",
+   "end": "MAT.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.8.1",
+   "at": 292,
+   "text": "not to say within yourselves, We have Abraham for our father: for I tell you that God is able of these stones to raise up children unto Abraham",
+   "start": "MAT.3.9",
+   "end": "MAT.3.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.8.1",
+   "at": 742,
+   "text": "unto them, \"if ye were Abraham's children, ye would",
+   "start": "JHN.8.39",
+   "end": "JHN.8.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.15-17.1",
+   "at": 239,
+   "text": "Whose shoe's latchet I am not worthy to unloose",
+   "start": "JHN.1.27",
+   "end": "JHN.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.15-17.2",
+   "at": 801,
+   "text": "bear me witness that I said I am not the Christ, but that I am sent before Him",
+   "start": "JHN.3.28",
+   "end": "JHN.3.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.15-17.4",
+   "at": 82,
+   "text": "you in water: but He shall baptize you in the Holy",
+   "start": "MRK.1.8",
+   "end": "MRK.1.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.15-17.5",
+   "at": 529,
+   "text": "and I knew Him not, but He That sent me to baptize in water, He said unto me, Upon",
+   "start": "JHN.1.33",
+   "end": "JHN.1.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.15-17.5",
+   "at": 1018,
+   "text": "Verily I say unto you, before Abraham was, I am",
+   "start": "JHN.8.58",
+   "end": "JHN.8.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.15-17.6",
+   "at": 492,
+   "text": "The harvest indeed is great: but the labourers are few: pray",
+   "start": "LUK.10.2",
+   "end": "LUK.10.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.21-23.1",
+   "at": 214,
+   "text": "a voice from heaven, saying, Thou art my beloved Son; in Thee I am well pleased",
+   "start": "MRK.1.11",
+   "end": "MRK.1.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.21-23.2",
+   "at": 1500,
+   "text": "did no sin: neither was guile found \"in His mouth",
+   "start": "1PE.2.22",
+   "end": "1PE.2.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.21-23.3",
+   "at": 1233,
+   "text": "but ye are not in the flesh, but in the spirit, if so be",
+   "start": "ROM.8.9",
+   "end": "ROM.8.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.21-23.3",
+   "at": 1290,
+   "text": "the Spirit of God dwelleth in you. But if any",
+   "start": "ROM.8.9",
+   "end": "ROM.8.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.21-23.3",
+   "at": 1340,
+   "text": "have not the Spirit of Christ, he is none of His",
+   "start": "ROM.8.9",
+   "end": "ROM.8.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.21-23.3",
+   "at": 1407,
+   "text": "because ye are sons, God hath sent the Spirit of His Son into your hearts, crying",
+   "start": "GAL.4.6",
+   "end": "GAL.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.3.21-23.7",
+   "at": 135,
+   "text": "opened, and the angels of God ascending and descending upon the Son of man",
+   "start": "JHN.1.51",
+   "end": "JHN.1.51",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.1-2.3",
+   "at": 460,
+   "text": "I will pour out of My Spirit upon all flesh.\" And",
+   "start": "ACT.2.17",
+   "end": "ACT.2.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.1-2.3",
+   "at": 1511,
+   "text": "For both He that sanctifieth, and they that are sanctified, are all of One: for which",
+   "start": "HEB.2.11",
+   "end": "HEB.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.9.1",
+   "at": 249,
+   "text": "It is said, thou shalt not tempt the Lord thy God",
+   "start": "LUK.4.12",
+   "end": "LUK.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.9.1",
+   "at": 558,
+   "text": "seeketh after a sign, and a sign shall not be",
+   "start": "MAT.16.4",
+   "end": "MAT.16.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.10.1",
+   "at": 756,
+   "text": "be the Son of God, cast Thyself down: for it is written, that He",
+   "start": "MAT.4.6",
+   "end": "MAT.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.10.1",
+   "at": 1147,
+   "text": "is a liar, and the truth is not in him",
+   "start": "1JN.2.4",
+   "end": "1JN.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.18.3",
+   "at": 1161,
+   "text": "Behold, now is the acceptable time, behold now is the day of salvation",
+   "start": "2CO.6.2",
+   "end": "2CO.6.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.18.3",
+   "at": 1726,
+   "text": "heard, neither have entered into the heart of man, the things",
+   "start": "1CO.2.9",
+   "end": "1CO.2.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.31.1",
+   "at": 885,
+   "text": "are in health, have no need of a physician, but",
+   "start": "LUK.5.31",
+   "end": "LUK.5.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.31.3",
+   "at": 377,
+   "text": "He taught them as one that had authority, and not as",
+   "start": "MRK.1.22",
+   "end": "MRK.1.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.38.1",
+   "at": 604,
+   "text": "He stood over her, and rebuked the fever, and it left her",
+   "start": "LUK.4.39",
+   "end": "LUK.4.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.38.2",
+   "at": 938,
+   "text": "If I do not the works of My Father, believe Me not",
+   "start": "JHN.10.37",
+   "end": "JHN.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.4.38.2",
+   "at": 990,
+   "text": "but if I do, though ye believe not Me, believe",
+   "start": "JHN.10.38",
+   "end": "JHN.10.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.5.14.3",
+   "at": 1185,
+   "text": "into the blood of the bird that was killed over the",
+   "start": "LEV.14.6",
+   "end": "LEV.14.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.5.18.2",
+   "at": 1565,
+   "text": "for whom the Lord loveth, He chasteneth, and scourgeth every son whom He",
+   "start": "HEB.12.6",
+   "end": "HEB.12.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.5.36.1",
+   "at": 828,
+   "text": "Create in me a clean heart, O God, and renew a right spirit within me",
+   "start": "PSA.51.12",
+   "end": "PSA.51.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.5.36.1",
+   "at": 1078,
+   "text": "not conformed to this world, but be ye transformed by the renewing of your",
+   "start": "ROM.12.2",
+   "end": "ROM.12.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.5.36.1",
+   "at": 1160,
+   "text": "that ye may prove what is the good and acceptable, and perfect will of God",
+   "start": "ROM.12.2",
+   "end": "ROM.12.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.2.1",
+   "at": 767,
+   "text": "I took hold of their hand to bring them out of",
+   "start": "HEB.8.8",
+   "end": "HEB.8.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.12.4",
+   "at": 757,
+   "text": "that He might become a merciful and faithful high priest in things pertaining",
+   "start": "HEB.2.17",
+   "end": "HEB.2.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.12.4",
+   "at": 840,
+   "text": "God, to make propitiation for the sins of the people",
+   "start": "HEB.2.17",
+   "end": "HEB.2.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.13.2",
+   "at": 499,
+   "text": "It is no great thing, therefore, if his ministers also",
+   "start": "2CO.11.15",
+   "end": "2CO.11.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.20.1",
+   "at": 281,
+   "text": "Blessed are the poor in spirit; for theirs is the kingdom of heaven",
+   "start": "MAT.5.3",
+   "end": "MAT.5.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.21.1",
+   "at": 37,
+   "text": "Blessed are they that hunger and thirst after righteousness: for they shall be filled",
+   "start": "MAT.5.6",
+   "end": "MAT.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.1",
+   "at": 139,
+   "text": "not live by bread alone, but by every word that",
+   "start": "MAT.4.4",
+   "end": "MAT.4.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.1",
+   "at": 616,
+   "text": "hath in these last days spoken unto us by His Son",
+   "start": "HEB.1.2",
+   "end": "HEB.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.2",
+   "at": 956,
+   "text": "Father Abraham have mercy on me, and send Lazarus that he may dip the tip of his finger in water, and cool my tongue; for I am tormented in this flame",
+   "start": "LUK.16.24",
+   "end": "LUK.16.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.3",
+   "at": 123,
+   "text": "the temple to pray; the one a Pharisee, and the other a publican",
+   "start": "LUK.18.10",
+   "end": "LUK.18.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.3",
+   "at": 230,
+   "text": "God I thank Thee that I am not as the rest of",
+   "start": "LUK.18.11",
+   "end": "LUK.18.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.3",
+   "at": 586,
+   "text": "this man went down to his house justified rather than the other.\" For",
+   "start": "LUK.18.14",
+   "end": "LUK.18.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.4",
+   "at": 694,
+   "text": "for with what measure ye mete, it shall be measured to you",
+   "start": "LUK.6.38",
+   "end": "LUK.6.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.24.8",
+   "at": 773,
+   "text": "He threatened not, but committed Himself to Him that judgeth righteously",
+   "start": "1PE.2.23",
+   "end": "1PE.2.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.29.2",
+   "at": 228,
+   "text": "Thou shalt not kill: thou shalt not steal: thou shalt not",
+   "start": "ROM.13.9",
+   "end": "ROM.13.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.37.1",
+   "at": 626,
+   "text": "thou condemnest thyself: for thou that judgest doest the same things",
+   "start": "ROM.2.1",
+   "end": "ROM.2.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.41.1",
+   "at": 20,
+   "text": "beholdest thou the mote that is in thy brother's eye, but considerest not the beam that is in thine own eye",
+   "start": "MAT.7.3",
+   "end": "MAT.7.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.41.1",
+   "at": 279,
+   "text": "and ye shall not be judged: and condemn not, and ye shall not be condemned",
+   "start": "LUK.6.37",
+   "end": "LUK.6.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.41.2",
+   "at": 323,
+   "text": "Behold, Thy disciples do that which is not lawful to do on",
+   "start": "MAT.12.2",
+   "end": "MAT.12.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.41.2",
+   "at": 587,
+   "text": "harlot! It was full of judgment; righteousness lodged in it:----but now murderers",
+   "start": "ISA.1.21",
+   "end": "ISA.1.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.41.3",
+   "at": 958,
+   "text": "shall be called great in the kingdom of heaven: but he",
+   "start": "MAT.5.19",
+   "end": "MAT.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.41.5",
+   "at": 389,
+   "text": "It is no great thing, therefore, if his ministers also",
+   "start": "2CO.11.15",
+   "end": "2CO.11.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.46-49.4",
+   "at": 715,
+   "text": "whom his lord shall set over his household to give them",
+   "start": "LUK.12.42",
+   "end": "LUK.12.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.6.46-49.6",
+   "at": 763,
+   "text": "mind, and bringing me into captivity to the law of sin",
+   "start": "ROM.7.23",
+   "end": "ROM.7.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.1-10.6",
+   "at": 807,
+   "text": "all nations, baptizing them in the name of the Father, and of the Son, and of the Holy Ghost",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.11.2",
+   "at": 888,
+   "text": "sat up, and began to speak, and He gave him to his mother",
+   "start": "LUK.7.15",
+   "end": "LUK.7.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.11.3",
+   "at": 796,
+   "text": "they are created, and Thou renewest the face of the ground",
+   "start": "PSA.104.30",
+   "end": "PSA.104.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.1",
+   "at": 219,
+   "text": "Art Thou He that cometh, or look we for another",
+   "start": "MAT.11.3",
+   "end": "MAT.11.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.1",
+   "at": 347,
+   "text": "Art Thou He that cometh, or look we for another",
+   "start": "MAT.11.3",
+   "end": "MAT.11.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.1",
+   "at": 653,
+   "text": "the lepers are cleansed; and the deaf hear; the dead",
+   "start": "MAT.11.5",
+   "end": "MAT.11.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.3",
+   "at": 4,
+   "text": "And I knew Him not: but He who sent me to baptize",
+   "start": "JHN.1.33",
+   "end": "JHN.1.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.5",
+   "at": 1586,
+   "text": "be Lord both of the dead and of the living",
+   "start": "ROM.14.9",
+   "end": "ROM.14.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.7",
+   "at": 64,
+   "text": "and I will be to them a God, and they shall be to",
+   "start": "HEB.8.10",
+   "end": "HEB.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.8",
+   "at": 258,
+   "text": "the blind see, the lame walk, the lepers are cleansed, and the",
+   "start": "MAT.11.5",
+   "end": "MAT.11.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.17-23.8",
+   "at": 1663,
+   "text": "If I do not the works of My Father, believe Me not",
+   "start": "JHN.10.37",
+   "end": "JHN.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.1",
+   "at": 64,
+   "text": "unto the multitudes concerning John, What went ye out into the wilderness to see? A reed, shaken with the wind",
+   "start": "MAT.11.7",
+   "end": "MAT.11.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.1",
+   "at": 312,
+   "text": "ye out to see? A Prophet? Yea, I say unto you: and more than a prophet",
+   "start": "MAT.11.9",
+   "end": "MAT.11.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.1",
+   "at": 384,
+   "text": "for this is he of whom it is written, Behold I send My messenger before Thy face",
+   "start": "MAT.11.10",
+   "end": "MAT.11.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.2",
+   "at": 1022,
+   "text": "What went ye out into the wilderness to see? a reed shaken",
+   "start": "MAT.11.7",
+   "end": "MAT.11.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.4",
+   "at": 1238,
+   "text": "and do count them but dung, that I may win Christ",
+   "start": "PHP.3.8",
+   "end": "PHP.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.5",
+   "at": 117,
+   "text": "knowing that a man is not justified by the works of. the",
+   "start": "GAL.2.16",
+   "end": "GAL.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.5",
+   "at": 156,
+   "text": "the works of. the law, but by the faith of Jesus Christ, we also",
+   "start": "GAL.2.16",
+   "end": "GAL.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.6",
+   "at": 470,
+   "text": "What went ye out into the wilderness to see? a reed shaken",
+   "start": "MAT.11.7",
+   "end": "MAT.11.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.6",
+   "at": 1014,
+   "text": "grass, and all the glory of man as the flower of grass: the grass withereth, and the flower falleth",
+   "start": "1PE.1.24",
+   "end": "1PE.1.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.7",
+   "at": 947,
+   "text": "power to become the sons of God, even to them",
+   "start": "JHN.1.12",
+   "end": "JHN.1.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.7",
+   "at": 1032,
+   "text": "born, not of blood, nor of the will of the flesh, nor of the will of man, but of God",
+   "start": "JHN.1.13",
+   "end": "JHN.1.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.8",
+   "at": 453,
+   "text": "because ye are sons, God hath sent the Spirit of His Son into your hearts",
+   "start": "GAL.4.6",
+   "end": "GAL.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.24-28.9",
+   "at": 174,
+   "text": "It is expedient for you that I go away: for if I go not away, the Comforter will not come unto you: but",
+   "start": "JHN.16.7",
+   "end": "JHN.16.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.31-35.1",
+   "at": 458,
+   "text": "and a wine drinker: a friend of publicans and sinners. And wisdom is justified",
+   "start": "MAT.11.19",
+   "end": "MAT.11.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.31-35.1",
+   "at": 1316,
+   "text": "Woe unto them that call evil good, and good evil",
+   "start": "ISA.5.20",
+   "end": "ISA.5.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.31-35.2",
+   "at": 1037,
+   "text": "the Son of man came eating and drinking; and they say, Behold! a man gluttonous, and a",
+   "start": "MAT.11.19",
+   "end": "MAT.11.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.31-35.5",
+   "at": 1713,
+   "text": "not to condemn the world, but that the world through Him might be saved",
+   "start": "JHN.3.17",
+   "end": "JHN.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.31-35.6",
+   "at": 419,
+   "text": "They that are whole need not a Physician: but they that are sick",
+   "start": "LUK.5.31",
+   "end": "LUK.5.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.36-50.2",
+   "at": 1387,
+   "text": "be saved, and come to the knowledge of the truth",
+   "start": "1TI.2.4",
+   "end": "1TI.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.7.36-50.7",
+   "at": 1065,
+   "text": "Let us therefore cast off the works of darkness, and",
+   "start": "ROM.13.12",
+   "end": "ROM.13.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.1",
+   "at": 154,
+   "text": "as he sowed, some fell by the way side, and",
+   "start": "MRK.4.4",
+   "end": "MRK.4.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.1",
+   "at": 357,
+   "text": "And other fell among the thorns, and the thorns grew up",
+   "start": "MRK.4.7",
+   "end": "MRK.4.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.2",
+   "at": 1086,
+   "text": "O Jerusalem, Jerusalem, that killeth the prophets, and stoneth them that are sent unto her; how often would I have gathered thy children, as",
+   "start": "LUK.13.34",
+   "end": "LUK.13.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.3",
+   "at": 448,
+   "text": "He hath a devil and is mad: why hear ye Him",
+   "start": "JHN.10.20",
+   "end": "JHN.10.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.3",
+   "at": 531,
+   "text": "to know the mysteries of the kingdom of heaven, but",
+   "start": "MAT.13.11",
+   "end": "MAT.13.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.5",
+   "at": 433,
+   "text": "and taketh away the word from their heart, that they may not believe and be saved",
+   "start": "LUK.8.12",
+   "end": "LUK.8.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.6",
+   "at": 76,
+   "text": "upon the rock are they who, when they hear, receive the word with joy, and",
+   "start": "LUK.8.13",
+   "end": "LUK.8.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.8",
+   "at": 345,
+   "text": "kill the body, but are not able to kill the soul. But rather fear Him Who is able to destroy both soul and body in hell",
+   "start": "MAT.10.28",
+   "end": "MAT.10.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.10",
+   "at": 86,
+   "text": "the lust of the flesh, and the lust of the",
+   "start": "1JN.2.16",
+   "end": "1JN.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.4-8.10",
+   "at": 204,
+   "text": "but he that doeth the will of God abideth for ever",
+   "start": "1JN.2.17",
+   "end": "1JN.2.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.19-21.3",
+   "at": 665,
+   "text": "A son honoureth his father, and a servant his master: if",
+   "start": "MAL.1.6",
+   "end": "MAL.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.19-21.3",
+   "at": 762,
+   "text": "and if I am a master, where is My fear? saith the Lord",
+   "start": "MAL.1.6",
+   "end": "MAL.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.19-21.6",
+   "at": 1425,
+   "text": "now I will shew you what I will do to My vineyard. I will take away",
+   "start": "ISA.5.5",
+   "end": "ISA.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.19-21.6",
+   "at": 1714,
+   "text": "and I will command the clouds to rain no rain upon it",
+   "start": "ISA.5.6",
+   "end": "ISA.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.22-25.6",
+   "at": 563,
+   "text": "art the Son of God, Thou art the King of Israel",
+   "start": "JHN.1.49",
+   "end": "JHN.1.49",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.22-25.6",
+   "at": 1204,
+   "text": "Jonah: for flesh and blood hath not revealed it to thee, but My Father",
+   "start": "MAT.16.17",
+   "end": "MAT.16.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.26-36.8",
+   "at": 1559,
+   "text": "Are not two sparrows sold for a farthing? and not one of them",
+   "start": "MAT.10.29",
+   "end": "MAT.10.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.26-36.8",
+   "at": 1677,
+   "text": "hairs of your head are all numbered. Fear not therefore, ye are of more value than many sparrows",
+   "start": "LUK.12.7",
+   "end": "LUK.12.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.2",
+   "at": 776,
+   "text": "If I do not the works of My Father, believe Me not",
+   "start": "JHN.10.37",
+   "end": "JHN.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.2",
+   "at": 828,
+   "text": "but if I do them, though ye believe not Me, believe the works",
+   "start": "JHN.10.38",
+   "end": "JHN.10.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.3",
+   "at": 1405,
+   "text": "For a good work we stone Thee not, but for blasphemy",
+   "start": "JHN.10.33",
+   "end": "JHN.10.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.4",
+   "at": 697,
+   "text": "said, \"What do we? for This man doeth many miracles",
+   "start": "JHN.11.47",
+   "end": "JHN.11.47",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.5",
+   "at": 1094,
+   "text": "into the highways and hedges, and compel them to come in that My house may be filled",
+   "start": "LUK.14.23",
+   "end": "LUK.14.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.6",
+   "at": 927,
+   "text": "For it had been better for them not to have known the way of",
+   "start": "2PE.2.21",
+   "end": "2PE.2.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.6",
+   "at": 1154,
+   "text": "to his vomit, and the sow that was washed to",
+   "start": "2PE.2.22",
+   "end": "2PE.2.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.7",
+   "at": 1665,
+   "text": "If I had not done among them the works which none other man did, they had not had sin: but now",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.40-48.12",
+   "at": 688,
+   "text": "neither because they are the seed of Abraham, are they all",
+   "start": "ROM.9.7",
+   "end": "ROM.9.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.49-56.1",
+   "at": 43,
+   "text": "from the ruler of the synagogue's house, saying, Thy daughter is dead",
+   "start": "MRK.5.35",
+   "end": "MRK.5.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.49-56.1",
+   "at": 437,
+   "text": "for the damsel is not dead, but sleepeth. And they laughed",
+   "start": "MAT.9.24",
+   "end": "MAT.9.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.8.49-56.8",
+   "at": 423,
+   "text": "in the twinkling of an eye, at the last trump",
+   "start": "1CO.15.52",
+   "end": "1CO.15.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.1-5.5",
+   "at": 431,
+   "text": "If I by Beelzebub cast out devils, by whom do your sons",
+   "start": "LUK.11.19",
+   "end": "LUK.11.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.1-5.5",
+   "at": 771,
+   "text": "But if I by the Spirit of God cast out devils, then",
+   "start": "MAT.12.28",
+   "end": "MAT.12.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.1-5.7",
+   "at": 715,
+   "text": "and the God of Jacob, the God of our fathers, hath glorified His Son Jesus, Whom ye delivered up and denied",
+   "start": "ACT.3.13",
+   "end": "ACT.3.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.1-5.7",
+   "at": 881,
+   "text": "But ye denied the Holy One, and the Just, and",
+   "start": "ACT.3.14",
+   "end": "ACT.3.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.1-5.7",
+   "at": 1065,
+   "text": "and His Name, through faith in His Name, hath made this man strong whom ye see and know",
+   "start": "ACT.3.16",
+   "end": "ACT.3.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.1-5.9",
+   "at": 1007,
+   "text": "For where thy treasure is, there will thy heart be also",
+   "start": "MAT.6.21",
+   "end": "MAT.6.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.1-5.11",
+   "at": 632,
+   "text": "If we have sown unto you spiritual things, is it a great thing if we shall reap your",
+   "start": "1CO.9.11",
+   "end": "1CO.9.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.12-17.1",
+   "at": 541,
+   "text": "And when He had taken the five loaves and the two fishes, He looked up to heaven and blessed",
+   "start": "MRK.6.41",
+   "end": "MRK.6.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.12-17.1",
+   "at": 640,
+   "text": "and brake, and gave to His disciples to set before",
+   "start": "MRK.8.6",
+   "end": "MRK.8.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.12-17.8",
+   "at": 344,
+   "text": "And there shall be upon every high mountain, and upon every high hill",
+   "start": "ISA.30.25",
+   "end": "ISA.30.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.18-22.1",
+   "at": 532,
+   "text": "of the elders, and chief priests, and scribes: and be",
+   "start": "MAT.16.21",
+   "end": "MAT.16.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.18-22.7",
+   "at": 470,
+   "text": "Jonah: for flesh and blood hath not revealed it to thee, but My Father",
+   "start": "MAT.16.17",
+   "end": "MAT.16.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.18-22.8",
+   "at": 1230,
+   "text": "Whatsoever thou shalt bind on earth shall be bound in heaven, and whatsoever thou shalt loose on earth shall be loosed in heaven",
+   "start": "MAT.16.19",
+   "end": "MAT.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.18-22.10",
+   "at": 1492,
+   "text": "All power is given unto Me in heaven and in earth",
+   "start": "MAT.28.18",
+   "end": "MAT.28.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.18-22.10",
+   "at": 1568,
+   "text": "all nations, baptizing them in the Name of the Father, and of the Son, and of the Holy Ghost",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.18-22.10",
+   "at": 1714,
+   "text": "I have commanded you. And lo! I am with you always, even unto the end of the world",
+   "start": "MAT.28.20",
+   "end": "MAT.28.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.23-26.1",
+   "at": 25,
+   "text": "Whosoever will come after Me, let him deny himself, and take up his cross",
+   "start": "MRK.8.34",
+   "end": "MRK.8.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.23-26.1",
+   "at": 157,
+   "text": "life shall lose it, and whosoever will lose his life for My sake shall",
+   "start": "MAT.16.25",
+   "end": "MAT.16.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.23-26.1",
+   "at": 338,
+   "text": "For whosoever shall be ashamed of Me, and of My words",
+   "start": "MRK.8.38",
+   "end": "MRK.8.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.23-26.5",
+   "at": 355,
+   "text": "by faith in the Son of God, Who loved me, and",
+   "start": "GAL.2.20",
+   "end": "GAL.2.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.23-26.6",
+   "at": 564,
+   "text": "rejoicing that they were counted worthy to suffer shame for",
+   "start": "ACT.5.41",
+   "end": "ACT.5.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.23-26.6",
+   "at": 1151,
+   "text": "my heart? for I am ready not only to be bound, but",
+   "start": "ACT.21.13",
+   "end": "ACT.21.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.23-26.8",
+   "at": 689,
+   "text": "Come, ye blessed of My Father, inherit the kingdom prepared for you from the foundation of the",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.27-36.2",
+   "at": 166,
+   "text": "said unto them, \"Whosoever will come after Me, let him deny himself and take up his cross",
+   "start": "MRK.8.34",
+   "end": "MRK.8.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.27-36.2",
+   "at": 340,
+   "text": "will lose his life for My sake shall find it",
+   "start": "MAT.16.25",
+   "end": "MAT.16.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.37-43.1",
+   "at": 389,
+   "text": "Thy disciples to cast him out, and they could not",
+   "start": "MRK.9.17",
+   "end": "MRK.9.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.37-43.1",
+   "at": 440,
+   "text": "And Jesus answered, and said: O faithless and perverse generation, how long shall I",
+   "start": "MAT.17.17",
+   "end": "MAT.17.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.37-43.4",
+   "at": 443,
+   "text": "I am the resurrection and the life. He that believeth in Me",
+   "start": "JHN.11.25",
+   "end": "JHN.11.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.43-45.1",
+   "at": 1025,
+   "text": "Jonah: for flesh and blood hath not revealed it to thee, but My Father",
+   "start": "MAT.16.17",
+   "end": "MAT.16.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.43-45.1",
+   "at": 1352,
+   "text": "I will build My Church: and the gates of hell shall not",
+   "start": "MAT.16.18",
+   "end": "MAT.16.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.43-45.2",
+   "at": 1905,
+   "text": "far from Thee, Lord: this shall not be unto Thee",
+   "start": "MAT.16.22",
+   "end": "MAT.16.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.43-45.3",
+   "at": 1267,
+   "text": "I have power to lay it down: and I have power to take it again",
+   "start": "JHN.10.18",
+   "end": "JHN.10.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.43-45.6",
+   "at": 546,
+   "text": "Search the Scriptures: for in them ye think ye have eternal life: and they",
+   "start": "JHN.5.39",
+   "end": "JHN.5.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.46-48.1",
+   "at": 207,
+   "text": "in My name, receiveth Me: and whosoever receiveth Me, receiveth",
+   "start": "MRK.9.37",
+   "end": "MRK.9.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.46-48.3",
+   "at": 1043,
+   "text": "If the spirit of the ruler rise up against thee, leave not thy place: for yielding",
+   "start": "ECC.10.4",
+   "end": "ECC.10.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.46-48.4",
+   "at": 1109,
+   "text": "said, \"Suffer the little children, and forbid them not, to come unto Me; for of such",
+   "start": "MAT.19.14",
+   "end": "MAT.19.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.46-48.4",
+   "at": 1494,
+   "text": "if so be ye have tasted that the Lord is",
+   "start": "1PE.2.3",
+   "end": "1PE.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.46-48.5",
+   "at": 338,
+   "text": "Learn of Me: for I am meek, and lowly in heart.\" And",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.46-48.6",
+   "at": 557,
+   "text": "every one that exalteth himself shall be abased: and he that humbleth himself shall be exalted",
+   "start": "LUK.18.14",
+   "end": "LUK.18.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.46-48.6",
+   "at": 1745,
+   "text": "grass, and all the glory of man as the flower of grass",
+   "start": "1PE.1.24",
+   "end": "1PE.1.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.49-50.1",
+   "at": 28,
+   "text": "Teacher, we saw one casting out devils in Thy Name, and",
+   "start": "MRK.9.38",
+   "end": "MRK.9.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.49-50.2",
+   "at": 472,
+   "text": "Teacher, we saw one casting out devils in Thy name, and",
+   "start": "MRK.9.38",
+   "end": "MRK.9.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.49-50.3",
+   "at": 184,
+   "text": "authority over unclean spirits, to cast them out, and to heal all",
+   "start": "MAT.10.1",
+   "end": "MAT.10.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.49-50.3",
+   "at": 361,
+   "text": "returned with joy, saying; \"Lord, even the devils are subject",
+   "start": "LUK.10.17",
+   "end": "LUK.10.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.51-56.6",
+   "at": 1383,
+   "text": "For I think that God hath set forth us the apostles last, as it were",
+   "start": "1CO.4.9",
+   "end": "1CO.4.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.51-56.6",
+   "at": 1463,
+   "text": "to death; for we are made a spectacle unto the world, and to angels, and to men",
+   "start": "1CO.4.9",
+   "end": "1CO.4.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.51-56.6",
+   "at": 1838,
+   "text": "We pray you in Christ's stead, be ye reconciled to God",
+   "start": "2CO.5.20",
+   "end": "2CO.5.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.57-58.1",
+   "at": 124,
+   "text": "unto Him: The foxes have holes, and the birds of",
+   "start": "MAT.8.20",
+   "end": "MAT.8.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.57-58.1",
+   "at": 202,
+   "text": "but the Son of man hath not where to lay His head",
+   "start": "MAT.8.20",
+   "end": "MAT.8.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.57-58.3",
+   "at": 18,
+   "text": "Come after Me; and I will make you to become fishers of men",
+   "start": "MRK.1.17",
+   "end": "MRK.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.57-58.4",
+   "at": 449,
+   "text": "Love not the world: neither the things that are in the world",
+   "start": "1JN.2.15",
+   "end": "1JN.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.57-58.4",
+   "at": 573,
+   "text": "and the lust of the eyes, and the pride of life",
+   "start": "1JN.2.16",
+   "end": "1JN.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.57-58.4",
+   "at": 692,
+   "text": "God? Whosoever therefore would be a friend of the world is",
+   "start": "JAS.4.4",
+   "end": "JAS.4.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.57-58.5",
+   "at": 348,
+   "text": "but the Son of man hath not where to lay His head",
+   "start": "MAT.8.20",
+   "end": "MAT.8.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.59-60.4",
+   "at": 991,
+   "text": "loveth father or mother more than Me, is not worthy of Me: and he",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.59-60.4",
+   "at": 1061,
+   "text": "loveth son or daughter more than Me, is not worthy of Me",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.59-60.6",
+   "at": 1198,
+   "text": "He That spared not His own Son, but delivered Him up for us all",
+   "start": "ROM.8.32",
+   "end": "ROM.8.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.59-60.7",
+   "at": 228,
+   "text": "father upon earth: for One is your Father Who is in",
+   "start": "MAT.23.9",
+   "end": "MAT.23.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.59-60.7",
+   "at": 1075,
+   "text": "and if I am. a Master, where is My fear? saith the Lord",
+   "start": "MAL.1.6",
+   "end": "MAL.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.61-62.1",
+   "at": 814,
+   "text": "to build a tower, sitteth not down first and counteth",
+   "start": "LUK.14.28",
+   "end": "LUK.14.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.61-62.1",
+   "at": 1006,
+   "text": "This man began to build, and was not able to finish",
+   "start": "LUK.14.30",
+   "end": "LUK.14.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.61-62.5",
+   "at": 270,
+   "text": "hath betrothed a wife, and hath not taken her, let him",
+   "start": "DEU.20.7",
+   "end": "DEU.20.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.61-62.5",
+   "at": 409,
+   "text": "hath built a new house, and hath not dedicated it, let him",
+   "start": "DEU.20.5",
+   "end": "DEU.20.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.9.61-62.5",
+   "at": 911,
+   "text": "Me, and I will make you to become fishers of men",
+   "start": "MRK.1.17",
+   "end": "MRK.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.1-3.3",
+   "at": 540,
+   "text": "cried unto the Lord, and the Lord shewed him a tree",
+   "start": "EXO.15.25",
+   "end": "EXO.15.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.1-3.3",
+   "at": 581,
+   "text": "him a tree; and he cast it into the waters, and the waters were made sweet",
+   "start": "EXO.15.25",
+   "end": "EXO.15.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.1-3.5",
+   "at": 451,
+   "text": "The harvest indeed is great; but the labourers are few",
+   "start": "MAT.9.37",
+   "end": "MAT.9.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.1-3.6",
+   "at": 769,
+   "text": "whom Thou gavest Me out of the world, Thine they were, and Thou gavest them",
+   "start": "JHN.17.6",
+   "end": "JHN.17.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.1-3.6",
+   "at": 1457,
+   "text": "His floor, and will gather the wheat into His garner, but the chaff He will burn with unquenchable fire",
+   "start": "LUK.3.17",
+   "end": "LUK.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.4-7.2",
+   "at": 1828,
+   "text": "His righteousness, and all these things shall be added unto you",
+   "start": "MAT.6.33",
+   "end": "MAT.6.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.4-7.3",
+   "at": 241,
+   "text": "For the love of money is the root of all evils",
+   "start": "1TI.6.10",
+   "end": "1TI.6.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.4-7.3",
+   "at": 1470,
+   "text": "and the sword of the Spirit, which is the Word of God",
+   "start": "EPH.6.17",
+   "end": "EPH.6.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.16.2",
+   "at": 555,
+   "text": "For it is not ye that speak, but the Spirit of your Father that speaketh in you",
+   "start": "MAT.10.20",
+   "end": "MAT.10.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.16.3",
+   "at": 420,
+   "text": "of their own heart, and not out of the mouth of",
+   "start": "JER.23.16",
+   "end": "JER.23.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.16.3",
+   "at": 557,
+   "text": "in the beginning was the Word, and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.16.4",
+   "at": 639,
+   "text": "For the Son of God, Jesus Christ, Who was preached",
+   "start": "2CO.1.19",
+   "end": "2CO.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.17-20.7",
+   "at": 350,
+   "text": "They shall walk, O Lord, in the light of Thy countenance",
+   "start": "PSA.89.16",
+   "end": "PSA.89.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.17-20.7",
+   "at": 441,
+   "text": "all the day, and in Thy righteousness shall they be exalted",
+   "start": "PSA.89.17",
+   "end": "PSA.89.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.17-20.7",
+   "at": 502,
+   "text": "For Thou art the glory of their strength, and in Thy",
+   "start": "PSA.89.18",
+   "end": "PSA.89.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.1",
+   "at": 126,
+   "text": "Thou hast hid these things from the wise and prudent, and",
+   "start": "MAT.11.25",
+   "end": "MAT.11.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.2",
+   "at": 1026,
+   "text": "He gave them power over unclean spirits to cast them out",
+   "start": "MAT.10.1",
+   "end": "MAT.10.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.4",
+   "at": 651,
+   "text": "given, that I should preach among the Gentiles the unsearchable riches of Christ",
+   "start": "EPH.3.8",
+   "end": "EPH.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.4",
+   "at": 1323,
+   "text": "of the world, that we should be holy and without blame before Him",
+   "start": "EPH.1.4",
+   "end": "EPH.1.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.5",
+   "at": 395,
+   "text": "and changed the glory of the incorruptible God into the likeness of the image of",
+   "start": "ROM.1.23",
+   "end": "ROM.1.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.5",
+   "at": 746,
+   "text": "seemeth to be wise in this world, let him become",
+   "start": "1CO.3.18",
+   "end": "1CO.3.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.5",
+   "at": 838,
+   "text": "for the wisdom of this world is foolishness with God",
+   "start": "1CO.3.19",
+   "end": "1CO.3.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.5",
+   "at": 1243,
+   "text": "For Christ sent me not to baptize, but to preach",
+   "start": "1CO.1.17",
+   "end": "1CO.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.5",
+   "at": 1423,
+   "text": "foolishness; but to us who are being saved, it is",
+   "start": "1CO.1.18",
+   "end": "1CO.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.5",
+   "at": 1495,
+   "text": "it is written, I will destroy the wisdom of the wise, and",
+   "start": "1CO.1.19",
+   "end": "1CO.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.5",
+   "at": 1768,
+   "text": "but God hath chosen the foolish things of the world, that He",
+   "start": "1CO.1.27",
+   "end": "1CO.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.21.6",
+   "at": 1264,
+   "text": "To you it is given to know the mysteries of the kingdom of heaven; but to them it is not given",
+   "start": "MAT.13.11",
+   "end": "MAT.13.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.22.7",
+   "at": 294,
+   "text": "bow, of things in heaven, and things in earth, and things under the earth",
+   "start": "PHP.2.10",
+   "end": "PHP.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.22.7",
+   "at": 392,
+   "text": "confess that Jesus Christ is Lord, to the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.23-34.1",
+   "at": 203,
+   "text": "you see, and have not seen them; and to hear the things which",
+   "start": "MAT.13.17",
+   "end": "MAT.13.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.23-34.5",
+   "at": 784,
+   "text": "not out devils, but by Beelzebub, the prince of the devils",
+   "start": "MAT.12.24",
+   "end": "MAT.12.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.23-34.5",
+   "at": 905,
+   "text": "If I cast out devils by Beelzebub, by whom do your",
+   "start": "LUK.11.19",
+   "end": "LUK.11.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.23-34.5",
+   "at": 976,
+   "text": "But if I cast out devils by the Spirit of God, then",
+   "start": "MAT.12.28",
+   "end": "MAT.12.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.23-34.6",
+   "at": 308,
+   "text": "shall bind on earth, shall be bound in heaven: and whatsoever",
+   "start": "MAT.18.18",
+   "end": "MAT.18.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.10.25-37.8",
+   "at": 1351,
+   "text": "truth I perceive that God is not a respecter of persons",
+   "start": "ACT.10.34",
+   "end": "ACT.10.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.1-4.1",
+   "at": 630,
+   "text": "My bread, and drink the wine which I have mingled for you",
+   "start": "PRO.9.5",
+   "end": "PRO.9.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.1",
+   "at": 102,
+   "text": "Blessed are they that hunger and thirst after righteousness, for they shall be",
+   "start": "MAT.5.6",
+   "end": "MAT.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.1",
+   "at": 1000,
+   "text": "came to pass, that as He was in a certain place praying",
+   "start": "LUK.11.1",
+   "end": "LUK.11.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.2",
+   "at": 870,
+   "text": "who were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God",
+   "start": "JHN.1.13",
+   "end": "JHN.1.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.2",
+   "at": 1182,
+   "text": "us by the Word of truth, that we might be",
+   "start": "JAS.1.18",
+   "end": "JAS.1.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.5",
+   "at": 871,
+   "text": "Hear, O heavens; and give ear, O earth, for the Lord",
+   "start": "ISA.1.2",
+   "end": "ISA.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.11",
+   "at": 249,
+   "text": "is a man profited, if he gain the whole world",
+   "start": "LUK.9.25",
+   "end": "LUK.9.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.12",
+   "at": 375,
+   "text": "the Son of man shall come in the glory of His Father, with His",
+   "start": "MAT.16.27",
+   "end": "MAT.16.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.14",
+   "at": 464,
+   "text": "blessed of My Father, inherit the kingdom prepared for you from the",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.14",
+   "at": 1703,
+   "text": "powers, against the world-rulers of this darkness, against the spirits of wickedness in the",
+   "start": "EPH.6.12",
+   "end": "EPH.6.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.14",
+   "at": 1919,
+   "text": "made \"a spectacle to the world, and to angels, and to men",
+   "start": "1CO.4.9",
+   "end": "1CO.4.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.17",
+   "at": 1635,
+   "text": "God is a Spirit; and they that worship Him must worship Him in spirit and in truth",
+   "start": "JHN.4.24",
+   "end": "JHN.4.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.18",
+   "at": 458,
+   "text": "I eat the flesh of bulls, or drink the blood of goats",
+   "start": "PSA.50.13",
+   "end": "PSA.50.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.2.18",
+   "at": 631,
+   "text": "that no man is justified by the law before God is evident",
+   "start": "GAL.3.11",
+   "end": "GAL.3.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.3.2",
+   "at": 1859,
+   "text": "the kingdom of God and His righteousness: and all these things shall be added",
+   "start": "MAT.6.33",
+   "end": "MAT.6.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.3.4",
+   "at": 255,
+   "text": "For the love of money is the root of all evil",
+   "start": "1TI.6.10",
+   "end": "1TI.6.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.1",
+   "at": 418,
+   "text": "more than that of the scribes and pharisees, you shall not enter",
+   "start": "MAT.5.20",
+   "end": "MAT.5.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.1",
+   "at": 1138,
+   "text": "the depth of the riches, both of the wisdom and knowledge of God",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.2",
+   "at": 661,
+   "text": "Two men went up into the temple to pray; the one a Pharisee and the other a publican",
+   "start": "LUK.18.10",
+   "end": "LUK.18.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.2",
+   "at": 785,
+   "text": "God, I thank Thee that I am not as the rest of",
+   "start": "LUK.18.11",
+   "end": "LUK.18.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.2",
+   "at": 1086,
+   "text": "went down to his house justified rather than the other",
+   "start": "LUK.18.14",
+   "end": "LUK.18.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.4",
+   "at": 294,
+   "text": "all be manifested before the judgment seat of Christ, that every",
+   "start": "2CO.5.10",
+   "end": "2CO.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.9",
+   "at": 778,
+   "text": "are persecuted for righteousness' sake: for theirs is the kingdom of heaven",
+   "start": "MAT.5.10",
+   "end": "MAT.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.10",
+   "at": 546,
+   "text": "from the love of Christ? Shall tribulation, or distress, or persecution, or famine, or nakedness, or danger, or",
+   "start": "ROM.8.35",
+   "end": "ROM.8.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.11",
+   "at": 443,
+   "text": "kill the soul; but rather fear Him Who is able to destroy both soul and body in hell",
+   "start": "MAT.10.28",
+   "end": "MAT.10.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.12",
+   "at": 1775,
+   "text": "but if as a Christian, let him not be ashamed, but",
+   "start": "1PE.4.16",
+   "end": "1PE.4.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.14",
+   "at": 180,
+   "text": "Let no man say when he is tempted, I am tempted of God; for God",
+   "start": "JAS.1.13",
+   "end": "JAS.1.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.4.14",
+   "at": 1124,
+   "text": "us not into temptation, but deliver us from evil.\" For",
+   "start": "MAT.6.13",
+   "end": "MAT.6.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.5-10.1",
+   "at": 533,
+   "text": "Ask, and it shall be given you: seek, and you shall find: knock, and it shall be opened to you",
+   "start": "MAT.7.7",
+   "end": "MAT.7.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.5-10.4",
+   "at": 410,
+   "text": "you, Seek, and you shall find; knock, and it shall be opened to you",
+   "start": "MAT.7.7",
+   "end": "MAT.7.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.5-10.6",
+   "at": 292,
+   "text": "Father, if it be possible, let this cup pass from Me",
+   "start": "MAT.26.39",
+   "end": "MAT.26.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.11-13.1",
+   "at": 219,
+   "text": "evil, know how to give good gifts to your children; how much more shall",
+   "start": "MAT.7.11",
+   "end": "MAT.7.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.11-13.2",
+   "at": 1084,
+   "text": "What man is there of you, whom if his son ask bread, will he give him a stone",
+   "start": "MAT.7.9",
+   "end": "MAT.7.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.11-13.3",
+   "at": 1090,
+   "text": "know how to give good gifts to your children: how much more shall your",
+   "start": "MAT.7.11",
+   "end": "MAT.7.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.14-18.1",
+   "at": 283,
+   "text": "knowing their thoughts, said to them; Every kingdom divided against itself is",
+   "start": "MAT.12.25",
+   "end": "MAT.12.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.19-26.1",
+   "at": 430,
+   "text": "He that is not with Me is against Me: and he that",
+   "start": "MAT.12.30",
+   "end": "MAT.12.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.19-26.1",
+   "at": 846,
+   "text": "and they enter in and dwell there. And the last state of that man is made worse than the first",
+   "start": "MAT.12.45",
+   "end": "MAT.12.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.19-26.2",
+   "at": 143,
+   "text": "Hear, O heavens, and give ear, O earth; for the Lord",
+   "start": "ISA.1.2",
+   "end": "ISA.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.19-26.2",
+   "at": 1427,
+   "text": "If I by Beelzebub cast out devils, by whom do your",
+   "start": "MAT.12.27",
+   "end": "MAT.12.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.19-26.3",
+   "at": 362,
+   "text": "the Name of Jesus Christ, to come out of her",
+   "start": "ACT.16.18",
+   "end": "ACT.16.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.19-26.7",
+   "at": 242,
+   "text": "and the last state of that man is worse than the first",
+   "start": "MAT.12.45",
+   "end": "MAT.12.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.19-26.7",
+   "at": 1380,
+   "text": "It had been better for them not to have known the way of",
+   "start": "2PE.2.21",
+   "end": "2PE.2.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.2",
+   "at": 129,
+   "text": "bosom. And he put his hand into his bosom; and",
+   "start": "EXO.4.6",
+   "end": "EXO.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.2",
+   "at": 302,
+   "text": "bosom. And he put his hand into his bosom; and",
+   "start": "EXO.4.6",
+   "end": "EXO.4.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.4",
+   "at": 170,
+   "text": "was in the belly of the fish three days and three nights",
+   "start": "JON.2.1",
+   "end": "JON.2.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.4",
+   "at": 242,
+   "text": "the Son of Man be in the heart of the earth three days and three nights",
+   "start": "MAT.12.40",
+   "end": "MAT.12.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.4",
+   "at": 655,
+   "text": "Destroy this temple, and in three days I will raise it up",
+   "start": "JHN.2.19",
+   "end": "JHN.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.4",
+   "at": 1513,
+   "text": "the queen of the south shall rise up in the judgment",
+   "start": "MAT.12.42",
+   "end": "MAT.12.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.6",
+   "at": 541,
+   "text": "shall rise up in the judgment with this generation, and shall condemn it; for",
+   "start": "MAT.12.42",
+   "end": "MAT.12.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.29-36.6",
+   "at": 552,
+   "text": "up in the judgment with this generation, and shall condemn it; for they repented at the preaching of Jonah, and behold! a greater than Jonah is here",
+   "start": "MAT.12.41",
+   "end": "MAT.12.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.37-41.6",
+   "at": 1111,
+   "text": "Create in me a clean heart, O God, and renew a right spirit within me",
+   "start": "PSA.51.12",
+   "end": "PSA.51.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.42-44.1",
+   "at": 138,
+   "text": "to have done, and not to leave the other undone",
+   "start": "MAT.23.23",
+   "end": "MAT.23.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.42-44.6",
+   "at": 168,
+   "text": "persuade men or God? or do I seek to please men? If I yet pleased men, I should not be the servant of Christ",
+   "start": "GAL.1.10",
+   "end": "GAL.1.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.45-48.3",
+   "at": 905,
+   "text": "Heal me, O Lord, and I shall be healed: save me, and I shall be saved: for",
+   "start": "JER.17.14",
+   "end": "JER.17.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.45-48.4",
+   "at": 815,
+   "text": "why tempt you God, to put a yoke upon the neck of the disciples, which neither",
+   "start": "ACT.15.10",
+   "end": "ACT.15.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.45-48.4",
+   "at": 1068,
+   "text": "Take My yoke upon you, and learn of Me; for I am meek and lowly in heart; and",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.45-48.5",
+   "at": 396,
+   "text": "the form of knowledge and of truth in the law",
+   "start": "ROM.2.20",
+   "end": "ROM.2.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.45-48.5",
+   "at": 1199,
+   "text": "my brethren; knowing that we shall receive the greater condemnation",
+   "start": "JAS.3.1",
+   "end": "JAS.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.1",
+   "at": 374,
+   "text": "so that they trod one upon another, He began to say unto His disciples first of all, Beware",
+   "start": "LUK.12.1",
+   "end": "LUK.12.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.1",
+   "at": 532,
+   "text": "For there is nothing covered, that shall not be revealed: neither hid, that shall not be known",
+   "start": "LUK.12.2",
+   "end": "LUK.12.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.1",
+   "at": 650,
+   "text": "you have spoken in darkness, shall be heard in the light: and that which you have spoken in the ear in",
+   "start": "LUK.12.3",
+   "end": "LUK.12.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.1",
+   "at": 1141,
+   "text": "Who then is a faithful and wise servant, whom his Lord",
+   "start": "MAT.24.45",
+   "end": "MAT.24.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.1",
+   "at": 1649,
+   "text": "shall offend one of these little ones, which believe in Me, it were better for him that",
+   "start": "MAT.18.6",
+   "end": "MAT.18.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.1",
+   "at": 1771,
+   "text": "about his neck, and that he were drowned in the",
+   "start": "MAT.18.6",
+   "end": "MAT.18.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.4",
+   "at": 198,
+   "text": "believed God, and it was counted unto him for righteousness",
+   "start": "ROM.4.3",
+   "end": "ROM.4.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.4",
+   "at": 231,
+   "text": "unto him for righteousness: and he was called the friend of God",
+   "start": "JAS.2.23",
+   "end": "JAS.2.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.6",
+   "at": 197,
+   "text": "For there is nothing covered that shall not be revealed: neither hid that shall not be known",
+   "start": "LUK.12.2",
+   "end": "LUK.12.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.11.52.6",
+   "at": 853,
+   "text": "shining in a dark place, until the day dawn, and the",
+   "start": "2PE.1.19",
+   "end": "2PE.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.4-7.1",
+   "at": 830,
+   "text": "doing the will of God, you may receive the promise",
+   "start": "HEB.10.36",
+   "end": "HEB.10.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.4-7.2",
+   "at": 210,
+   "text": "from the love of Christ? shall tribulation, or distress, or persecution, or famine, or nakedness, or peril, or sword",
+   "start": "ROM.8.35",
+   "end": "ROM.8.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.4-7.3",
+   "at": 644,
+   "text": "no man than this, that a man lay down his life for his friends",
+   "start": "JHN.15.13",
+   "end": "JHN.15.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.4-7.3",
+   "at": 1045,
+   "text": "accounting that God was able to raise him up even from the dead",
+   "start": "HEB.11.19",
+   "end": "HEB.11.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.4-7.6",
+   "at": 70,
+   "text": "Where is the wise? Where is the scribe? Where is the disputer of this world",
+   "start": "1CO.1.20",
+   "end": "1CO.1.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.4-7.7",
+   "at": 399,
+   "text": "Who will not suffer you to be tempted above that",
+   "start": "1CO.10.13",
+   "end": "1CO.10.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.4-7.7",
+   "at": 452,
+   "text": "are able, but will with the temptation also make a way",
+   "start": "1CO.10.13",
+   "end": "1CO.10.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.1",
+   "at": 208,
+   "text": "And whosoever shall speak a word against the son of man, it shall be forgiven him: but",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.1",
+   "at": 320,
+   "text": "against the Holy Spirit, it shall not be forgiven him",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.1",
+   "at": 832,
+   "text": "For to me to live is Christ, and to die is gain",
+   "start": "PHP.1.21",
+   "end": "PHP.1.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.2",
+   "at": 286,
+   "text": "or who shall descend into the deep? that is, to bring",
+   "start": "ROM.10.7",
+   "end": "ROM.10.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.2",
+   "at": 442,
+   "text": "heart; that is, the Word of faith which we preach",
+   "start": "ROM.10.8",
+   "end": "ROM.10.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.2",
+   "at": 673,
+   "text": "unto righteousness, and with the mouth confession is made unto salvation",
+   "start": "ROM.10.10",
+   "end": "ROM.10.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.3",
+   "at": 1100,
+   "text": "The kings of the earth, of whom do they receive tribute",
+   "start": "MAT.17.24",
+   "end": "MAT.17.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.3",
+   "at": 1397,
+   "text": "But we all, with open face, beholding as in a glass the glory of the Lord, are changed into the same",
+   "start": "2CO.3.18",
+   "end": "2CO.3.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.3",
+   "at": 1591,
+   "text": "where the Spirit of the Lord is, there is liberty",
+   "start": "2CO.3.17",
+   "end": "2CO.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.4",
+   "at": 478,
+   "text": "in the glory of His Father with the holy angels",
+   "start": "MRK.8.38",
+   "end": "MRK.8.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.7",
+   "at": 103,
+   "text": "whosoever shall speak a word against the son of man\", it shall be forgiven him: but",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.8-10.7",
+   "at": 1155,
+   "text": "said, \"I am the living bread which came down from heaven",
+   "start": "JHN.6.41",
+   "end": "JHN.6.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.13-21.3",
+   "at": 244,
+   "text": "saying, \"Teacher, what shall I do to inherit eternal life",
+   "start": "LUK.10.25",
+   "end": "LUK.10.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.13-21.6",
+   "at": 1031,
+   "text": "that reaped have entered into the ears of the Lord of Sabaoth",
+   "start": "JAS.5.4",
+   "end": "JAS.5.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.22-31.2",
+   "at": 552,
+   "text": "for your life, what you shall eat: nor for your body, what you shall put on",
+   "start": "MAT.6.25",
+   "end": "MAT.6.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.22-31.2",
+   "at": 1561,
+   "text": "Love not the world, neither the things that are in the world",
+   "start": "1JN.2.15",
+   "end": "1JN.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.22-31.3",
+   "at": 539,
+   "text": "not them that kill the body, but are not able to kill the soul",
+   "start": "MAT.10.28",
+   "end": "MAT.10.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.22-31.4",
+   "at": 418,
+   "text": "how they grow. They toil not, neither do they spin",
+   "start": "MAT.6.28",
+   "end": "MAT.6.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.22-31.4",
+   "at": 477,
+   "text": "you, that not even Solomon in all his glory was arrayed",
+   "start": "MAT.6.29",
+   "end": "MAT.6.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.22-31.5",
+   "at": 207,
+   "text": "in all his glory was not arrayed like one of these",
+   "start": "MAT.6.29",
+   "end": "MAT.6.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.32-34.1",
+   "at": 255,
+   "text": "For where your treasure is, there will your heart be also",
+   "start": "MAT.6.21",
+   "end": "MAT.6.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.32-34.2",
+   "at": 645,
+   "text": "For the life is more than meat, and the body",
+   "start": "LUK.12.23",
+   "end": "LUK.12.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.32-34.3",
+   "at": 541,
+   "text": "not seen, nor ear heard, neither have entered into the heart of man, the things which God",
+   "start": "1CO.2.9",
+   "end": "1CO.2.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.32-34.3",
+   "at": 827,
+   "text": "grass: and all the glory of man as the flower of grass",
+   "start": "1PE.1.24",
+   "end": "1PE.1.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.32-34.8",
+   "at": 1613,
+   "text": "that they do good: that they be rich in good works, ready to",
+   "start": "1TI.6.18",
+   "end": "1TI.6.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.35-40.1",
+   "at": 523,
+   "text": "know this, that if the master of the house had known",
+   "start": "MAT.24.43",
+   "end": "MAT.24.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.35-40.6",
+   "at": 807,
+   "text": "The day of the Lord will come as a thief, in which the heavens shall",
+   "start": "2PE.3.10",
+   "end": "2PE.3.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.35-40.6",
+   "at": 939,
+   "text": "and the earth, and the works that are therein shall be",
+   "start": "2PE.3.10",
+   "end": "2PE.3.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.35-40.6",
+   "at": 1010,
+   "text": "But we look for new heavens and a new earth",
+   "start": "2PE.3.13",
+   "end": "2PE.3.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.35-40.6",
+   "at": 1107,
+   "text": "all these things shall be dissolved, what manner of persons ought",
+   "start": "2PE.3.11",
+   "end": "2PE.3.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.41-48.1",
+   "at": 530,
+   "text": "the lord of that servant shall come in a day that he",
+   "start": "MAT.24.50",
+   "end": "MAT.24.50",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.41-48.10",
+   "at": 150,
+   "text": "my brethren, knowing that we shall receive the greater condemnation",
+   "start": "JAS.3.1",
+   "end": "JAS.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.41-48.10",
+   "at": 442,
+   "text": "not the gift that is in you, which was given",
+   "start": "1TI.4.14",
+   "end": "1TI.4.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.1",
+   "at": 550,
+   "text": "and the daughter-in-law against her mother-in-law",
+   "start": "MAT.10.35",
+   "end": "MAT.10.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.3",
+   "at": 366,
+   "text": "seek, shall suddenly come to His temple, even the Messenger of the covenant, Whom you desire",
+   "start": "MAL.3.1",
+   "end": "MAL.3.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.3",
+   "at": 954,
+   "text": "come upon you, and the power of the Highest shall overshadow",
+   "start": "LUK.1.35",
+   "end": "LUK.1.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.3",
+   "at": 1369,
+   "text": "government shall be upon His shoulder: and His name shall be called",
+   "start": "ISA.9.5",
+   "end": "ISA.9.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.4",
+   "at": 317,
+   "text": "have seen with my eyes the King, the Lord of",
+   "start": "ISA.6.5",
+   "end": "ISA.6.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.4",
+   "at": 461,
+   "text": "a live coal, which he had taken with the tongs from",
+   "start": "ISA.6.6",
+   "end": "ISA.6.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.6",
+   "at": 965,
+   "text": "all nations, baptizing them in the name of the Father and of the Son, and of the Holy Spirit; and",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.9",
+   "at": 74,
+   "text": "father or mother more than Me, is not worthy of Me: and he that",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.49-53.9",
+   "at": 144,
+   "text": "son or daughter more than Me, is not worthy of Me",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.54-59.1",
+   "at": 786,
+   "text": "Heal me, O Lord, and I shall be healed: save me",
+   "start": "JER.17.14",
+   "end": "JER.17.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.54-59.3",
+   "at": 643,
+   "text": "if you believe not that I am He, you shall die in your sins",
+   "start": "JHN.8.24",
+   "end": "JHN.8.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.12.54-59.3",
+   "at": 894,
+   "text": "a stone of stumbling, and a rock of offence: and",
+   "start": "ROM.9.33",
+   "end": "ROM.9.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.6-9.1",
+   "at": 589,
+   "text": "art mindful of him, or the son of man, that",
+   "start": "HEB.2.6",
+   "end": "HEB.2.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.6-9.4",
+   "at": 469,
+   "text": "God is a Spirit: and they that worship Him must worship Him in spirit and",
+   "start": "JHN.4.24",
+   "end": "JHN.4.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.6-9.6",
+   "at": 805,
+   "text": "and the one came not near the other all the night",
+   "start": "EXO.14.20",
+   "end": "EXO.14.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.6-9.19",
+   "at": 880,
+   "text": "in the day that I took them by the hand to bring them out of",
+   "start": "JER.31.32",
+   "end": "JER.31.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.22-30.3",
+   "at": 436,
+   "text": "Judge me, O Lord, according to my righteousness; and according to",
+   "start": "PSA.7.9",
+   "end": "PSA.7.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.22-30.6",
+   "at": 717,
+   "text": "unto Me, Lord, Lord, shall enter into the kingdom of",
+   "start": "MAT.7.21",
+   "end": "MAT.7.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.22-30.6",
+   "at": 1055,
+   "text": "from the east and from the west, from the north and from the south",
+   "start": "PSA.107.3",
+   "end": "PSA.107.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.31-35.1",
+   "at": 695,
+   "text": "for you have taken away the key of knowledge: you",
+   "start": "LUK.11.52",
+   "end": "LUK.11.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.31-35.3",
+   "at": 433,
+   "text": "Is it lawful to give tribute unto Caesar or not",
+   "start": "MAT.22.17",
+   "end": "MAT.22.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.31-35.4",
+   "at": 785,
+   "text": "see Abraham and Isaac and Jacob, and all the prophets in the kingdom of God, and",
+   "start": "LUK.13.28",
+   "end": "LUK.13.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.31-35.7",
+   "at": 1204,
+   "text": "them that are sent unto her, how often would I have gathered",
+   "start": "MAT.23.37",
+   "end": "MAT.23.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.13.31-35.8",
+   "at": 576,
+   "text": "saying, \"Hosanna to the Son of David. Blessed is He That",
+   "start": "MAT.21.9",
+   "end": "MAT.21.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.1-6.1",
+   "at": 266,
+   "text": "saying; Is it lawful to heal on the sabbath day",
+   "start": "MAT.12.10",
+   "end": "MAT.12.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.1-6.4",
+   "at": 578,
+   "text": "lest they should see with their eyes, and hear with their ears, and understand with their heart",
+   "start": "ACT.28.27",
+   "end": "ACT.28.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.7-11.4",
+   "at": 532,
+   "text": "grass, and all the glory of man as the flower of grass",
+   "start": "1PE.1.24",
+   "end": "1PE.1.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.7-11.4",
+   "at": 689,
+   "text": "Let them be as the grass upon the housetops, which",
+   "start": "PSA.129.6",
+   "end": "PSA.129.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.7-11.5",
+   "at": 211,
+   "text": "Learn of Me, for I am meek and lowly in heart",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.12-14.3",
+   "at": 637,
+   "text": "shall come in the glory of His Father, with the holy angels",
+   "start": "MRK.8.38",
+   "end": "MRK.8.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.12-14.3",
+   "at": 869,
+   "text": "blessed of My Father, inherit the kingdom prepared for you from the",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.12-14.3",
+   "at": 1045,
+   "text": "naked and you covered Me: sick and you visited Me",
+   "start": "MAT.25.36",
+   "end": "MAT.25.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.15-24.2",
+   "at": 581,
+   "text": "we look not at the things which are seen, but at",
+   "start": "2CO.4.18",
+   "end": "2CO.4.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.15-24.2",
+   "at": 636,
+   "text": "which are not seen; for the things which are seen are",
+   "start": "2CO.4.18",
+   "end": "2CO.4.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.15-24.5",
+   "at": 973,
+   "text": "I was not sent but unto the lost sheep of the house of Israel",
+   "start": "MAT.15.24",
+   "end": "MAT.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.15-24.9",
+   "at": 872,
+   "text": "saying, \" All power is given unto Me in heaven and in earth",
+   "start": "MAT.28.18",
+   "end": "MAT.28.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.15-24.9",
+   "at": 981,
+   "text": "them in the name of the Father, and of the Son, and of the Holy Spirit: and",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.15-24.9",
+   "at": 1108,
+   "text": "I have commanded you: and lo! I am with you",
+   "start": "MAT.28.20",
+   "end": "MAT.28.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.25-35.3",
+   "at": 838,
+   "text": "father or mother more than Me, is not worthy of Me: and he that",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.14.25-35.6",
+   "at": 1149,
+   "text": "to tread upon serpents and scorpions, and upon all the power of the enemy",
+   "start": "LUK.10.19",
+   "end": "LUK.10.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.15.1-10.6",
+   "at": 550,
+   "text": "He is our God, and we are the people of His pasture, and the sheep of His hand",
+   "start": "PSA.95.7",
+   "end": "PSA.95.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.15.1-10.6",
+   "at": 1301,
+   "text": "But we all, with open face beholding as in a mirror the glory of the Lord, are changed into the same image, from glory to glory, as",
+   "start": "2CO.3.18",
+   "end": "2CO.3.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.15.11-32.4",
+   "at": 343,
+   "text": "tidings of great joy that shall be to all the people",
+   "start": "LUK.2.10",
+   "end": "LUK.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.15.11-32.4",
+   "at": 429,
+   "text": "in the city of David a Saviour Who is Christ the Lord",
+   "start": "LUK.2.11",
+   "end": "LUK.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.15.11-32.5",
+   "at": 1539,
+   "text": "Jesus also, that He might sanctify the people by His",
+   "start": "HEB.13.12",
+   "end": "HEB.13.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.15.11-32.6",
+   "at": 220,
+   "text": "the publicans and sinners drew near unto Him to hear Him",
+   "start": "LUK.15.1",
+   "end": "LUK.15.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.1-9.3",
+   "at": 118,
+   "text": "be saved, and come to the knowledge of the truth",
+   "start": "1TI.2.4",
+   "end": "1TI.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.1-9.5",
+   "at": 950,
+   "text": "all be manifested before the judgment seat of Christ, that each one may receive",
+   "start": "2CO.5.10",
+   "end": "2CO.5.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.10-13.3",
+   "at": 90,
+   "text": "the lust of the flesh, and the lust of the eyes, and the pride of",
+   "start": "1JN.2.16",
+   "end": "1JN.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.10-13.4",
+   "at": 804,
+   "text": "a feast, call the poor, the maimed, the lame, and the blind",
+   "start": "LUK.14.13",
+   "end": "LUK.14.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.10-13.7",
+   "at": 620,
+   "text": "for either he will hate the one, and love the other, or he will",
+   "start": "MAT.6.24",
+   "end": "MAT.6.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.14-17.3",
+   "at": 134,
+   "text": "and cummin; and have omitted the weightier matters of the law, judgment, mercy and faith",
+   "start": "MAT.23.23",
+   "end": "MAT.23.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.14-17.5",
+   "at": 831,
+   "text": "receive honour one of another, and seek not the honour that",
+   "start": "JHN.5.44",
+   "end": "JHN.5.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.14-17.9",
+   "at": 1371,
+   "text": "that seeing they might not see, and hearing they might not",
+   "start": "LUK.8.10",
+   "end": "LUK.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.19-31.6",
+   "at": 1360,
+   "text": "the lust of the flesh, and the lust of the eyes, and the pride of",
+   "start": "1JN.2.16",
+   "end": "1JN.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.19-31.9",
+   "at": 949,
+   "text": "and running over shall they give into your bosom.\" For",
+   "start": "LUK.6.38",
+   "end": "LUK.6.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.19-31.11",
+   "at": 789,
+   "text": "on His right hand, but the goats on His left",
+   "start": "MAT.25.33",
+   "end": "MAT.25.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.19-31.11",
+   "at": 890,
+   "text": "blessed of My Father, inherit the kingdom prepared for you from",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.19-31.11",
+   "at": 991,
+   "text": "for I was hungry, and you gave Me to eat",
+   "start": "MAT.25.35",
+   "end": "MAT.25.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.16.19-31.11",
+   "at": 1399,
+   "text": "For I was hungry, and you gave Me not to eat",
+   "start": "MAT.25.42",
+   "end": "MAT.25.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.1.1",
+   "at": 794,
+   "text": "the world because of offences! for it must needs be that offences come: but woe to that man by",
+   "start": "MAT.18.7",
+   "end": "MAT.18.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.4.1",
+   "at": 951,
+   "text": "How oft shall my brother sin against me, and I forgive Him",
+   "start": "MAT.18.21",
+   "end": "MAT.18.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.5.1",
+   "at": 1472,
+   "text": "For to one is given through the Spirit the word of wisdom: and to another the word of knowledge according to the same Spirit",
+   "start": "1CO.12.8",
+   "end": "1CO.12.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.5.2",
+   "at": 1306,
+   "text": "thirty furlongs, they see Jesus walking on the sea, and",
+   "start": "JHN.6.19",
+   "end": "JHN.6.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.5.3",
+   "at": 189,
+   "text": "them \"not to depart from Jerusalem, but to wait for the",
+   "start": "ACT.1.4",
+   "end": "ACT.1.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.12.1",
+   "at": 415,
+   "text": "If I had not come and spoken unto them, they had not had sin",
+   "start": "JHN.15.22",
+   "end": "JHN.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.12.1",
+   "at": 490,
+   "text": "If I had not done among them the works which",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.12.1",
+   "at": 538,
+   "text": "other man did, they had not had sin, but now",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.12.1",
+   "at": 570,
+   "text": "sin, but now they have both seen and hated both Me and My Father",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.20-30.5",
+   "at": 131,
+   "text": "dwelling in the light which no man can approach unto",
+   "start": "1TI.6.16",
+   "end": "1TI.6.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.20-30.7",
+   "at": 907,
+   "text": "blessed of My Father, inherit the kingdom prepared for you from the",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.31-37.2",
+   "at": 573,
+   "text": "shall it be in the day when the Son of man is revealed",
+   "start": "LUK.17.30",
+   "end": "LUK.17.30",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.31-37.4",
+   "at": 1482,
+   "text": "blessed of My Father, inherit the kingdom prepared for you from the",
+   "start": "MAT.25.34",
+   "end": "MAT.25.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.31-37.6",
+   "at": 876,
+   "text": "in the twinkling of an eye, at the last trump. For",
+   "start": "1CO.15.52",
+   "end": "1CO.15.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.31-37.6",
+   "at": 1018,
+   "text": "shall be caught up together with them in the clouds to meet the Lord in the air; and so shall we ever be with the Lord",
+   "start": "1TH.4.17",
+   "end": "1TH.4.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.17.31-37.7",
+   "at": 443,
+   "text": "I must work the works of Him That sent Me while it is day: the night",
+   "start": "JHN.9.4",
+   "end": "JHN.9.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.9-14.4",
+   "at": 1747,
+   "text": "Judge not, and you shall not be judged: condemn not, and you shall not be condemned",
+   "start": "LUK.6.37",
+   "end": "LUK.6.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.9-14.6",
+   "at": 535,
+   "text": "commanded you, say, We are unprofitable servants, we have done that which was our duty to do",
+   "start": "LUK.17.10",
+   "end": "LUK.17.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.15-17.1",
+   "at": 202,
+   "text": "them not; for of such is the kingdom of God",
+   "start": "MRK.10.14",
+   "end": "MRK.10.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.15-17.1",
+   "at": 275,
+   "text": "whosoever shall not receive the kingdom of God as a little child, shall not enter",
+   "start": "MRK.10.15",
+   "end": "MRK.10.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.15-17.1",
+   "at": 967,
+   "text": "them not: for of such is the kingdom of God",
+   "start": "MRK.10.14",
+   "end": "MRK.10.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.15-17.2",
+   "at": 84,
+   "text": "them not; for of such is the kingdom of God",
+   "start": "MRK.10.14",
+   "end": "MRK.10.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.18-27.9",
+   "at": 1083,
+   "text": "new wine into old wine-skins; else the skins burst, and the wine is",
+   "start": "MAT.9.17",
+   "end": "MAT.9.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.18-27.10",
+   "at": 558,
+   "text": "As many as were possessors of lands or houses sold them, and brought the prices of the things that were sold",
+   "start": "ACT.4.34",
+   "end": "ACT.4.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.18-27.10",
+   "at": 668,
+   "text": "and laid them at the apostles' feet; and distribution was made unto every",
+   "start": "ACT.4.35",
+   "end": "ACT.4.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.18-27.10",
+   "at": 1048,
+   "text": "How hardly shall they that have riches enter into the kingdom of",
+   "start": "MRK.10.23",
+   "end": "MRK.10.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.28-30.5",
+   "at": 255,
+   "text": "father or mother more than Me is not worthy of Me; and he that",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.28-30.5",
+   "at": 324,
+   "text": "son or daughter more than Me is not worthy of Me:\" and",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.28-30.5",
+   "at": 403,
+   "text": "Think not that I am come to send peace on earth; I",
+   "start": "MAT.10.34",
+   "end": "MAT.10.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.31-34.3",
+   "at": 713,
+   "text": "Are not two sparrows sold for a farthing? and not one of them",
+   "start": "MAT.10.29",
+   "end": "MAT.10.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.31-34.4",
+   "at": 1526,
+   "text": "They parted My garments among them, and upon My vesture they cast",
+   "start": "MAT.27.35",
+   "end": "MAT.27.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.31-34.5",
+   "at": 936,
+   "text": "For as in Adam all die, so also in Christ shall all",
+   "start": "1CO.15.22",
+   "end": "1CO.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.31-34.5",
+   "at": 1319,
+   "text": "Daughters of Jerusalem, weep not for Me, but weep for yourselves, and for your children",
+   "start": "LUK.23.28",
+   "end": "LUK.23.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.35-43.1",
+   "at": 303,
+   "text": "rebuked him that he should hold his peace. But he cried out",
+   "start": "MRK.10.48",
+   "end": "MRK.10.48",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.18.35-43.2",
+   "at": 1321,
+   "text": "and bring forth a son, and they shall call His Name Emmanuel, which being interpreted is, God with us",
+   "start": "MAT.1.23",
+   "end": "MAT.1.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.2",
+   "at": 1130,
+   "text": "every knee should bow, of things in heaven, and things in earth, and",
+   "start": "PHP.2.10",
+   "end": "PHP.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.2",
+   "at": 1242,
+   "text": "confess that Jesus Christ is Lord, to the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.4",
+   "at": 1099,
+   "text": "If I had not done among them the works which",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.4",
+   "at": 1183,
+   "text": "sin: but now they have both seen and hated both Me and My Father",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.5",
+   "at": 778,
+   "text": "And you shall know the truth, and the truth shall",
+   "start": "JHN.8.32",
+   "end": "JHN.8.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.7",
+   "at": 1200,
+   "text": "is given the word of wisdom: and to another the word of knowledge",
+   "start": "1CO.12.8",
+   "end": "1CO.12.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.8",
+   "at": 421,
+   "text": "He gave five talents; and to another two, and to",
+   "start": "MAT.25.15",
+   "end": "MAT.25.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.9",
+   "at": 1025,
+   "text": "not the gift that is in you, which was given",
+   "start": "1TI.4.14",
+   "end": "1TI.4.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.11-27.9",
+   "at": 1262,
+   "text": "whom his lord shall set over his household, to give them their",
+   "start": "LUK.12.42",
+   "end": "LUK.12.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.28-40.3",
+   "at": 1018,
+   "text": "find an ass tied, and a colt with her: loose",
+   "start": "MAT.21.2",
+   "end": "MAT.21.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.28-40.5",
+   "at": 691,
+   "text": "in a dark place, until the day dawn, and the",
+   "start": "2PE.1.19",
+   "end": "2PE.1.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.41-44.3",
+   "at": 311,
+   "text": "be saved, and come to the knowledge of the truth",
+   "start": "1TI.2.4",
+   "end": "1TI.2.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.41-44.4",
+   "at": 1120,
+   "text": "is a Spirit: and they that worship Him must worship Him in spirit and in truth",
+   "start": "JHN.4.24",
+   "end": "JHN.4.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.41-44.5",
+   "at": 304,
+   "text": "over his face, that the children of Israel might not",
+   "start": "2CO.3.13",
+   "end": "2CO.3.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.41-44.8",
+   "at": 977,
+   "text": "Your country is desolate: your cities are burnt with fire: your",
+   "start": "ISA.1.7",
+   "end": "ISA.1.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.41-44.8",
+   "at": 1025,
+   "text": "with fire: your land, strangers devour it in your presence: and it is desolate as overthrown by",
+   "start": "ISA.1.7",
+   "end": "ISA.1.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.1",
+   "at": 130,
+   "text": "house of prayer: but you have made it a den of thieves",
+   "start": "MAT.21.13",
+   "end": "MAT.21.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.1",
+   "at": 402,
+   "text": "it came to pass on one of the days, as He",
+   "start": "LUK.20.1",
+   "end": "LUK.20.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.1",
+   "at": 432,
+   "text": "days, as He taught the people in the temple, and preached, the",
+   "start": "LUK.20.1",
+   "end": "LUK.20.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.1",
+   "at": 687,
+   "text": "said to them, I also will ask you one word",
+   "start": "MAT.21.24",
+   "end": "MAT.21.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.1",
+   "at": 928,
+   "text": "But if we say, Of men; all the people will stone us: for they are persuaded, that John",
+   "start": "LUK.20.6",
+   "end": "LUK.20.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.1",
+   "at": 1029,
+   "text": "And they answered, that they knew not whence it was",
+   "start": "LUK.20.7",
+   "end": "LUK.20.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.2",
+   "at": 405,
+   "text": "no man can come to Me, except the Father Who",
+   "start": "JHN.6.44",
+   "end": "JHN.6.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.3",
+   "at": 1353,
+   "text": "house of prayer: but you have made it a den of thieves",
+   "start": "MAT.21.13",
+   "end": "MAT.21.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.5",
+   "at": 114,
+   "text": "for you have taken away the key of knowledge: you",
+   "start": "LUK.11.52",
+   "end": "LUK.11.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.5",
+   "at": 1574,
+   "text": "Without all contradiction the less is blessed of the better",
+   "start": "HEB.7.7",
+   "end": "HEB.7.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.7",
+   "at": 211,
+   "text": "God is a Spirit: and they that worship Him must worship in spirit and",
+   "start": "JHN.4.24",
+   "end": "JHN.4.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.12",
+   "at": 368,
+   "text": "in the day that I took them by the hand to bring them out of",
+   "start": "JER.31.32",
+   "end": "JER.31.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.13",
+   "at": 324,
+   "text": "but if we say, Of men, all the people will stone us: for they are persuaded that John",
+   "start": "LUK.20.6",
+   "end": "LUK.20.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.13",
+   "at": 424,
+   "text": "And they answered, that they knew not whence it was",
+   "start": "LUK.20.7",
+   "end": "LUK.20.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.13",
+   "at": 907,
+   "text": "There was a man sent from God, whose name was John",
+   "start": "JHN.1.6",
+   "end": "JHN.1.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.19.45-48.13",
+   "at": 1123,
+   "text": "He That sent me to baptize in water. He said",
+   "start": "JHN.1.33",
+   "end": "JHN.1.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.9-18.3",
+   "at": 860,
+   "text": "My beloved had a vineyard on a hill, in a",
+   "start": "ISA.5.1",
+   "end": "ISA.5.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.9-18.7",
+   "at": 892,
+   "text": "But you shall be called the priests of the Lord",
+   "start": "ISA.61.6",
+   "end": "ISA.61.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.19-26.1",
+   "at": 83,
+   "text": "they feared the people: for they knew that He had spoken",
+   "start": "MRK.12.12",
+   "end": "MRK.12.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.19-26.1",
+   "at": 521,
+   "text": "teach the way of God in truth. Is it lawful",
+   "start": "MRK.12.14",
+   "end": "MRK.12.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.19-26.2",
+   "at": 503,
+   "text": "saying, \"This is the heir: come, let us kill Him, that the inheritance may be ours",
+   "start": "LUK.20.14",
+   "end": "LUK.20.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.19-26.4",
+   "at": 676,
+   "text": "teach the way of God in truth: Is it lawful",
+   "start": "MRK.12.14",
+   "end": "MRK.12.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.1",
+   "at": 220,
+   "text": "take his wife, and raise up seed to his brother",
+   "start": "MRK.12.19",
+   "end": "MRK.12.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.1",
+   "at": 290,
+   "text": "seven brethren, and the first took a wife, and died",
+   "start": "MRK.12.20",
+   "end": "MRK.12.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.3",
+   "at": 295,
+   "text": "that there is no resurrection, neither angel, nor spirit: but the Pharisees confess",
+   "start": "ACT.23.8",
+   "end": "ACT.23.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.3",
+   "at": 1089,
+   "text": "rose from the dead, how say some among you that there is no resurrection",
+   "start": "1CO.15.12",
+   "end": "1CO.15.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.4",
+   "at": 659,
+   "text": "the sting of death is sin: and the strength of sin is the law",
+   "start": "1CO.15.56",
+   "end": "1CO.15.56",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.4",
+   "at": 924,
+   "text": "I had not known sin but by the law:\" \"for",
+   "start": "ROM.7.7",
+   "end": "ROM.7.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.6",
+   "at": 516,
+   "text": "it is sown in weakness, it is raised in power",
+   "start": "1CO.15.43",
+   "end": "1CO.15.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.6",
+   "at": 563,
+   "text": "it is sown in dishonour, it is raised in glory",
+   "start": "1CO.15.43",
+   "end": "1CO.15.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.27-38.8",
+   "at": 262,
+   "text": "in the twinkling of an eye, at the last trump. For",
+   "start": "1CO.15.52",
+   "end": "1CO.15.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.41-47.4",
+   "at": 239,
+   "text": "Behold, a virgin shall conceive and bear a Son: and",
+   "start": "ISA.7.14",
+   "end": "ISA.7.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.41-47.4",
+   "at": 280,
+   "text": "a Son: and they shall call His name Emmanuel, which being interpreted is, God with us",
+   "start": "MAT.1.23",
+   "end": "MAT.1.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.41-47.5",
+   "at": 357,
+   "text": "How can you believe, who receive glory one of another, and",
+   "start": "JHN.5.44",
+   "end": "JHN.5.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.20.41-47.6",
+   "at": 895,
+   "text": "as the heathen do: for they think that they shall be heard for their much speaking",
+   "start": "MAT.6.7",
+   "end": "MAT.6.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.1-4.5",
+   "at": 775,
+   "text": "the Father is this; to visit the fatherless and widows in their",
+   "start": "JAS.1.27",
+   "end": "JAS.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.1-4.7",
+   "at": 469,
+   "text": "And God is able to make all grace abound in you, that",
+   "start": "2CO.9.8",
+   "end": "2CO.9.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.5-13.2",
+   "at": 1805,
+   "text": "of this world knew: for if they had known it, they would",
+   "start": "1CO.2.8",
+   "end": "1CO.2.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.5-13.4",
+   "at": 787,
+   "text": "And there shall be signs in the sun, and in the moon, and in the stars; and",
+   "start": "LUK.21.25",
+   "end": "LUK.21.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.5-13.5",
+   "at": 35,
+   "text": "Son of man coming in a cloud with power and great glory",
+   "start": "LUK.21.27",
+   "end": "LUK.21.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.5-13.5",
+   "at": 732,
+   "text": "The day of the Lord will come as a thief; in which the heavens",
+   "start": "2PE.3.10",
+   "end": "2PE.3.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.5-13.5",
+   "at": 1292,
+   "text": "to happen, and to stand before the Son of Man",
+   "start": "LUK.21.36",
+   "end": "LUK.21.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.37-38.1",
+   "at": 251,
+   "text": "the chief priests and scribes sought how they might kill Him: for they feared the people",
+   "start": "LUK.22.2",
+   "end": "LUK.22.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.37-38.1",
+   "at": 452,
+   "text": "the chief priests and captains, how he might deliver Him",
+   "start": "LUK.22.4",
+   "end": "LUK.22.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.37-38.1",
+   "at": 518,
+   "text": "And they were glad, and covenanted to give him money",
+   "start": "LUK.22.5",
+   "end": "LUK.22.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.37-38.4",
+   "at": 151,
+   "text": "have been sold for much, and given to the poor",
+   "start": "MAT.26.9",
+   "end": "MAT.26.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.37-38.4",
+   "at": 346,
+   "text": "for the poor, but because he was a thief, and",
+   "start": "JHN.12.6",
+   "end": "JHN.12.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.37-38.5",
+   "at": 236,
+   "text": "Destroy this temple: and in three days I will raise it up again",
+   "start": "JHN.2.19",
+   "end": "JHN.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.21.37-38.6",
+   "at": 428,
+   "text": "My wrath is kindled against the shepherds, and I will visit",
+   "start": "ZEC.10.3",
+   "end": "ZEC.10.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.7-16.1",
+   "at": 307,
+   "text": "there shall meet you a man carrying a pitcher of water: follow him",
+   "start": "MRK.14.13",
+   "end": "MRK.14.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.7-16.4",
+   "at": 337,
+   "text": "there shall meet you a man carrying a pitcher of water: follow him",
+   "start": "MRK.14.13",
+   "end": "MRK.14.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.7-16.5",
+   "at": 1614,
+   "text": "because as the flower of the grass he shall pass away",
+   "start": "JAS.1.10",
+   "end": "JAS.1.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.17-22.1",
+   "at": 381,
+   "text": "after He had supped, saying, This cup is the new testament in My blood",
+   "start": "1CO.11.25",
+   "end": "1CO.11.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.17-22.1",
+   "at": 949,
+   "text": "them: and I will be to them a God, and they shall be to Me a people",
+   "start": "HEB.8.10",
+   "end": "HEB.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.17-22.5",
+   "at": 1171,
+   "text": "deliver all them who through fear of death were all their lifetime subject to bondage",
+   "start": "HEB.2.15",
+   "end": "HEB.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.17-22.6",
+   "at": 165,
+   "text": "For as in Adam all die, even so in Christ shall all",
+   "start": "1CO.15.22",
+   "end": "1CO.15.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.17-22.7",
+   "at": 924,
+   "text": "the flesh of the Son of man, and drink His blood, you",
+   "start": "JHN.6.54",
+   "end": "JHN.6.54",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.17-22.7",
+   "at": 1229,
+   "text": "As the living Father sent Me, and I live because of the Father; so He that",
+   "start": "JHN.6.57",
+   "end": "JHN.6.57",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.17-22.9",
+   "at": 1533,
+   "text": "earthly things, and you believe not, how will you believe if I",
+   "start": "JHN.3.12",
+   "end": "JHN.3.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.31-34.4",
+   "at": 1467,
+   "text": "serpents and scorpions, and upon all the power of the enemy, and nothing shall hurt you",
+   "start": "LUK.10.19",
+   "end": "LUK.10.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.35-38.1",
+   "at": 612,
+   "text": "It is a fearful thing to fall into the hands of the living God",
+   "start": "HEB.10.31",
+   "end": "HEB.10.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.35-38.3",
+   "at": 320,
+   "text": "which I have given to you and to your fathers",
+   "start": "JER.35.15",
+   "end": "JER.35.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.35-38.3",
+   "at": 339,
+   "text": "to you and to your fathers as I did to",
+   "start": "JER.7.14",
+   "end": "JER.7.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.39-46.2",
+   "at": 616,
+   "text": "O! the depth of the riches both of the wisdom and the knowledge of God",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.39-46.2",
+   "at": 1040,
+   "text": "kill the body, but are not able to kill the soul",
+   "start": "MAT.10.28",
+   "end": "MAT.10.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.39-46.3",
+   "at": 787,
+   "text": "And I, if I be lifted up from the earth",
+   "start": "JHN.12.32",
+   "end": "JHN.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.39-46.4",
+   "at": 232,
+   "text": "command the clouds that they rain no rain upon it",
+   "start": "ISA.5.6",
+   "end": "ISA.5.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.39-46.12",
+   "at": 462,
+   "text": "every knee should bow of things in heaven, and things in earth, and",
+   "start": "PHP.2.10",
+   "end": "PHP.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.39-46.12",
+   "at": 557,
+   "text": "and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.47-53.1",
+   "at": 694,
+   "text": "come out as against a thief with swords and staves",
+   "start": "MAT.26.55",
+   "end": "MAT.26.55",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.47-53.5",
+   "at": 1028,
+   "text": "and the sword of the Spirit, which is the word of God",
+   "start": "EPH.6.17",
+   "end": "EPH.6.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.47-53.6",
+   "at": 89,
+   "text": "come out as against a thief with swords and staves",
+   "start": "MAT.26.55",
+   "end": "MAT.26.55",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.47-53.6",
+   "at": 1374,
+   "text": "the light of the gospel of the glory of Christ",
+   "start": "2CO.4.4",
+   "end": "2CO.4.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.47-53.7",
+   "at": 152,
+   "text": "The kings of the earth stood up, and the rulers were gathered together against the Lord and against His Christ",
+   "start": "ACT.4.26",
+   "end": "ACT.4.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.54-62.1",
+   "at": 895,
+   "text": "deny Me thrice. And he went out and wept bitterly",
+   "start": "MAT.26.75",
+   "end": "MAT.26.75",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.54-62.2",
+   "at": 662,
+   "text": "he began to curse and to swear, I know not the Man",
+   "start": "MAT.26.74",
+   "end": "MAT.26.74",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.54-62.6",
+   "at": 1402,
+   "text": "The wickedness of the wicked shall not hurt him in",
+   "start": "EZK.33.12",
+   "end": "EZK.33.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.54-62.7",
+   "at": 315,
+   "text": "from the love of Christ? Shall tribulation or distress, or persecution, or famine, or nakedness, or peril, or sword",
+   "start": "ROM.8.35",
+   "end": "ROM.8.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.3",
+   "at": 1246,
+   "text": "For their vine is of the vine of Sodom, and",
+   "start": "DEU.32.32",
+   "end": "DEU.32.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.5",
+   "at": 507,
+   "text": "shall the eyes of the blind be opened, and the ears of the",
+   "start": "ISA.35.5",
+   "end": "ISA.35.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.5",
+   "at": 583,
+   "text": "then shall the lame man leap as a hart, and the tongue of the",
+   "start": "ISA.35.6",
+   "end": "ISA.35.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.5",
+   "at": 1162,
+   "text": "If I had not done among them the works which",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.5",
+   "at": 1210,
+   "text": "other man did, they had not had sin: but now",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.5",
+   "at": 1242,
+   "text": "sin: but now they have both seen and hated both Me and My Father",
+   "start": "JHN.15.24",
+   "end": "JHN.15.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.6",
+   "at": 1188,
+   "text": "The baptism of John, whence was it, from heaven, or from men? And they",
+   "start": "MAT.21.25",
+   "end": "MAT.21.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.6",
+   "at": 1269,
+   "text": "reasoned with themselves, saying, If we say, From heaven, He will",
+   "start": "MRK.11.31",
+   "end": "MRK.11.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.7",
+   "at": 681,
+   "text": "it was the feast of the dedication at Jerusalem, and it was winter",
+   "start": "JHN.10.22",
+   "end": "JHN.10.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.7",
+   "at": 734,
+   "text": "it was winter: and Jesus was walking in the temple in Solomon's porch",
+   "start": "JHN.10.23",
+   "end": "JHN.10.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.7",
+   "at": 805,
+   "text": "The Jews therefore came round about Him, and said to Him, How long",
+   "start": "JHN.10.24",
+   "end": "JHN.10.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.22.63-71.7",
+   "at": 1002,
+   "text": "the works that I do in My Father's name, they bear witness of Me",
+   "start": "JHN.10.25",
+   "end": "JHN.10.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.1-5.1",
+   "at": 668,
+   "text": "sedition made in the city and for murder was cast into prison",
+   "start": "LUK.23.19",
+   "end": "LUK.23.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.1-5.3",
+   "at": 169,
+   "text": "is it lawful to give tribute to Caesar, or not",
+   "start": "MAT.22.17",
+   "end": "MAT.22.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.24-31.3",
+   "at": 813,
+   "text": "And I, if I be lifted up from the earth",
+   "start": "JHN.12.32",
+   "end": "JHN.12.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.24-31.5",
+   "at": 947,
+   "text": "every knee should bow, of things in heaven, and things in earth, and",
+   "start": "PHP.2.10",
+   "end": "PHP.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.24-31.5",
+   "at": 1066,
+   "text": "confess that Jesus Christ is Lord to the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.24-31.5",
+   "at": 1555,
+   "text": "Now is the Son of man glorified, and God is glorified in Him",
+   "start": "JHN.13.31",
+   "end": "JHN.13.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.24-31.5",
+   "at": 1617,
+   "text": "If God be glorified in Him, God shall also glorify Him in Himself, and shall",
+   "start": "JHN.13.32",
+   "end": "JHN.13.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.32-43.2",
+   "at": 196,
+   "text": "O the depth of the riches both of the wisdom and the knowledge of God",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.23.44.1",
+   "at": 891,
+   "text": "Let their eyes be darkened, that they may not see",
+   "start": "ROM.11.10",
+   "end": "ROM.11.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.24.13.1",
+   "at": 275,
+   "text": "their eyes were held that they should not know Him",
+   "start": "LUK.24.16",
+   "end": "LUK.24.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.24.45.1",
+   "at": 914,
+   "text": "wait for the promise of the Father, which you have heard",
+   "start": "ACT.1.4",
+   "end": "ACT.1.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "cyril-luke.LUK.24.45.1",
+   "at": 978,
+   "text": "For John indeed baptized with water, but you shall be baptized with the Holy Spirit",
+   "start": "ACT.1.5",
+   "end": "ACT.1.5",
+   "found": "words",
    "status": "detected"
   }
  ]

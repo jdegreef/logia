@@ -21,12 +21,30 @@
    "status": "detected"
   },
   {
+   "in": "haydock-mark.MRK.1.2.1",
+   "at": 457,
+   "text": "behold I send my angel before thy face, who shall prepare thy way before thee",
+   "start": "LUK.7.27",
+   "end": "LUK.7.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "haydock-mark.MRK.1.6.1",
    "at": 12,
    "text": "Matt. 3:4",
    "start": "MAT.3.4",
    "end": "MAT.3.4",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.1.7.1",
+   "at": 346,
+   "text": "I have baptized you with water, but he shall baptize you with the Holy Ghost",
+   "start": "MRK.1.8",
+   "end": "MRK.1.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -180,6 +198,15 @@
    "start": "MAT.13.15",
    "end": "MAT.13.15",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.4.12.1",
+   "at": 562,
+   "text": "dull of hearing, and their eyes they have shut. lest, perhaps, they",
+   "start": "ACT.28.27",
+   "end": "ACT.28.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -486,6 +513,15 @@
    "start": "LEV.21.10",
    "end": "LEV.21.10",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-mark.MRK.15.23.1",
+   "at": 736,
+   "text": "gall for my food, and in my thirst they gave me vinegar to drink",
+   "start": "PSA.69.22",
+   "end": "PSA.69.22",
+   "found": "words",
    "status": "detected"
   }
  ]

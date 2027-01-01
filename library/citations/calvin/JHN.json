@@ -615,6 +615,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.3.7.2",
+   "at": 1397,
+   "text": "O Lord, how manifold are thy works! in wisdom hast thou made them all",
+   "start": "PSA.104.24",
+   "end": "PSA.104.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.3.13.1",
    "at": 535,
    "text": "1 Corinthians 2:14",
@@ -909,6 +918,15 @@
    "start": "1CO.1.22",
    "end": "1CO.1.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.4.51.1",
+   "at": 1526,
+   "text": "Though it tarry, wait for it; because it will surely come, it will not tarry",
+   "start": "HAB.2.3",
+   "end": "HAB.2.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1215,6 +1233,15 @@
    "start": "ISA.45.19",
    "end": "ISA.45.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.5.43.2",
+   "at": 1870,
+   "text": "the love of the truth, that they might be saved",
+   "start": "2TH.2.10",
+   "end": "2TH.2.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1569,6 +1596,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.6.41.1",
+   "at": 361,
+   "text": "they said, Is not this Jesus, the son of Joseph, whose father and mother we know",
+   "start": "JHN.6.42",
+   "end": "JHN.6.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.6.45.1",
    "at": 379,
    "text": "Isaiah 54:13",
@@ -1746,6 +1782,15 @@
    "start": "MAT.12.50",
    "end": "MAT.12.50",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.7.5.1",
+   "at": 992,
+   "text": "rather, blessed are they who hear the word of God",
+   "start": "LUK.11.28",
+   "end": "LUK.11.28",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2052,6 +2097,15 @@
    "start": "GAL.4.29",
    "end": "GAL.4.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.8.39.1",
+   "at": 1758,
+   "text": "I will establish my covenant between me and thee, and thy seed after thee, in their generations, for an everlasting covenant, to be a God unto thee, and to thy seed",
+   "start": "GEN.17.7",
+   "end": "GEN.17.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2466,6 +2520,24 @@
    "start": "ROM.4.17",
    "end": "ROM.4.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.10.16.3",
+   "at": 44,
+   "text": "let us go up to the mountain of the Lord",
+   "start": "ISA.2.3",
+   "end": "ISA.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.10.16.3",
+   "at": 200,
+   "text": "they shall come from the East and from the West",
+   "start": "LUK.13.29",
+   "end": "LUK.13.29",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3000,6 +3072,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.12.42.2",
+   "at": 1176,
+   "text": "righteousness, and with the mouth confession is made unto salvation",
+   "start": "ROM.10.10",
+   "end": "ROM.10.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.12.43.1",
    "at": 913,
    "text": "Hebrews 11:27",
@@ -3126,6 +3207,51 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.14.10.1",
+   "at": 4,
+   "text": "That I am in the Father, and the Father in me",
+   "start": "JHN.14.11",
+   "end": "JHN.14.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.14.10.2",
+   "at": 564,
+   "text": "Believe me that I am in the Father, and the Father in me",
+   "start": "JHN.14.11",
+   "end": "JHN.14.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.14.10.3",
+   "at": 29,
+   "text": "I am in the Father, and the Father in me",
+   "start": "JHN.14.11",
+   "end": "JHN.14.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.14.13.1",
+   "at": 540,
+   "text": "confess that Jesus Christ is Lord, to the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.14.13.2",
+   "at": 443,
+   "text": "He that honoureth not the Son honoureth not the Father",
+   "start": "JHN.5.23",
+   "end": "JHN.5.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.14.16.1",
    "at": 704,
    "text": "John 16:7",
@@ -3216,6 +3342,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.15.10.1",
+   "at": 155,
+   "text": "walk not according to the flesh, but according to the Spirit",
+   "start": "ROM.8.4",
+   "end": "ROM.8.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.15.13.1",
    "at": 590,
    "text": "Ephesians 5:2",
@@ -3240,6 +3375,15 @@
    "start": "JHN.15.10",
    "end": "JHN.15.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.15.14.1",
+   "at": 357,
+   "text": "teaching us that, denying ungodliness and worldly desires, we should live soberly, and righteously, and",
+   "start": "TIT.2.12",
+   "end": "TIT.2.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3342,6 +3486,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.15.26.1",
+   "at": 1061,
+   "text": "we have received, not the spirit of the world, but the Spirit which is of God, that we may know the things",
+   "start": "1CO.2.12",
+   "end": "1CO.2.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.15.27.1",
    "at": 378,
    "text": "Romans 10:17",
@@ -3357,6 +3510,15 @@
    "start": "ROM.10.8",
    "end": "ROM.10.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.15.27.2",
+   "at": 139,
+   "text": "My Spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed saith the Lord, from henceforth and for ever",
+   "start": "ISA.59.21",
+   "end": "ISA.59.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3519,6 +3681,15 @@
    "start": "2CO.5.6",
    "end": "2CO.5.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.16.23.1",
+   "at": 1361,
+   "text": "saying, Know the Lord for all shall know me, from the least to the",
+   "start": "HEB.8.11",
+   "end": "HEB.8.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3693,6 +3864,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.17.4.1",
+   "at": 1185,
+   "text": "hath highly exalted him, and given him a name which is above every name",
+   "start": "PHP.2.9",
+   "end": "PHP.2.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.17.5.1",
    "at": 288,
    "text": "Philippians 2:10",
@@ -3816,6 +3996,24 @@
    "start": "MAT.26.44",
    "end": "MAT.26.44",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.18.5.1",
+   "at": 924,
+   "text": "to be the Judge of the living and the dead",
+   "start": "ACT.10.42",
+   "end": "ACT.10.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.18.5.1",
+   "at": 1246,
+   "text": "strike the earth with the rod of his mouth, and",
+   "start": "ISA.11.4",
+   "end": "ISA.11.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4161,6 +4359,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.19.25.1",
+   "at": 1206,
+   "text": "loveth father or mother more than me, is not worthy of me",
+   "start": "MAT.10.37",
+   "end": "MAT.10.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.19.25.2",
    "at": 128,
    "text": "Luke 14:26",
@@ -4230,6 +4437,15 @@
    "start": "LUK.23.36",
    "end": "LUK.23.36",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.19.28.2",
+   "at": 13,
+   "text": "gall for my food, and in my thirst they gave me vinegar to drink",
+   "start": "PSA.69.22",
+   "end": "PSA.69.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4446,6 +4662,15 @@
    "start": "LUK.24.12",
    "end": "LUK.24.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.20.3.1",
+   "at": 1514,
+   "text": "My little children, of whom I Travail In Birth again until Christ Be Formed in you",
+   "start": "GAL.4.19",
+   "end": "GAL.4.19",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4728,6 +4953,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin.JHN.20.31.1",
+   "at": 1153,
+   "text": "the Lord working with them, and confirming the word by",
+   "start": "MRK.16.20",
+   "end": "MRK.16.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin.JHN.21.15.2",
    "at": 1134,
    "text": "2 Corinthians 5:14",
@@ -4752,6 +4986,15 @@
    "start": "JHN.10.27",
    "end": "JHN.10.27",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin.JHN.21.18.3",
+   "at": 1218,
+   "text": "The good that I would I do not, but the evil",
+   "start": "ROM.7.19",
+   "end": "ROM.7.19",
+   "found": "words",
    "status": "detected"
   },
   {
