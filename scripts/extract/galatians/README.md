@@ -10,3 +10,7 @@ They are not part of the site build or CI. Each work's `notes` in
 - `build_calvin.py`: `../romans/build_calvin.py` with the book changed.
 - `build_chrysostom.py`: the commentary by its 'Verse' headings and 'Ver.'
   marks.
+- `build_henry.py`, `build_jfb.py`, `build_wesley.py`: the Colossians
+  scripts with the book changed (CCEL mhc6 Gal, jfb xi.ix, notes i.x; JFB
+  writes "Ga" for Galatians). Henry's Galatians is Joshua Bayes's
+  completion.

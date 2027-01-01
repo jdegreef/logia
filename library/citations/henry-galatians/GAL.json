@@ -1,0 +1,1518 @@
+{
+ "work": "henry-galatians",
+ "book": "GAL",
+ "citations": [
+  {
+   "in": "henry-galatians.GAL.1.3.1",
+   "at": 34,
+   "text": "v. 3",
+   "start": "GAL.1.3",
+   "end": "GAL.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.3.1",
+   "at": 817,
+   "text": "v. 4",
+   "start": "GAL.1.4",
+   "end": "GAL.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.3.1",
+   "at": 1460,
+   "text": "1 Cor. ii. 6, 8",
+   "start": "1CO.2.6",
+   "end": "1CO.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.3.1",
+   "at": 1460,
+   "text": "1 Cor. ii. 6, 8",
+   "start": "1CO.2.8",
+   "end": "1CO.2.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.3.2",
+   "at": 877,
+   "text": "John xx. 17",
+   "start": "JHN.20.17",
+   "end": "JHN.20.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.3.2",
+   "at": 1138,
+   "text": "v. 5",
+   "start": "GAL.1.5",
+   "end": "GAL.1.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.6-9.3",
+   "at": 209,
+   "text": "v. 8",
+   "start": "GAL.1.8",
+   "end": "GAL.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.6-9.3",
+   "at": 325,
+   "text": "v. 9",
+   "start": "GAL.1.9",
+   "end": "GAL.1.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.11-12.1",
+   "at": 112,
+   "text": "v. 11, 12",
+   "start": "GAL.1.11",
+   "end": "GAL.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.13-14.1",
+   "at": 104,
+   "text": "v. 13, 14",
+   "start": "GAL.1.13",
+   "end": "GAL.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.13-14.2",
+   "at": 160,
+   "text": "v. 15, 16",
+   "start": "GAL.1.15",
+   "end": "GAL.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.16.1",
+   "at": 59,
+   "text": "v. 16",
+   "start": "GAL.1.16",
+   "end": "GAL.1.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.16.1",
+   "at": 1010,
+   "text": "Acts ix",
+   "start": "ACT.9.20",
+   "end": "ACT.9.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.1.16.2",
+   "at": 246,
+   "text": "v. 20",
+   "start": "GAL.1.20",
+   "end": "GAL.1.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.1-10.2",
+   "at": 138,
+   "text": "v. 1-10",
+   "start": "GAL.2.1",
+   "end": "GAL.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.1-10.2",
+   "at": 340,
+   "text": "ch. i. 18",
+   "start": "GAL.1.18",
+   "end": "GAL.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.1-10.2",
+   "at": 1105,
+   "text": "Acts xv.",
+   "start": "ACT.15.36",
+   "end": "ACT.15.41",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.1-10.4",
+   "at": 1077,
+   "text": "Acts xxi. 20",
+   "start": "ACT.21.20",
+   "end": "ACT.21.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.1-10.7",
+   "at": 211,
+   "text": "Acts xvi. 3",
+   "start": "ACT.16.3",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.6.1",
+   "at": 131,
+   "text": "v. 6",
+   "start": "GAL.2.6",
+   "end": "GAL.2.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.6.1",
+   "at": 275,
+   "text": "v. 9",
+   "start": "GAL.2.9",
+   "end": "GAL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.6.2",
+   "at": 183,
+   "text": "v. 7-10",
+   "start": "GAL.2.7",
+   "end": "GAL.2.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.1",
+   "at": 564,
+   "text": "v. 11-14",
+   "start": "GAL.2.11",
+   "end": "GAL.2.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.2",
+   "at": 208,
+   "text": "Acts x.",
+   "start": "ACT.10.9",
+   "end": "ACT.10.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.5",
+   "at": 1169,
+   "text": "v. 17",
+   "start": "GAL.2.17",
+   "end": "GAL.2.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.6",
+   "at": 705,
+   "text": "v. 18",
+   "start": "GAL.2.18",
+   "end": "GAL.2.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.8",
+   "at": 265,
+   "text": "Rom. vii. 4, 6",
+   "start": "ROM.7.4",
+   "end": "ROM.7.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.8",
+   "at": 265,
+   "text": "Rom. vii. 4, 6",
+   "start": "ROM.7.6",
+   "end": "ROM.7.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.8",
+   "at": 629,
+   "text": "v. 20",
+   "start": "GAL.2.20",
+   "end": "GAL.2.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.8",
+   "at": 837,
+   "text": "Rom. vi. 6",
+   "start": "ROM.6.6",
+   "end": "ROM.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.9",
+   "at": 1135,
+   "text": "Rom. xi. 6",
+   "start": "ROM.11.6",
+   "end": "ROM.11.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.1.1",
+   "at": 91,
+   "text": "v. 1",
+   "start": "GAL.3.1",
+   "end": "GAL.3.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.2.1",
+   "at": 93,
+   "text": "v. 2",
+   "start": "GAL.3.2",
+   "end": "GAL.3.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.3-4.1",
+   "at": 145,
+   "text": "v. 3, 4",
+   "start": "GAL.3.3",
+   "end": "GAL.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.1",
+   "at": 403,
+   "text": "Rom. iv",
+   "start": "ROM.4.1",
+   "end": "ROM.4.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.1",
+   "at": 483,
+   "text": "v. 6",
+   "start": "GAL.3.6",
+   "end": "GAL.3.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.1",
+   "at": 790,
+   "text": "v. 7",
+   "start": "GAL.3.7",
+   "end": "GAL.3.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.1",
+   "at": 1052,
+   "text": "Gen. xii. 3",
+   "start": "GEN.12.3",
+   "end": "GEN.12.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.1",
+   "at": 1130,
+   "text": "v. 8",
+   "start": "GAL.3.8",
+   "end": "GAL.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.1",
+   "at": 1591,
+   "text": "v. 9",
+   "start": "GAL.3.9",
+   "end": "GAL.3.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.2",
+   "at": 614,
+   "text": "Deut. xxvii. 26",
+   "start": "DEU.27.26",
+   "end": "DEU.27.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.2",
+   "at": 762,
+   "text": "v. 12",
+   "start": "GAL.3.12",
+   "end": "GAL.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.3",
+   "at": 233,
+   "text": "v. 13",
+   "start": "GAL.3.13",
+   "end": "GAL.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.3",
+   "at": 627,
+   "text": "Deut. xxi. 22",
+   "start": "DEU.21.22",
+   "end": "DEU.21.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.4",
+   "at": 170,
+   "text": "v. 15",
+   "start": "GAL.3.15",
+   "end": "GAL.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.4",
+   "at": 377,
+   "text": "v. 8",
+   "start": "GAL.3.8",
+   "end": "GAL.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.4",
+   "at": 1207,
+   "text": "v. 16",
+   "start": "GAL.3.16",
+   "end": "GAL.3.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.5",
+   "at": 289,
+   "text": "v. 18",
+   "start": "GAL.3.18",
+   "end": "GAL.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.11.1",
+   "at": 143,
+   "text": "v. 11",
+   "start": "GAL.3.11",
+   "end": "GAL.3.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.11.1",
+   "at": 175,
+   "text": "Habak. ii. 4",
+   "start": "HAB.2.4",
+   "end": "HAB.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.11.1",
+   "at": 257,
+   "text": "Rom. i. 17",
+   "start": "ROM.1.17",
+   "end": "ROM.1.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.11.1",
+   "at": 273,
+   "text": "Heb. x. 38",
+   "start": "HEB.10.38",
+   "end": "HEB.10.38",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.11.1",
+   "at": 1097,
+   "text": "Lev. xviii. 5",
+   "start": "LEV.18.5",
+   "end": "LEV.18.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.19.1",
+   "at": 48,
+   "text": "v. 19",
+   "start": "GAL.3.19",
+   "end": "GAL.3.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.19.1",
+   "at": 582,
+   "text": "Rom. iii. 20",
+   "start": "ROM.3.20",
+   "end": "ROM.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.19.1",
+   "at": 640,
+   "text": "Rom. v. 20",
+   "start": "ROM.5.20",
+   "end": "ROM.5.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.19.2",
+   "at": 704,
+   "text": "Heb. viii. 7, 8",
+   "start": "HEB.8.7",
+   "end": "HEB.8.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.19.3",
+   "at": 723,
+   "text": "v. 20",
+   "start": "GAL.3.20",
+   "end": "GAL.3.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.21.1",
+   "at": 87,
+   "text": "v. 21",
+   "start": "GAL.3.21",
+   "end": "GAL.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.21.1",
+   "at": 1034,
+   "text": "v. 22",
+   "start": "GAL.3.22",
+   "end": "GAL.3.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.24.1",
+   "at": 70,
+   "text": "v. 24",
+   "start": "GAL.3.24",
+   "end": "GAL.3.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.24.1",
+   "at": 84,
+   "text": "foregoing verse",
+   "start": "GAL.3.23",
+   "end": "GAL.3.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.24.2",
+   "at": 679,
+   "text": "v. 25",
+   "start": "GAL.3.25",
+   "end": "GAL.3.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.24.3",
+   "at": 477,
+   "text": "Rom. ix. 31, 32",
+   "start": "ROM.9.31",
+   "end": "ROM.9.32",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.24.3",
+   "at": 494,
+   "text": "x. 3, 4",
+   "start": "ROM.10.3",
+   "end": "ROM.10.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.24.3",
+   "at": 984,
+   "text": "following verses",
+   "start": "GAL.3.26",
+   "end": "GAL.3.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.26.1",
+   "at": 63,
+   "text": "v. 26",
+   "start": "GAL.3.26",
+   "end": "GAL.3.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.26.1",
+   "at": 813,
+   "text": "John i. 12",
+   "start": "JHN.1.12",
+   "end": "JHN.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.26.1",
+   "at": 1021,
+   "text": "v. 27",
+   "start": "GAL.3.27",
+   "end": "GAL.3.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.26.2",
+   "at": 1119,
+   "text": "Phil. iii. 3",
+   "start": "PHP.3.3",
+   "end": "PHP.3.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.26.2",
+   "at": 1544,
+   "text": "Rom. vi. 3, 4",
+   "start": "ROM.6.3",
+   "end": "ROM.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.1-7.2",
+   "at": 784,
+   "text": "2 Cor. iii. 13",
+   "start": "2CO.3.13",
+   "end": "2CO.3.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.4-7.1",
+   "at": 93,
+   "text": "v. 4-7",
+   "start": "GAL.4.4",
+   "end": "GAL.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.4-7.2",
+   "at": 814,
+   "text": "Rom. ix. 4",
+   "start": "ROM.9.4",
+   "end": "ROM.9.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.4-7.2",
+   "at": 1078,
+   "text": "v. 6",
+   "start": "GAL.4.6",
+   "end": "GAL.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.4-7.2",
+   "at": 1202,
+   "text": "v. 7",
+   "start": "GAL.4.7",
+   "end": "GAL.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.4-7.2",
+   "at": 1667,
+   "text": "Rom. viii. 17",
+   "start": "ROM.8.17",
+   "end": "ROM.8.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.4-7.2",
+   "at": 1847,
+   "text": "these verses",
+   "start": "GAL.4.1",
+   "end": "GAL.4.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.8-11.3",
+   "at": 250,
+   "text": "v. 9",
+   "start": "GAL.4.9",
+   "end": "GAL.4.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.12-16.2",
+   "at": 813,
+   "text": "2 Cor. x. 10",
+   "start": "2CO.10.10",
+   "end": "2CO.10.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.12-16.3",
+   "at": 834,
+   "text": "v. 16",
+   "start": "GAL.4.16",
+   "end": "GAL.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.17-18.1",
+   "at": 59,
+   "text": "foregoing verses",
+   "start": "GAL.4.12",
+   "end": "GAL.4.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.17-18.2",
+   "at": 77,
+   "text": "v. 18",
+   "start": "GAL.4.18",
+   "end": "GAL.4.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.20.1",
+   "at": 102,
+   "text": "v. 20",
+   "start": "GAL.4.20",
+   "end": "GAL.4.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.21-31.1",
+   "at": 795,
+   "text": "Gen. xvi. and xxi.",
+   "start": "GEN.16.1",
+   "end": "GEN.16.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.21-31.1",
+   "at": 960,
+   "text": "v. 22, 23",
+   "start": "GAL.4.22",
+   "end": "GAL.4.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.21-31.1",
+   "at": 1497,
+   "text": "v. 24-27",
+   "start": "GAL.4.24",
+   "end": "GAL.4.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.21-31.2",
+   "at": 1243,
+   "text": "Isa. liv. 1",
+   "start": "ISA.54.1",
+   "end": "ISA.54.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.21-31.2",
+   "at": 1495,
+   "text": "v. 28",
+   "start": "GAL.4.28",
+   "end": "GAL.4.28",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.21-31.3",
+   "at": 494,
+   "text": "Gen. xxi. 10",
+   "start": "GEN.21.10",
+   "end": "GEN.21.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.4.21-31.3",
+   "at": 902,
+   "text": "v. 31",
+   "start": "GAL.4.31",
+   "end": "GAL.4.31",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.1",
+   "at": 1179,
+   "text": "ch. iii. 10",
+   "start": "GAL.3.10",
+   "end": "GAL.3.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.1",
+   "at": 1802,
+   "text": "following verses",
+   "start": "GAL.5.13",
+   "end": "GAL.5.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.2",
+   "at": 217,
+   "text": "v. 2-4",
+   "start": "GAL.5.2",
+   "end": "GAL.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.2",
+   "at": 341,
+   "text": "v. 2",
+   "start": "GAL.5.2",
+   "end": "GAL.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.2",
+   "at": 367,
+   "text": "v. 3",
+   "start": "GAL.5.3",
+   "end": "GAL.5.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.2",
+   "at": 1633,
+   "text": "Acts xv. 1",
+   "start": "ACT.15.1",
+   "end": "ACT.15.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.2",
+   "at": 1683,
+   "text": "v. 4",
+   "start": "GAL.5.4",
+   "end": "GAL.5.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.6",
+   "at": 220,
+   "text": "v. 6",
+   "start": "GAL.5.6",
+   "end": "GAL.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.7",
+   "at": 250,
+   "text": "v. 7",
+   "start": "GAL.5.7",
+   "end": "GAL.5.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.10",
+   "at": 1043,
+   "text": "v. 9",
+   "start": "GAL.5.9",
+   "end": "GAL.5.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.12",
+   "at": 606,
+   "text": "v. 11",
+   "start": "GAL.5.11",
+   "end": "GAL.5.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.12",
+   "at": 903,
+   "text": "Acts xvi. 3",
+   "start": "ACT.16.3",
+   "end": "ACT.16.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.1-12.13",
+   "at": 572,
+   "text": "1 Cor. i. 23",
+   "start": "1CO.1.23",
+   "end": "1CO.1.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.8.1",
+   "at": 150,
+   "text": "v. 8",
+   "start": "GAL.5.8",
+   "end": "GAL.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.10.1",
+   "at": 117,
+   "text": "v. 10",
+   "start": "GAL.5.10",
+   "end": "GAL.5.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.10.1",
+   "at": 1076,
+   "text": "ch. i. 7",
+   "start": "GAL.1.7",
+   "end": "GAL.1.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.13.1",
+   "at": 86,
+   "text": "v. 13",
+   "start": "GAL.5.13",
+   "end": "GAL.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.13.1",
+   "at": 1093,
+   "text": "1 Tim. vi. 3",
+   "start": "1TI.6.3",
+   "end": "1TI.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.13.2",
+   "at": 603,
+   "text": "John xiii. 35",
+   "start": "JHN.13.35",
+   "end": "JHN.13.35",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.13.2",
+   "at": 896,
+   "text": "v. 15",
+   "start": "GAL.5.15",
+   "end": "GAL.5.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.1",
+   "at": 75,
+   "text": "v. 17",
+   "start": "GAL.5.17",
+   "end": "GAL.5.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.2",
+   "at": 538,
+   "text": "v. 16",
+   "start": "GAL.5.16",
+   "end": "GAL.5.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.3",
+   "at": 629,
+   "text": "v. 18",
+   "start": "GAL.5.18",
+   "end": "GAL.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.4",
+   "at": 167,
+   "text": "v. 19",
+   "start": "GAL.5.19",
+   "end": "GAL.5.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.5",
+   "at": 309,
+   "text": "1 Cor. vi. 11",
+   "start": "1CO.6.11",
+   "end": "1CO.6.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.5",
+   "at": 444,
+   "text": "v. 22, 23",
+   "start": "GAL.5.22",
+   "end": "GAL.5.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.5",
+   "at": 1142,
+   "text": "v. 13",
+   "start": "GAL.5.13",
+   "end": "GAL.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.6",
+   "at": 1396,
+   "text": "v. 18",
+   "start": "GAL.5.18",
+   "end": "GAL.5.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.6",
+   "at": 1582,
+   "text": "v. 24",
+   "start": "GAL.5.24",
+   "end": "GAL.5.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.7",
+   "at": 120,
+   "text": "Rom. vi. 3",
+   "start": "ROM.6.3",
+   "end": "ROM.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.7",
+   "at": 581,
+   "text": "Rom. vi. 12",
+   "start": "ROM.6.12",
+   "end": "ROM.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.8",
+   "at": 339,
+   "text": "v. 25",
+   "start": "GAL.5.25",
+   "end": "GAL.5.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.8",
+   "at": 801,
+   "text": "ch. iv. 6",
+   "start": "GAL.4.6",
+   "end": "GAL.4.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.8",
+   "at": 1274,
+   "text": "Rom. viii. 5",
+   "start": "ROM.8.5",
+   "end": "ROM.8.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.26.1",
+   "at": 77,
+   "text": "v. 26",
+   "start": "GAL.5.26",
+   "end": "GAL.5.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.26.1",
+   "at": 160,
+   "text": "v. 13",
+   "start": "GAL.5.13",
+   "end": "GAL.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.26.1",
+   "at": 285,
+   "text": "v. 15",
+   "start": "GAL.5.15",
+   "end": "GAL.5.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.1-10.1",
+   "at": 97,
+   "text": "v. 13",
+   "start": "GAL.5.13",
+   "end": "GAL.5.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.1-10.1",
+   "at": 128,
+   "text": "v. 16",
+   "start": "GAL.5.16",
+   "end": "GAL.5.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.1.1",
+   "at": 80,
+   "text": "v. 1",
+   "start": "GAL.6.1",
+   "end": "GAL.6.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.2.1",
+   "at": 56,
+   "text": "v. 2",
+   "start": "GAL.6.2",
+   "end": "GAL.6.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.2.2",
+   "at": 342,
+   "text": "v. 3",
+   "start": "GAL.6.3",
+   "end": "GAL.6.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.2.2",
+   "at": 1700,
+   "text": "Phil. ii. 3",
+   "start": "PHP.2.3",
+   "end": "PHP.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.2.3",
+   "at": 152,
+   "text": "1 Cor. xiii. 4",
+   "start": "1CO.13.4",
+   "end": "1CO.13.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.4.1",
+   "at": 53,
+   "text": "v. 4",
+   "start": "GAL.6.4",
+   "end": "GAL.6.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.4.2",
+   "at": 334,
+   "text": "2 Cor. i. 12",
+   "start": "2CO.1.12",
+   "end": "2CO.1.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.4.2",
+   "at": 627,
+   "text": "v. 13",
+   "start": "GAL.6.13",
+   "end": "GAL.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.5.1",
+   "at": 141,
+   "text": "v. 5",
+   "start": "GAL.6.5",
+   "end": "GAL.6.5",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.6.1",
+   "at": 88,
+   "text": "v. 6",
+   "start": "GAL.6.6",
+   "end": "GAL.6.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.6.1",
+   "at": 884,
+   "text": "2 Tim. iv. 2",
+   "start": "2TI.4.2",
+   "end": "2TI.4.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.6.1",
+   "at": 952,
+   "text": "Acts xx. 27",
+   "start": "ACT.20.27",
+   "end": "ACT.20.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.6.1",
+   "at": 1022,
+   "text": "2 Cor. i. 24",
+   "start": "2CO.1.24",
+   "end": "2CO.1.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.6.2",
+   "at": 78,
+   "text": "1 Tim. iv. 13",
+   "start": "1TI.4.13",
+   "end": "1TI.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.6.2",
+   "at": 161,
+   "text": "2 Tim. ii. 4",
+   "start": "2TI.2.4",
+   "end": "2TI.2.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.7.1",
+   "at": 154,
+   "text": "v. 7",
+   "start": "GAL.6.7",
+   "end": "GAL.6.7",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.7.1",
+   "at": 1654,
+   "text": "v. 8",
+   "start": "GAL.6.8",
+   "end": "GAL.6.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.9.1",
+   "at": 71,
+   "text": "v. 9",
+   "start": "GAL.6.9",
+   "end": "GAL.6.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.10.1",
+   "at": 75,
+   "text": "v. 10",
+   "start": "GAL.6.10",
+   "end": "GAL.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.10.1",
+   "at": 292,
+   "text": "foregoing verses",
+   "start": "GAL.6.1",
+   "end": "GAL.6.10",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.10.2",
+   "at": 948,
+   "text": "Eccl. xi. 2",
+   "start": "ECC.11.2",
+   "end": "ECC.11.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.10.2",
+   "at": 1131,
+   "text": "Matt. xxvi. 11",
+   "start": "MAT.26.11",
+   "end": "MAT.26.11",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.11-18.2",
+   "at": 182,
+   "text": "v. 12",
+   "start": "GAL.6.12",
+   "end": "GAL.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.11-18.2",
+   "at": 437,
+   "text": "following verse",
+   "start": "GAL.6.13",
+   "end": "GAL.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.11-18.2",
+   "at": 1664,
+   "text": "v. 13",
+   "start": "GAL.6.13",
+   "end": "GAL.6.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.11-18.4",
+   "at": 180,
+   "text": "v. 18",
+   "start": "GAL.6.18",
+   "end": "GAL.6.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.11-18.4",
+   "at": 557,
+   "text": "Rom. xvi. 20, 24",
+   "start": "ROM.16.20",
+   "end": "ROM.16.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.11-18.4",
+   "at": 557,
+   "text": "Rom. xvi. 20, 24",
+   "start": "ROM.16.24",
+   "end": "ROM.16.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.11-18.4",
+   "at": 579,
+   "text": "1 Cor. xvi. 23",
+   "start": "1CO.16.23",
+   "end": "1CO.16.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.14.1",
+   "at": 142,
+   "text": "v. 14",
+   "start": "GAL.6.14",
+   "end": "GAL.6.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.15.1",
+   "at": 131,
+   "text": "v. 15",
+   "start": "GAL.6.15",
+   "end": "GAL.6.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.15.1",
+   "at": 303,
+   "text": "ch. ii. 9, 12",
+   "start": "GAL.2.9",
+   "end": "GAL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.15.2",
+   "at": 599,
+   "text": "ch. v. 6",
+   "start": "GAL.5.6",
+   "end": "GAL.5.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.15.2",
+   "at": 655,
+   "text": "1 Cor. vii. 19",
+   "start": "1CO.7.19",
+   "end": "1CO.7.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.15.3",
+   "at": 196,
+   "text": "v. 16",
+   "start": "GAL.6.16",
+   "end": "GAL.6.16",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.17.1",
+   "at": 88,
+   "text": "v. 17",
+   "start": "GAL.6.17",
+   "end": "GAL.6.17",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.17.1",
+   "at": 445,
+   "text": "v. 12",
+   "start": "GAL.6.12",
+   "end": "GAL.6.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.6.17.1",
+   "at": 735,
+   "text": "Acts xx. 24",
+   "start": "ACT.20.24",
+   "end": "ACT.20.24",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

@@ -663,6 +663,12 @@ services:
         source: /basil-of-caesarea/*
         destination: /commentators/basil/
       - type: redirect
+        source: /bayes/*
+        destination: /commentators/bayes/
+      - type: redirect
+        source: /joshua-bayes/*
+        destination: /commentators/bayes/
+      - type: redirect
         source: /bellarmine/*
         destination: /commentators/bellarmine/
       - type: redirect
