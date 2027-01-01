@@ -1028,7 +1028,7 @@ def nav_menus(lib):
         if span > 1:
             stack, rows_in = [], 0
     people = (f'<div class="dd-cols lg-dd-people" style="--cols: {sum(n for _c, n in cols)}">{"".join(c for c, _n in cols)}</div>'
-              f'{all_link("/commentators/", t("nav.all_commentators"))}')
+              f'<div class="dd-alls">{all_link(era_url(ERAS[0]), t("era.fathers_nav"))}{all_link("/commentators/", t("nav.all_commentators"))}</div>')
     explore = (f'<div class="dd-cols" style="--cols: 3"><div class="dd-col lg-dd-split" style="--span: 2"><p class="dd-head">{e(t("nav.explore_read"))}</p>'
                + row("/explore/", t("nav.explore_page"), t("nav.explore_page_note"), "compass")
                + row("/search/", t("nav.search_words"), t("nav.search_words_note"), "list")
@@ -1372,7 +1372,7 @@ def build_footer(lib):
     read = [("/readings/", t("footer.readings")), ("/topics/", t("nav.topics")), ("/sheets/", t("nav.sheets"))] + (
         [("/creeds/", t("creeds.index_title"))] if lib.creeds else []) + [("/differ/", t("footer.differ"))]
     explore = [(g["path"], g["title"]) for g in guides()][:5] + [("/new/", t("nav.new"))]
-    people = [(era_url(era), t("eras." + era)) for era in ERAS if any(a["era"] == era for a in lib.authors.values())]
+    people = [(era_url(era), t("era.fathers_nav") if era == ERAS[0] else t("eras." + era)) for era in ERAS if any(a["era"] == era for a in lib.authors.values())]
     data = [(f"/downloads/logia-{LANG}.{x}", t("footer.download", kind=x.upper())) for x in ("json", "csv")] + [
         (GITHUB_URL + "/releases", t("footer.releases")), (GITHUB_URL, t("nav.source"))]
     about = [("/about/#checked", t("nav.checked")), ("/about/rules/", t("nav.rules")), ("/ai/", t("nav.ai")),
@@ -2333,6 +2333,7 @@ def home_hero(lib, cov, example=""):
 {example}
 <div class="lg-hero-foot">
 {ribbon}<ul class="lg-era-row" aria-label="{e(t("home.era_row"))}">{names}</ul>
+<p><a class="lg-more" href="{era_url(ERAS[0])}">{e(t("era.fathers_heading"))} {icon("arrow", 15)}</a></p>
 <p class="lg-books"><a class="lg-books-all" href="/read/">{e(t("home.browse"))} {icon("arrow", 14)}</a></p>
 <ul class="lg-trust">{trust}</ul>
 </div>
@@ -3632,7 +3633,15 @@ def chapter_page(lib, book, chapter, all_chapters):
     crumbs = breadcrumbs((t("read.title"), "/read/"), (name, f"/{book.lower()}/"), (f"{one(name)} {chapter}", chapter_url(book, chapter)))
     names = [c["short_name"] or c["author"] for c in commentaries]
     names = ", ".join(names[:3]) if len(names) <= 3 else t("chapter.head_more", names=", ".join(names[:3]), n=len(names) - 3)
-    head_title = t("chapter.head_title", book=name, chapter=chapter, names=names) if commentaries else None
+    head_title = None
+    if commentaries:
+        # A psalm is looked up whole ("Psalm 23 meaning"); elsewhere, where two
+        # or more of the voices are Fathers, the title says "church fathers".
+        fathers = len(fathers_in(lib, {c["work"] for c in lib.by_chapter.get((book, chapter), [])}))
+        last = commentaries[-1]["short_name"] or commentaries[-1]["author"]
+        head_title = (t("chapter.head_title_psalm", book=name, chapter=chapter, names=names) if book == "PSA"
+                      else t("chapter.head_title_fathers", book=name, chapter=chapter, last=last, n=n) if fathers > 1
+                      else t("chapter.head_title", book=name, chapter=chapter, names=names))
     # The chapter as a collection of its verse pages (those where an excerpt
     # begins, the ones search engines are given), and what it is about.
     starts = sorted({ref_parts(c["start"])[2] for c in lib.by_chapter.get((book, chapter), [])
@@ -4871,7 +4880,7 @@ def readings_page(lib):
 <p class="lg-quiet">{e(t("occasions.index_note"))}</p>
 <p><a class="lg-more" href="/jhn/lent/">{e(t("plan.heading", book=lib.books["JHN"]["en"], n=40))} {icon("arrow", 15)}</a></p>
 <p><a class="lg-more" href="/plans/">{e(t("nav.plans"))}: {e(t("nav.plans_note"))} {icon("arrow", 15)}</a></p></section>"""
-    return page(lib, t("occasions.index_heading"), body, "/readings/", current="/read/",
+    return page(lib, t("occasions.index_heading"), body, "/readings/", current="/read/", head_title=t("occasions.index_head_title"),
                 description=t("occasions.index_description"),
                 ld=(breadcrumbs((t("occasions.eyebrow"), "/readings/")),))
 
@@ -7766,9 +7775,15 @@ def topic_page(lib, tp):
     crumbs = breadcrumbs((t("topic.eyebrow"), "/topics/"), (heading, path))
     shown = names if len(names) <= 4 else names[:3]
     title_names = name_list(shown) if len(names) <= 4 else t("verse.title_more", names=", ".join(shown), n=len(names) - 3)
+    # Where two or more of the voices are Fathers, the words people search
+    # with, as on a verse page: "church fathers on baptism".
+    fathers = len(fathers_in(lib, works))
+    subject, later = t(f'topic.subject.{tp["id"]}'), len({lib.works[w]["author"] for w in works}) - fathers
+    head_title = (t("topic.title", heading=heading, books=name_list(books), names=title_names) if fathers < 2
+                  else t("topic.title_fathers", subject=subject, n=later) if later else t("topic.title_fathers_only", subject=subject))
     collection = collection_ld(heading, path, [(t(f'{key}.items.{x["key"]}'), topic_item_url(lib, x)) for x in tp["items"]])
     return path, page(lib, heading, body, path, current="/read/", ld=(collection, crumbs),
-                      head_title=t("topic.title", heading=heading, books=name_list(books), names=title_names),
+                      head_title=head_title,
                       description=t("topic.description", heading=heading, dek=t(key + ".dek"), names=name_list(names)))
 
 
@@ -8156,6 +8171,33 @@ def first_on(lib, works, ref):
     return best
 
 
+def era_on_book(lib, era, book):
+    """The words that link to a book's page for an era."""
+    name = lib.books[book]["en"]
+    return (t("era.fathers_on_book", book=name) if era == ERAS[0]
+            else t("era.on_book", book=name, era=t("era.in." + era)))
+
+
+def fathers_in(lib, works):
+    """The Fathers among the authors of the works, by id."""
+    return {lib.works[w]["author"] for w in works if lib.author_of(w)["era"] == ERAS[0]}
+
+
+def fathers_more(lib, works):
+    """The rest of the church fathers' page: the topics and the disputed
+    passages where two or more of them speak, and their works to read whole."""
+    def block(key, rows):
+        items = "".join(f'<li><a href="{href}"><b>{e(words)}</b></a></li>' for href, words in rows)
+        return (f'<section class="lg-block"><h2>{e(t("era.fathers_" + key))}</h2><p class="lg-quiet">{e(t(f"era.fathers_{key}_note"))}</p>'
+                f'<ul class="lg-people lg-wide">{items}</ul></section>') if rows else ""
+    on_topics = [(f'/topics/{tp["id"]}/', t(f'topics.{tp["id"]}.heading')) for tp in topics(lib)
+                 if len(fathers_in(lib, {w for x in tp["items"] for w, _cs in in_passage(lib, *topic_span(x))})) > 1]
+    disputed = [(pg["path"], f'{pg["title"]} ({scripture.label(pg["start"], pg["end"])})')
+                for pg, on, _present in differ_pages(lib) if fathers_in(lib, on)]
+    whole = [(f"/works/{w}/", f'{short_name(lib.author_of(w))}, {short_title(lib.works[w])}') for w in lib.ordered_works(works)]
+    return block("topics", on_topics) + block("differ", disputed) + block("works", whole)
+
+
 def era_page(lib, era, book=None):
     """An era's commentators: across every book at /commentators/era/<era>/,
     or on one book at /<book>/<era>/ (the early church on Romans)."""
@@ -8208,6 +8250,9 @@ def era_page(lib, era, book=None):
             samples += (f'<section class="lg-era-verse"><h3><a href="{verse_url(b, ch, v)}">{e(verse_ref(lib, b, ch, v))}</a></h3>'
                         f'<p class="lg-quiet">{e(snippet(chapter_plain(b, ch).get(v, ""), 40))}</p><ul class="lg-era-says">{items}</ul></section>')
     era_in = t("era.in." + era)
+    # The early church's pages go by the name people search for, and its page
+    # across every book gathers the other ways in to the Fathers.
+    fathers, more = era == ERAS[0], ""
     if book:
         # The chapters they say most on, by excerpts.
         by_ch = {}
@@ -8220,20 +8265,25 @@ def era_page(lib, era, book=None):
             f'<span class="lg-bar"><span style="width:{n / peak * 100:.1f}%"></span></span><span class="lg-bar-n">{n}</span></a></li>'
             for ch, n in sorted(by_ch.items()))
         extra = f'<section class="lg-block"><h2>{e(t("era.chapters_title"))}</h2><ol class="lg-bars">{chapters}</ol></section>'
-        title = t("era.book_heading", book=name, era=era_in)
+        title = t("era.fathers_on_book", book=name) if fathers else t("era.book_heading", book=name, era=era_in)
         path = book_era_url(book, era)
         eyebrow = f'<a href="/{book.lower()}/">{e(name)}</a> · {e(t("era.eyebrow"))}'
         others = era_links(lib, era, book)
         crumbs = breadcrumbs((name, f"/{book.lower()}/"), (title, path))
         head_title = t("era.book_head_title", book=name, era=era_in)
         description = t("era.book_description", book=name, era=era_in, names=name_list([a["name"] for a in people]))
+        if fathers:
+            few = [short_name(a) for a in people]
+            few = name_list(few) if len(few) <= 4 else t("verse.title_more", names=", ".join(few[:3]), n=len(few) - 3)
+            head_title = t("era.fathers_book_head_title", book=name, names=few)
+            description = t("era.fathers_book_description", book=name, names=name_list([a["name"] for a in people]))
     else:
         # Every book the era's commentators comment on, each to its own page.
         tiles = "".join(
             f'<li><a class="lg-person lg-era-{ERAS.index(era)}" href="{book_era_url(b, era)}"><span><b>{e(lib.books[b]["en"])}</b>'
             f'<span class="lg-dates">{e(name_list([short_name(a) for a in ps]))}</span></span></a></li>' for b, ps in books)
         extra = f'<section class="lg-block"><h2>{e(t("era.books_title", era=era_in))}</h2><ul class="lg-grid lg-people-grid">{tiles}</ul></section>'
-        title = t("era.hub_heading", era=era_in)
+        title = t("era.fathers_heading") if fathers else t("era.hub_heading", era=era_in)
         path = era_url(era)
         eyebrow = f'<a href="/commentators/">{e(t("commentators.title"))}</a> · {e(t("era.eyebrow"))}'
         others = era_links(lib, era)
@@ -8241,8 +8291,17 @@ def era_page(lib, era, book=None):
         head_title = t("era.hub_head_title", era=era_in)
         description = t("era.hub_description", era=era_in, names=name_list([a["name"] for a in people]),
                         books=name_list([lib.books[b]["en"] for b, _p in books]))
+        if fathers:
+            head_title = t("era.fathers_head_title")
+            description = t("era.fathers_description", names=name_list([short_name(a) for a in people]),
+                            books=name_list([lib.books[b]["en"] for b, _p in books]))
+            more = fathers_more(lib, works)
     dek = t("era.dek", n=f"{len(mine):,}", names=name_list([a["name"] for a in people]),
             book=name or name_list([lib.books[b]["en"] for b, _p in books]), a=lo, b=hi)
+    if fathers:
+        who = name_list([a["name"] for a in people])
+        dek = (t("era.fathers_dek", n=f"{len(mine):,}", book=name, names=who) if book
+               else t("era.fathers_hub_dek", n=f"{len(mine):,}", k=len(books), names=who))
     body = f"""
 <article class="lg-verse lg-era-page">
 <header class="page-head"><p class="eyebrow">{eyebrow}</p>
@@ -8253,7 +8312,7 @@ def era_page(lib, era, book=None):
 <section class="lg-block"><h2>{e(t("era.on_verses"))}</h2><p class="lg-quiet">{e(t("era.on_verses_note"))}</p>{samples}</section>
 <section class="lg-block"><h2>{e(t("era.verses_title", n=len(top)))}</h2>
 <div class="lg-table-wrap" tabindex="0"><table class="lg-words lg-rank"><thead><tr>{head}</tr></thead><tbody>{verses}</tbody></table></div></section>
-{extra if book else ""}
+{extra if book else more}
 </article>"""
     items = ([(f"{verse_ref(lib, b, ch, v)}", verse_url(b, ch, v)) for (b, ch, v), _n in top] if book
              else [(lib.books[b]["en"], book_era_url(b, era)) for b, _p in books])
@@ -8519,8 +8578,15 @@ def creed_page(lib, d):
 <details class="lg-record-fold lg-creed-record"><summary><b>{e(t("creeds.record"))}</b><span class="lg-quiet">{e(creed_when(d))}</span></summary>
 <dl class="lg-facts">{dl}</dl></details>
 </article>"""
-    return page(lib, d["title"], body, creed_url(d), current="/read/", head_title=f'{d["title"]} · Logia',
-                description=t("creeds.description", title=d["title"], when=creed_when(d)),
+    # Its everyday name ("Nicene Creed"), and Scripture references promised
+    # only where the edition prints them
+    known = CATALOG["creeds"]["search"].get(d["id"], d["title"])
+    # throughout (not one here and there).
+    cites = sum(len(sec["cites"]) for sec in d["sections"]) * 4 >= len(d["sections"])
+    heads = [t(k, title=known) for k in (("creeds.head_title_cites",) if cites else ()) + ("creeds.head_title",)]
+    head_title = next((h for h in heads if len(h.removesuffix(" · Logia")) <= 70), f"{known} · Logia")
+    return page(lib, d["title"], body, creed_url(d), current="/read/", head_title=head_title,
+                description=t("creeds.description" if cites else "creeds.description_plain", title=known, when=creed_when(d)),
                 ld=(breadcrumbs((t("creeds.eyebrow"), "/creeds/"), (d["title"], creed_url(d))),))
 
 
@@ -8751,7 +8817,7 @@ def differ_page(lib, pg, on, present):
 <ol class="lg-differ-voices">{cards}</ol></section>
 {differ_turns(lib, pg)}
 </article>"""
-    return page(lib, title, body, pg["path"], current="/read/", head_title=title + " · Logia",
+    return page(lib, title, body, pg["path"], current="/read/", head_title=t(f'differ.search.{pg["id"]}') + " · Logia",
                 description=t("differ.description", title=pg["title"], ref=scripture.label(pg["start"], pg["end"]), n=len(on)),
                 ld=(breadcrumbs((t("differ.eyebrow"), "/differ/"), (title, pg["path"])),))
 
@@ -9837,9 +9903,8 @@ def topics_in_readings(lib, d, n=6):
 def verse_hubs(lib, book, chapter, verse, authors):
     """Links from a verse page up to the hubs it belongs to: its book in each
     era that speaks on it, and the feasts whose readings include it."""
-    name = lib.books[book]["en"]
     eras = [era for era in ERAS if any(a["era"] == era for a in authors)]
-    links = [f'<a href="{book_era_url(book, era)}">{e(t("era.on_book", book=name, era=t("era.in." + era)))}</a>' for era in eras]
+    links = [f'<a href="{book_era_url(book, era)}">{e(era_on_book(lib, era, book))}</a>' for era in eras]
     links += [f'<a href="{t(f"occasions.{o}.path")}">{e(t(f"occasions.{o}.name"))}</a>'
               for o in occasions_on_verse(lib).get((book, chapter, verse), [])]
     if not links:
