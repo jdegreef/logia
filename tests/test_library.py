@@ -782,7 +782,8 @@ class Site(unittest.TestCase):
 
     def test_bengels_latin_is_folded_under_his_english(self):
         page = self.read("jhn/1/14/index.html")
-        self.assertEqual(page.count('class="lg-orig"'), 1)       # once for his three excerpts on the verse
+        # once for Bengel's three excerpts on the verse, once for Calvin's Latin
+        self.assertEqual(page.count('class="lg-orig"'), 2)
         self.assertIn('lang="la"', page)
         self.assertIn("σὰρξ, caro)", page)
         with open(os.path.join(build_site.SITE, "comm", "JHN.1.json"), encoding="utf-8") as f:
