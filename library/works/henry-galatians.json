@@ -1,0 +1,18 @@
+{
+ "id": "henry-galatians",
+ "author": "bayes",
+ "title": "Commentary on the Whole Bible, Volume VI (Acts to Revelation): Galatians, by Joshua Bayes",
+ "divisions": "verse",
+ "edition": "Matthew Henry, Exposition of the Old and New Testaments (1706-1721), the exposition of Galatians written by Joshua Bayes after Henry's death; CCEL edition",
+ "original_language": "English",
+ "translation": null,
+ "published": 1721,
+ "full_text_url": "https://www.ccel.org/ccel/henry/mhc6.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1746 (Joshua Bayes (d. 1746); death year from Wikidata Q15433197)"
+ },
+ "source_kind": "digital",
+ "notes": "Matthew Henry died in 1714, having reached the end of Acts; the exposition of the Epistles was completed by other ministers, and Galatians, as the CCEL edition's own heading says, was 'Completed by Joshua Bayes'. The work is therefore Bayes's (library/authors/bayes.json). Chapters 1–6 are CCEL mhc6 Gal.ii–Gal.vii; the introduction (Gal.i) and each chapter's opening outline are not included. Every paragraph of exposition is kept, in the order printed, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. Each of the exposition's points is placed on the verse it names near its start ('(v. 7)', 'v. 11-15'), and a point naming no verse goes on its section (CCEL's 'Bible:Gal.1.1-Gal.1.5'), as in henry-colossians. The script is scripts/extract/galatians/build_henry.py.",
+ "status": "ai_draft"
+}
