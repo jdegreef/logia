@@ -1153,11 +1153,11 @@ class Site(unittest.TestCase):
         home = self.read("index.html")
         self.assertIn('<meta property="og:image" content="https://logia.faith/card.png">', home)
         self.assertIn('"@type":"WebSite"', home)
-        self.assertIn("<title>Logia: Bible commentary", home)
+        self.assertIn("<title>Logia: free Bible commentary", home)
         self.assertTrue(os.path.exists(os.path.join(build_site.SITE, "card.png")))
         chapter = self.read("jhn/3/index.html")
         self.assertIn('"@type":"BreadcrumbList"', chapter)
-        self.assertRegex(chapter, r"<title>John 3 commentary: Chrysostom, Augustine, [A-Z][a-z]+ and \d+ more")
+        self.assertRegex(chapter, r"<title>John 3 commentary: church fathers to [A-Z][a-z]+, \d+ voices")
         self.assertIn('"@type":"Person"', self.read("commentators/calvin/index.html"))
 
     def test_a_commentator_page_lists_the_verses_they_pass_over(self):
@@ -1675,12 +1675,36 @@ class Site(unittest.TestCase):
     def test_each_book_has_a_page_for_each_era_that_comments_on_it(self):
         text = self.read(os.path.join("rom", "early-church", "index.html"))
         self.assertIn('href="/commentators/chrysostom/"', text)
-        self.assertIn("Romans commentary from the early church", text)
+        self.assertIn("<title>Church fathers on Romans: ", text)
         hub = self.read(os.path.join("commentators", "era", "early-church", "index.html"))
         self.assertIn('href="/rom/early-church/"', hub)
+        # The early church's page goes by the name people search for, and
+        # gathers the topics, disputed passages and whole works of the Fathers.
+        self.assertIn("<title>Church fathers Bible commentary", hub)
+        for href in ("/topics/baptism/", "/differ/matthew-16-rock/", "/works/chrysostom-romans/"):
+            self.assertIn(f'href="{href}"', hub)
+        self.assertNotIn('href="/topics/wisdom/"', hub)     # one Father only
+        self.assertIn('href="/commentators/era/early-church/"', self.read("index.html"))
         self.assertIn('href="/rom/early-church/"', self.read(os.path.join("rom", "8", "28", "index.html")))
         self.assertFalse(os.path.exists(os.path.join(build_site.SITE, "rom", "middle-ages")))
         self.assertIn("<loc>https://logia.faith/rom/early-church/</loc>", self.sitemap())
+
+    def test_titles_use_the_words_people_search_with(self):
+        def title(*path):
+            return html.unescape(re.search(r"<title>(.*?)</title>", self.read(os.path.join(*path, "index.html")))[1])
+        self.assertTrue(title("topics", "baptism").startswith("Church fathers on baptism"))
+        self.assertNotIn("hurch fathers", title("topics", "justification"))     # Chrysostom alone
+        self.assertTrue(title("jhn", "6").startswith("John 6 commentary: church fathers to "))
+        self.assertTrue(title("psa", "23").startswith("Psalm 23 meaning and commentary: "))
+        self.assertIn("Lectionary", title("readings"))
+        # Scripture references are promised only where the edition prints them.
+        self.assertIn("with Scripture references", title("creeds", "westminster"))
+        self.assertNotIn("Scripture references", title("creeds", "heidelberg"))
+        self.assertTrue(title("creeds", "constantinople").startswith("Nicene Creed"))
+        names = build_site.CATALOG
+        topics = {tp["id"] for tp in build_site.topics(build_site.Library())}
+        self.assertEqual(topics - set(names["topic"]["subject"]), set())
+        self.assertEqual({pg["id"] for pg in build_site.differ.pages()} - set(names["differ"]["search"]), set())
 
     def test_hubs_and_homilies_have_structured_data(self):
         def graph(page):
