@@ -53,3 +53,7 @@ Published excerpts never change id, so these are not in the scripts:
   ran into the text are cut out").
 - The 16:25-27 entries of every work were added after the Open Word Bible had
   the verses, by re-running each script and keeping only the new entries.
+- `build_jfb.py` (added later, for jfb-romans): David Brown's part of
+  Jamieson-Fausset-Brown, the Colossians script with the book changed (CCEL
+  jfb xi.vi; JFB writes "Ro"). Brown's is the Matthew-to-Romans part, as
+  the 1878 edition's title page says.

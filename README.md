@@ -68,7 +68,7 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
   are lost); and Origen on John 1:1–2:25, the only part of his commentary
   with an English translation from 1930 or earlier.
 - **Romans**: Chrysostom, Calvin, Matthew Henry, Bengel, John Wesley,
-  Charles Hodge, Godet and Haydock.
+  Charles Hodge, Godet, Haydock and Brown (Jamieson-Fausset-Brown).
 - **Galatians**: Luther, Chrysostom, Calvin, Matthew Henry (by Joshua
   Bayes), John Wesley and Fausset (Jamieson-Fausset-Brown).
 - **1 John**: Augustine's Ten Homilies (1:1–5:3), Matthew Henry's
