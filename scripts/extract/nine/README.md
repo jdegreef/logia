@@ -19,6 +19,7 @@ the repository root. They are not part of the site build or CI. Each work's
   all nine.
 - `build_jfb.py`: Jamieson or Fausset on all nine.
 - `build_wesley.py`: Wesley on the five epistles.
-- `build_calvin.py`: Calvin on the five epistles and Joshua.
+- `build_calvin.py`: Calvin on the five epistles and Joshua, and, added
+  later, on 1 John (`1JN`, CCEL calcom45 v).
 - `build_chrys.py`: Chrysostom's homilies on 2 Corinthians, 1 Thessalonians
   and 2 Timothy.

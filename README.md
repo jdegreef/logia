@@ -72,7 +72,7 @@ The library today: the whole Bible in the Open Word Bible text (all 66 books,
 - **Galatians**: Luther, Chrysostom, Calvin, Matthew Henry (by Joshua
   Bayes), John Wesley and Fausset (Jamieson-Fausset-Brown).
 - **1 John**: Augustine's Ten Homilies (1:1–5:3), Matthew Henry's
-  commentary (by John Reynolds), John Wesley and Fausset
+  commentary (by John Reynolds), Calvin, John Wesley and Fausset
   (Jamieson-Fausset-Brown).
 
 ## The site
