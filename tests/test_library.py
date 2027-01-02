@@ -1163,7 +1163,7 @@ class Site(unittest.TestCase):
         self.assertEqual(data["bookName"], "John")
         self.assertEqual({w["work_id"] for w in data["commentaries"]},
                          {"chrysostom", "augustine", "catena", "calvin", "henry", "bengel", "ryle", "westcott",
-                          "origen", "wesley", "cyril", "lapide"})
+                          "origen", "wesley", "cyril", "lapide", "jfb-john"})
 
     def test_citations_link_both_ways(self):
         data = json.loads(self.read(os.path.join("comm", "JHN.1.json")))
