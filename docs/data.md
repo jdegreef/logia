@@ -75,6 +75,14 @@ traditions count as one family for the pages on passages read differently,
 and each commentator's and work's Wikidata item, Wikipedia article and Clavis
 Patrum number.
 
+**`library/family.json`**: what Logia's sister sites have on the same verses,
+people and topics: sermons and books at Ochorus, questions at Evangelia, the
+Open Word Bible's languages. Titles, addresses and references only, written
+by `scripts/import_family.py` from clones of those repositories (their
+commits are in the file); run it again to pick up new ones.
+**`library/family_links.json`** says, by hand, which of our commentators and
+topics goes with which of theirs.
+
 **`library/translations/<lang>/<work>/<BOOK>.json`**: Logia's own
 translations of excerpts, none yet (`library/translations/README.md`).
 

@@ -14,6 +14,9 @@
     "licence": "Logia's data is free to use, with no rights reserved. The commentaries are in the public domain."
   },
   "nav": {
+    "in_order_note": "Four voices on one verse: who came first?",
+    "tonight_note": "One whole homily to fit the time you have",
+    "family_note": "The Bible text, sermons, questions and more",
     "search_words": "Search the words",
     "search_words_note": "Every excerpt, by era, tradition and book",
     "main": "Main",
@@ -303,10 +306,12 @@
   },
   "home": {
     "known_in": "Well known",
-    "this_sunday": "This Sunday",
+    "this_day": "This {day}",
+    "weekdays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "shelves": {"story": "The Law and the history", "poetry": "Poetry and wisdom", "prophets": "The Prophets", "gospels": "The Gospels and Acts", "letters": "The letters and Revelation"},
     "this_sunday_go": "The readings and what the church said on them",
-    "keep_sunday": "Keep this Sunday for offline",
-    "keep_sunday_done": "This Sunday's readings are saved on this device. They open with no connection.",
+    "keep_sunday": "Keep these readings for offline",
+    "keep_sunday_done": "The readings are saved on this device. They open with no connection.",
     "share_image": "Share this as a picture",
     "share_done": "Picture saved",
     "continue_in": "Continue in {book}",
@@ -348,7 +353,7 @@
       "data": "Download it all"
     },
     "doors": {
-      "heading": "Where to begin",
+      "heading": "Where to begin", "tonight": "Reading for this evening", "tonight_text": "One whole homily, chosen to fit the time you have.", "tonight_go": "Tonight’s homily",
       "preach": "Preparing a sermon",
       "preach_text": "The Gospel readings of the church year, with what each voice said on them.",
       "preach_go": "Readings",
@@ -1941,6 +1946,11 @@
     "how": "Each commentator's first excerpt on the verse or passage opens here with its first words. {n} excerpts in all; follow a name to read it in full."
   },
   "collections": {
+    "songs-of-ascents": {"heading": "The fifteen Songs of Ascents", "title": "The Songs of Ascents, Psalms 120–134: what the commentators said", "description": "The fifteen Songs of Ascents, Psalms 120 to 134, each with the first words of what Augustine, Calvin, Henry, Spurgeon and others wrote on it.", "dek": "Fifteen psalms in a row, 120 to 134, each headed “a song of ascents”. Here is each one, with the first words of what the commentators in Logia wrote on it.", "note": "What the heading means is not certain. The commentators give several accounts of it, so read what they say at Psalm 120.", "items": {"p120": "Psalm 120", "p121": "Psalm 121", "p122": "Psalm 122", "p123": "Psalm 123", "p124": "Psalm 124", "p125": "Psalm 125", "p126": "Psalm 126", "p127": "Psalm 127", "p128": "Psalm 128", "p129": "Psalm 129", "p130": "Psalm 130", "p131": "Psalm 131", "p132": "Psalm 132", "p133": "Psalm 133", "p134": "Psalm 134"}},
+    "servant-songs": {"heading": "The four Servant Songs in Isaiah", "title": "The Servant Songs in Isaiah: what the commentators said", "description": "The four Servant Songs in Isaiah 42, 49, 50 and 52–53, each with the first words of what the commentators in Logia wrote on it.", "dek": "Four passages in Isaiah speak of the servant of the LORD. Here is each one, with the first words of what the commentators in Logia wrote on it.", "note": "Lists differ on where some of the songs end. The name “Servant Songs” is modern, so the older commentators do not use it.", "items": {"first": "The servant upheld", "second": "A light for the nations", "third": "The servant who listens", "fourth": "The suffering servant"}},
+    "farewell-discourse": {"heading": "The Farewell Discourse in John", "title": "The Farewell Discourse, John 14–17: what the commentators said", "description": "Jesus’ words to his disciples on the night before he died, John 14 to 17, part by part, with what Chrysostom, Augustine, Calvin and others wrote.", "dek": "On the night before he died, Jesus spoke at length with his disciples, then prayed for them. Here are chapters 14 to 17 of John in seven parts, with the first words of what the commentators in Logia wrote on each.", "note": "Some begin the discourse at John 13:31, after Judas goes out.", "items": {"way": "The way to the Father", "helper": "The promise of the Spirit", "vine": "The vine and the branches", "world": "The world’s hatred", "spirit": "The work of the Spirit", "joy": "Sorrow turned to joy", "prayer": "The prayer of Jesus"}},
+    "armour-of-god": {"heading": "The armour of God in Ephesians", "title": "The armour of God, Ephesians 6: what the commentators said", "description": "The armour of God in Ephesians 6:10–18, piece by piece, with the first words of what the commentators in Logia wrote on each.", "dek": "Paul ends his letter to the Ephesians with a soldier’s armour. Here is each piece of it, with the first words of what the commentators in Logia wrote.", "note": "", "items": {"stand": "The whole armour", "belt": "The belt and the breastplate", "shoes": "The shoes", "shield": "The shield", "sword": "The helmet and the sword", "prayer": "Praying always"}},
+    "seven-letters": {"heading": "The seven letters in Revelation", "title": "The seven letters to the churches, Revelation 2–3: what the commentators said", "description": "The letters to the seven churches in Revelation 2 and 3, from Ephesus to Laodicea, with the first words of what the commentators in Logia wrote on each.", "dek": "Revelation opens with letters to seven churches in Asia. Here is each letter, with the first words of what the commentators in Logia wrote on it.", "note": "", "items": {"ephesus": "To Ephesus", "smyrna": "To Smyrna", "pergamum": "To Pergamum", "thyatira": "To Thyatira", "sardis": "To Sardis", "philadelphia": "To Philadelphia", "laodicea": "To Laodicea"}},
     "i-am": {
       "heading": "The seven “I am” sayings in John",
       "title": "The “I am” sayings of Jesus in John: what the church fathers and later commentators said",
@@ -3840,5 +3850,170 @@
     "title": "Every work in the library",
     "dek": "All {n} works by {people} commentators, each under the commentator who wrote it, from the early church to the 1800s.",
     "excerpts": "{n} excerpts"
+  },
+  "seal": {
+    "alt": "The seal of {book}: a petal for each chapter",
+    "note": "A petal for each chapter: longer where more was written, in the colour of the era that wrote most."
+  },
+  "opening": {
+    "label": "How {book} opens"
+  },
+  "family": {
+    "owb": "Open Word Bible",
+    "ochorus": "Ochorus",
+    "evangelia": "Evangelia",
+    "takeroot": "Take Root",
+    "observer": "Church Observer",
+    "footer": "Sister sites:",
+    "heading": "Logia’s sister sites",
+    "description": "Logia’s sister sites: the Open Word Bible, Ochorus for books and sermons, Evangelia for questions, Take Root for learning verses, and Church Observer for news.",
+    "dek": "Logia is one of a family of free Christian sites. Each does one thing, and they link to one another at the verse you are reading.",
+    "owb_text": "The Bible text Logia reads: a new translation from the Hebrew and Greek, with the reasoning behind each sentence.",
+    "owb_fact": "In {n} languages.",
+    "owb_try": "Read John 3",
+    "ochorus_text": "Christian classics to read online: whole books and sermons, by many of the same people you meet on Logia.",
+    "ochorus_fact": "{n} of its sermons are linked from their verses here, and {k} of Logia’s commentators have a page there.",
+    "ochorus_try": "Browse the sermons",
+    "evangelia_text": "A place to understand, defend and share the Christian faith: courses, articles and answers to hard questions.",
+    "evangelia_fact": "{n} of its questions are linked from Logia’s topics.",
+    "evangelia_try": "See the questions",
+    "takeroot_text": "Learn Bible verses by heart.",
+    "takeroot_fact": "Every verse page on Logia links to its verse there.",
+    "takeroot_try": "Learn John 3:16",
+    "observer_text": "Christian news, data and history, country by country.",
+    "observer_fact": "Where the church is now, beside what it has said.",
+    "observer_try": "Read the news",
+    "example": "How they meet at a verse",
+    "example_note": "Every verse page on Logia ends with a panel like this one, for John 3:16."
+  },
+  "carry": {
+    "heading": "Carry on with this verse",
+    "note": "On Logia’s sister sites, all free.",
+    "read": "Read {ref} with its translation notes",
+    "learn": "Learn {ref} by heart",
+    "languages": "Or read it in {n} other languages",
+    "preached": "Sermons on this verse:",
+    "asked": "Questions people ask:",
+    "topic": "Questions people ask",
+    "topic_note": "Answered on Evangelia, Logia’s sister site.",
+    "author": "More by {name}, on Ochorus",
+    "author_note": "Books and sermons by {name}, free to read on Logia’s sister site.",
+    "author_all": "All of {name} on Ochorus",
+    "author_all_sermons": "All of {name} on Ochorus, with {n} sermons on Scripture"
+  },
+  "tonight": {
+    "heading": "A homily for tonight",
+    "dek": "One whole homily or lecture from the early church, start to finish. There are {n} to choose from, and a new one each day.",
+    "description": "A whole homily from the early church for this evening, chosen to fit the time you have: Augustine, Chrysostom, Basil and Origen, complete.",
+    "minutes": "minutes",
+    "read": "Read it",
+    "time": "I have",
+    "any": "Any length",
+    "up_to": "{n} minutes",
+    "another": "Another one",
+    "none": "There is no homily that short.",
+    "how": "The times are for reading at about 200 words a minute. The opening words are the homily’s own."
+  },
+  "holy_week": {
+    "heading": "Holy Week, day by day",
+    "dek": "From the entry into Jerusalem to the empty tomb: a Gospel passage for each day, with the first words of what the commentators in Logia wrote on it.",
+    "description": "Holy Week day by day, from Palm Sunday to Easter: a Gospel passage for each day, with what the church fathers and later commentators said on it.",
+    "days": "The days",
+    "note": "The dates are for the next Easter in the Western calendar; the Orthodox Easter is often on another date. The Gospels do not date every event of the week, so some passages stand on the day they are traditionally kept.",
+    "items": {
+      "palm-sunday": "Palm Sunday: the entry into Jerusalem",
+      "monday": "Monday: the temple cleared",
+      "tuesday": "Tuesday: the greatest commandment",
+      "wednesday": "Wednesday: the anointing and the betrayal",
+      "thursday": "Thursday: the washing of feet",
+      "friday": "Good Friday: the cross",
+      "saturday": "Holy Saturday: the tomb",
+      "easter": "Easter: the empty tomb"
+    }
+  },
+  "in_order": {
+    "heading": "Who came first?",
+    "dek": "Four voices on one verse, with their names hidden. Put them in the order they lived.",
+    "description": "A game with two thousand years of commentary: put four voices on the same verse in the order they lived.",
+    "ui": {
+      "loading": "Choosing a verse…",
+      "failed": "The verse couldn’t load. Check the connection and try again.",
+      "first": "Earliest",
+      "last": "Latest",
+      "up": "Move earlier",
+      "down": "Move later",
+      "check": "Check the order",
+      "all": "All four in order.",
+      "some": "{n} of 4 in the right place. Here is the order they lived in:",
+      "read": "Read",
+      "every": "Every voice on {ref}",
+      "next": "Another verse",
+      "score": "{right} of {played} in order so far",
+      "moved": "Moved to place {n} of 4"
+    }
+  },
+  "follow": {
+    "on": "Following {name}",
+    "off": "Follow {name}",
+    "note": "A line of theirs on the home page each day. Kept on this device only.",
+    "heading": "From the voices you follow"
+  },
+  "arcs": {
+    "heading": "The conversation, drawn",
+    "note": "Each arc joins a commentator to an earlier one they name, in the later one’s era colour, and wider the more often. These are the {n} most frequent. They stand in the order they were born.",
+    "arc": "{a} names {b} ({n} times)"
+  },
+  "room": {
+    "label": "The opening of {era}",
+    "lives": "Their lives"
+  },
+  "do": {
+    "heading": "More ways to read this verse",
+    "failed": "That couldn’t load. Check the connection and try again.",
+    "weave": "Weave a catena",
+    "weave_note": "Join sentences from several voices into one page to share",
+    "centuries": "Move through the centuries",
+    "centuries_note": "See who had spoken by a given year",
+    "write": "Write first",
+    "write_note": "Note your own thoughts before you read theirs",
+    "large": "Show it large",
+    "large_note": "Fill the screen, for a group or a service",
+    "pass": "Pass the phone",
+    "pass_note": "One voice each, read aloud in turn",
+    "sheet": "Print a one-page sheet",
+    "sheet_note": "The verse, its book’s seal and a line from up to three voices",
+    "ui": {
+      "close": "Close",
+      "weave_title": "A catena on {ref}",
+      "weave_how": "Choose sentences below and they join up here, each copied as printed and under its author’s name.",
+      "weave_empty": "Nothing chosen yet.",
+      "weave_copy": "Copy the text",
+      "weave_link": "Copy a link to it",
+      "weave_print": "Print",
+      "weave_clear": "Start again",
+      "weave_copied": "Copied.",
+      "weave_by_hand": "Copy this:",
+      "weave_missing": "{n} sentences in this link have changed since it was made and were left out.",
+      "weave_up": "Move up",
+      "weave_remove": "Remove",
+      "weave_from": "Woven on Logia from the voices on {ref}",
+      "weave_shared": "This catena was shared with you. Change it as you like: the link you were sent stays the same.",
+      "cent_label": "Year",
+      "cent_say": "By {year}, {n} of these {all} had lived and died.",
+      "cent_all": "All of them",
+      "write_title": "Before you read the others",
+      "write_label": "What do you see in {ref}?",
+      "write_kept": "Kept on this device only.",
+      "write_show": "Now show me what they said",
+      "write_hidden": "The voices are hidden until you are ready.",
+      "next": "Next",
+      "prev": "Back",
+      "pass_start": "Read the verse aloud together. Then pass the phone.",
+      "pass_turn": "Read this aloud, then pass the phone.",
+      "pass_end": "What did you hear that was new? What would you ask them?",
+      "pass_step": "{i} of {n}",
+      "verse_only": "The verse only",
+      "sheet_from": "logia.faith, from public-domain editions, copied word for word"
+    }
   }
 }

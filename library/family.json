@@ -1,0 +1,6581 @@
+{
+ "about": "Written by scripts/import_family.py; never edited by hand.",
+ "commits": {
+  "ochorus": "dd583319da1c5c616f254ca1fa2860c922fa47c9",
+  "evangelia": "bee0924e45863be2ec48547249f56789fc5a7c11",
+  "open-word-bible": "7a9c62e8abd95ccaec51f55b48c11702f9d044b5"
+ },
+ "sermons": [
+  {
+   "slug": "a-castaway",
+   "title": "A Castaway",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "1 Corinthians 9:26-27",
+   "on": [
+    [
+     "1CO.9.26",
+     "1CO.9.27"
+    ]
+   ]
+  },
+  {
+   "slug": "a-divine-and-supernatural-light",
+   "title": "A Divine and Supernatural Light",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Matthew 16:17",
+   "on": [
+    [
+     "MAT.16.17",
+     "MAT.16.17"
+    ]
+   ]
+  },
+  {
+   "slug": "a-faithful-friend",
+   "title": "A Faithful Friend",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Proverbs 18:24",
+   "on": [
+    [
+     "PRO.18.24",
+     "PRO.18.24"
+    ]
+   ]
+  },
+  {
+   "slug": "a-full-reward",
+   "title": "A Full Reward",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "Ruth 2:12",
+   "on": [
+    [
+     "RUT.2.12",
+     "RUT.2.12"
+    ]
+   ]
+  },
+  {
+   "slug": "a-homily-on-the-beatitudes",
+   "title": "A Homily on the Beatitudes",
+   "author": "leo-the-great",
+   "by": "Leo the Great",
+   "ref": "Matthew 5:1-9",
+   "on": [
+    [
+     "MAT.5.1",
+     "MAT.5.9"
+    ]
+   ]
+  },
+  {
+   "slug": "a-lecture-for-little-faith",
+   "title": "A Lecture for Little-Faith",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "2 Thessalonians 1:3",
+   "on": [
+    [
+     "2TH.1.3",
+     "2TH.1.3"
+    ]
+   ]
+  },
+  {
+   "slug": "a-living-hope-of-the-hereafter",
+   "title": "A Living Hope of the Hereafter",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "1 Peter 1:3-4",
+   "on": [
+    [
+     "1PE.1.3",
+     "1PE.1.4"
+    ]
+   ]
+  },
+  {
+   "slug": "a-pattern-of-prayer",
+   "title": "A Pattern of Prayer",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 86:1-5",
+   "on": [
+    [
+     "PSA.86.1",
+     "PSA.86.5"
+    ]
+   ]
+  },
+  {
+   "slug": "a-present-saviour",
+   "title": "A Present Saviour",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "John 20:14",
+   "on": [
+    [
+     "JHN.20.14",
+     "JHN.20.14"
+    ]
+   ]
+  },
+  {
+   "slug": "a-ribband-of-blue",
+   "title": "A Ribband of Blue",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "Numbers 15:38-39",
+   "on": [
+    [
+     "NUM.15.38",
+     "NUM.15.39"
+    ]
+   ]
+  },
+  {
+   "slug": "a-simple-sermon-for-seeking-souls",
+   "title": "A Simple Sermon for Seeking Souls",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Romans 10:13",
+   "on": [
+    [
+     "ROM.10.13",
+     "ROM.10.13"
+    ]
+   ]
+  },
+  {
+   "slug": "a-true-and-a-false-faith",
+   "title": "A True and a False Faith",
+   "author": "catherine-booth",
+   "by": "Catherine Booth",
+   "ref": "Galatians 5:6",
+   "on": [
+    [
+     "GAL.5.6",
+     "GAL.5.6"
+    ]
+   ]
+  },
+  {
+   "slug": "a-whitsunday-sermon",
+   "title": "A Whitsunday Sermon",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Acts 19:2",
+   "on": [
+    [
+     "ACT.19.2",
+     "ACT.19.2"
+    ]
+   ]
+  },
+  {
+   "slug": "a-word-to-the-weary",
+   "title": "A Word to the Weary",
+   "author": "joseph-parker",
+   "by": "Joseph Parker",
+   "ref": "Isaiah 50:4",
+   "on": [
+    [
+     "ISA.50.4",
+     "ISA.50.4"
+    ]
+   ]
+  },
+  {
+   "slug": "a-young-mans-best-counsellor",
+   "title": "A Young Man’s Best Counsellor",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Proverbs 1:1-19",
+   "on": [
+    [
+     "PRO.1.1",
+     "PRO.1.19"
+    ]
+   ]
+  },
+  {
+   "slug": "abide-in-me-and-i-in-you",
+   "title": "“Abide in Me, and I in you”",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 15:4",
+   "on": [
+    [
+     "JHN.15.4",
+     "JHN.15.4"
+    ]
+   ]
+  },
+  {
+   "slug": "abiding-in-christ",
+   "title": "Abiding in Christ",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "John 15:1-11",
+   "on": [
+    [
+     "JHN.15.1",
+     "JHN.15.11"
+    ]
+   ]
+  },
+  {
+   "slug": "abiding-in-love",
+   "title": "Abiding in Love",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 15:9-11",
+   "on": [
+    [
+     "JHN.15.9",
+     "JHN.15.11"
+    ]
+   ]
+  },
+  {
+   "slug": "abrahams-offering-up-his-son-isaac",
+   "title": "Abraham’s Offering Up His Son Isaac",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Genesis 22:12",
+   "on": [
+    [
+     "GEN.22.12",
+     "GEN.22.12"
+    ]
+   ]
+  },
+  {
+   "slug": "adoption",
+   "title": "Adoption",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "1 John 3:1",
+   "on": [
+    [
+     "1JN.3.1",
+     "1JN.3.1"
+    ]
+   ]
+  },
+  {
+   "slug": "against-eutropius",
+   "title": "Against Eutropius",
+   "author": "john-chrysostom",
+   "by": "John Chrysostom",
+   "ref": "Ecclesiastes 1:2",
+   "on": [
+    [
+     "ECC.1.2",
+     "ECC.1.2"
+    ]
+   ]
+  },
+  {
+   "slug": "aggressive-christianity",
+   "title": "Aggressive Christianity",
+   "author": "catherine-booth",
+   "by": "Catherine Booth",
+   "ref": "Mark 16:15",
+   "on": [
+    [
+     "MRK.16.15",
+     "MRK.16.15"
+    ]
+   ]
+  },
+  {
+   "slug": "all-scripture-is-given-by-inspiration",
+   "title": "All Scripture Is Given by Inspiration",
+   "author": "john-calvin",
+   "by": "John Calvin",
+   "ref": "2 Timothy 3:16-17",
+   "on": [
+    [
+     "2TI.3.16",
+     "2TI.3.17"
+    ]
+   ]
+  },
+  {
+   "slug": "all-sufficiency",
+   "title": "All Sufficiency",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "Psalm 84:11",
+   "on": [
+    [
+     "PSA.84.12",
+     "PSA.84.12"
+    ]
+   ]
+  },
+  {
+   "slug": "all-with-one-accord",
+   "title": "All with One Accord",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Acts 2:1",
+   "on": [
+    [
+     "ACT.2.1",
+     "ACT.2.1"
+    ]
+   ]
+  },
+  {
+   "slug": "an-easter-sermon-at-the-communion",
+   "title": "An Easter Sermon at the Communion",
+   "author": "john-donne",
+   "by": "John Donne",
+   "ref": "Psalm 89:48",
+   "on": [
+    [
+     "PSA.89.49",
+     "PSA.89.49"
+    ]
+   ]
+  },
+  {
+   "slug": "apostolic-optimism",
+   "title": "Apostolic Optimism",
+   "author": "john-henry-jowett",
+   "by": "J. H. Jowett",
+   "ref": "Romans 12:12",
+   "on": [
+    [
+     "ROM.12.12",
+     "ROM.12.12"
+    ]
+   ]
+  },
+  {
+   "slug": "are-you-born-again",
+   "title": "Are You Born Again?",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "John 3:3",
+   "on": [
+    [
+     "JHN.3.3",
+     "JHN.3.3"
+    ]
+   ]
+  },
+  {
+   "slug": "are-you-forgiven",
+   "title": "Are You Forgiven?",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "1 John 2:12",
+   "on": [
+    [
+     "1JN.2.12",
+     "1JN.2.12"
+    ]
+   ]
+  },
+  {
+   "slug": "as-thy-days-so-shall-thy-strength-be",
+   "title": "As Thy Days, So Shall Thy Strength Be",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Deuteronomy 33:25",
+   "on": [
+    [
+     "DEU.33.25",
+     "DEU.33.25"
+    ]
+   ]
+  },
+  {
+   "slug": "asking-in-christs-name",
+   "title": "Asking in Christ’s Name",
+   "author": "augustine-of-hippo",
+   "by": "Augustine of Hippo",
+   "ref": "John 16:24",
+   "on": [
+    [
+     "JHN.16.24",
+     "JHN.16.24"
+    ]
+   ]
+  },
+  {
+   "slug": "assurance-of-salvation",
+   "title": "Assurance of Salvation",
+   "author": "catherine-booth",
+   "by": "Catherine Booth",
+   "ref": "Romans 7:4",
+   "on": [
+    [
+     "ROM.7.4",
+     "ROM.7.4"
+    ]
+   ]
+  },
+  {
+   "slug": "at-the-bush",
+   "title": "At the Bush",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Deuteronomy 33:16",
+   "on": [
+    [
+     "DEU.33.16",
+     "DEU.33.16"
+    ]
+   ]
+  },
+  {
+   "slug": "be-filled-with-the-spirit",
+   "title": "Be Filled with the Spirit",
+   "author": "charles-finney",
+   "by": "Charles G. Finney",
+   "ref": "Ephesians 5:18",
+   "on": [
+    [
+     "EPH.5.18",
+     "EPH.5.18"
+    ]
+   ]
+  },
+  {
+   "slug": "behold-the-bridegroom-cometh",
+   "title": "Behold the Bridegroom Cometh!",
+   "author": "william-j-seymour",
+   "by": "William J. Seymour",
+   "ref": "Matthew 25:1-13",
+   "on": [
+    [
+     "MAT.25.1",
+     "MAT.25.13"
+    ]
+   ]
+  },
+  {
+   "slug": "behold-the-lamb-of-god",
+   "title": "Behold the Lamb of God",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "John 1:29",
+   "on": [
+    [
+     "JHN.1.29",
+     "JHN.1.29"
+    ]
+   ]
+  },
+  {
+   "slug": "believers-not-ashamed",
+   "title": "Believers Not Ashamed",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Romans 1:15-17",
+   "on": [
+    [
+     "ROM.1.15",
+     "ROM.1.17"
+    ]
+   ]
+  },
+  {
+   "slug": "bethany-and-its-feast",
+   "title": "Bethany and Its Feast",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "John 12:1-3",
+   "on": [
+    [
+     "JHN.12.1",
+     "JHN.12.3"
+    ]
+   ]
+  },
+  {
+   "slug": "bethlehem-and-its-good-news",
+   "title": "Bethlehem and Its Good News",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "John 1:14",
+   "on": [
+    [
+     "JHN.1.14",
+     "JHN.1.14"
+    ]
+   ]
+  },
+  {
+   "slug": "blessed-adversity",
+   "title": "Blessed Adversity",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "Psalm 23:6",
+   "on": [
+    [
+     "PSA.23.6",
+     "PSA.23.6"
+    ]
+   ]
+  },
+  {
+   "slug": "blessed-prosperity",
+   "title": "Blessed Prosperity",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "Psalm 1",
+   "on": [
+    [
+     "PSA.1.1",
+     "PSA.1.6"
+    ]
+   ]
+  },
+  {
+   "slug": "blessed-trust",
+   "title": "Blessed Trust",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 84:12",
+   "on": [
+    [
+     "PSA.84.13",
+     "PSA.84.13"
+    ]
+   ]
+  },
+  {
+   "slug": "blind-bartimeus",
+   "title": "Blind Bartimeus",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Mark 10:52",
+   "on": [
+    [
+     "MRK.10.52",
+     "MRK.10.52"
+    ]
+   ]
+  },
+  {
+   "slug": "bochim-or-the-cause-of-spiritual-failure",
+   "title": "Bochim, or the Cause of Spiritual Failure",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Judges 2:5",
+   "on": [
+    [
+     "JDG.2.5",
+     "JDG.2.5"
+    ]
+   ]
+  },
+  {
+   "slug": "brave-encouragements",
+   "title": "Brave Encouragements",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Haggai 2:1-9",
+   "on": [
+    [
+     "HAG.2.1",
+     "HAG.2.9"
+    ]
+   ]
+  },
+  {
+   "slug": "breaking-up-the-fallow-ground",
+   "title": "Breaking Up the Fallow Ground",
+   "author": "charles-finney",
+   "by": "Charles G. Finney",
+   "ref": "Hosea 10:12",
+   "on": [
+    [
+     "HOS.10.12",
+     "HOS.10.12"
+    ]
+   ]
+  },
+  {
+   "slug": "broken-before-the-throne",
+   "title": "Broken Before the Throne",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Exodus 33:18-23",
+   "on": [
+    [
+     "EXO.33.18",
+     "EXO.33.23"
+    ]
+   ]
+  },
+  {
+   "slug": "bunyans-last-sermon",
+   "title": "Bunyan’s Last Sermon",
+   "author": "john-bunyan",
+   "by": "John Bunyan",
+   "ref": "John 1:13",
+   "on": [
+    [
+     "JHN.1.13",
+     "JHN.1.13"
+    ]
+   ]
+  },
+  {
+   "slug": "burdens-and-gifts",
+   "title": "Burdens and Gifts",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Exodus 25:40",
+   "on": [
+    [
+     "EXO.25.40",
+     "EXO.25.40"
+    ]
+   ]
+  },
+  {
+   "slug": "caleb-a-different-spirit",
+   "title": "Caleb: A Different Spirit",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Numbers 14:24",
+   "on": [
+    [
+     "NUM.14.24",
+     "NUM.14.24"
+    ]
+   ]
+  },
+  {
+   "slug": "caleb-a-green-old-age",
+   "title": "Caleb—A Green Old Age",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Joshua 14:6-14",
+   "on": [
+    [
+     "JOS.14.6",
+     "JOS.14.14"
+    ]
+   ]
+  },
+  {
+   "slug": "catholic-spirit",
+   "title": "Catholic Spirit",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "2 Kings 10:15",
+   "on": [
+    [
+     "2KI.10.15",
+     "2KI.10.15"
+    ]
+   ]
+  },
+  {
+   "slug": "causes-of-backsliding",
+   "title": "Causes of Backsliding",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Proverbs 14:14",
+   "on": [
+    [
+     "PRO.14.14",
+     "PRO.14.14"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-all-in-all",
+   "title": "Christ All in All",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Colossians 3:11",
+   "on": [
+    [
+     "COL.3.11",
+     "COL.3.11"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-crucified",
+   "title": "Christ Crucified",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "1 Corinthians 1:23-24",
+   "on": [
+    [
+     "1CO.1.23",
+     "1CO.1.24"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-for-us",
+   "title": "Christ for Us",
+   "author": "frances-ridley-havergal",
+   "by": "Frances Ridley Havergal",
+   "ref": "Hosea 3:3",
+   "on": [
+    [
+     "HOS.3.3",
+     "HOS.3.3"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-in-the-covenant",
+   "title": "Christ in the Covenant",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Isaiah 49:8",
+   "on": [
+    [
+     "ISA.49.8",
+     "ISA.49.8"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-is-all",
+   "title": "Christ Is All",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "Colossians 3:11",
+   "on": [
+    [
+     "COL.3.11",
+     "COL.3.11"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-lifted-up",
+   "title": "Christ Lifted Up",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "John 12:32",
+   "on": [
+    [
+     "JHN.12.32",
+     "JHN.12.32"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-lives-in-me",
+   "title": "Christ Lives in Me",
+   "author": "elisabeth-elliot",
+   "by": "Elisabeth Elliot",
+   "ref": "Galatians 2:20",
+   "on": [
+    [
+     "GAL.2.20",
+     "GAL.2.20"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-precious-to-believers",
+   "title": "Christ Precious to Believers",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "1 Peter 2:7",
+   "on": [
+    [
+     "1PE.2.7",
+     "1PE.2.7"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-revealing-the-father",
+   "title": "Christ Revealing the Father",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:8-9",
+   "on": [
+    [
+     "JHN.14.8",
+     "JHN.14.9"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-the-believers-wisdom",
+   "title": "Christ the Believer’s Wisdom, Righteousness, Sanctification and Redemption",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "1 Corinthians 1:30",
+   "on": [
+    [
+     "1CO.1.30",
+     "1CO.1.30"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-the-cleanser",
+   "title": "Christ the Cleanser",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "John 13:10",
+   "on": [
+    [
+     "JHN.13.10",
+     "JHN.13.10"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-the-food-of-man",
+   "title": "Christ the Food of Man",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "John 6:52",
+   "on": [
+    [
+     "JHN.6.52",
+     "JHN.6.52"
+    ]
+   ]
+  },
+  {
+   "slug": "christ-the-healer-bonar",
+   "title": "Christ the Healer",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "Matthew 9:21",
+   "on": [
+    [
+     "MAT.9.21",
+     "MAT.9.21"
+    ]
+   ]
+  },
+  {
+   "slug": "christian-casuistry",
+   "title": "Christian Casuistry",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "1 Corinthians 7:18-24",
+   "on": [
+    [
+     "1CO.7.18",
+     "1CO.7.24"
+    ]
+   ]
+  },
+  {
+   "slug": "christian-charity",
+   "title": "Christian Charity",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Deuteronomy 15:7-11",
+   "on": [
+    [
+     "DEU.15.7",
+     "DEU.15.11"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-boundless-compassion",
+   "title": "Christ’s Boundless Compassion",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Matthew 14:14",
+   "on": [
+    [
+     "MAT.14.14",
+     "MAT.14.14"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-burial",
+   "title": "Christ’s Burial",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 19:40",
+   "on": [
+    [
+     "JHN.19.40",
+     "JHN.19.40"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-estimate-of-money",
+   "title": "Christ’s Estimate of Money",
+   "author": "andrew-murray",
+   "by": "Andrew Murray",
+   "ref": "Mark 12:41-44",
+   "on": [
+    [
+     "MRK.12.41",
+     "MRK.12.44"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-friends",
+   "title": "Christ’s Friends",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 15:14-17",
+   "on": [
+    [
+     "JHN.15.14",
+     "JHN.15.17"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-legacy-and-gift-of-peace",
+   "title": "Christ’s Legacy and Gift of Peace",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:27",
+   "on": [
+    [
+     "JHN.14.27",
+     "JHN.14.27"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-messages-to-the-church",
+   "title": "Christ’s Messages to the Church",
+   "author": "william-j-seymour",
+   "by": "William J. Seymour",
+   "ref": "Revelation 1:5-7; Revelation 2:1-7",
+   "on": [
+    [
+     "REV.1.5",
+     "REV.1.7"
+    ],
+    [
+     "REV.2.1",
+     "REV.2.7"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-peace",
+   "title": "Christ’s Peace",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 14:27",
+   "on": [
+    [
+     "JHN.14.27",
+     "JHN.14.27"
+    ]
+   ]
+  },
+  {
+   "slug": "christs-touch",
+   "title": "Christ’s Touch",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Mark 1:41",
+   "on": [
+    [
+     "MRK.1.41",
+     "MRK.1.41"
+    ]
+   ]
+  },
+  {
+   "slug": "come-and-welcome",
+   "title": "Come and Welcome",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Revelation 22:17",
+   "on": [
+    [
+     "REV.22.17",
+     "REV.22.17"
+    ]
+   ]
+  },
+  {
+   "slug": "come-thou-into-the-ark",
+   "title": "Come Thou and All Thy House into the Ark",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Genesis 7:1",
+   "on": [
+    [
+     "GEN.7.1",
+     "GEN.7.1"
+    ]
+   ]
+  },
+  {
+   "slug": "come-unto-him",
+   "title": "Come unto Him",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Matthew 11:28",
+   "on": [
+    [
+     "MAT.11.28",
+     "MAT.11.28"
+    ]
+   ]
+  },
+  {
+   "slug": "come-unto-me-and-i-will-give-you-rest",
+   "title": "Come unto Me, and I Will Give You Rest",
+   "author": "augustine-of-hippo",
+   "by": "Augustine of Hippo",
+   "ref": "Matthew 11:28-30",
+   "on": [
+    [
+     "MAT.11.28",
+     "MAT.11.30"
+    ]
+   ]
+  },
+  {
+   "slug": "comfort-for-the-desponding",
+   "title": "Comfort for the Desponding",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Job 29:2",
+   "on": [
+    [
+     "JOB.29.2",
+     "JOB.29.2"
+    ]
+   ]
+  },
+  {
+   "slug": "comfort-ye-my-people",
+   "title": "Comfort Ye My People",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Isaiah 40:1",
+   "on": [
+    [
+     "ISA.40.1",
+     "ISA.40.1"
+    ]
+   ]
+  },
+  {
+   "slug": "coming-to-the-king",
+   "title": "Coming to the King",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "1 Kings 10:13",
+   "on": [
+    [
+     "1KI.10.13",
+     "1KI.10.13"
+    ]
+   ]
+  },
+  {
+   "slug": "compel-them-to-come-in",
+   "title": "Compel Them to Come In",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Luke 14:23",
+   "on": [
+    [
+     "LUK.14.23",
+     "LUK.14.23"
+    ]
+   ]
+  },
+  {
+   "slug": "concerning-lowliness-of-mind",
+   "title": "Concerning Lowliness of Mind",
+   "author": "john-chrysostom",
+   "by": "John Chrysostom",
+   "ref": "Philippians 1:18",
+   "on": [
+    [
+     "PHP.1.18",
+     "PHP.1.18"
+    ]
+   ]
+  },
+  {
+   "slug": "consecrated-to-consecrate",
+   "title": "Consecrated to Consecrate",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 17:19",
+   "on": [
+    [
+     "JHN.17.19",
+     "JHN.17.19"
+    ]
+   ]
+  },
+  {
+   "slug": "consolation-in-christ",
+   "title": "Consolation in Christ",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Philippians 2:1",
+   "on": [
+    [
+     "PHP.2.1",
+     "PHP.2.1"
+    ]
+   ]
+  },
+  {
+   "slug": "consolation-in-the-furnace",
+   "title": "Consolation in the Furnace",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Daniel 3:25",
+   "on": [
+    [
+     "DAN.3.25",
+     "DAN.3.25"
+    ]
+   ]
+  },
+  {
+   "slug": "consolation-proportionate-to-spiritual-sufferings",
+   "title": "Consolation Proportionate to Spiritual Sufferings",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "2 Corinthians 1:5",
+   "on": [
+    [
+     "2CO.1.5",
+     "2CO.1.5"
+    ]
+   ]
+  },
+  {
+   "slug": "continual-sunshine",
+   "title": "Continual Sunshine",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 89:15",
+   "on": [
+    [
+     "PSA.89.16",
+     "PSA.89.16"
+    ]
+   ]
+  },
+  {
+   "slug": "curiosity-a-temptation-to-sin",
+   "title": "Curiosity a Temptation to Sin",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Proverbs 4:14-15",
+   "on": [
+    [
+     "PRO.4.14",
+     "PRO.4.15"
+    ]
+   ]
+  },
+  {
+   "slug": "dealing-with-doubt",
+   "title": "Dealing with Doubt",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "John 20:27",
+   "on": [
+    [
+     "JHN.20.27",
+     "JHN.20.27"
+    ]
+   ]
+  },
+  {
+   "slug": "deaths-duel",
+   "title": "Death’s Duel",
+   "author": "john-donne",
+   "by": "John Donne",
+   "ref": "Psalm 68:20",
+   "on": [
+    [
+     "PSA.68.21",
+     "PSA.68.21"
+    ]
+   ]
+  },
+  {
+   "slug": "divine-calls",
+   "title": "Divine Calls",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "1 Samuel 3:10",
+   "on": [
+    [
+     "1SA.3.10",
+     "1SA.3.10"
+    ]
+   ]
+  },
+  {
+   "slug": "do-you-pray",
+   "title": "Do You Pray?",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "Luke 18:1",
+   "on": [
+    [
+     "LUK.18.1",
+     "LUK.18.1"
+    ]
+   ]
+  },
+  {
+   "slug": "doing-glory-to-god-in-pursuits-of-the-world",
+   "title": "Doing Glory to God in Pursuits of the World",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "1 Corinthians 10:31",
+   "on": [
+    [
+     "1CO.10.31",
+     "1CO.10.31"
+    ]
+   ]
+  },
+  {
+   "slug": "drinking-the-cup",
+   "title": "Drinking the Cup",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 18:1-14",
+   "on": [
+    [
+     "JHN.18.1",
+     "JHN.18.14"
+    ]
+   ]
+  },
+  {
+   "slug": "eight-i-wills-of-christ",
+   "title": "Eight “I Wills” of Christ",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Matthew 11:28",
+   "on": [
+    [
+     "MAT.11.28",
+     "MAT.11.28"
+    ]
+   ]
+  },
+  {
+   "slug": "electing-love",
+   "title": "Electing Love",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "John 15:16",
+   "on": [
+    [
+     "JHN.15.16",
+     "JHN.15.16"
+    ]
+   ]
+  },
+  {
+   "slug": "elijahs-weakness-and-its-cure",
+   "title": "Elijah’s Weakness, and Its Cure",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "1 Kings 19:1-18",
+   "on": [
+    [
+     "1KI.19.1",
+     "1KI.19.18"
+    ]
+   ]
+  },
+  {
+   "slug": "endurance-of-the-worlds-censure",
+   "title": "Endurance of the World’s Censure",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Ezekiel 2:6",
+   "on": [
+    [
+     "EZK.2.6",
+     "EZK.2.6"
+    ]
+   ]
+  },
+  {
+   "slug": "enduring-persecution-for-christ",
+   "title": "Enduring Persecution for Christ",
+   "author": "john-calvin",
+   "by": "John Calvin",
+   "ref": "Hebrews 13:13",
+   "on": [
+    [
+     "HEB.13.13",
+     "HEB.13.13"
+    ]
+   ]
+  },
+  {
+   "slug": "every-mans-need-of-a-refuge",
+   "title": "Every Man’s Need of a Refuge",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Isaiah 32:2",
+   "on": [
+    [
+     "ISA.32.2",
+     "ISA.32.2"
+    ]
+   ]
+  },
+  {
+   "slug": "excuses",
+   "title": "Excuses",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Luke 14:18",
+   "on": [
+    [
+     "LUK.14.18",
+     "LUK.14.18"
+    ]
+   ]
+  },
+  {
+   "slug": "experience",
+   "title": "Experience",
+   "author": "alexander-whyte",
+   "by": "Alexander Whyte",
+   "ref": "Romans 5:4",
+   "on": [
+    [
+     "ROM.5.4",
+     "ROM.5.4"
+    ]
+   ]
+  },
+  {
+   "slug": "faith-as-confidence-in-god",
+   "title": "Faith, as Confidence in God",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "John 14:13-14; 1 John 5:14",
+   "on": [
+    [
+     "JHN.14.13",
+     "JHN.14.14"
+    ],
+    [
+     "1JN.5.14",
+     "1JN.5.14"
+    ]
+   ]
+  },
+  {
+   "slug": "faith-in-an-unseen-christ",
+   "title": "Faith in an Unseen Christ",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "John 20:29",
+   "on": [
+    [
+     "JHN.20.29",
+     "JHN.20.29"
+    ]
+   ]
+  },
+  {
+   "slug": "faith",
+   "title": "Faith",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Hebrews 11:6",
+   "on": [
+    [
+     "HEB.11.6",
+     "HEB.11.6"
+    ]
+   ]
+  },
+  {
+   "slug": "fall-and-recovery-of-man",
+   "title": "Fall and Recovery of Man",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Romans 5:15",
+   "on": [
+    [
+     "ROM.5.15",
+     "ROM.5.15"
+    ]
+   ]
+  },
+  {
+   "slug": "fear-not",
+   "title": "Fear Not",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Isaiah 41:14",
+   "on": [
+    [
+     "ISA.41.14",
+     "ISA.41.14"
+    ]
+   ]
+  },
+  {
+   "slug": "filled-with-the-spirit",
+   "title": "Filled with the Spirit",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Ephesians 5:18",
+   "on": [
+    [
+     "EPH.5.18",
+     "EPH.5.18"
+    ]
+   ]
+  },
+  {
+   "slug": "finished-redemption",
+   "title": "Finished Redemption",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "John 19:30",
+   "on": [
+    [
+     "JHN.19.30",
+     "JHN.19.30"
+    ]
+   ]
+  },
+  {
+   "slug": "first-an-address-to-boys",
+   "title": "First! An Address to Boys",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "Matthew 6:33",
+   "on": [
+    [
+     "MAT.6.33",
+     "MAT.6.33"
+    ]
+   ]
+  },
+  {
+   "slug": "found-wanting",
+   "title": "Found Wanting",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Daniel 5:25-27",
+   "on": [
+    [
+     "DAN.5.25",
+     "DAN.5.27"
+    ]
+   ]
+  },
+  {
+   "slug": "four-reasons-we-need-revival-in-north-america",
+   "title": "Four Reasons We Need Revival in North America",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Exodus 3:1-6",
+   "on": [
+    [
+     "EXO.3.1",
+     "EXO.3.6"
+    ]
+   ]
+  },
+  {
+   "slug": "free-grace",
+   "title": "Free Grace",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Ezekiel 36:32",
+   "on": [
+    [
+     "EZK.36.32",
+     "EZK.36.32"
+    ]
+   ]
+  },
+  {
+   "slug": "from-strength-to-strength",
+   "title": "From Strength to Strength",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Psalm 84:7",
+   "on": [
+    [
+     "PSA.84.8",
+     "PSA.84.8"
+    ]
+   ]
+  },
+  {
+   "slug": "gideon-or-the-strength-of-weakness",
+   "title": "Gideon, or the Strength of Weakness",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "1 Corinthians 1:27-29",
+   "on": [
+    [
+     "1CO.1.27",
+     "1CO.1.29"
+    ]
+   ]
+  },
+  {
+   "slug": "gifts-of-the-spirit",
+   "title": "Gifts of the Spirit",
+   "author": "william-j-seymour",
+   "by": "William J. Seymour",
+   "ref": "1 Corinthians 12:1",
+   "on": [
+    [
+     "1CO.12.1",
+     "1CO.12.1"
+    ]
+   ]
+  },
+  {
+   "slug": "glory-of-his-inheritance",
+   "title": "The Glory of His Inheritance",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Ephesians 1:15-18",
+   "on": [
+    [
+     "EPH.1.15",
+     "EPH.1.18"
+    ]
+   ]
+  },
+  {
+   "slug": "god-glorified-in-mans-dependence",
+   "title": "God Glorified in Man’s Dependence",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "1 Corinthians 1:29-31",
+   "on": [
+    [
+     "1CO.1.29",
+     "1CO.1.31"
+    ]
+   ]
+  },
+  {
+   "slug": "god-is-our-refuge-and-strength",
+   "title": "God Is Our Refuge and Strength",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Psalm 46:1",
+   "on": [
+    [
+     "PSA.46.2",
+     "PSA.46.2"
+    ]
+   ]
+  },
+  {
+   "slug": "god-or-mammon",
+   "title": "God or Mammon",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Matthew 6:19-24",
+   "on": [
+    [
+     "MAT.6.19",
+     "MAT.6.24"
+    ]
+   ]
+  },
+  {
+   "slug": "god-will-have-all-men-to-be-saved",
+   "title": "God Will Have All Men to Be Saved",
+   "author": "john-calvin",
+   "by": "John Calvin",
+   "ref": "1 Timothy 2:3-5",
+   "on": [
+    [
+     "1TI.2.3",
+     "1TI.2.5"
+    ]
+   ]
+  },
+  {
+   "slug": "gods-best-is-himself",
+   "title": "God’s Best Is Himself",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Numbers 18:20",
+   "on": [
+    [
+     "NUM.18.20",
+     "NUM.18.20"
+    ]
+   ]
+  },
+  {
+   "slug": "gods-love-for-a-sinning-world",
+   "title": "God’s Love for a Sinning World",
+   "author": "charles-finney",
+   "by": "Charles G. Finney",
+   "ref": "John 3:16",
+   "on": [
+    [
+     "JHN.3.16",
+     "JHN.3.16"
+    ]
+   ]
+  },
+  {
+   "slug": "gods-requirements-and-gods-gift",
+   "title": "God’s Requirements and God’s Gift",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Micah 6:8",
+   "on": [
+    [
+     "MIC.6.8",
+     "MIC.6.8"
+    ]
+   ]
+  },
+  {
+   "slug": "going-to-the-father",
+   "title": "Going to the Father",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "John 14:12",
+   "on": [
+    [
+     "JHN.14.12",
+     "JHN.14.12"
+    ]
+   ]
+  },
+  {
+   "slug": "good-tidings-of-great-joy",
+   "title": "Good Tidings of Great Joy",
+   "author": "lancelot-andrewes",
+   "by": "Lancelot Andrewes",
+   "ref": "Luke 2:10-11",
+   "on": [
+    [
+     "LUK.2.10",
+     "LUK.2.11"
+    ]
+   ]
+  },
+  {
+   "slug": "grace-abounding",
+   "title": "Grace Abounding",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Romans 5:20",
+   "on": [
+    [
+     "ROM.5.20",
+     "ROM.5.20"
+    ]
+   ]
+  },
+  {
+   "slug": "grace-and-truth",
+   "title": "Grace and Truth",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 1:17",
+   "on": [
+    [
+     "JHN.1.17",
+     "JHN.1.17"
+    ]
+   ]
+  },
+  {
+   "slug": "gratitude-not-a-sordid-affection",
+   "title": "Gratitude, Not a Sordid Affection",
+   "author": "thomas-chalmers",
+   "by": "Thomas Chalmers",
+   "ref": "1 John 4:19",
+   "on": [
+    [
+     "1JN.4.19",
+     "1JN.4.19"
+    ]
+   ]
+  },
+  {
+   "slug": "grieve-not-the-holy-spirit",
+   "title": "Grieve Not the Holy Spirit",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Ephesians 4:30",
+   "on": [
+    [
+     "EPH.4.30",
+     "EPH.4.30"
+    ]
+   ]
+  },
+  {
+   "slug": "guard-the-fire",
+   "title": "Guard the Fire",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "2 Timothy 1:6-7",
+   "on": [
+    [
+     "2TI.1.6",
+     "2TI.1.7"
+    ]
+   ]
+  },
+  {
+   "slug": "guard-the-gift",
+   "title": "Guard the Gift",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Isaiah 40:28-31",
+   "on": [
+    [
+     "ISA.40.28",
+     "ISA.40.31"
+    ]
+   ]
+  },
+  {
+   "slug": "guard-the-truth",
+   "title": "Guard the Truth",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Acts 20:17-32",
+   "on": [
+    [
+     "ACT.20.17",
+     "ACT.20.32"
+    ]
+   ]
+  },
+  {
+   "slug": "he-must-increase",
+   "title": "He Must Increase",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "John 3:30",
+   "on": [
+    [
+     "JHN.3.30",
+     "JHN.3.30"
+    ]
+   ]
+  },
+  {
+   "slug": "he-was-despised",
+   "title": "He Was Despised",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Isaiah 53:3",
+   "on": [
+    [
+     "ISA.53.3",
+     "ISA.53.3"
+    ]
+   ]
+  },
+  {
+   "slug": "healing-for-the-wounded",
+   "title": "Healing for the Wounded",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Psalm 147:3",
+   "on": [
+    [
+     "PSA.147.3",
+     "PSA.147.3"
+    ]
+   ]
+  },
+  {
+   "slug": "hearts-set-on-pilgrimage",
+   "title": "Hearts Set on Pilgrimage",
+   "author": "elisabeth-elliot",
+   "by": "Elisabeth Elliot",
+   "ref": "Psalm 84:5",
+   "on": [
+    [
+     "PSA.84.6",
+     "PSA.84.6"
+    ]
+   ]
+  },
+  {
+   "slug": "heaven-delayed-but-guaranteed",
+   "title": "Heaven Delayed, but Guaranteed",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 13:36",
+   "on": [
+    [
+     "JHN.13.36",
+     "JHN.13.36"
+    ]
+   ]
+  },
+  {
+   "slug": "heavenly-rest",
+   "title": "Heavenly Rest",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Hebrews 4:9",
+   "on": [
+    [
+     "HEB.4.9",
+     "HEB.4.9"
+    ]
+   ]
+  },
+  {
+   "slug": "heroes-and-cowards",
+   "title": "Heroes and Cowards",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Proverbs 29:25",
+   "on": [
+    [
+     "PRO.29.25",
+     "PRO.29.25"
+    ]
+   ]
+  },
+  {
+   "slug": "heroic-faith",
+   "title": "Heroic Faith",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Ezra 8:22-23",
+   "on": [
+    [
+     "EZR.8.22",
+     "EZR.8.23"
+    ]
+   ]
+  },
+  {
+   "slug": "hid-in-light",
+   "title": "Hid in Light",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 31:20",
+   "on": [
+    [
+     "PSA.31.21",
+     "PSA.31.21"
+    ]
+   ]
+  },
+  {
+   "slug": "himself",
+   "title": "Himself",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Colossians 1:27",
+   "on": [
+    [
+     "COL.1.27",
+     "COL.1.27"
+    ]
+   ]
+  },
+  {
+   "slug": "holding-fast-and-held-fast",
+   "title": "Holding Fast and Held Fast",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "2 Chronicles 20:20",
+   "on": [
+    [
+     "2CH.20.20",
+     "2CH.20.20"
+    ]
+   ]
+  },
+  {
+   "slug": "homily-ii-on-the-statues",
+   "title": "Homily II on the Statues",
+   "author": "john-chrysostom",
+   "by": "John Chrysostom",
+   "ref": "1 Timothy 6:17",
+   "on": [
+    [
+     "1TI.6.17",
+     "1TI.6.17"
+    ]
+   ]
+  },
+  {
+   "slug": "homily-on-the-paralytic",
+   "title": "Homily on the Paralytic Let Down Through the Roof",
+   "author": "john-chrysostom",
+   "by": "John Chrysostom",
+   "ref": "John 5:1-15",
+   "on": [
+    [
+     "JHN.5.1",
+     "JHN.5.15"
+    ]
+   ]
+  },
+  {
+   "slug": "how-it-fared-with-peter",
+   "title": "How It Fared with Peter",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 18:16",
+   "on": [
+    [
+     "JHN.18.16",
+     "JHN.18.16"
+    ]
+   ]
+  },
+  {
+   "slug": "how-many-loaves-have-ye",
+   "title": "How Many Loaves Have Ye?",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Matthew 15:34",
+   "on": [
+    [
+     "MAT.15.34",
+     "MAT.15.34"
+    ]
+   ]
+  },
+  {
+   "slug": "how-to-abide",
+   "title": "How to Abide",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "1 John 2:28",
+   "on": [
+    [
+     "1JN.2.28",
+     "1JN.2.28"
+    ]
+   ]
+  },
+  {
+   "slug": "how-to-cultivate-the-holy-spirits-companionship",
+   "title": "How to Cultivate the Holy Spirit’s Companionship",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "John 14:16-17",
+   "on": [
+    [
+     "JHN.14.16",
+     "JHN.14.17"
+    ]
+   ]
+  },
+  {
+   "slug": "how-to-grow-in-grace",
+   "title": "How to Grow in Grace",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "2 Peter 3:18",
+   "on": [
+    [
+     "2PE.3.18",
+     "2PE.3.18"
+    ]
+   ]
+  },
+  {
+   "slug": "how-to-say-thank-you",
+   "title": "How to Say ‘Thank You’",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Philippians 4:10-14",
+   "on": [
+    [
+     "PHP.4.10",
+     "PHP.4.14"
+    ]
+   ]
+  },
+  {
+   "slug": "how-to-secure-more-and-better-prayer",
+   "title": "How to Secure More and Better Prayer",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:16",
+   "on": [
+    [
+     "JHN.14.16",
+     "JHN.14.16"
+    ]
+   ]
+  },
+  {
+   "slug": "how-to-work-for-god-with-success",
+   "title": "How to Work for God with Success",
+   "author": "catherine-booth",
+   "by": "Catherine Booth",
+   "ref": "Matthew 21:28",
+   "on": [
+    [
+     "MAT.21.28",
+     "MAT.21.28"
+    ]
+   ]
+  },
+  {
+   "slug": "humility",
+   "title": "Humility",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Matthew 11:29",
+   "on": [
+    [
+     "MAT.11.29",
+     "MAT.11.29"
+    ]
+   ]
+  },
+  {
+   "slug": "i-am-crucified-with-christ",
+   "title": "I Am Crucified with Christ",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Galatians 2:20",
+   "on": [
+    [
+     "GAL.2.20",
+     "GAL.2.20"
+    ]
+   ]
+  },
+  {
+   "slug": "i-keep-a-quiet-heart",
+   "title": "I Keep a Quiet Heart",
+   "author": "elisabeth-elliot",
+   "by": "Elisabeth Elliot",
+   "ref": "Psalm 131:2",
+   "on": [
+    [
+     "PSA.131.2",
+     "PSA.131.2"
+    ]
+   ]
+  },
+  {
+   "slug": "i-know-that-my-redeemer-liveth",
+   "title": "I Know That My Redeemer Liveth",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Job 19:25-26",
+   "on": [
+    [
+     "JOB.19.25",
+     "JOB.19.26"
+    ]
+   ]
+  },
+  {
+   "slug": "if-god-be-for-us",
+   "title": "If God Be for Us",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Romans 8:31",
+   "on": [
+    [
+     "ROM.8.31",
+     "ROM.8.31"
+    ]
+   ]
+  },
+  {
+   "slug": "ignorance-of-evil",
+   "title": "Ignorance of Evil",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Genesis 3:22",
+   "on": [
+    [
+     "GEN.3.22",
+     "GEN.3.22"
+    ]
+   ]
+  },
+  {
+   "slug": "ill-temper",
+   "title": "Ill-Temper",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "Luke 15:28",
+   "on": [
+    [
+     "LUK.15.28",
+     "LUK.15.28"
+    ]
+   ]
+  },
+  {
+   "slug": "in-everything-by-prayer",
+   "title": "In Everything by Prayer",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Philippians 4:6",
+   "on": [
+    [
+     "PHP.4.6",
+     "PHP.4.6"
+    ]
+   ]
+  },
+  {
+   "slug": "influences-of-the-holy-spirit",
+   "title": "Influences of the Holy Spirit",
+   "author": "henry-parry-liddon",
+   "by": "H. P. Liddon",
+   "ref": "John 3:8",
+   "on": [
+    [
+     "JHN.3.8",
+     "JHN.3.8"
+    ]
+   ]
+  },
+  {
+   "slug": "intercession-every-christians-duty",
+   "title": "Intercession Every Christian’s Duty",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "1 Thessalonians 5:25",
+   "on": [
+    [
+     "1TH.5.25",
+     "1TH.5.25"
+    ]
+   ]
+  },
+  {
+   "slug": "into-thy-hands",
+   "title": "Into Thy Hands",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 31:5",
+   "on": [
+    [
+     "PSA.31.6",
+     "PSA.31.6"
+    ]
+   ]
+  },
+  {
+   "slug": "inward-witness-to-the-truth-of-the-gospel",
+   "title": "Inward Witness to the Truth of the Gospel",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Psalm 119:99-100",
+   "on": [
+    [
+     "PSA.119.99",
+     "PSA.119.100"
+    ]
+   ]
+  },
+  {
+   "slug": "it-is-the-lord",
+   "title": "It Is the Lord!",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 21:7",
+   "on": [
+    [
+     "JHN.21.7",
+     "JHN.21.7"
+    ]
+   ]
+  },
+  {
+   "slug": "jehovah-jireh",
+   "title": "Jehovah-Jireh",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Genesis 22:14",
+   "on": [
+    [
+     "GEN.22.14",
+     "GEN.22.14"
+    ]
+   ]
+  },
+  {
+   "slug": "jephthah-or-the-faith-that-leads-to-faithfulness",
+   "title": "Jephthah, or the Faith That Leads to Faithfulness",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Judges 11:30-36",
+   "on": [
+    [
+     "JDG.11.30",
+     "JDG.11.36"
+    ]
+   ]
+  },
+  {
+   "slug": "jeremiah-a-lesson-for-the-disappointed",
+   "title": "Jeremiah, a Lesson for the Disappointed",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Jeremiah 1:8",
+   "on": [
+    [
+     "JER.1.8",
+     "JER.1.8"
+    ]
+   ]
+  },
+  {
+   "slug": "jesus-on-prayer",
+   "title": "Jesus on Prayer",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Matthew 6:5-8",
+   "on": [
+    [
+     "MAT.6.5",
+     "MAT.6.8"
+    ]
+   ]
+  },
+  {
+   "slug": "josiah-a-pattern-for-the-ignorant",
+   "title": "Josiah, a Pattern for the Ignorant",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "2 Kings 22:19-20",
+   "on": [
+    [
+     "2KI.22.19",
+     "2KI.22.20"
+    ]
+   ]
+  },
+  {
+   "slug": "joy-and-peace-in-believing",
+   "title": "Joy and Peace in Believing",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Romans 15:13",
+   "on": [
+    [
+     "ROM.15.13",
+     "ROM.15.13"
+    ]
+   ]
+  },
+  {
+   "slug": "justification-by-faith",
+   "title": "Justification by Faith",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Romans 4:5",
+   "on": [
+    [
+     "ROM.4.5",
+     "ROM.4.5"
+    ]
+   ]
+  },
+  {
+   "slug": "justification-by-grace",
+   "title": "Justification by Grace",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Romans 3:24",
+   "on": [
+    [
+     "ROM.3.24",
+     "ROM.3.24"
+    ]
+   ]
+  },
+  {
+   "slug": "keeping-and-kept",
+   "title": "Keeping and Kept",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Proverbs 4:23",
+   "on": [
+    [
+     "PRO.4.23",
+     "PRO.4.23"
+    ]
+   ]
+  },
+  {
+   "slug": "let-us-have-peace",
+   "title": "Let Us Have Peace",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Romans 5:1",
+   "on": [
+    [
+     "ROM.5.1",
+     "ROM.5.1"
+    ]
+   ]
+  },
+  {
+   "slug": "letter-to-one-seeking-the-holy-ghost",
+   "title": "Letter to One Seeking the Holy Ghost",
+   "author": "william-j-seymour",
+   "by": "William J. Seymour",
+   "ref": "Matthew 5:6",
+   "on": [
+    [
+     "MAT.5.6",
+     "MAT.5.6"
+    ]
+   ]
+  },
+  {
+   "slug": "living-or-dead",
+   "title": "Living or Dead?",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "Ephesians 2:1",
+   "on": [
+    [
+     "EPH.2.1",
+     "EPH.2.1"
+    ]
+   ]
+  },
+  {
+   "slug": "looking-at-the-unseen",
+   "title": "Looking at the Unseen",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "2 Corinthians 4:18",
+   "on": [
+    [
+     "2CO.4.18",
+     "2CO.4.18"
+    ]
+   ]
+  },
+  {
+   "slug": "looking-to-the-hills",
+   "title": "Looking to the Hills",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 121:1-2",
+   "on": [
+    [
+     "PSA.121.1",
+     "PSA.121.2"
+    ]
+   ]
+  },
+  {
+   "slug": "looking-unto-jesus",
+   "title": "Looking Unto Jesus",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Psalm 34:5",
+   "on": [
+    [
+     "PSA.34.6",
+     "PSA.34.6"
+    ]
+   ]
+  },
+  {
+   "slug": "lord-remember-me",
+   "title": "The Dying Thief",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Luke 23:42",
+   "on": [
+    [
+     "LUK.23.42",
+     "LUK.23.42"
+    ]
+   ]
+  },
+  {
+   "slug": "loves-logic",
+   "title": "Love’s Logic",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "1 John 4:19",
+   "on": [
+    [
+     "1JN.4.19",
+     "1JN.4.19"
+    ]
+   ]
+  },
+  {
+   "slug": "lovest-thou-me",
+   "title": "Lovest Thou Me?",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "John 21:15-17",
+   "on": [
+    [
+     "JHN.21.15",
+     "JHN.21.17"
+    ]
+   ]
+  },
+  {
+   "slug": "making-light-of-christ",
+   "title": "The Nature and Danger of Making Light of Christ",
+   "author": "samuel-davies",
+   "by": "Samuel Davies",
+   "ref": "Matthew 22:5",
+   "on": [
+    [
+     "MAT.22.5",
+     "MAT.22.5"
+    ]
+   ]
+  },
+  {
+   "slug": "many-mansions",
+   "title": "Many Mansions",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 14:2",
+   "on": [
+    [
+     "JHN.14.2",
+     "JHN.14.2"
+    ]
+   ]
+  },
+  {
+   "slug": "marks-of-a-true-conversion",
+   "title": "Marks of a True Conversion",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Matthew 18:3",
+   "on": [
+    [
+     "MAT.18.3",
+     "MAT.18.3"
+    ]
+   ]
+  },
+  {
+   "slug": "martha-and-mary-the-one-thing-needful",
+   "title": "Martha and Mary: The One Thing Needful",
+   "author": "augustine-of-hippo",
+   "by": "Augustine of Hippo",
+   "ref": "Luke 10:38-42",
+   "on": [
+    [
+     "LUK.10.38",
+     "LUK.10.42"
+    ]
+   ]
+  },
+  {
+   "slug": "martha-and-mary",
+   "title": "Martha and Mary",
+   "author": "augustine-of-hippo",
+   "by": "Augustine of Hippo",
+   "ref": "Luke 10:38-42",
+   "on": [
+    [
+     "LUK.10.38",
+     "LUK.10.42"
+    ]
+   ]
+  },
+  {
+   "slug": "mary-of-bethany",
+   "title": "Mary of Bethany",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "John 11:32-35",
+   "on": [
+    [
+     "JHN.11.32",
+     "JHN.11.35"
+    ]
+   ]
+  },
+  {
+   "slug": "messiah-suffering-and-wounded-for-us",
+   "title": "Messiah Suffering and Wounded for Us",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Isaiah 53:4-5",
+   "on": [
+    [
+     "ISA.53.4",
+     "ISA.53.5"
+    ]
+   ]
+  },
+  {
+   "slug": "messiahs-easy-yoke",
+   "title": "Messiah’s Easy Yoke",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Matthew 11:29-30",
+   "on": [
+    [
+     "MAT.11.29",
+     "MAT.11.30"
+    ]
+   ]
+  },
+  {
+   "slug": "miracles-no-remedy-for-unbelief",
+   "title": "Miracles No Remedy for Unbelief",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Numbers 14:11",
+   "on": [
+    [
+     "NUM.14.11",
+     "NUM.14.11"
+    ]
+   ]
+  },
+  {
+   "slug": "more-than-conquerors",
+   "title": "More Than Conquerors",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Romans 8:37",
+   "on": [
+    [
+     "ROM.8.37",
+     "ROM.8.37"
+    ]
+   ]
+  },
+  {
+   "slug": "mr-fearing-comforted",
+   "title": "Mr. Fearing Comforted",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Matthew 14:31",
+   "on": [
+    [
+     "MAT.14.31",
+     "MAT.14.31"
+    ]
+   ]
+  },
+  {
+   "slug": "naaman-the-syrian",
+   "title": "Naaman the Syrian",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "2 Kings 5",
+   "on": [
+    [
+     "2KI.5.1",
+     "2KI.5.27"
+    ]
+   ]
+  },
+  {
+   "slug": "obedience-to-god-the-way-to-faith-in-christ",
+   "title": "Obedience to God the Way to Faith in Christ",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Mark 12:34",
+   "on": [
+    [
+     "MRK.12.34",
+     "MRK.12.34"
+    ]
+   ]
+  },
+  {
+   "slug": "of-christs-resurrection",
+   "title": "Of Christ’s Resurrection",
+   "author": "martin-luther",
+   "by": "Martin Luther",
+   "ref": "Mark 16:1-8",
+   "on": [
+    [
+     "MRK.16.1",
+     "MRK.16.8"
+    ]
+   ]
+  },
+  {
+   "slug": "on-the-feast-of-the-epiphany",
+   "title": "On the Feast of the Epiphany",
+   "author": "leo-the-great",
+   "by": "Leo the Great",
+   "ref": "Matthew 2:1-12",
+   "on": [
+    [
+     "MAT.2.1",
+     "MAT.2.12"
+    ]
+   ]
+  },
+  {
+   "slug": "on-the-holy-theophany",
+   "title": "On the Holy Theophany",
+   "author": "hippolytus-of-rome",
+   "by": "Hippolytus of Rome",
+   "ref": "Matthew 3:13-17",
+   "on": [
+    [
+     "MAT.3.13",
+     "MAT.3.17"
+    ]
+   ]
+  },
+  {
+   "slug": "on-the-incarnation-of-christ",
+   "title": "On the Incarnation of Christ",
+   "author": "bernard-of-clairvaux",
+   "by": "Bernard of Clairvaux",
+   "ref": "Song of Solomon 1:2",
+   "on": [
+    [
+     "SNG.1.2",
+     "SNG.1.2"
+    ]
+   ]
+  },
+  {
+   "slug": "on-the-kiss-of-the-lords-feet",
+   "title": "On the Kiss of the Lord’s Feet",
+   "author": "bernard-of-clairvaux",
+   "by": "Bernard of Clairvaux",
+   "ref": "Song of Solomon 1:2",
+   "on": [
+    [
+     "SNG.1.2",
+     "SNG.1.2"
+    ]
+   ]
+  },
+  {
+   "slug": "on-the-love-of-the-spouse",
+   "title": "On the Love of the Spouse",
+   "author": "bernard-of-clairvaux",
+   "by": "Bernard of Clairvaux",
+   "ref": "Song of Solomon 1:2",
+   "on": [
+    [
+     "SNG.1.2",
+     "SNG.1.2"
+    ]
+   ]
+  },
+  {
+   "slug": "on-the-title-of-the-song-of-songs",
+   "title": "On the Title of the Song of Songs",
+   "author": "bernard-of-clairvaux",
+   "by": "Bernard of Clairvaux",
+   "ref": "Song of Solomon 1:1",
+   "on": [
+    [
+     "SNG.1.1",
+     "SNG.1.1"
+    ]
+   ]
+  },
+  {
+   "slug": "on-the-transfiguration",
+   "title": "On the Transfiguration",
+   "author": "leo-the-great",
+   "by": "Leo the Great",
+   "ref": "Matthew 17:1-13",
+   "on": [
+    [
+     "MAT.17.1",
+     "MAT.17.13"
+    ]
+   ]
+  },
+  {
+   "slug": "one-antidote-for-many-ills",
+   "title": "One Antidote for Many Ills",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Psalm 80:19",
+   "on": [
+    [
+     "PSA.80.20",
+     "PSA.80.20"
+    ]
+   ]
+  },
+  {
+   "slug": "one-word-gospel",
+   "title": "One Word—“Gospel”",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "1 Corinthians 15:1",
+   "on": [
+    [
+     "1CO.15.1",
+     "1CO.15.1"
+    ]
+   ]
+  },
+  {
+   "slug": "only-one-way",
+   "title": "Only One Way",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "Acts 4:12",
+   "on": [
+    [
+     "ACT.4.12",
+     "ACT.4.12"
+    ]
+   ]
+  },
+  {
+   "slug": "order-and-argument-in-prayer",
+   "title": "Order and Argument in Prayer",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Job 23:3,4",
+   "on": [
+    [
+     "JOB.23.3",
+     "JOB.23.3"
+    ]
+   ]
+  },
+  {
+   "slug": "our-ally",
+   "title": "Our Ally",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 15:26-27",
+   "on": [
+    [
+     "JHN.15.26",
+     "JHN.15.27"
+    ]
+   ]
+  },
+  {
+   "slug": "our-duty-to-israel",
+   "title": "Our Duty to Israel",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Romans 1:16",
+   "on": [
+    [
+     "ROM.1.16",
+     "ROM.1.16"
+    ]
+   ]
+  },
+  {
+   "slug": "our-kinsman-redeemer",
+   "title": "Our Kinsman Redeemer",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Isaiah 54:5",
+   "on": [
+    [
+     "ISA.54.5",
+     "ISA.54.5"
+    ]
+   ]
+  },
+  {
+   "slug": "our-knocking",
+   "title": "Our Knocking",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Matthew 7:7",
+   "on": [
+    [
+     "MAT.7.7",
+     "MAT.7.7"
+    ]
+   ]
+  },
+  {
+   "slug": "our-strong-city",
+   "title": "Our Strong City",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 26:1-2",
+   "on": [
+    [
+     "ISA.26.1",
+     "ISA.26.2"
+    ]
+   ]
+  },
+  {
+   "slug": "pardon-for-the-greatest-sinners",
+   "title": "Pardon for the Greatest Sinners",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Psalm 25:11",
+   "on": [
+    [
+     "PSA.25.11",
+     "PSA.25.11"
+    ]
+   ]
+  },
+  {
+   "slug": "pauls-first-prayer",
+   "title": "Paul’s First Prayer",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Acts 9:11",
+   "on": [
+    [
+     "ACT.9.11",
+     "ACT.9.11"
+    ]
+   ]
+  },
+  {
+   "slug": "pauls-praise-of-christian-love",
+   "title": "Paul’s Praise of Christian Love",
+   "author": "martin-luther",
+   "by": "Martin Luther",
+   "ref": "1 Corinthians 13",
+   "on": [
+    [
+     "1CO.13.1",
+     "1CO.13.13"
+    ]
+   ]
+  },
+  {
+   "slug": "pax-vobiscum",
+   "title": "Pax Vobiscum",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "Matthew 11:28-29",
+   "on": [
+    [
+     "MAT.11.28",
+     "MAT.11.29"
+    ]
+   ]
+  },
+  {
+   "slug": "peter-on-the-waves",
+   "title": "Peter on the Waves",
+   "author": "augustine-of-hippo",
+   "by": "Augustine of Hippo",
+   "ref": "Matthew 14:25-31",
+   "on": [
+    [
+     "MAT.14.25",
+     "MAT.14.31"
+    ]
+   ]
+  },
+  {
+   "slug": "peters-love-and-work",
+   "title": "Peter’s Love and Work",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 21:15",
+   "on": [
+    [
+     "JHN.21.15",
+     "JHN.21.15"
+    ]
+   ]
+  },
+  {
+   "slug": "practical-prayer",
+   "title": "Practical Prayer",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "James 5:16",
+   "on": [
+    [
+     "JAS.5.16",
+     "JAS.5.16"
+    ]
+   ]
+  },
+  {
+   "slug": "prayer-answered-love-nourished",
+   "title": "Prayer Answered, Love Nourished",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Psalm 116:1",
+   "on": [
+    [
+     "PSA.116.1",
+     "PSA.116.1"
+    ]
+   ]
+  },
+  {
+   "slug": "prayer-that-prevails",
+   "title": "Prayer that Prevails",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 15:7",
+   "on": [
+    [
+     "JHN.15.7",
+     "JHN.15.7"
+    ]
+   ]
+  },
+  {
+   "slug": "prayer-the-forerunner-of-mercy",
+   "title": "Prayer—the Forerunner of Mercy",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Ezekiel 36:37",
+   "on": [
+    [
+     "EZK.36.37",
+     "EZK.36.37"
+    ]
+   ]
+  },
+  {
+   "slug": "praying-church",
+   "title": "The Praying Church",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "James 5:16",
+   "on": [
+    [
+     "JAS.5.16",
+     "JAS.5.16"
+    ]
+   ]
+  },
+  {
+   "slug": "prepare-by-prayer",
+   "title": "Prepare by Prayer",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Matthew 26:31-46",
+   "on": [
+    [
+     "MAT.26.31",
+     "MAT.26.46"
+    ]
+   ]
+  },
+  {
+   "slug": "pressing-into-the-kingdom-of-god",
+   "title": "Pressing into the Kingdom of God",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Luke 16:16",
+   "on": [
+    [
+     "LUK.16.16",
+     "LUK.16.16"
+    ]
+   ]
+  },
+  {
+   "slug": "prevailing-prayer",
+   "title": "Prevailing Prayer",
+   "author": "charles-finney",
+   "by": "Charles G. Finney",
+   "ref": "James 5:16",
+   "on": [
+    [
+     "JAS.5.16",
+     "JAS.5.16"
+    ]
+   ]
+  },
+  {
+   "slug": "purity",
+   "title": "Purity",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "Titus 1:15",
+   "on": [
+    [
+     "TIT.1.15",
+     "TIT.1.15"
+    ]
+   ]
+  },
+  {
+   "slug": "rebecca-type-of-the-bride-of-christ",
+   "title": "Rebecca: Type of the Bride of Christ",
+   "author": "william-j-seymour",
+   "by": "William J. Seymour",
+   "ref": "Genesis 24",
+   "on": [
+    [
+     "GEN.24.1",
+     "GEN.24.67"
+    ]
+   ]
+  },
+  {
+   "slug": "receive-ye-the-holy-ghost",
+   "title": "Receive Ye the Holy Ghost",
+   "author": "william-j-seymour",
+   "by": "William J. Seymour",
+   "ref": "John 20:22",
+   "on": [
+    [
+     "JHN.20.22",
+     "JHN.20.22"
+    ]
+   ]
+  },
+  {
+   "slug": "refuges-of-lies",
+   "title": "Refuges of Lies",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Isaiah 28:17",
+   "on": [
+    [
+     "ISA.28.17",
+     "ISA.28.17"
+    ]
+   ]
+  },
+  {
+   "slug": "rejoice-evermore",
+   "title": "Rejoice Evermore",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Philippians 4:4",
+   "on": [
+    [
+     "PHP.4.4",
+     "PHP.4.4"
+    ]
+   ]
+  },
+  {
+   "slug": "religion-in-common-life",
+   "title": "Religion in Common Life",
+   "author": "john-caird",
+   "by": "John Caird",
+   "ref": "Romans 12:11",
+   "on": [
+    [
+     "ROM.12.11",
+     "ROM.12.11"
+    ]
+   ]
+  },
+  {
+   "slug": "religion-pleasant-to-the-religious",
+   "title": "Religion Pleasant to the Religious",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Psalm 34:8",
+   "on": [
+    [
+     "PSA.34.9",
+     "PSA.34.9"
+    ]
+   ]
+  },
+  {
+   "slug": "religious-joy",
+   "title": "Religious Joy",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "Luke 2:10-11",
+   "on": [
+    [
+     "LUK.2.10",
+     "LUK.2.11"
+    ]
+   ]
+  },
+  {
+   "slug": "rest",
+   "title": "Rest",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Matthew 11:28",
+   "on": [
+    [
+     "MAT.11.28",
+     "MAT.11.28"
+    ]
+   ]
+  },
+  {
+   "slug": "river-of-living-water",
+   "title": "River of Living Water",
+   "author": "william-j-seymour",
+   "by": "William J. Seymour",
+   "ref": "John 4:10",
+   "on": [
+    [
+     "JHN.4.10",
+     "JHN.4.10"
+    ]
+   ]
+  },
+  {
+   "slug": "safety-fulness-and-sweet-refreshment-in-christ",
+   "title": "Safety, Fulness, and Sweet Refreshment in Christ",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Isaiah 32:2",
+   "on": [
+    [
+     "ISA.32.2",
+     "ISA.32.2"
+    ]
+   ]
+  },
+  {
+   "slug": "salvation-by-faith",
+   "title": "Salvation by Faith",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Ephesians 2:8",
+   "on": [
+    [
+     "EPH.2.8",
+     "EPH.2.8"
+    ]
+   ]
+  },
+  {
+   "slug": "salvation-to-the-uttermost",
+   "title": "Salvation to the Uttermost",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Hebrews 7:25",
+   "on": [
+    [
+     "HEB.7.25",
+     "HEB.7.25"
+    ]
+   ]
+  },
+  {
+   "slug": "self-denial-versus-self-assertion",
+   "title": "Self-Denial versus Self-Assertion",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "Luke 9:23",
+   "on": [
+    [
+     "LUK.9.23",
+     "LUK.9.23"
+    ]
+   ]
+  },
+  {
+   "slug": "seraphims-worship",
+   "title": "The Seraphim’s Worship",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Isaiah 6:1-4",
+   "on": [
+    [
+     "ISA.6.1",
+     "ISA.6.4"
+    ]
+   ]
+  },
+  {
+   "slug": "sermon-at-the-execution-of-moses-paul",
+   "title": "A Sermon Preached at the Execution of Moses Paul, an Indian",
+   "author": "samson-occom",
+   "by": "Samson Occom",
+   "ref": "Romans 6:23",
+   "on": [
+    [
+     "ROM.6.23",
+     "ROM.6.23"
+    ]
+   ]
+  },
+  {
+   "slug": "sinners-bound-to-change-their-own-hearts",
+   "title": "Sinners Bound to Change Their Own Hearts",
+   "author": "charles-finney",
+   "by": "Charles G. Finney",
+   "ref": "Ezekiel 18:31",
+   "on": [
+    [
+     "EZK.18.31",
+     "EZK.18.31"
+    ]
+   ]
+  },
+  {
+   "slug": "sinners-entreated-to-be-reconciled-to-god",
+   "title": "Sinners Entreated to Be Reconciled to God",
+   "author": "samuel-davies",
+   "by": "Samuel Davies",
+   "ref": "2 Corinthians 5:20",
+   "on": [
+    [
+     "2CO.5.20",
+     "2CO.5.20"
+    ]
+   ]
+  },
+  {
+   "slug": "sinners-in-the-hands-of-an-angry-god",
+   "title": "Sinners in the Hands of an Angry God",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Deuteronomy 32:35",
+   "on": [
+    [
+     "DEU.32.35",
+     "DEU.32.35"
+    ]
+   ]
+  },
+  {
+   "slug": "sinning-and-repenting",
+   "title": "Sinning and Repenting",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Judges 2:14-19",
+   "on": [
+    [
+     "JDG.2.14",
+     "JDG.2.19"
+    ]
+   ]
+  },
+  {
+   "slug": "so-great-salvation",
+   "title": "So Great Salvation",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Hebrews 2:1-4",
+   "on": [
+    [
+     "HEB.2.1",
+     "HEB.2.4"
+    ]
+   ]
+  },
+  {
+   "slug": "songs-in-the-night",
+   "title": "Songs in the Night",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Job 35:10",
+   "on": [
+    [
+     "JOB.35.10",
+     "JOB.35.10"
+    ]
+   ]
+  },
+  {
+   "slug": "sons-and-heirs",
+   "title": "Sons and Heirs",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Romans 8:17",
+   "on": [
+    [
+     "ROM.8.17",
+     "ROM.8.17"
+    ]
+   ]
+  },
+  {
+   "slug": "sorrow-turned-into-joy",
+   "title": "Sorrow Turned into Joy",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 16:20-22",
+   "on": [
+    [
+     "JHN.16.20",
+     "JHN.16.22"
+    ]
+   ]
+  },
+  {
+   "slug": "spiritual-growth",
+   "title": "Spiritual Growth",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "2 Peter 3:18",
+   "on": [
+    [
+     "2PE.3.18",
+     "2PE.3.18"
+    ]
+   ]
+  },
+  {
+   "slug": "spiritual-peace",
+   "title": "Spiritual Peace",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "John 14:27",
+   "on": [
+    [
+     "JHN.14.27",
+     "JHN.14.27"
+    ]
+   ]
+  },
+  {
+   "slug": "strength-in-weakness",
+   "title": "Strength in Weakness",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "2 Corinthians 12:8-9",
+   "on": [
+    [
+     "2CO.12.8",
+     "2CO.12.9"
+    ]
+   ]
+  },
+  {
+   "slug": "sudden-conversions",
+   "title": "Sudden Conversions",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "1 Corinthians 15:10",
+   "on": [
+    [
+     "1CO.15.10",
+     "1CO.15.10"
+    ]
+   ]
+  },
+  {
+   "slug": "sweet-comfort-for-feeble-saints",
+   "title": "Sweet Comfort for Feeble Saints",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Matthew 12:20",
+   "on": [
+    [
+     "MAT.12.20",
+     "MAT.12.20"
+    ]
+   ]
+  },
+  {
+   "slug": "temporal-advantages",
+   "title": "Temporal Advantages",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "1 Timothy 6:7-8",
+   "on": [
+    [
+     "1TI.6.7",
+     "1TI.6.8"
+    ]
+   ]
+  },
+  {
+   "slug": "thanksgiving-obtains-the-spirit",
+   "title": "Thanksgiving Obtains the Spirit",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "2 Chronicles 5:13-14",
+   "on": [
+    [
+     "2CH.5.13",
+     "2CH.5.14"
+    ]
+   ]
+  },
+  {
+   "slug": "thanksgiving-sermon-abolition-of-the-slave-trade",
+   "title": "A Thanksgiving Sermon on the Abolition of the African Slave Trade",
+   "author": "absalom-jones",
+   "by": "Absalom Jones",
+   "ref": "Exodus 3:7-8",
+   "on": [
+    [
+     "EXO.3.7",
+     "EXO.3.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-absent-present-christ",
+   "title": "The Absent Present Christ",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 14:18-19",
+   "on": [
+    [
+     "JHN.14.18",
+     "JHN.14.19"
+    ]
+   ]
+  },
+  {
+   "slug": "the-almost-christian",
+   "title": "The Almost Christian",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Acts 26:28",
+   "on": [
+    [
+     "ACT.26.28",
+     "ACT.26.28"
+    ]
+   ]
+  },
+  {
+   "slug": "the-angels-message-and-song",
+   "title": "The Angel’s Message and Song",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Luke 2:8-14",
+   "on": [
+    [
+     "LUK.2.8",
+     "LUK.2.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-appearing-of-the-grace-of-god",
+   "title": "The Appearing of the Grace of God",
+   "author": "martin-luther",
+   "by": "Martin Luther",
+   "ref": "Titus 2:11-15",
+   "on": [
+    [
+     "TIT.2.11",
+     "TIT.2.15"
+    ]
+   ]
+  },
+  {
+   "slug": "the-ascension",
+   "title": "The Ascension",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Acts 3:21",
+   "on": [
+    [
+     "ACT.3.21",
+     "ACT.3.21"
+    ]
+   ]
+  },
+  {
+   "slug": "the-beauty-of-a-life-of-service",
+   "title": "The Beauty of a Life of Service",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "John 8:31-36",
+   "on": [
+    [
+     "JHN.8.31",
+     "JHN.8.36"
+    ]
+   ]
+  },
+  {
+   "slug": "the-blood-of-the-everlasting-covenant",
+   "title": "The Blood of the Everlasting Covenant",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Hebrews 13:20",
+   "on": [
+    [
+     "HEB.13.20",
+     "HEB.13.20"
+    ]
+   ]
+  },
+  {
+   "slug": "the-boundless-sufficiency",
+   "title": "The Boundless Sufficiency",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Philippians 4:19",
+   "on": [
+    [
+     "PHP.4.19",
+     "PHP.4.19"
+    ]
+   ]
+  },
+  {
+   "slug": "the-bridge-that-was-too-short",
+   "title": "The Bridge That Was Too Short",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Acts 26",
+   "on": [
+    [
+     "ACT.26.1",
+     "ACT.26.32"
+    ]
+   ]
+  },
+  {
+   "slug": "the-burden-bearing-god",
+   "title": "The Burden-Bearing God",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 68:19",
+   "on": [
+    [
+     "PSA.68.20",
+     "PSA.68.20"
+    ]
+   ]
+  },
+  {
+   "slug": "the-call-of-david",
+   "title": "The Call of David",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "1 Samuel 17:50",
+   "on": [
+    [
+     "1SA.17.50",
+     "1SA.17.50"
+    ]
+   ]
+  },
+  {
+   "slug": "the-call-to-the-thirsty",
+   "title": "The Call to the Thirsty",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 55:1-13",
+   "on": [
+    [
+     "ISA.55.1",
+     "ISA.55.13"
+    ]
+   ]
+  },
+  {
+   "slug": "the-candle-of-the-lord",
+   "title": "The Candle of the Lord",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Proverbs 20:27",
+   "on": [
+    [
+     "PRO.20.27",
+     "PRO.20.27"
+    ]
+   ]
+  },
+  {
+   "slug": "the-cedar-of-god",
+   "title": "The Cedar of God",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Ezekiel 17:22-24",
+   "on": [
+    [
+     "EZK.17.22",
+     "EZK.17.24"
+    ]
+   ]
+  },
+  {
+   "slug": "the-changed-life",
+   "title": "The Changed Life",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "2 Corinthians 3:18",
+   "on": [
+    [
+     "2CO.3.18",
+     "2CO.3.18"
+    ]
+   ]
+  },
+  {
+   "slug": "the-child-prophet",
+   "title": "The Child Prophet",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "1 Samuel 3:1-14",
+   "on": [
+    [
+     "1SA.3.1",
+     "1SA.3.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-christ-in-whom-christians-believe",
+   "title": "The Christ in Whom Christians Believe",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "John 8:31-36",
+   "on": [
+    [
+     "JHN.8.31",
+     "JHN.8.36"
+    ]
+   ]
+  },
+  {
+   "slug": "the-christian-pilgrim",
+   "title": "The Christian Pilgrim",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Hebrews 11:13-14",
+   "on": [
+    [
+     "HEB.11.13",
+     "HEB.11.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-christian-temper-supernatural-and-divine",
+   "title": "The Christian Temper, Supernatural and Divine",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Philippians 3:10-11",
+   "on": [
+    [
+     "PHP.3.10",
+     "PHP.3.11"
+    ]
+   ]
+  },
+  {
+   "slug": "the-circumcision-of-the-heart",
+   "title": "The Circumcision of the Heart",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Romans 2:29",
+   "on": [
+    [
+     "ROM.2.29",
+     "ROM.2.29"
+    ]
+   ]
+  },
+  {
+   "slug": "the-city-and-river-of-god",
+   "title": "The City and River of God",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 46:4-7",
+   "on": [
+    [
+     "PSA.46.5",
+     "PSA.46.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-cloud-of-witnesses",
+   "title": "The Cloud of Witnesses",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Hebrews 12:1",
+   "on": [
+    [
+     "HEB.12.1",
+     "HEB.12.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-compassion-of-christ-to-weak-believers",
+   "title": "The Compassion of Christ to Weak Believers",
+   "author": "samuel-davies",
+   "by": "Samuel Davies",
+   "ref": "Matthew 12:20",
+   "on": [
+    [
+     "MAT.12.20",
+     "MAT.12.20"
+    ]
+   ]
+  },
+  {
+   "slug": "the-conqueror-of-the-world",
+   "title": "The Conqueror of the World",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 16:33",
+   "on": [
+    [
+     "JHN.16.33",
+     "JHN.16.33"
+    ]
+   ]
+  },
+  {
+   "slug": "the-conversion-of-zaccheus",
+   "title": "The Conversion of Zaccheus",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Luke 19:9–10",
+   "on": [
+    [
+     "LUK.19.9",
+     "LUK.19.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-cry-for-revival",
+   "title": "The Cry for Revival",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Psalm 85:6",
+   "on": [
+    [
+     "PSA.85.7",
+     "PSA.85.7"
+    ]
+   ]
+  },
+  {
+   "slug": "the-day-of-golden-opportunity",
+   "title": "The Day of Golden Opportunity",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Hebrews 3:7",
+   "on": [
+    [
+     "HEB.3.7",
+     "HEB.3.7"
+    ]
+   ]
+  },
+  {
+   "slug": "the-day-of-resurrection",
+   "title": "The Day of Resurrection",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 20:1",
+   "on": [
+    [
+     "JHN.20.1",
+     "JHN.20.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-death-of-self",
+   "title": "The Death of Self",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Galatians 2:20",
+   "on": [
+    [
+     "GAL.2.20",
+     "GAL.2.20"
+    ]
+   ]
+  },
+  {
+   "slug": "the-delays-of-love",
+   "title": "The Delays of Love",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 11:5-6",
+   "on": [
+    [
+     "JHN.11.5",
+     "JHN.11.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-demoniac-of-gadara",
+   "title": "The Demoniac of Gadara",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Luke 8:26-39",
+   "on": [
+    [
+     "LUK.8.26",
+     "LUK.8.39"
+    ]
+   ]
+  },
+  {
+   "slug": "the-desire-of-the-soul-in-spiritual-darkness",
+   "title": "The Desire of the Soul in Spiritual Darkness",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Isaiah 26:9",
+   "on": [
+    [
+     "ISA.26.9",
+     "ISA.26.9"
+    ]
+   ]
+  },
+  {
+   "slug": "the-dew-and-the-plants",
+   "title": "The Dew and the Plants",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Hosea 14:5-6",
+   "on": [
+    [
+     "HOS.14.6",
+     "HOS.14.7"
+    ]
+   ]
+  },
+  {
+   "slug": "the-dispensation-of-the-spirit",
+   "title": "The Dispensation of the Spirit",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "1 Corinthians 12:4-13",
+   "on": [
+    [
+     "1CO.12.4",
+     "1CO.12.13"
+    ]
+   ]
+  },
+  {
+   "slug": "the-divine-banquet",
+   "title": "The Divine Banquet",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "Leviticus 21:22",
+   "on": [
+    [
+     "LEV.21.22",
+     "LEV.21.22"
+    ]
+   ]
+  },
+  {
+   "slug": "the-drama-of-life-in-three-acts",
+   "title": "The Drama of Life in Three Acts",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Luke 15:11",
+   "on": [
+    [
+     "LUK.15.11",
+     "LUK.15.11"
+    ]
+   ]
+  },
+  {
+   "slug": "the-duty-of-searching-the-scriptures",
+   "title": "The Duty of Searching the Scriptures",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "John 5:39",
+   "on": [
+    [
+     "JHN.5.39",
+     "JHN.5.39"
+    ]
+   ]
+  },
+  {
+   "slug": "the-duty-of-the-christian-business-man",
+   "title": "The Duty of the Christian Business Man",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "John 8:31-36",
+   "on": [
+    [
+     "JHN.8.31",
+     "JHN.8.36"
+    ]
+   ]
+  },
+  {
+   "slug": "the-dying-thief",
+   "title": "The Dying Thief",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Luke 23:39-43",
+   "on": [
+    [
+     "LUK.23.39",
+     "LUK.23.43"
+    ]
+   ]
+  },
+  {
+   "slug": "the-eagle-and-its-brood",
+   "title": "The Eagle and Its Brood",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Deuteronomy 32:11",
+   "on": [
+    [
+     "DEU.32.11",
+     "DEU.32.11"
+    ]
+   ]
+  },
+  {
+   "slug": "the-encamping-angel",
+   "title": "The Encamping Angel",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 34:7",
+   "on": [
+    [
+     "PSA.34.8",
+     "PSA.34.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-excellency-of-christ",
+   "title": "The Excellency of Christ",
+   "author": "jonathan-edwards",
+   "by": "Jonathan Edwards",
+   "ref": "Revelation 5:5-6",
+   "on": [
+    [
+     "REV.5.5",
+     "REV.5.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-expulsive-power-of-a-new-affection",
+   "title": "The Expulsive Power of a New Affection",
+   "author": "thomas-chalmers",
+   "by": "Thomas Chalmers",
+   "ref": "1 John 2:15",
+   "on": [
+    [
+     "1JN.2.15",
+     "1JN.2.15"
+    ]
+   ]
+  },
+  {
+   "slug": "the-eye-of-the-soul",
+   "title": "The Eye of the Soul",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Matthew 6:22",
+   "on": [
+    [
+     "MAT.6.22",
+     "MAT.6.22"
+    ]
+   ]
+  },
+  {
+   "slug": "the-first-beatitude",
+   "title": "The First Beatitude",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Matthew 5:3",
+   "on": [
+    [
+     "MAT.5.3",
+     "MAT.5.3"
+    ]
+   ]
+  },
+  {
+   "slug": "the-fixed-heart",
+   "title": "The Fixed Heart",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 57:7",
+   "on": [
+    [
+     "PSA.57.8",
+     "PSA.57.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-gift-of-faith",
+   "title": "Faith",
+   "author": "gareth-evans",
+   "by": "Gareth Evans",
+   "ref": "Ephesians 1:15",
+   "on": [
+    [
+     "EPH.1.15",
+     "EPH.1.15"
+    ]
+   ]
+  },
+  {
+   "slug": "the-gift-that-brings-all-gifts",
+   "title": "The Gift That Brings All Gifts",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Romans 8:32",
+   "on": [
+    [
+     "ROM.8.32",
+     "ROM.8.32"
+    ]
+   ]
+  },
+  {
+   "slug": "the-goal-of-faith",
+   "title": "The Goal of Faith",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Hebrews 12:18-24",
+   "on": [
+    [
+     "HEB.12.18",
+     "HEB.12.24"
+    ]
+   ]
+  },
+  {
+   "slug": "the-golden-key-of-prayer",
+   "title": "The Golden Key of Prayer",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Jeremiah 33:3",
+   "on": [
+    [
+     "JER.33.3",
+     "JER.33.3"
+    ]
+   ]
+  },
+  {
+   "slug": "the-good-steward",
+   "title": "The Good Steward",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Luke 16:2",
+   "on": [
+    [
+     "LUK.16.2",
+     "LUK.16.2"
+    ]
+   ]
+  },
+  {
+   "slug": "the-good-way-of-coming-before-the-lord",
+   "title": "The Good Way of Coming Before the Lord",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Micah 6:6-8",
+   "on": [
+    [
+     "MIC.6.6",
+     "MIC.6.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-great-deeds-of-prayer",
+   "title": "The Great Deeds of Prayer",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:12-14",
+   "on": [
+    [
+     "JHN.14.12",
+     "JHN.14.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-great-secret",
+   "title": "The Great Secret",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Philippians 4:11-12",
+   "on": [
+    [
+     "PHP.4.11",
+     "PHP.4.12"
+    ]
+   ]
+  },
+  {
+   "slug": "the-greatest-of-these-is-love",
+   "title": "The Greatest of These Is Love",
+   "author": "corrie-ten-boom",
+   "by": "Corrie ten Boom",
+   "ref": "1 Corinthians 13:13",
+   "on": [
+    [
+     "1CO.13.13",
+     "1CO.13.13"
+    ]
+   ]
+  },
+  {
+   "slug": "the-greatest-sentence-ever-written",
+   "title": "The Greatest Sentence That Was Ever Written",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "1 John 4:8",
+   "on": [
+    [
+     "1JN.4.8",
+     "1JN.4.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-greatest-thing-in-the-world",
+   "title": "The Greatest Thing in the World",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "1 Corinthians 13",
+   "on": [
+    [
+     "1CO.13.1",
+     "1CO.13.13"
+    ]
+   ]
+  },
+  {
+   "slug": "the-guiding-pillar",
+   "title": "The Guiding Pillar",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Numbers 9:16",
+   "on": [
+    [
+     "NUM.9.16",
+     "NUM.9.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-habitation-of-the-soul",
+   "title": "The Habitation of the Soul",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 91:9-10",
+   "on": [
+    [
+     "PSA.91.9",
+     "PSA.91.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-heavenly-workers-and-the-earthly-watchers",
+   "title": "The Heavenly Workers and the Earthly Watchers",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 62:1",
+   "on": [
+    [
+     "ISA.62.1",
+     "ISA.62.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-hidden-life-of-faith",
+   "title": "The Hidden Life of Faith",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Exodus 33:22",
+   "on": [
+    [
+     "EXO.33.22",
+     "EXO.33.22"
+    ]
+   ]
+  },
+  {
+   "slug": "the-hiding-place",
+   "title": "The Hiding-Place",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 32:2",
+   "on": [
+    [
+     "ISA.32.2",
+     "ISA.32.2"
+    ]
+   ]
+  },
+  {
+   "slug": "the-holy-ghost",
+   "title": "The Holy Ghost",
+   "author": "catherine-booth",
+   "by": "Catherine Booth",
+   "ref": "Luke 24:49; Acts 1:8",
+   "on": [
+    [
+     "LUK.24.49",
+     "LUK.24.49"
+    ],
+    [
+     "ACT.1.8",
+     "ACT.1.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-holy-spirit-and-money",
+   "title": "The Holy Spirit and Money",
+   "author": "andrew-murray",
+   "by": "Andrew Murray",
+   "ref": "Acts 5:3",
+   "on": [
+    [
+     "ACT.5.3",
+     "ACT.5.3"
+    ]
+   ]
+  },
+  {
+   "slug": "the-illusiveness-of-life",
+   "title": "The Illusiveness of Life",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "Hebrews 11:8-10",
+   "on": [
+    [
+     "HEB.11.8",
+     "HEB.11.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-immutability-of-god",
+   "title": "The Immutability of God",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Malachi 3:6",
+   "on": [
+    [
+     "MAL.3.6",
+     "MAL.3.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-impressions-of-natural-men",
+   "title": "The Impressions of Natural Men",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Hosea 6:4",
+   "on": [
+    [
+     "HOS.6.4",
+     "HOS.6.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-infinite-god",
+   "title": "The Infinite God",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Psalm 147:5",
+   "on": [
+    [
+     "PSA.147.5",
+     "PSA.147.5"
+    ]
+   ]
+  },
+  {
+   "slug": "the-intercessor",
+   "title": "The Intercessor",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 17:1-19",
+   "on": [
+    [
+     "JHN.17.1",
+     "JHN.17.19"
+    ]
+   ]
+  },
+  {
+   "slug": "the-joy-bringer",
+   "title": "The Joy-Bringer",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 61:3",
+   "on": [
+    [
+     "ISA.61.3",
+     "ISA.61.3"
+    ]
+   ]
+  },
+  {
+   "slug": "the-joy-of-the-lord-is-your-strength",
+   "title": "The Joy of the Lord",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Nehemiah 8:10",
+   "on": [
+    [
+     "NEH.8.10",
+     "NEH.8.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-joy-of-the-lord",
+   "title": "The Joy of the Lord",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Nehemiah 8:10",
+   "on": [
+    [
+     "NEH.8.10",
+     "NEH.8.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-kiss-of-the-lords-feet-hand-and-mouth",
+   "title": "The Kiss of the Lord’s Feet, Hand and Mouth",
+   "author": "bernard-of-clairvaux",
+   "by": "Bernard of Clairvaux",
+   "ref": "Song of Solomon 1:2",
+   "on": [
+    [
+     "SNG.1.2",
+     "SNG.1.2"
+    ]
+   ]
+  },
+  {
+   "slug": "the-lake-of-galilee",
+   "title": "The Lake of Galilee",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 21:1",
+   "on": [
+    [
+     "JHN.21.1",
+     "JHN.21.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-life-plan-of-peter-and-john",
+   "title": "The Life-Plan of Peter and John",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 21:22",
+   "on": [
+    [
+     "JHN.21.22",
+     "JHN.21.22"
+    ]
+   ]
+  },
+  {
+   "slug": "the-light-of-the-world-maclaren",
+   "title": "The Light of the World",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 8:12",
+   "on": [
+    [
+     "JHN.8.12",
+     "JHN.8.12"
+    ]
+   ]
+  },
+  {
+   "slug": "the-light-of-the-world",
+   "title": "The Light of the World",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Matthew 5:14-16",
+   "on": [
+    [
+     "MAT.5.14",
+     "MAT.5.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-logic-of-missions",
+   "title": "The Logic of Missions",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Romans 10:14-15",
+   "on": [
+    [
+     "ROM.10.14",
+     "ROM.10.15"
+    ]
+   ]
+  },
+  {
+   "slug": "the-loneliness-of-christ",
+   "title": "The Loneliness of Christ",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "John 16:31-32",
+   "on": [
+    [
+     "JHN.16.31",
+     "JHN.16.32"
+    ]
+   ]
+  },
+  {
+   "slug": "the-looks-of-jesus",
+   "title": "The Looks of Jesus",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Mark 5:32",
+   "on": [
+    [
+     "MRK.5.32",
+     "MRK.5.32"
+    ]
+   ]
+  },
+  {
+   "slug": "the-lord-is-risen-indeed",
+   "title": "The Lord Is Risen Indeed",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "1 Corinthians 15:20",
+   "on": [
+    [
+     "1CO.15.20",
+     "1CO.15.20"
+    ]
+   ]
+  },
+  {
+   "slug": "the-lord-our-righteousness",
+   "title": "The Lord Our Righteousness",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Jeremiah 23:6",
+   "on": [
+    [
+     "JER.23.6",
+     "JER.23.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-lords-dealings-with-his-people",
+   "title": "The Lord’s Dealings with His People",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Isaiah 46:3-4",
+   "on": [
+    [
+     "ISA.46.3",
+     "ISA.46.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-love-of-the-departing-christ",
+   "title": "The Love of the Departing Christ",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 13:1",
+   "on": [
+    [
+     "JHN.13.1",
+     "JHN.13.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-love-that-bound-christ-to-the-cross",
+   "title": "The Love that Bound Christ to the Cross",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 18:4",
+   "on": [
+    [
+     "JHN.18.4",
+     "JHN.18.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-love-that-constrains",
+   "title": "The Love that Constrains",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "2 Corinthians 5:14",
+   "on": [
+    [
+     "2CO.5.14",
+     "2CO.5.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-marriage-at-cana",
+   "title": "The Marriage at Cana",
+   "author": "augustine-of-hippo",
+   "by": "Augustine of Hippo",
+   "ref": "John 2:1-11",
+   "on": [
+    [
+     "JHN.2.1",
+     "JHN.2.11"
+    ]
+   ]
+  },
+  {
+   "slug": "the-method-of-grace",
+   "title": "The Method of Grace",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Jeremiah 6:14",
+   "on": [
+    [
+     "JER.6.14",
+     "JER.6.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-mortal-and-the-immortal",
+   "title": "The Mortal and the Immortal",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "Luke 20:36",
+   "on": [
+    [
+     "LUK.20.36",
+     "LUK.20.36"
+    ]
+   ]
+  },
+  {
+   "slug": "the-most-important-question",
+   "title": "The Most Important Question",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Matthew 27:22",
+   "on": [
+    [
+     "MAT.27.22",
+     "MAT.27.22"
+    ]
+   ]
+  },
+  {
+   "slug": "the-mystery-of-godliness",
+   "title": "The Mystery of Godliness",
+   "author": "john-calvin",
+   "by": "John Calvin",
+   "ref": "1 Timothy 3:16",
+   "on": [
+    [
+     "1TI.3.16",
+     "1TI.3.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-need-of-self-respect",
+   "title": "The Need of Self-Respect",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Ezekiel 2:1",
+   "on": [
+    [
+     "EZK.2.1",
+     "EZK.2.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-new-birth",
+   "title": "The New Birth",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "John 3:3",
+   "on": [
+    [
+     "JHN.3.3",
+     "JHN.3.3"
+    ]
+   ]
+  },
+  {
+   "slug": "the-new-heart",
+   "title": "The New Heart",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Ezekiel 36:26",
+   "on": [
+    [
+     "EZK.36.26",
+     "EZK.36.26"
+    ]
+   ]
+  },
+  {
+   "slug": "the-office-of-the-holy-spirit",
+   "title": "The Office of the Holy Spirit",
+   "author": "martin-luther",
+   "by": "Martin Luther",
+   "ref": "John 14:23-31",
+   "on": [
+    [
+     "JHN.14.23",
+     "JHN.14.31"
+    ]
+   ]
+  },
+  {
+   "slug": "the-other-paraclete",
+   "title": "The Other Paraclete",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:16",
+   "on": [
+    [
+     "JHN.14.16",
+     "JHN.14.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-parable-of-the-prodigal-son",
+   "title": "The Parable of the Prodigal Son",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Luke 15:11-32",
+   "on": [
+    [
+     "LUK.15.11",
+     "LUK.15.32"
+    ]
+   ]
+  },
+  {
+   "slug": "the-peace-bringer-in-the-spiritual-world",
+   "title": "The Peace-Bringer in the Spiritual World",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Matthew 8:28-34",
+   "on": [
+    [
+     "MAT.8.28",
+     "MAT.8.34"
+    ]
+   ]
+  },
+  {
+   "slug": "the-peaceable-fruits-of-sorrows-rightly-borne",
+   "title": "The Peaceable Fruits of Sorrows Rightly Borne",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Job 5:17-27",
+   "on": [
+    [
+     "JOB.5.17",
+     "JOB.5.27"
+    ]
+   ]
+  },
+  {
+   "slug": "the-perfect-ideal-of-life",
+   "title": "The Perfect Ideal of Life",
+   "author": "g-campbell-morgan",
+   "by": "G. Campbell Morgan",
+   "ref": "John 8:28-29",
+   "on": [
+    [
+     "JHN.8.28",
+     "JHN.8.29"
+    ]
+   ]
+  },
+  {
+   "slug": "the-pillar-in-gods-temple",
+   "title": "The Pillar in God’s Temple",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Revelation 3:12",
+   "on": [
+    [
+     "REV.3.12",
+     "REV.3.12"
+    ]
+   ]
+  },
+  {
+   "slug": "the-possibilities-of-faith",
+   "title": "The Possibilities of Faith",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Mark 9:23",
+   "on": [
+    [
+     "MRK.9.23",
+     "MRK.9.23"
+    ]
+   ]
+  },
+  {
+   "slug": "the-power-of-feeble-faith",
+   "title": "The Power of Feeble Faith",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Mark 5:25-28",
+   "on": [
+    [
+     "MRK.5.25",
+     "MRK.5.28"
+    ]
+   ]
+  },
+  {
+   "slug": "the-power-of-sorrow",
+   "title": "The Power of Sorrow",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "2 Corinthians 7:10",
+   "on": [
+    [
+     "2CO.7.10",
+     "2CO.7.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-power-of-stillness",
+   "title": "The Power of Stillness",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "1 Kings 19:12",
+   "on": [
+    [
+     "1KI.19.12",
+     "1KI.19.12"
+    ]
+   ]
+  },
+  {
+   "slug": "the-practical-discipline-of-life",
+   "title": "The Practical Discipline of Life",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "James 1:2",
+   "on": [
+    [
+     "JAS.1.2",
+     "JAS.1.2"
+    ]
+   ]
+  },
+  {
+   "slug": "the-practical-hope-of-the-lords-coming",
+   "title": "The Practical Hope of the Lord’s Coming",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "James 5:7-8",
+   "on": [
+    [
+     "JAS.5.7",
+     "JAS.5.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-praying-christ",
+   "title": "The Praying Christ",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Luke 11:1",
+   "on": [
+    [
+     "LUK.11.1",
+     "LUK.11.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-pride-of-life",
+   "title": "The Pride of Life",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "1 John 2:16",
+   "on": [
+    [
+     "1JN.2.16",
+     "1JN.2.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-prince-of-salvation",
+   "title": "The Prince of Salvation",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Hebrews 5:9",
+   "on": [
+    [
+     "HEB.5.9",
+     "HEB.5.9"
+    ]
+   ]
+  },
+  {
+   "slug": "the-prodigal-and-his-brother",
+   "title": "The Prodigal and His Brother",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "Luke 15:11-32",
+   "on": [
+    [
+     "LUK.15.11",
+     "LUK.15.32"
+    ]
+   ]
+  },
+  {
+   "slug": "the-prodigal-and-his-father",
+   "title": "The Prodigal and His Father",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Luke 15:11-24",
+   "on": [
+    [
+     "LUK.15.11",
+     "LUK.15.24"
+    ]
+   ]
+  },
+  {
+   "slug": "the-programme-of-christianity",
+   "title": "The Programme of Christianity",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "Isaiah 61:1-3",
+   "on": [
+    [
+     "ISA.61.1",
+     "ISA.61.3"
+    ]
+   ]
+  },
+  {
+   "slug": "the-ravens-cry",
+   "title": "The Ravens’ Cry",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Psalm 147:9",
+   "on": [
+    [
+     "PSA.147.9",
+     "PSA.147.9"
+    ]
+   ]
+  },
+  {
+   "slug": "the-reality-of-which-jacobs-dream-was-the-shadow",
+   "title": "The Reality of which Jacob’s Dream was the Shadow",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:6",
+   "on": [
+    [
+     "JHN.14.6",
+     "JHN.14.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-rest-giver",
+   "title": "The Rest Giver",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Matthew 11:28-29",
+   "on": [
+    [
+     "MAT.11.28",
+     "MAT.11.29"
+    ]
+   ]
+  },
+  {
+   "slug": "the-resurrection-of-jesus",
+   "title": "The Resurrection of Jesus",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Matthew 28:6",
+   "on": [
+    [
+     "MAT.28.6",
+     "MAT.28.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-right-kind-of-faith",
+   "title": "The Right Kind of Faith",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Acts 16:30",
+   "on": [
+    [
+     "ACT.16.30",
+     "ACT.16.30"
+    ]
+   ]
+  },
+  {
+   "slug": "the-rivers-of-god",
+   "title": "The Rivers of God",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 33:21",
+   "on": [
+    [
+     "ISA.33.21",
+     "ISA.33.21"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sacrifice-of-christ",
+   "title": "The Sacrifice of Christ",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "2 Corinthians 5:14-15",
+   "on": [
+    [
+     "2CO.5.14",
+     "2CO.5.15"
+    ]
+   ]
+  },
+  {
+   "slug": "the-saints-converse-with-god",
+   "title": "The Saints’ Converse with God",
+   "author": "francois-fenelon",
+   "by": "François Fénelon",
+   "ref": "1 Thessalonians 5:17",
+   "on": [
+    [
+     "1TH.5.17",
+     "1TH.5.17"
+    ]
+   ]
+  },
+  {
+   "slug": "the-salt-of-the-earth",
+   "title": "The Salt of the Earth",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Matthew 5:13",
+   "on": [
+    [
+     "MAT.5.13",
+     "MAT.5.13"
+    ]
+   ]
+  },
+  {
+   "slug": "the-satisfier-of-all-desires",
+   "title": "The Satisfier of All Desires",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 145:16",
+   "on": [
+    [
+     "PSA.145.16",
+     "PSA.145.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-saviours-tears-over-the-lost",
+   "title": "The Saviour’s Tears over the Lost",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Luke 19:41-42",
+   "on": [
+    [
+     "LUK.19.41",
+     "LUK.19.42"
+    ]
+   ]
+  },
+  {
+   "slug": "the-school-of-faith",
+   "title": "The School of Faith",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Hebrews 12:11",
+   "on": [
+    [
+     "HEB.12.11",
+     "HEB.12.11"
+    ]
+   ]
+  },
+  {
+   "slug": "the-scripture-way-of-salvation",
+   "title": "The Scripture Way of Salvation",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Ephesians 2:8",
+   "on": [
+    [
+     "EPH.2.8",
+     "EPH.2.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-search-that-always-finds",
+   "title": "The Search that Always Finds",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "2 Chronicles 15:15",
+   "on": [
+    [
+     "2CH.15.15",
+     "2CH.15.15"
+    ]
+   ]
+  },
+  {
+   "slug": "the-second-beatitude",
+   "title": "The Second Beatitude",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Matthew 5:4",
+   "on": [
+    [
+     "MAT.5.4",
+     "MAT.5.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-second-sermon-on-the-ascension",
+   "title": "The Second Sermon on the Ascension",
+   "author": "leo-the-great",
+   "by": "Leo the Great",
+   "ref": "Acts 1:9-11",
+   "on": [
+    [
+     "ACT.1.9",
+     "ACT.1.11"
+    ]
+   ]
+  },
+  {
+   "slug": "the-secret-of-gladness",
+   "title": "The Secret of Gladness",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Mark 2:19",
+   "on": [
+    [
+     "MRK.2.19",
+     "MRK.2.19"
+    ]
+   ]
+  },
+  {
+   "slug": "the-secret-of-immortal-youth",
+   "title": "The Secret of Immortal Youth",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 40:30-31",
+   "on": [
+    [
+     "ISA.40.30",
+     "ISA.40.31"
+    ]
+   ]
+  },
+  {
+   "slug": "the-secret-of-tranquillity",
+   "title": "The Secret of Tranquillity",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 37:4-7",
+   "on": [
+    [
+     "PSA.37.4",
+     "PSA.37.7"
+    ]
+   ]
+  },
+  {
+   "slug": "the-seven-sayings-of-the-cross",
+   "title": "The Seven Sayings of the Cross",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 19:16",
+   "on": [
+    [
+     "JHN.19.16",
+     "JHN.19.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-shameful-sufferer",
+   "title": "The Shameful Sufferer",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Hebrews 12:2",
+   "on": [
+    [
+     "HEB.12.2",
+     "HEB.12.2"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sheltering-wing",
+   "title": "The Sheltering Wing",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 91:4",
+   "on": [
+    [
+     "PSA.91.4",
+     "PSA.91.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-shepherd-king-of-israel",
+   "title": "The Shepherd King of Israel",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 23:1-6",
+   "on": [
+    [
+     "PSA.23.1",
+     "PSA.23.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-shepherd-of-our-souls",
+   "title": "The Shepherd of Our Souls",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "John 10:11",
+   "on": [
+    [
+     "JHN.10.11",
+     "JHN.10.11"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sin-of-murmuring",
+   "title": "The Sin of Murmuring",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "1 Corinthians 10:1-13",
+   "on": [
+    [
+     "1CO.10.1",
+     "1CO.10.13"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sinners-friend",
+   "title": "The Sinner’s Friend",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Matthew 11:19",
+   "on": [
+    [
+     "MAT.11.19",
+     "MAT.11.19"
+    ]
+   ]
+  },
+  {
+   "slug": "the-smitten-rock",
+   "title": "The Smitten Rock",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "1 Corinthians 10:4",
+   "on": [
+    [
+     "1CO.10.4",
+     "1CO.10.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-song-of-the-angels",
+   "title": "The Song of the Angels",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Luke 2:14",
+   "on": [
+    [
+     "LUK.2.14",
+     "LUK.2.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sources-of-hope",
+   "title": "The Sources of Hope",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Romans 5:2-4",
+   "on": [
+    [
+     "ROM.5.2",
+     "ROM.5.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-spirit-committed-to-god",
+   "title": "The Spirit Committed to God",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Psalm 31:5",
+   "on": [
+    [
+     "PSA.31.6",
+     "PSA.31.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-spirit-of-prayer-simpson",
+   "title": "The Spirit of Prayer",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "Romans 8:26",
+   "on": [
+    [
+     "ROM.8.26",
+     "ROM.8.26"
+    ]
+   ]
+  },
+  {
+   "slug": "the-spirit-of-prayer",
+   "title": "The Spirit of Prayer",
+   "author": "charles-finney",
+   "by": "Charles G. Finney",
+   "ref": "Romans 8:26-27",
+   "on": [
+    [
+     "ROM.8.26",
+     "ROM.8.27"
+    ]
+   ]
+  },
+  {
+   "slug": "the-springing-fountain",
+   "title": "The Springing Fountain",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 4:14",
+   "on": [
+    [
+     "JHN.4.14",
+     "JHN.4.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-story-of-the-birth-of-jesus",
+   "title": "The Story of the Birth of Jesus",
+   "author": "martin-luther",
+   "by": "Martin Luther",
+   "ref": "Luke 2:1-14",
+   "on": [
+    [
+     "LUK.2.1",
+     "LUK.2.14"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sufferings-of-christ",
+   "title": "The Sufferings of Christ",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "1 Peter 2:24",
+   "on": [
+    [
+     "1PE.2.24",
+     "1PE.2.24"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sure-warrant-of-a-believers-hope",
+   "title": "The Sure Warrant of a Believer’s Hope",
+   "author": "thomas-chalmers",
+   "by": "Thomas Chalmers",
+   "ref": "Romans 5:10",
+   "on": [
+    [
+     "ROM.5.10",
+     "ROM.5.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-sweet-uses-of-adversity",
+   "title": "The Sweet Uses of Adversity",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Job 10:2",
+   "on": [
+    [
+     "JOB.10.2",
+     "JOB.10.2"
+    ]
+   ]
+  },
+  {
+   "slug": "the-symmetry-of-life",
+   "title": "The Symmetry of Life",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Revelation 21:16",
+   "on": [
+    [
+     "REV.21.16",
+     "REV.21.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-three-dead-whom-the-lord-raised",
+   "title": "The Three Dead Whom the Lord Raised",
+   "author": "augustine-of-hippo",
+   "by": "Augustine of Hippo",
+   "ref": "Luke 7:11-17",
+   "on": [
+    [
+     "LUK.7.11",
+     "LUK.7.17"
+    ]
+   ]
+  },
+  {
+   "slug": "the-three-dispensations",
+   "title": "The Three Dispensations",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:17",
+   "on": [
+    [
+     "JHN.14.17",
+     "JHN.14.17"
+    ]
+   ]
+  },
+  {
+   "slug": "the-three-stages-of-the-souls-progress",
+   "title": "The Three Stages of the Soul’s Progress",
+   "author": "bernard-of-clairvaux",
+   "by": "Bernard of Clairvaux",
+   "ref": "Song of Solomon 1:2",
+   "on": [
+    [
+     "SNG.1.2",
+     "SNG.1.2"
+    ]
+   ]
+  },
+  {
+   "slug": "the-toiling-christ",
+   "title": "The Toiling Christ",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Mark 4:36-38",
+   "on": [
+    [
+     "MRK.4.36",
+     "MRK.4.38"
+    ]
+   ]
+  },
+  {
+   "slug": "the-transitory-nature-of-visible-things",
+   "title": "The Transitory Nature of Visible Things",
+   "author": "thomas-chalmers",
+   "by": "Thomas Chalmers",
+   "ref": "2 Corinthians 4:18",
+   "on": [
+    [
+     "2CO.4.18",
+     "2CO.4.18"
+    ]
+   ]
+  },
+  {
+   "slug": "the-treasure-of-grace",
+   "title": "The Treasure of Grace",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Ephesians 1:7",
+   "on": [
+    [
+     "EPH.1.7",
+     "EPH.1.7"
+    ]
+   ]
+  },
+  {
+   "slug": "the-trial-of-saul",
+   "title": "The Trial of Saul",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "1 Samuel 13:9",
+   "on": [
+    [
+     "1SA.13.9",
+     "1SA.13.9"
+    ]
+   ]
+  },
+  {
+   "slug": "the-triumph-of-calvary",
+   "title": "The Triumph of Calvary",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "Isaiah 63:1",
+   "on": [
+    [
+     "ISA.63.1",
+     "ISA.63.1"
+    ]
+   ]
+  },
+  {
+   "slug": "the-triumph-of-the-resurrection",
+   "title": "The Triumph of the Resurrection",
+   "author": "a-w-tozer",
+   "by": "A. W. Tozer",
+   "ref": "Acts 2:22-39",
+   "on": [
+    [
+     "ACT.2.22",
+     "ACT.2.39"
+    ]
+   ]
+  },
+  {
+   "slug": "the-true-vine",
+   "title": "The True Vine",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 15:1-4",
+   "on": [
+    [
+     "JHN.15.1",
+     "JHN.15.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-true-way-of-keeping-christmas",
+   "title": "The True Way of Keeping Christmas",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Matthew 1:21",
+   "on": [
+    [
+     "MAT.1.21",
+     "MAT.1.21"
+    ]
+   ]
+  },
+  {
+   "slug": "the-uplifted-christ",
+   "title": "The Great Attraction: The Uplifted Christ",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "John 12:32",
+   "on": [
+    [
+     "JHN.12.32",
+     "JHN.12.32"
+    ]
+   ]
+  },
+  {
+   "slug": "the-use-of-money",
+   "title": "The Use of Money",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Luke 16:9",
+   "on": [
+    [
+     "LUK.16.9",
+     "LUK.16.9"
+    ]
+   ]
+  },
+  {
+   "slug": "the-vain-wish",
+   "title": "The Vain Wish",
+   "author": "horatius-bonar",
+   "by": "Horatius Bonar",
+   "ref": "Numbers 23:10",
+   "on": [
+    [
+     "NUM.23.10",
+     "NUM.23.10"
+    ]
+   ]
+  },
+  {
+   "slug": "the-victory-of-faith",
+   "title": "The Victory of Faith",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "1 John 5:4-5",
+   "on": [
+    [
+     "1JN.5.4",
+     "1JN.5.5"
+    ]
+   ]
+  },
+  {
+   "slug": "the-way-of-salvation-made-plain",
+   "title": "The Way of Salvation Made as Plain as Day",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Acts 16:30-31",
+   "on": [
+    [
+     "ACT.16.30",
+     "ACT.16.31"
+    ]
+   ]
+  },
+  {
+   "slug": "the-way-of-salvation",
+   "title": "The Way of Salvation",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Acts 16:23-40",
+   "on": [
+    [
+     "ACT.16.23",
+     "ACT.16.40"
+    ]
+   ]
+  },
+  {
+   "slug": "the-way-to-the-kingdom",
+   "title": "The Way to the Kingdom",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Mark 1:15",
+   "on": [
+    [
+     "MRK.1.15",
+     "MRK.1.15"
+    ]
+   ]
+  },
+  {
+   "slug": "the-way",
+   "title": "The Way",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 14:4-7",
+   "on": [
+    [
+     "JHN.14.4",
+     "JHN.14.7"
+    ]
+   ]
+  },
+  {
+   "slug": "the-weapons-of-our-warfare",
+   "title": "The Weapons of Our Warfare",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "2 Corinthians 10:4",
+   "on": [
+    [
+     "2CO.10.4",
+     "2CO.10.4"
+    ]
+   ]
+  },
+  {
+   "slug": "the-wearied-christ",
+   "title": "The Wearied Christ",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "John 4:6",
+   "on": [
+    [
+     "JHN.4.6",
+     "JHN.4.6"
+    ]
+   ]
+  },
+  {
+   "slug": "the-witness-of-the-spirit-maclaren",
+   "title": "The Witness of the Spirit",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Romans 8:16",
+   "on": [
+    [
+     "ROM.8.16",
+     "ROM.8.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-witness-of-the-spirit",
+   "title": "The Witness of the Spirit",
+   "author": "john-wesley",
+   "by": "John Wesley",
+   "ref": "Romans 8:16",
+   "on": [
+    [
+     "ROM.8.16",
+     "ROM.8.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-work-of-the-holy-spirit-on-the-world",
+   "title": "The Work of the Holy Spirit on the World",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 16:8",
+   "on": [
+    [
+     "JHN.16.8",
+     "JHN.16.8"
+    ]
+   ]
+  },
+  {
+   "slug": "the-worlds-need",
+   "title": "The World’s Need",
+   "author": "catherine-booth",
+   "by": "Catherine Booth",
+   "ref": "Matthew 21:28; Luke 14:23",
+   "on": [
+    [
+     "MAT.21.28",
+     "MAT.21.28"
+    ],
+    [
+     "LUK.14.23",
+     "LUK.14.23"
+    ]
+   ]
+  },
+  {
+   "slug": "the-wrath-of-god",
+   "title": "The Wrath of God",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Romans 1:18",
+   "on": [
+    [
+     "ROM.1.18",
+     "ROM.1.18"
+    ]
+   ]
+  },
+  {
+   "slug": "the-writing-on-gods-hands",
+   "title": "The Writing on God’s Hands",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Isaiah 49:16",
+   "on": [
+    [
+     "ISA.49.16",
+     "ISA.49.16"
+    ]
+   ]
+  },
+  {
+   "slug": "the-young-and-old-christian",
+   "title": "The Young and Old Christian",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "Deuteronomy 33:16",
+   "on": [
+    [
+     "DEU.33.16",
+     "DEU.33.16"
+    ]
+   ]
+  },
+  {
+   "slug": "thirst-satisfied",
+   "title": "Thirst Satisfied",
+   "author": "w-j-knox-little",
+   "by": "W. J. Knox Little",
+   "ref": "Psalm 42:2",
+   "on": [
+    [
+     "PSA.42.3",
+     "PSA.42.3"
+    ]
+   ]
+  },
+  {
+   "slug": "thirsting-for-god",
+   "title": "Thirsting for God",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 42:2",
+   "on": [
+    [
+     "PSA.42.3",
+     "PSA.42.3"
+    ]
+   ]
+  },
+  {
+   "slug": "thought-and-action",
+   "title": "Thought and Action",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "John 8:30-36",
+   "on": [
+    [
+     "JHN.8.30",
+     "JHN.8.36"
+    ]
+   ]
+  },
+  {
+   "slug": "three-fires",
+   "title": "Three Fires",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Matthew 3:11",
+   "on": [
+    [
+     "MAT.3.11",
+     "MAT.3.11"
+    ]
+   ]
+  },
+  {
+   "slug": "three-paradoxes",
+   "title": "Three Paradoxes",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 14:18-19",
+   "on": [
+    [
+     "JHN.14.18",
+     "JHN.14.19"
+    ]
+   ]
+  },
+  {
+   "slug": "thrice-bidden-to-love",
+   "title": "Thrice Bidden to Love",
+   "author": "frederick-brotherton-meyer",
+   "by": "F. B. Meyer",
+   "ref": "John 13:34",
+   "on": [
+    [
+     "JHN.13.34",
+     "JHN.13.34"
+    ]
+   ]
+  },
+  {
+   "slug": "thy-redeemer",
+   "title": "Thy Redeemer",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Isaiah 41:14",
+   "on": [
+    [
+     "ISA.41.14",
+     "ISA.41.14"
+    ]
+   ]
+  },
+  {
+   "slug": "to-me-to-live-is-christ",
+   "title": "To Me to Live Is Christ",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "Philippians 1:21",
+   "on": [
+    [
+     "PHP.1.21",
+     "PHP.1.21"
+    ]
+   ]
+  },
+  {
+   "slug": "to-whom",
+   "title": "To Whom?",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "John 6:68",
+   "on": [
+    [
+     "JHN.6.68",
+     "JHN.6.68"
+    ]
+   ]
+  },
+  {
+   "slug": "tribulation-conquered",
+   "title": "Tribulation Conquered",
+   "author": "christmas-evans",
+   "by": "Christmas Evans",
+   "ref": "John 16:33",
+   "on": [
+    [
+     "JHN.16.33",
+     "JHN.16.33"
+    ]
+   ]
+  },
+  {
+   "slug": "true-liberty",
+   "title": "True Liberty",
+   "author": "phillips-brooks",
+   "by": "Phillips Brooks",
+   "ref": "John 8:31-32",
+   "on": [
+    [
+     "JHN.8.31",
+     "JHN.8.32"
+    ]
+   ]
+  },
+  {
+   "slug": "true-wisdom",
+   "title": "True Wisdom",
+   "author": "dwight-l-moody",
+   "by": "Dwight L. Moody",
+   "ref": "Daniel 12:3",
+   "on": [
+    [
+     "DAN.12.3",
+     "DAN.12.3"
+    ]
+   ]
+  },
+  {
+   "slug": "under-the-shepherds-care",
+   "title": "Under the Shepherd’s Care",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "1 Peter 2:25",
+   "on": [
+    [
+     "1PE.2.25",
+     "1PE.2.25"
+    ]
+   ]
+  },
+  {
+   "slug": "unfailing-springs",
+   "title": "Unfailing Springs",
+   "author": "hudson-taylor",
+   "by": "Hudson Taylor",
+   "ref": "John 4:14",
+   "on": [
+    [
+     "JHN.4.14",
+     "JHN.4.14"
+    ]
+   ]
+  },
+  {
+   "slug": "unto-us-a-child-is-born",
+   "title": "Unto Us a Child Is Born",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Isaiah 9:6",
+   "on": [
+    [
+     "ISA.9.5",
+     "ISA.9.5"
+    ]
+   ]
+  },
+  {
+   "slug": "vanity-of-human-glory",
+   "title": "Vanity of Human Glory",
+   "author": "john-henry-newman",
+   "by": "John Henry Newman",
+   "ref": "1 John 3:1",
+   "on": [
+    [
+     "1JN.3.1",
+     "1JN.3.1"
+    ]
+   ]
+  },
+  {
+   "slug": "victory-over-death",
+   "title": "Victory over Death",
+   "author": "frederick-w-robertson",
+   "by": "Frederick W. Robertson",
+   "ref": "1 Corinthians 15:56-57",
+   "on": [
+    [
+     "1CO.15.56",
+     "1CO.15.57"
+    ]
+   ]
+  },
+  {
+   "slug": "victory",
+   "title": "Victory",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "1 John 5:4-5",
+   "on": [
+    [
+     "1JN.5.4",
+     "1JN.5.5"
+    ]
+   ]
+  },
+  {
+   "slug": "waiting-and-singing",
+   "title": "Waiting and Singing",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Psalm 59:9",
+   "on": [
+    [
+     "PSA.59.10",
+     "PSA.59.10"
+    ]
+   ]
+  },
+  {
+   "slug": "waiting-only-upon-god",
+   "title": "Waiting Only Upon God",
+   "author": "charles-h-spurgeon",
+   "by": "Charles H. Spurgeon",
+   "ref": "Psalm 62:6",
+   "on": [
+    [
+     "PSA.62.7",
+     "PSA.62.7"
+    ]
+   ]
+  },
+  {
+   "slug": "walking-with-god",
+   "title": "Walking with God",
+   "author": "george-whitefield",
+   "by": "George Whitefield",
+   "ref": "Genesis 5:24",
+   "on": [
+    [
+     "GEN.5.24",
+     "GEN.5.24"
+    ]
+   ]
+  },
+  {
+   "slug": "we-have-seen-his-star",
+   "title": "We Have Seen His Star",
+   "author": "lancelot-andrewes",
+   "by": "Lancelot Andrewes",
+   "ref": "Matthew 2:1-2",
+   "on": [
+    [
+     "MAT.2.1",
+     "MAT.2.2"
+    ]
+   ]
+  },
+  {
+   "slug": "what-a-revival-of-religion-is",
+   "title": "What a Revival of Religion Is",
+   "author": "charles-finney",
+   "by": "Charles G. Finney",
+   "ref": "Habakkuk 3:2",
+   "on": [
+    [
+     "HAB.3.2",
+     "HAB.3.2"
+    ]
+   ]
+  },
+  {
+   "slug": "what-have-i-to-do-any-more-with-idols",
+   "title": "What Have I to Do Any More with Idols?",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Hosea 14:8",
+   "on": [
+    [
+     "HOS.14.9",
+     "HOS.14.9"
+    ]
+   ]
+  },
+  {
+   "slug": "what-is-gods-will",
+   "title": "What Is God’s Will?",
+   "author": "henry-drummond",
+   "by": "Henry Drummond",
+   "ref": "Acts 22:14",
+   "on": [
+    [
+     "ACT.22.14",
+     "ACT.22.14"
+    ]
+   ]
+  },
+  {
+   "slug": "what-it-costs-not-to-be-a-christian",
+   "title": "What It Costs Not to Be a Christian",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "Psalm 119:59",
+   "on": [
+    [
+     "PSA.119.59",
+     "PSA.119.59"
+    ]
+   ]
+  },
+  {
+   "slug": "what-life-may-be-made",
+   "title": "What Life May Be Made",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Job 22:26-29",
+   "on": [
+    [
+     "JOB.22.26",
+     "JOB.22.29"
+    ]
+   ]
+  },
+  {
+   "slug": "what-proves-gods-love",
+   "title": "What Proves God’s Love",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "Romans 5:8",
+   "on": [
+    [
+     "ROM.5.8",
+     "ROM.5.8"
+    ]
+   ]
+  },
+  {
+   "slug": "when-the-oil-flows",
+   "title": "When the Oil Flows",
+   "author": "alexander-maclaren",
+   "by": "Alexander Maclaren",
+   "ref": "2 Kings 4:6",
+   "on": [
+    [
+     "2KI.4.6",
+     "2KI.4.6"
+    ]
+   ]
+  },
+  {
+   "slug": "where-will-you-spend-eternity",
+   "title": "Where Will You Spend Eternity?",
+   "author": "r-a-torrey",
+   "by": "R. A. Torrey",
+   "ref": "John 16:5",
+   "on": [
+    [
+     "JHN.16.5",
+     "JHN.16.5"
+    ]
+   ]
+  },
+  {
+   "slug": "wholly-sanctified",
+   "title": "Wholly Sanctified",
+   "author": "a-b-simpson",
+   "by": "A. B. Simpson",
+   "ref": "1 Thessalonians 5:23",
+   "on": [
+    [
+     "1TH.5.23",
+     "1TH.5.23"
+    ]
+   ]
+  },
+  {
+   "slug": "why-is-god-a-stranger-in-the-land",
+   "title": "Why Is God a Stranger in the Land?",
+   "author": "robert-murray-mcheyne",
+   "by": "Robert Murray M’Cheyne",
+   "ref": "Jeremiah 14:8-9",
+   "on": [
+    [
+     "JER.14.8",
+     "JER.14.9"
+    ]
+   ]
+  },
+  {
+   "slug": "wise-men-from-the-east",
+   "title": "Wise Men from the East",
+   "author": "lancelot-andrewes",
+   "by": "Lancelot Andrewes",
+   "ref": "Matthew 2:1-2",
+   "on": [
+    [
+     "MAT.2.1",
+     "MAT.2.2"
+    ]
+   ]
+  },
+  {
+   "slug": "without-clouds",
+   "title": "Without Clouds",
+   "author": "j-c-ryle",
+   "by": "J. C. Ryle",
+   "ref": "2 Samuel 23:4-5",
+   "on": [
+    [
+     "2SA.23.4",
+     "2SA.23.5"
+    ]
+   ]
+  },
+  {
+   "slug": "witnessing-for-christ",
+   "title": "Witnessing for Christ",
+   "author": "catherine-booth",
+   "by": "Catherine Booth",
+   "ref": "Acts 1:8; Acts 5:32",
+   "on": [
+    [
+     "ACT.1.8",
+     "ACT.1.8"
+    ],
+    [
+     "ACT.5.32",
+     "ACT.5.32"
+    ]
+   ]
+  },
+  {
+   "slug": "working-out-our-own-salvation",
+   "title": "Working Out Our Own Salvation",
+   "author": "martyn-lloyd-jones",
+   "by": "Martyn Lloyd-Jones",
+   "ref": "Philippians 2:12-13",
+   "on": [
+    [
+     "PHP.2.12",
+     "PHP.2.13"
+    ]
+   ]
+  },
+  {
+   "slug": "worthy-is-the-lamb",
+   "title": "Worthy Is the Lamb",
+   "author": "john-newton",
+   "by": "John Newton",
+   "ref": "Revelation 5:12",
+   "on": [
+    [
+     "REV.5.12",
+     "REV.5.12"
+    ]
+   ]
+  }
+ ],
+ "books": {
+  "aquinas": [
+   {
+    "slug": "catena-aurea-john",
+    "title": "The Golden Chain: John"
+   },
+   {
+    "slug": "catena-aurea-luke",
+    "title": "The Golden Chain: Luke"
+   },
+   {
+    "slug": "catena-aurea-mark",
+    "title": "The Golden Chain: Mark"
+   },
+   {
+    "slug": "catena-aurea-matthew",
+    "title": "The Golden Chain: Matthew"
+   }
+  ],
+  "augustine": [
+   {
+    "slug": "confessions",
+    "title": "Confessions"
+   },
+   {
+    "slug": "enchiridion",
+    "title": "The Enchiridion"
+   },
+   {
+    "slug": "homilies-on-the-first-epistle-of-john",
+    "title": "Homilies on the First Epistle of John"
+   },
+   {
+    "slug": "on-christian-doctrine",
+    "title": "On Christian Doctrine"
+   },
+   {
+    "slug": "on-the-trinity",
+    "title": "On the Trinity"
+   },
+   {
+    "slug": "the-city-of-god",
+    "title": "The City of God"
+   }
+  ],
+  "basil": [
+   {
+    "slug": "on-the-holy-spirit",
+    "title": "On the Holy Spirit"
+   },
+   {
+    "slug": "the-hexaemeron",
+    "title": "The Hexaemeron"
+   }
+  ],
+  "bernard": [
+   {
+    "slug": "on-loving-god",
+    "title": "On Loving God"
+   }
+  ],
+  "calvin": [
+   {
+    "slug": "commentary-on-romans",
+    "title": "Commentary on Romans"
+   },
+   {
+    "slug": "institutes-of-the-christian-religion",
+    "title": "Institutes of the Christian Religion"
+   }
+  ],
+  "chrysostom": [
+   {
+    "slug": "homilies-on-matthew",
+    "title": "Homilies on Matthew"
+   },
+   {
+    "slug": "homilies-on-romans",
+    "title": "Homilies on Romans"
+   },
+   {
+    "slug": "on-the-priesthood",
+    "title": "On the Priesthood"
+   }
+  ],
+  "gregory": [
+   {
+    "slug": "the-book-of-pastoral-rule",
+    "title": "The Book of Pastoral Rule"
+   }
+  ],
+  "luther": [
+   {
+    "slug": "bondage-of-the-will",
+    "title": "The Bondage of the Will"
+   },
+   {
+    "slug": "first-principles-of-the-reformation",
+    "title": "First Principles of the Reformation"
+   },
+   {
+    "slug": "large-catechism",
+    "title": "The Large Catechism"
+   },
+   {
+    "slug": "small-catechism",
+    "title": "The Small Catechism"
+   },
+   {
+    "slug": "table-talk",
+    "title": "Table Talk"
+   }
+  ],
+  "origen": [
+   {
+    "slug": "on-first-principles",
+    "title": "On First Principles"
+   }
+  ],
+  "ryle": [
+   {
+    "slug": "expository-thoughts-on-matthew",
+    "title": "Expository Thoughts on Matthew"
+   },
+   {
+    "slug": "holiness",
+    "title": "Holiness"
+   },
+   {
+    "slug": "knots-untied",
+    "title": "Knots Untied"
+   },
+   {
+    "slug": "old-paths",
+    "title": "Old Paths"
+   },
+   {
+    "slug": "practical-religion",
+    "title": "Practical Religion"
+   },
+   {
+    "slug": "the-upper-room",
+    "title": "The Upper Room"
+   }
+  ],
+  "spurgeon": [
+   {
+    "slug": "all-of-grace",
+    "title": "All of Grace"
+   },
+   {
+    "slug": "an-all-round-ministry",
+    "title": "An All-Round Ministry"
+   },
+   {
+    "slug": "around-the-wicket-gate",
+    "title": "Around the Wicket Gate"
+   },
+   {
+    "slug": "cheque-book",
+    "title": "The Cheque Book of the Bank of Faith"
+   },
+   {
+    "slug": "evening-by-evening",
+    "title": "Evening by Evening"
+   },
+   {
+    "slug": "gleanings-among-the-sheaves",
+    "title": "Gleanings Among the Sheaves"
+   },
+   {
+    "slug": "john-ploughmans-pictures",
+    "title": "John Ploughman’s Pictures"
+   },
+   {
+    "slug": "john-ploughmans-talk",
+    "title": "John Ploughman’s Talk"
+   },
+   {
+    "slug": "lectures-to-my-students-second-series",
+    "title": "Lectures to My Students"
+   },
+   {
+    "slug": "morning-by-morning",
+    "title": "Morning by Morning"
+   },
+   {
+    "slug": "spurgeon-on-prayer",
+    "title": "Mighty Power in Prayer"
+   },
+   {
+    "slug": "spurgeon-on-the-holy-spirit",
+    "title": "Spurgeon on the Holy Spirit"
+   },
+   {
+    "slug": "talks-to-the-farmer",
+    "title": "Talks to the Farmer"
+   },
+   {
+    "slug": "the-saint-and-his-saviour",
+    "title": "The Saint and His Saviour"
+   },
+   {
+    "slug": "the-soul-winner",
+    "title": "The Soul-Winner"
+   },
+   {
+    "slug": "till-he-come",
+    "title": "Till He Come"
+   }
+  ],
+  "wesley": [
+   {
+    "slug": "plain-account-christian-perfection",
+    "title": "A Plain Account of Christian Perfection"
+   },
+   {
+    "slug": "sermons-on-several-occasions",
+    "title": "Sermons on Several Occasions"
+   },
+   {
+    "slug": "the-journal-of-john-wesley",
+    "title": "The Journal of John Wesley"
+   }
+  ]
+ },
+ "questions": {
+  "angels-and-demons": "Are angels and demons real?",
+  "anxiety": "How can I trust God when I’m anxious?",
+  "baptism": "What is baptism, and why does it matter?",
+  "become-a-christian": "How do I become a Christian?",
+  "denominations": "Why are there so many denominations?",
+  "did-jesus-rise": "Did Jesus rise from the dead?",
+  "doubt": "What if I have doubts?",
+  "forgiveness": "How can I forgive, and be forgiven?",
+  "free-will": "If God knows everything, are we really free?",
+  "genesis-and-science": "Does Genesis conflict with science?",
+  "god-and-man": "Why did Jesus have to be both God and man?",
+  "good-enough": "Won’t God accept me if I’m a good person?",
+  "good-from-suffering": "Can God bring good out of suffering?",
+  "grief": "How can I trust God after losing someone I love?",
+  "heaven": "What will heaven be like?",
+  "holy-spirit": "Who is the Holy Spirit?",
+  "is-faith-blind": "Isn’t faith just believing without evidence?",
+  "life-after-death": "Is there life after death?",
+  "miracles": "Are miracles possible?",
+  "second-coming": "Will Jesus really come back?",
+  "trinity": "How can God be three and one?",
+  "unanswered-prayer": "Why doesn’t God answer my prayers?",
+  "virgin-birth": "Why believe in the virgin birth?",
+  "what-caused-the-universe": "What caused the universe?",
+  "what-is-sin": "What is sin, and why does it matter?",
+  "where-is-god-in-suffering": "Where is God when I am suffering?",
+  "why-church": "Why go to church?",
+  "why-did-jesus-die": "Why did Jesus have to die?",
+  "why-pray": "If God knows everything, why pray?",
+  "why-the-resurrection-matters": "Why does the resurrection matter so much?"
+ },
+ "languages": {
+  "names": {
+   "es": "Español",
+   "fr": "Français",
+   "sw": "Kiswahili",
+   "vi": "Tiếng Việt",
+   "ko": "한국어",
+   "pt": "Português",
+   "am": "አማርኛ",
+   "hi": "हिन्दी",
+   "ru": "Русский",
+   "uk": "Українська",
+   "ja": "日本語",
+   "id": "Bahasa Indonesia",
+   "zh": "简体中文",
+   "ar": "العربية",
+   "tl": "Tagalog",
+   "fa": "فارسی",
+   "pa": "ਪੰਜਾਬੀ",
+   "ha": "Hausa",
+   "ur": "اردو",
+   "bn": "বাংলা",
+   "de": "Deutsch",
+   "nl": "Nederlands",
+   "th": "ไทย"
+  },
+  "all": [
+   "es",
+   "fr",
+   "sw",
+   "vi",
+   "ko",
+   "pt",
+   "am",
+   "hi",
+   "ru",
+   "uk",
+   "ja",
+   "id",
+   "zh",
+   "ar",
+   "tl",
+   "fa",
+   "pa",
+   "ha",
+   "ur",
+   "bn",
+   "de",
+   "nl",
+   "th"
+  ],
+  "chapters": {}
+ }
+}
