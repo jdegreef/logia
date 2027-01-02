@@ -912,7 +912,7 @@ class Site(unittest.TestCase):
         m = re.search(r'<script type="application/json" id="chapter-data">(.*?)</script>', text, re.S)
         data = json.loads(m[1])
         self.assertEqual((data["book"], data["chapter"]), ("JHN", 1))
-        self.assertEqual(len(data["commentaries"]), 12)
+        self.assertEqual(len(data["commentaries"]), 13)
         self.assertTrue(all(w["entries"] for w in data["commentaries"]))
         for key in ("summary", "none_yet", "eras", "levels", "categories"):
             self.assertIn(key, data["ui"])
