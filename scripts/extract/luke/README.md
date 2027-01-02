@@ -7,3 +7,8 @@ saved whole with
 The script uses `../romans/chunk.py` to pack entries and is run from the
 repository root. It is not part of the site build or CI. The work's `notes`
 in `library/works/cyril-luke.json` describe in words what it does.
+
+`build_wesley.py` made `library/comments/wesley-luke/LUK.json` from the
+CCEL pages of Wesley's Explanatory Notes (notes i.iv), saved with
+`../romans/fetch_ccel.py`: the Colossians script with the book changed, and
+the note on 16:1, which CCEL prints without its number, placed on 16:1.
