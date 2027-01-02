@@ -1,0 +1,18 @@
+{
+ "id": "keil-exodus",
+ "author": "keil",
+ "title": "Biblical Commentary on the Old Testament: The Pentateuch, Vols. I-II (Exodus)",
+ "divisions": "verse",
+ "edition": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament: The Pentateuch, translated from the German by James Martin (Clark's Foreign Theological Library). Edinburgh: T. & T. Clark; Exodus 1-11 from Vol. I (this printing 1866), archive.org scan \"pentateuch01keil\" (Princeton Theological Seminary Library); Exodus 12-40 from Vol. II (this printing 1872), archive.org scan \"pentateuch02keiluoft\" (University of Toronto); djvu OCR text",
+ "original_language": "German",
+ "translation": "Translated by the Rev. James Martin, B.A., of Nottingham (1864; these printings 1866 and 1872)",
+ "published": 1872,
+ "full_text_url": "https://archive.org/details/pentateuch02keiluoft",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1888 (C. F. Keil (d. 1888), James Martin (d. 1877); death years as for keil-genesis, library/audits/rights.json)"
+ },
+ "source_kind": "scan",
+ "notes": "The commentary on Exodus is by Keil. Exodus 1-11 close Vol. I and Exodus 12-40 open Vol. II. Keil discusses each section as a whole and marks only some verses (\"Ver. 8.\", \"Vers. 11, 12.\", \"Vers. 6 sqq.\"); each mark opens an excerpt, with what follows it up to the next mark, in entries of up to about 350 words cut at sentence ends; what comes before a section's first mark is placed on the section's verses. The translation numbers the verses as English Bibles do; each entry is set on the Open Word Bible's verses, which follow the Hebrew (English 8:1 is 7:26 here, and 22:1 is 21:37). Running heads, page numbers and footnotes are left out, and so are section titles that stand alone. The OCR turns Keil's Hebrew, and most of his Greek, into noise: a sentence holding a word that looks like noise (odd characters, or a word that is not English and that the scans print fewer than three times) is left out and marked \" ... \". Misreadings are corrected in library/corrections/keil-exodus.json only where the page plainly reads otherwise. The script is scripts/extract/exodus/build_keil.py.",
+ "status": "ai_draft"
+}

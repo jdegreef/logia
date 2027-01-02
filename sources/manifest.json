@@ -54924,6 +54924,24 @@
    "kind": "digital",
    "download_sha256": "42fade4022fd296f302a7a643ec3880c29a5eceaa33be0f834e48fd641a51ebc",
    "extract": "The page's book-content block (CCEL site chrome left out); footnote text is inline in mnote spans."
+  },
+  {
+   "path": "sources/keil-exodus/pentateuch01keil.txt",
+   "work": "keil-exodus",
+   "url": "https://archive.org/stream/pentateuch01keil/pentateuch01keil_djvu.txt",
+   "retrieved": "2027-01-01",
+   "kind": "scan",
+   "download_sha256": "ee93dfe5427c98f2b89ede195a7cd883617e86d3f7933382d327c8fcad9b6e55",
+   "extract": "Characters 1210095-1469371 of the scan's full text (the pages quoted, with a margin)."
+  },
+  {
+   "path": "sources/keil-exodus/pentateuch02keiluoft.txt",
+   "work": "keil-exodus",
+   "url": "https://archive.org/stream/pentateuch02keiluoft/pentateuch02keiluoft_djvu.txt",
+   "retrieved": "2027-01-01",
+   "kind": "scan",
+   "download_sha256": "a2794f4b079a88f32549c6ddf370afa11626d373ed4db860809387f968349b16",
+   "extract": "Characters 7826-768965 of the scan's full text (the pages quoted, with a margin)."
   }
  ]
 }
