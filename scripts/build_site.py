@@ -10925,25 +10925,55 @@ def install_pagefind():
     return True
 
 
+# Pagefind holds a whole index in memory while it writes it: about 55 MB for
+# each MB of records (8.2 GB for the 148 MB of 91,493 excerpts, January 2027),
+# more than Render's 8 GB build allows. So the commentary is indexed in parts
+# of whole books, in canonical order, each at most this many bytes of
+# records, and web/fts.js merges the parts (mergeIndex) into one search.
+SEARCH_PART_BYTES = 50_000_000
+
+
+def search_parts(records, limit=SEARCH_PART_BYTES):
+    """The commentary's records (path, html) in parts for Pagefind: whole
+    books, in the order given, a new part started where the next book would
+    take a part past limit bytes."""
+    books = {}
+    for url, text in records:
+        books.setdefault(url.split("/")[1], []).append((url, text))
+    parts, size = [], 0
+    for recs in books.values():
+        n = sum(len(text.encode("utf-8")) for _url, text in recs)
+        if not parts or size + n > limit:
+            parts.append([])
+            size = 0
+        parts[-1].extend(recs)
+        size += n
+    return parts
+
+
 def build_search_index(lib):
-    """Write site/pagefind/ from search_records; False when Pagefind isn't
-    installed (pip install "pagefind[bin]==1.5.2")."""
+    """Write the commentary's index in site/pagefind/ (and site/pagefind-2/
+    and on, search_parts) and the Bible's in site/pagefind-bible/, from
+    search_records; the commentary's folders as paths, or [] when Pagefind
+    isn't installed (pip install "pagefind[bin]==1.5.2")."""
     try:
         import pagefind  # noqa: F401
     except ImportError:
         if not install_pagefind():
             print(f"search: Pagefind is not installed, so the words are not indexed (pip install 'pagefind[bin]=={PAGEFIND_VERSION}')")
-            return False
-    # Two indexes: the commentary (/pagefind/), which every search loads, and
-    # the Bible's verses with their Greek and Hebrew words (/pagefind-bible/),
-    # which web/logia.js loads only when "Bible text" is chosen, so a search
-    # of the commentary downloads about a quarter less.
-    records = list(search_records(lib))
-    for folder, bible in (("pagefind", False), ("pagefind-bible", True)):
+            return []
+    # The commentary (/pagefind/ and its parts), which every search loads,
+    # and the Bible's verses with their Greek and Hebrew words
+    # (/pagefind-bible/), which web/fts.js loads only when "Bible text" is
+    # chosen, so a search of the commentary downloads about a quarter less.
+    comm, bible = [], []
+    for url, text in search_records(lib):
+        (bible if BIBLE_RECORD.match(url) else comm).append((url, text))
+    parts = search_parts(comm)
+    folders = ["pagefind" if i == 0 else f"pagefind-{i + 1}" for i in range(len(parts))]
+    for folder, recs in [*zip(folders, parts), ("pagefind-bible", bible)]:
         with tempfile.TemporaryDirectory() as tmp:
-            for url, text in records:
-                if bool(BIBLE_RECORD.match(url)) != bible:
-                    continue
+            for url, text in recs:
                 path = os.path.join(tmp, url.strip("/"))
                 os.makedirs(os.path.dirname(path), exist_ok=True)
                 with open(path, "w", encoding="utf-8") as f:
@@ -10952,7 +10982,8 @@ def build_search_index(lib):
                                   "--force-language", LANG, "--quiet"], capture_output=True, text=True)
         if out.returncode:
             raise SystemExit(f"search: Pagefind failed:\n{out.stdout}{out.stderr}")
-    return True
+    print(f"search: {len(comm)} excerpts in {len(parts)} part(s), {len(bible)} verses")
+    return [f"/{x}/" for x in folders]
 
 
 # A Bible verse's search record (search_records): /<book>/<chapter>/v<verse>.html.
@@ -11006,6 +11037,9 @@ def search_examples():
 def search_page(lib, indexed):
     """The page that searches the words of every excerpt (web/logia.js runs it
     with Pagefind), narrowed by era, tradition, book and commentator."""
+    # The commentary's index in parts (build_search_index): the first is
+    # /pagefind/, the rest are merged into it.
+    more = indexed[1:] if isinstance(indexed, list) else []
     # What the page needs to name a result from its code (search_records):
     # each work's title, commentator and dates, and the books' names.
     fts_ui = {**CATALOG["search"]["fts"], "group_top": GROUP_TOP, "export_top": EXPORT_TOP, "export_head": t("search.export_head"),
@@ -11023,7 +11057,7 @@ def search_page(lib, indexed):
 <header class="page-head"><p class="eyebrow">{e(t("search.eyebrow"))}</p>
 <h1>{e(t("search.heading"))}</h1><p class="dek">{e(t("search.dek", n=f"{len(lib.comments):,}", authors=len(lib.authors)))} {e(t("search.dek_bible"))}</p></header>
 <div class="lg-fts-layout">
-<form class="lg-fts" role="search" data-pagefind="{"/pagefind/pagefind.js" if indexed else ""}" data-pagefind-bible="{"/pagefind-bible/pagefind.js" if indexed else ""}" data-ui="{e(json.dumps(fts_ui, ensure_ascii=False))}">
+<form class="lg-fts" role="search" data-pagefind="{"/pagefind/pagefind.js" if indexed else ""}" data-pagefind-more="{e(" ".join(more))}" data-pagefind-bible="{"/pagefind-bible/pagefind.js" if indexed else ""}" data-ui="{e(json.dumps(fts_ui, ensure_ascii=False))}">
 <label class="sr-only" for="fts-q">{e(t("search.words_label"))}</label>
 <div class="lg-fts-box">{SEARCH_ICON}<input id="fts-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="{e(t("search.words_placeholder"))}">
 <button type="submit" class="button">{e(t("search.go"))}</button></div>

@@ -21,6 +21,12 @@
     var who = form.querySelector("#fts-who");
     var src = form.getAttribute("data-pagefind"), srcBible = form.getAttribute("data-pagefind-bible");
     if (!src) return;
+    // The commentary's index comes in parts, of whole books (search_parts in
+    // scripts/build_site.py): the first is src, the rest are merged into it.
+    var pfParts = (form.getAttribute("data-pagefind-more") || "").split(" ").filter(Boolean);
+    function merged(m, opts) {
+      return Promise.all(pfParts.map(function (p) { return m.mergeIndex(p, opts || {}); })).then(function () { return m; });
+    }
     // The Bible's verses are an index of their own, loaded only when "Bible
     // text" is chosen (build_search_index in scripts/build_site.py).
     var pfBible = null, srcCounts = {};
@@ -74,7 +80,7 @@
     // A bigger search shows the chips without counts.
     var COUNT_UP_TO = 1500, pfCount = null;
     function counter() {
-      if (!pfCount) pfCount = import(src + "?counts").then(function (m) { return m.filters().then(function () { return m; }); });
+      if (!pfCount) pfCount = import(src + "?counts").then(merged).then(function (m) { return m.filters().then(function () { return m; }); });
       return pfCount;
     }
     function facetCounts(q) {
@@ -383,9 +389,9 @@
     // worked out when the site is built (search_page in scripts/build_site.py).
     allCounts = U.counts || {};
     import(src).then(function (m) {
+      return m.options({ excerptLength: 36 }).then(function () { return merged(m, { excerptLength: 36 }); });
+    }).then(function (m) {
       pf = m;
-      return pf.options({ excerptLength: 36 });
-    }).then(function () {
       search();
     }).catch(function () { status.textContent = U.failed; });
     input.addEventListener("input", function () { clearTimeout(timer); timer = setTimeout(function () { if (pf) search(); }, 250); });
