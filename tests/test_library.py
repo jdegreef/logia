@@ -43,6 +43,14 @@ def quiet(fn, *args):
 
 
 class Library(unittest.TestCase):
+    def test_search_parts_keep_books_whole(self):
+        # Pagefind's memory grows with its index, so the commentary is indexed
+        # in parts of whole books, each under the limit unless one book is over it.
+        recs = [("/psa/1/1/a.html", "x" * 60), ("/psa/2/1/b.html", "x" * 30), ("/jhn/1/1/c.html", "x" * 50),
+                ("/rom/1/1/d.html", "x" * 40), ("/gal/1/1/e.html", "x" * 200)]
+        parts = build_site.search_parts(recs, limit=100)
+        self.assertEqual([[u.split("/")[1] for u, _t in p] for p in parts], [["psa", "psa"], ["jhn", "rom"], ["gal"]])
+
     def test_data_is_valid(self):
         code, out = quiet(validate.main)
         self.assertEqual(code, 0, out)
