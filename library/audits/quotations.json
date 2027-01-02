@@ -1,6 +1,6 @@
 {
  "about": "Runs of 11 words or more that an excerpt shares with another author's excerpt or whole text, and that are not Scripture in the KJV, ASV, Douay-Rheims or Open Word Bible (scripts/audit_connections.py). Each is a lead: a person decides whether it is a quotation.",
- "count": 261,
+ "count": 263,
  "by_authors": [
   {
    "quoting": "ryle",
@@ -68,11 +68,6 @@
    "runs": 3
   },
   {
-   "quoting": "atkinson",
-   "quoted": "henry",
-   "runs": 3
-  },
-  {
    "quoting": "rosewell",
    "quoted": "henry",
    "runs": 3
@@ -98,6 +93,11 @@
    "runs": 2
   },
   {
+   "quoting": "atkinson",
+   "quoted": "henry",
+   "runs": 2
+  },
+  {
    "quoting": "henry",
    "quoted": "augustine",
    "runs": 2
@@ -105,6 +105,11 @@
   {
    "quoting": "harris",
    "quoted": "rosewell",
+   "runs": 2
+  },
+  {
+   "quoting": "bayes",
+   "quoted": "henry",
    "runs": 2
   },
   {
@@ -218,6 +223,11 @@
    "runs": 1
   },
   {
+   "quoting": "bayes",
+   "quoted": "rosewell",
+   "runs": 1
+  },
+  {
    "quoting": "tong",
    "quoted": "calvin",
    "runs": 1
@@ -294,2354 +304,268 @@
   }
  ],
  "quotations": [
-  {
-   "in": "augustine-psalms.PSA.34.9.1",
-   "at": 324,
-   "words": 11,
-   "text": "Except a man eat My Flesh and drink My Blood, he",
-   "quotes": "chrysostom.JHN.6.53.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "augustine-psalms.PSA.87.4.2",
-   "at": 268,
-   "words": 15,
-   "text": "people, and thy father’s house, so shall the king have pleasure in thy beauty",
-   "quotes": "chrysostom-matthew.MAT.1.3.7",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "augustine.JHN.6.63.1",
-   "at": 272,
-   "words": 11,
-   "text": "Except a man eat my flesh, and drink my blood, he",
-   "quotes": "chrysostom.JHN.6.53.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "bellarmine-psalms.PSA.102.13.1",
-   "at": 0,
-   "words": 12,
-   "text": "This is the second part of the Psalm, in which the prophet",
-   "quotes": "calvin-psalms.PSA.28.6.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "bellarmine-psalms.PSA.63.12.2",
-   "at": 54,
-   "words": 11,
-   "text": "lest the Romans should come and take away their place and",
-   "quotes": "chrysostom.JHN.11.49-50.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "bellarmine-psalms.PSA.89.39.1",
-   "at": 0,
-   "words": 12,
-   "text": "This is the second part of the Psalm, in which the prophet",
-   "quotes": "calvin-psalms.PSA.28.6.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.1.3.2",
-   "at": 871,
-   "words": 17,
-   "text": "needs not the sun, for the glory of God is its light, where there is work without",
-   "quotes": "henry-ecclesiastes.ECC.1.3.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.2.18-23.3",
-   "at": 390,
-   "words": 15,
-   "text": "are, that make themselves drudges to the world, and do not make God their rest",
-   "quotes": "henry-ecclesiastes.ECC.2.17.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.3.11.1",
-   "at": 997,
-   "words": 17,
-   "text": "joyfully the spoiling of their goods; knowing in themselves, that they had in heaven a better and",
-   "quotes": "henry-acts.ACT.27.12-20.6",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.3.21.1",
-   "at": 386,
-   "words": 30,
-   "text": "there is an end of it ; whereas the soul of a man is then like a candle taken out of a dark lantern, which leaves the lantern useless indeed, but",
-   "quotes": "henry-ecclesiastes.ECC.3.19.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.4.9-12.1",
-   "at": 713,
-   "words": 11,
-   "text": "The pleasure and advantage of holy love will be an abundant",
-   "quotes": "henry-ecclesiastes.ECC.4.7-12.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.5.9-11.1",
-   "at": 874,
-   "words": 12,
-   "text": "Nature is content with little, grace with less, but lust with nothing",
-   "quotes": "henry-ecclesiastes.ECC.5.9.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.6.1-2.1",
-   "at": 905,
-   "words": 21,
-   "text": "Because he has not the will to serve God with it, God denies him the power to serve himself with it",
-   "quotes": "henry-ecclesiastes.ECC.6.1-6.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.6.1-2.2",
-   "at": 339,
-   "words": 23,
-   "text": "though it be but an image, if it be a golden image, all people, nations, and languages, will fall down and worship it",
-   "quotes": "henry-ecclesiastes.ECC.6.2.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.6.3-6.1",
-   "at": 611,
-   "words": 34,
-   "text": "Better is the fruit that drops from the tree before it is ripe, than that which is left to hang on till it is rotten. Job in his passion thinks the condition of an",
-   "quotes": "henry-ecclesiastes.ECC.6.1-6.5",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.7.12.2",
-   "at": 1052,
-   "words": 15,
-   "text": "reason to be thankful that they are not worse ; but that even in’ the worst",
-   "quotes": "henry-ecclesiastes.ECC.7.10.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-ecclesiastes.ECC.7.2.1",
-   "at": 1045,
-   "words": 17,
-   "text": "It will do us more good to go to a funeral, than to go to a festival",
-   "quotes": "henry-ecclesiastes.ECC.7.2.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.18.5.1",
-   "at": 651,
-   "words": 26,
-   "text": "it is an offence to God, an affront to justice, a wrong to mankind, and a real service done to the kingdom of sin and Satan",
-   "quotes": "henry-proverbs.PRO.18.5.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.22.26-27.1",
-   "at": 1219,
-   "words": 11,
-   "text": "our own rashness and folly, we cannot but take it heavily",
-   "quotes": "henry-proverbs.PRO.22.26-27.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.26.18-19.1",
-   "at": 958,
-   "words": 11,
-   "text": "must repent in earnest ; or his sin will be his ruin",
-   "quotes": "henry-proverbs.PRO.26.18-19.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.28.23.1",
-   "at": 337,
-   "words": 30,
-   "text": "He that cries out against his surgeon for hurting him, when he is searching his wound, will yet pay him well, and thank him too, when he has cured it",
-   "quotes": "henry-proverbs.PRO.28.23.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.28.6.1",
-   "at": 377,
-   "words": 11,
-   "text": "A man may walk in his uprightness and yet be poor",
-   "quotes": "henry-proverbs.PRO.28.6.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.3.31-32.1",
-   "at": 401,
-   "words": 12,
-   "text": "abhors those who have thus marred themselves. They are not only abominable",
-   "quotes": "henry-proverbs.PRO.3.31.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.31.28-31.3",
-   "at": 1489,
-   "words": 31,
-   "text": "is shut up this looking-glass for ladies, which they are desired to open and dress themselves by ; and if they do so, their adorning will be found to praise, and",
-   "quotes": "henry-proverbs.PRO.31.28.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.8.24-31.1",
-   "at": 1526,
-   "words": 23,
-   "text": "and advanced to be the Wisdom and Power of the Father, Light and Life, and All in All, both in the creation and",
-   "quotes": "henry-proverbs.PRO.8.22-31.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "bridges-proverbs.PRO.8.34-36.2",
-   "at": 929,
-   "words": 36,
-   "text": "that hate me love death' They love that which will be their death, and put that from them which would be their life. Sinners die, because they will die ; which leaves them inexcusable, makes their condemnation",
-   "quotes": "henry-proverbs.PRO.8.36.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "calvin-matthew.MAT.24.30.3",
-   "at": 68,
-   "words": 12,
-   "text": "that he will send his angels to gather his elect from the",
-   "quotes": "augustine/118#iii.cxix-p10",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "cyril-luke.LUK.18.9-14.1",
-   "at": 44,
-   "words": 11,
-   "text": "who trust in themselves that they are righteous, and despise others",
-   "quotes": "augustine-psalms.PSA.141.4.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "godet-romans.ROM.1.17.2",
-   "at": 747,
-   "words": 13,
-   "text": "that we are restored to life, because God freely reconciles us to Himself",
-   "quotes": "calvin-romans.ROM.1.17.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "haydock-matthew.MAT.27.5.1",
-   "at": 705,
-   "words": 12,
-   "text": "I will not the death of a sinner, but rather that he",
-   "quotes": "augustine-psalms.PSA.145.9.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "haydock-matthew.MAT.9.5.1",
-   "at": 922,
-   "words": 11,
-   "text": "as much as the soul is more excellent than the body",
-   "quotes": "henry-psalms.PSA.147.14.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "haydock-matthew.MAT.9.5.1",
-   "at": 930,
-   "words": 11,
-   "text": "as the soul is more excellent than the body, so much",
-   "quotes": "calvin-isaiah.ISA.30.21.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "henry-1peter.1PE.4.15.1",
-   "at": 1018,
-   "words": 12,
-   "text": "It is not the suffering, but the cause, that makes the martyr",
-   "quotes": "henry-mark.MRK.10.24.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-2corinthians.2CO.1.7.1",
-   "at": 1709,
-   "words": 11,
-   "text": "He that can do this can do any thing, can do",
-   "quotes": "henry-matthew.MAT.8.27.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-2corinthians.2CO.12.7.2",
-   "at": 877,
-   "words": 11,
-   "text": "is a salve for every sore, a remedy for every malady",
-   "quotes": "henry-matthew.MAT.10.1.5",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-2timothy.2TI.1.15-18.1",
-   "at": 332,
-   "words": 11,
-   "text": "We need desire no more to make us happy than to",
-   "quotes": "henry-psalms.PSA.67.2.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-2timothy.2TI.2.19-21.1",
-   "at": 924,
-   "words": 12,
-   "text": "the Lord knows those that are his, and those that are not",
-   "quotes": "henry.JHN.13.10-11.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-2timothy.2TI.4.16-22.1",
-   "at": 423,
-   "words": 12,
-   "text": "We need no more to make us happy than to have the",
-   "quotes": "henry-psalms.PSA.57.4.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-acts.ACT.18.12-13.2",
-   "at": 119,
-   "words": 12,
-   "text": "for he came not to destroy the law, but to fulfil it",
-   "quotes": "augustine-sermon-mount.MAT.5.27.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "henry-acts.ACT.2.25-28.3",
-   "at": 756,
-   "words": 11,
-   "text": "power to lay down his life and to take it again",
-   "quotes": "augustine-psalms.PSA.64.3.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "henry-acts.ACT.20.34.1",
-   "at": 178,
-   "words": 12,
-   "text": "have ministered to my necessities, and to those that were with me",
-   "quotes": "chrysostom-2timothy.2TI.4.21.3",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "henry-acts.ACT.6.2.3",
-   "at": 1269,
-   "words": 11,
-   "text": "able men, fearing God; men of truth, and hating covetousness; and",
-   "quotes": "calvin-isaiah.ISA.32.1.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "henry-colossians.COL.1.12-29.2",
-   "at": 444,
-   "words": 14,
-   "text": "If we have the comfort of it, he must have the glory of it",
-   "quotes": "henry-luke.LUK.2.13-14.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-colossians.COL.1.3-8.1",
-   "at": 471,
-   "words": 15,
-   "text": "whatever is the matter of our rejoicing ought to be the matter of our thanksgiving",
-   "quotes": "henry-genesis.GEN.29.31.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-colossians.COL.1.3-8.1",
-   "at": 480,
-   "words": 14,
-   "text": "is the matter of our rejoicing ought to be the matter of our thanksgiving",
-   "quotes": "henry-isaiah.ISA.52.7-12.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-colossians.COL.3.12-17.2",
-   "at": 1420,
-   "words": 12,
-   "text": "Forgive us our trespasses, as we forgive those who trespass against us",
-   "quotes": "henry-ephesians.EPH.4.17-32.7",
-   "author": "rosewell",
-   "status": "detected"
-  },
-  {
-   "in": "henry-colossians.COL.3.12.1",
-   "at": 199,
-   "words": 11,
-   "text": "not only cease to do evil, but learn to do well",
-   "quotes": "henry-psalms.PSA.4.6.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-colossians.COL.3.14.3",
-   "at": 1341,
-   "words": 11,
-   "text": "the Mediator of our praises as well as of our prayers",
-   "quotes": "henry-psalms.PSA.69.31-32.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-colossians.COL.3.3.2",
-   "at": 969,
-   "words": 11,
-   "text": "Christ there will be a general meeting of all the saints",
-   "quotes": "henry-matthew.MAT.24.31.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-ephesians.EPH.4.17-32.4",
-   "at": 1327,
-   "words": 11,
-   "text": "though anger may come into the bosom of a wise man",
-   "quotes": "henry-ecclesiastes.ECC.7.9.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-ephesians.EPH.4.22-24.1",
-   "at": 1771,
-   "words": 11,
-   "text": "cease to do evil, but we must learn to do well",
-   "quotes": "henry-isaiah.ISA.1.16.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-ephesians.EPH.6.10-18.1",
-   "at": 1678,
-   "words": 11,
-   "text": "enable us to do that which of ourselves we cannot do",
-   "quotes": "henry-matthew.MAT.2.9-10.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-hebrews.HEB.10.7.1",
-   "at": 635,
-   "words": 12,
-   "text": "that the seed of the woman should break the serpent's head",
-   "quotes": "henry-luke.LUK.1.70.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-hebrews.HEB.12.3.1",
-   "at": 1572,
-   "words": 12,
-   "text": "that he should make peace between God and man, that he should",
-   "quotes": "calvin-acts.ACT.1.1.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "henry-hebrews.HEB.12.4.2",
-   "at": 1247,
-   "words": 11,
-   "text": "what shall we do in the swellings of Jordan? Jer. xii",
-   "quotes": "henry-matthew.MAT.24.6-7.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-james.JAS.2.1.1",
-   "at": 556,
-   "words": 16,
-   "text": "he is the brightness of his Father's glory, and the express image of his person",
-   "quotes": "henry-psalms.PSA.2.7-9.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-james.JAS.2.14-26.1",
-   "at": 163,
-   "words": 11,
-   "text": "the temper of their minds and the tenour of their lives",
-   "quotes": "henry-luke.LUK.13.6-9.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-luke.LUK.21.14-15.2",
-   "at": 317,
-   "words": 11,
-   "text": "but that he will give them a mouth and wisdom to",
-   "quotes": "calvin-mark.MRK.13.11.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "henry-mark.MRK.12.42.2",
-   "at": 813,
-   "words": 14,
-   "text": "according to what a man has, and not according to what he has not",
-   "quotes": "cyril-luke.LUK.18.28-30.3",
-   "author": "cyril",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.1.24.1",
-   "at": 408,
-   "words": 11,
-   "text": "as long as God has any work for them to do",
-   "quotes": "henry-acts.ACT.27.21-44.7",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.1.27.1",
-   "at": 1709,
-   "words": 11,
-   "text": "If religion is worth any thing, it is worth every thing",
-   "quotes": "henry-revelation.REV.3.14-22.2",
-   "author": "tong",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.1.3-6.2",
-   "at": 129,
-   "words": 14,
-   "text": "is the matter of our rejoicing ought to be the matter of our thanksgiving",
-   "quotes": "henry-genesis.GEN.29.31.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.2.1-11.1",
-   "at": 369,
-   "words": 17,
-   "text": "is the law of Christ's kingdom, the lesson of his school, the livery of his family",
-   "quotes": "henry-ephesians.EPH.4.2-16.1",
-   "author": "rosewell",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.2.6.4",
-   "at": 118,
-   "words": 12,
-   "text": "His exaltation was the reward of his humiliation. Because he humbled himself",
-   "quotes": "henry-psalms.PSA.110.7.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.3.4-8.2",
-   "at": 655,
-   "words": 11,
-   "text": "I was zealous towards God, as you all are this day",
-   "quotes": "henry-acts.ACT.22.3-21.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.4.10-19.6",
-   "at": 1139,
-   "words": 13,
-   "text": "the more we do for God the more we are indebted to him",
-   "quotes": "henry-matthew.MAT.25.20.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.4.8.1",
-   "at": 37,
-   "words": 12,
-   "text": "a good name, a name for good things with God and good",
-   "quotes": "henry-2chronicles.2CH.26.7.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-philippians.PHP.4.8.1",
-   "at": 1221,
-   "words": 11,
-   "text": "praise be of men or no, it will be of God",
-   "quotes": "henry-job.JOB.1.20-22.8",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-proverbs.PRO.22.22-23.1",
-   "at": 791,
-   "words": 11,
-   "text": "and therefore we ought to be the more careful not to",
-   "quotes": "calvin-luke.LUK.18.34.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "henry-revelation.REV.1.17.1",
-   "at": 272,
-   "words": 12,
-   "text": "for us that God speaks to us by men like ourselves, whose",
-   "quotes": "henry-matthew.MAT.17.1-13.11",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-revelation.REV.20.11-15.2",
-   "at": 922,
-   "words": 11,
-   "text": "will be justified when he speaks and clear when he judges",
-   "quotes": "henry-job.JOB.34.20.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-revelation.REV.22.6-19.2",
-   "at": 378,
-   "words": 12,
-   "text": "be a savour of life to some and of death to others",
-   "quotes": "henry-matthew.MAT.13.11-17.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.1.16-17.1",
-   "at": 1473,
-   "words": 11,
-   "text": "the Gentiles, as well as the glory of his people Israel",
-   "quotes": "henry-matthew.MAT.8.5-13.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.1.8.1",
-   "at": 706,
-   "words": 18,
-   "text": "our friends; for every creature is that to us, and no more, which God makes it to be",
-   "quotes": "henry-genesis.GEN.43.15-25.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.1.8.2",
-   "at": 576,
-   "words": 13,
-   "text": "a good name, a name for good things with God and good people",
-   "quotes": "henry-2chronicles.2CH.26.7.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.10.2.1",
-   "at": 402,
-   "words": 13,
-   "text": "to put the best construction upon words and actions, that they will bear",
-   "quotes": "henry-luke.LUK.5.17-26.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.11.11.1",
-   "at": 1334,
-   "words": 12,
-   "text": "evil, meat out of the eater, and sweetness out of the strong",
-   "quotes": "henry-acts.ACT.15.36-41.6",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.11.11.1",
-   "at": 1340,
-   "words": 11,
-   "text": "meat out of the eater, and sweetness out of the strong",
-   "quotes": "henry-matthew.MAT.15.25.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.13.11-14.2",
-   "at": 691,
-   "words": 13,
-   "text": "Sinful works are works of darkness; they come from the darkness of ignorance",
-   "quotes": "henry-ephesians.EPH.5.5.4",
-   "author": "rosewell",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.14.15.2",
-   "at": 421,
-   "words": 11,
-   "text": "The beginning of sin is as the letting forth of water",
-   "quotes": "henry-2chronicles.2CH.16.1-6.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.15.23-24.4",
-   "at": 460,
-   "words": 11,
-   "text": "all the saints, and none but saints, and saints made perfect",
-   "quotes": "henry-psalms.PSA.1.5.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.15.23-24.4",
-   "at": 1291,
-   "words": 12,
-   "text": "We cannot expect too little from man, nor too much from God",
-   "quotes": "henry-genesis.GEN.18.33.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.15.5-6.2",
-   "at": 1583,
-   "words": 21,
-   "text": "We are taught to pray that the will of God may be done on earth as it is done in heaven",
-   "quotes": "henry-revelation.REV.16.1-7.1",
-   "author": "tong",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.15.9-12.4",
-   "at": 298,
-   "words": 14,
-   "text": "Christ, as God, was David's root; Christ, as man, was David's offspring",
-   "quotes": "henry-matthew.MAT.22.46.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.16.18.5",
-   "at": 1168,
-   "words": 12,
-   "text": "that the seed of the woman should break the serpent's head",
-   "quotes": "henry-hebrews.HEB.10.7.1",
-   "author": "tong",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.16.25-27.5",
-   "at": 1352,
-   "words": 13,
-   "text": "Christ, in the gospel, is the same yesterday, to-day, and for ever",
-   "quotes": "henry-matthew.MAT.10.7.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.2.11.1",
-   "at": 373,
-   "words": 15,
-   "text": "that in every nation he that fears God, and works righteousness, is accepted of him",
-   "quotes": "henry-isaiah.ISA.56.7.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.2.11.1",
-   "at": 378,
-   "words": 14,
-   "text": "in every nation he that fears God, and works righteousness, is accepted of him",
-   "quotes": "henry-psalms.PSA.128.1-6.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.2.11.1",
-   "at": 394,
-   "words": 11,
-   "text": "he that fears God, and works righteousness, is accepted of him",
-   "quotes": "henry-acts.ACT.10.34-43.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.2.12-16.2",
-   "at": 1061,
-   "words": 17,
-   "text": "esto,\n\nNil conscire sibi————\n\nBe this thy brazen bulwark of defence,\n\nStill to preserve thy conscious innocence",
-   "quotes": "henry-acts.ACT.23.1-5.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.2.21-24.1",
-   "at": 722,
-   "words": 12,
-   "text": "so well that it is a pity they should ever come out",
-   "quotes": "henry-matthew.MAT.23.4-7.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.3.18.1",
-   "at": 439,
-   "words": 12,
-   "text": "Where no fear of God is, no good is to be expected",
-   "quotes": "henry-job.JOB.15.4.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.4.1-8.2",
-   "at": 963,
-   "words": 16,
-   "text": "does not make the sin not to have been, or not to have been sin), but",
-   "quotes": "henry-isaiah.ISA.38.17.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.5.1-5.3",
-   "at": 1423,
-   "words": 11,
-   "text": "meat out of the eater, and sweetness out of the strong",
-   "quotes": "henry-acts.ACT.15.36-41.6",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.5.2.2",
-   "at": 646,
-   "words": 11,
-   "text": "that he who has begun the good work will perform it",
-   "quotes": "calvin-psalms.PSA.138.8.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.6.14.1",
-   "at": 1298,
-   "words": 13,
-   "text": "which is herein well ordered, that every transgression in the covenant does not",
-   "quotes": "henry-jeremiah.JER.24.7.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.7.7.1",
-   "at": 1422,
-   "words": 11,
-   "text": "Thus the law is a schoolmaster, to bring us to Christ",
-   "quotes": "henry-joshua.JOS.1.2.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.8.14.1",
-   "at": 511,
-   "words": 12,
-   "text": "It is the undoubted character of all true believers that they are",
-   "quotes": "henry-song.SNG.2.14-17.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.8.17.1",
-   "at": 714,
-   "words": 12,
-   "text": "we shall not, we cannot, be losers by him in the end",
-   "quotes": "henry-luke.LUK.21.18.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.8.29-30.4",
-   "at": 557,
-   "words": 11,
-   "text": "in spite of all the opposition of the powers of darkness",
-   "quotes": "henry-matthew.MAT.16.18-19.7",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.8.31-39.1",
-   "at": 469,
-   "words": 16,
-   "text": "wondering at the height and depth, and length and breadth, of the love of Christ, which",
-   "quotes": "henry-song.SNG.4.8-14.6",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.9.15-16.2",
-   "at": 1368,
-   "words": 12,
-   "text": "for he is found of those that sought him not (Isa. lxv",
-   "quotes": "henry-luke.LUK.8.4.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.9.25-29.2",
-   "at": 354,
-   "words": 15,
-   "text": "thing for God to abandon to ruin a great many of the seed of Abraham",
-   "quotes": "henry-isaiah.ISA.10.20-23.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-romans.ROM.9.4-5.1",
-   "at": 78,
-   "words": 12,
-   "text": "the seed of Abraham, God's friend, and of Jacob his chosen",
-   "quotes": "henry-jeremiah.JER.2.14-19.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "henry-song.SNG.8.6.2",
-   "at": 458,
-   "words": 11,
-   "text": "He loved us, and gave himself for us. The love of",
-   "quotes": "calvin-galatians.GAL.2.20.4",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "hodge-romans.ROM.16.5.1",
-   "at": 531,
-   "words": 14,
-   "text": "Salute my well beloved Epenetus, who is the first fruits of Achaia unto Christ",
-   "quotes": "chrysostom-romans.ROM.16.5.5",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-1john.1JN.1.8.1",
-   "at": 113,
-   "words": 11,
-   "text": "thyself a sinner, the truth is in thee; for the truth",
-   "quotes": "augustine-1john.1JN.1.8.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-1john.1JN.3.14.1",
-   "at": 837,
-   "words": 15,
-   "text": "hidden; when the Lord shall come, then shall he appear in glory. For he has",
-   "quotes": "augustine-1john.1JN.3.14.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-1john.1JN.5.4.1",
-   "at": 558,
-   "words": 11,
-   "text": "Him is called, in the singular number and neuter gender, all",
-   "quotes": "bengel.JHN.17.2.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-2timothy.2TI.3.13.1",
-   "at": 788,
-   "words": 13,
-   "text": "deceiving, and being deceived—He who has once begun to deceive others, is",
-   "quotes": "wesley-2timothy.2TI.3.13.1",
-   "author": "wesley",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-ecclesiastes.ECC.6.3.1",
-   "at": 426,
-   "words": 13,
-   "text": "the fruit that drops from the tree before it is ripe than that",
-   "quotes": "bridges-ecclesiastes.ECC.6.3-6.1",
-   "author": "bridges",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-ephesians.EPH.1.13.1",
-   "at": 629,
-   "words": 13,
-   "text": "of \"the love of God shed abroad in the heart by the Holy",
-   "quotes": "spurgeon-ephesians.EPH.2.9-10.24",
-   "author": "spurgeon",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-ephesians.EPH.1.13.1",
-   "at": 633,
-   "words": 13,
-   "text": "the love of God shed abroad in the heart by the Holy Ghost",
-   "quotes": "bridges-proverbs.PRO.23.26-28.3",
-   "author": "bridges",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-ephesians.EPH.1.17.1",
-   "at": 273,
-   "words": 13,
-   "text": "The Father of that infinite glory which shines in the face of Christ",
-   "quotes": "wesley-ephesians.EPH.1.17.1",
-   "author": "wesley",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-exodus.EXO.25.17.1",
-   "at": 233,
-   "words": 15,
-   "text": "the demands of the law, covers our transgressions, and comes between us and the curse",
-   "quotes": "henry-exodus.EXO.25.17-21.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-exodus.EXO.40.38.1",
-   "at": 459,
-   "words": 11,
-   "text": "the church had divine revelation for its guide from the first",
-   "quotes": "henry-exodus.EXO.40.34-38.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-genesis.GEN.31.14.1",
-   "at": 369,
-   "words": 13,
-   "text": "will never be their hindrances in doing that to which God calls them",
-   "quotes": "henry-genesis.GEN.31.14-16.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-hebrews.HEB.11.13-16.1",
-   "at": 745,
-   "words": 11,
-   "text": "the seed of the woman shall bruise the serpent's head",
-   "quotes": "spurgeon-ephesians.EPH.2.13.7",
-   "author": "spurgeon",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-hebrews.HEB.6.18.1",
-   "at": 806,
-   "words": 11,
-   "text": "for in Him all the saints are justified and shall glory",
-   "quotes": "henry-joshua.JOS.20.7.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-jeremiah.JER.28.13.1",
-   "at": 404,
-   "words": 12,
-   "text": "cross in our way, than to pull a heavier on our own",
-   "quotes": "henry-jeremiah.JER.27.3.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "jfb-jeremiah.JER.29.7.1",
-   "at": 429,
-   "words": 11,
-   "text": "we may have, because we have not all we would have",
-   "quotes": "henry-jeremiah.JER.29.5-6.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "lapide.JHN.10.38.1",
-   "at": 338,
-   "words": 17,
-   "text": "in us. But can we say, ' I and God are one ? ' Thou art in God, because God",
-   "quotes": "augustine.JHN.10.37-38.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "lapide.JHN.13.20.1",
-   "at": 84,
-   "words": 12,
-   "text": "receives Me ; and he that receives Me receives Him that sent Me",
-   "quotes": "cyril-luke.LUK.16.1-9.5",
-   "author": "cyril",
-   "status": "detected"
-  },
-  {
-   "in": "lapide.JHN.21.17.1",
-   "at": 738,
-   "words": 20,
-   "text": "than Present Life. Let it be the office of love to feed the Lord's flock, if it was the",
-   "quotes": "augustine.JHN.21.15-17.2",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "lapide.JHN.7.16.1",
-   "at": 903,
-   "words": 21,
-   "text": "not His own, because He is the Word of the Father. For what is so much thine as thyself? and what",
-   "quotes": "augustine.JHN.7.16.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "lapide.JHN.7.48.1",
-   "at": 346,
-   "words": 15,
-   "text": "They who knew not the law, believed on Him who had sent the law, and",
-   "quotes": "augustine.JHN.7.40-49.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "lapide.JHN.8.34.1",
-   "at": 643,
-   "words": 12,
-   "text": "from itself; it has no place to go to, it follows itself",
-   "quotes": "augustine.JHN.8.34.2",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.12.2.1",
-   "at": 641,
-   "words": 12,
-   "text": "I will think upon Rahab and Babylon : with them that know me",
-   "quotes": "augustine-psalms.PSA.87.4.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.13.10.1",
-   "at": 1227,
-   "words": 42,
-   "text": "disobedient to parents, unthankful, unholy, without natural affection, truce-breakers, false accusers, incontinent, fierce, despisers of those that are good, traitors, heady, high-minded, lovers of pleasure more than lovers of God ; having a form of godliness, but denying the power thereof",
-   "quotes": "chrysostom-2timothy.2TI.3.1.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.15.8.3",
-   "at": 1606,
-   "words": 12,
-   "text": "overcome the sharpness of death : Thou didst open the Kingdom of Heaven",
-   "quotes": "bridges-proverbs.PRO.14.35.9",
-   "author": "bridges",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.21.4.3",
-   "at": 484,
-   "words": 18,
-   "text": "thine own people, and thy father's house. So shall the King have pleasure in thy beauty : for",
-   "quotes": "augustine-psalms.PSA.87.4.2",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.21.4.3",
-   "at": 494,
-   "words": 15,
-   "text": "people, and thy father's house. So shall the King have pleasure in thy beauty",
-   "quotes": "chrysostom-matthew.MAT.1.3.7",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.3.3.3",
-   "at": 138,
-   "words": 13,
-   "text": "even as it were a sparrow, that sitteth alone upon the house-top",
-   "quotes": "augustine-psalms.PSA.102.7.4",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.3.7.10",
-   "at": 592,
-   "words": 12,
-   "text": "overcome the sharpness of death : Thou didst open the kingdom of heaven",
-   "quotes": "bridges-proverbs.PRO.14.35.9",
-   "author": "bridges",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.3.7.6",
-   "at": 203,
-   "words": 16,
-   "text": "Like as the hart desireth the water-brooks : so longeth my soul after Thee, O God",
-   "quotes": "augustine-psalms.PSA.42.1.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.3.7.6",
-   "at": 286,
-   "words": 23,
-   "text": "My soul is athirst for God, yea, even for the Living God : when shall I come to appear before the presence of God",
-   "quotes": "lapide.JHN.19.28.1",
-   "author": "lapide",
-   "status": "detected"
-  },
-  {
-   "in": "rossetti-revelation.REV.4.5.1",
-   "at": 329,
-   "words": 13,
-   "text": "There is neither speech nor language : but their voices are heard among them",
-   "quotes": "augustine-psalms.PSA.144.7.1",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "ryle-mark.MRK.11.22-26.4",
-   "at": 610,
-   "words": 12,
-   "text": "forgive us our trespasses as we forgive them that trespass against us",
-   "quotes": "henry-matthew.MAT.18.21-35.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle-mark.MRK.12.13-17.3",
-   "at": 711,
-   "words": 17,
-   "text": "which it is fit should be done, while it is not at all fit that they should",
-   "quotes": "henry-mark.MRK.12.13-17.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.1.14.4",
-   "at": 1058,
-   "words": 39,
-   "text": "belong to similarity or comparison, but to confirmation and unquestionable definition, as though he said, we beheld glory such as it was becoming and likely that He should possess, who is the only begotten and true Son of God",
-   "quotes": "chrysostom/12#iv.xiv-p21",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.1.2",
-   "at": 40,
-   "words": 28,
-   "text": "to scrutinize too closely every part of this parable. Let us rest satisfied with this general view, that as Christ states a resemblance between the Church and a",
-   "quotes": "calvin.JHN.10.1.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.12-13.3",
-   "at": 1412,
-   "words": 24,
-   "text": "whatever, shrinks from encountering the wolves? This was anciently debated as a practical question, when tyrants raged cruelly against the Church. Tertullian and others",
-   "quotes": "calvin.JHN.10.12.3",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.18.1",
-   "at": 787,
-   "words": 28,
-   "text": "and without any act of violence done to Himself, could disengage them from each other. Having voluntarily taken up a body, he could voluntarily lay it down again",
-   "quotes": "henry.JHN.10.18.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.25.1",
-   "at": 310,
-   "words": 14,
-   "text": "pretended that they only doubted, but Christ tells them that they did not believe",
-   "quotes": "henry.JHN.10.25.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.29.1",
-   "at": 1356,
-   "words": 12,
-   "text": "Our salvation is certain, because it is in the hand of God",
-   "quotes": "calvin.JHN.10.28.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.30.2",
-   "at": 950,
-   "words": 45,
-   "text": "He addeth, ' I and the Father are one.' As though He had said, I did not assert that on account of the Father no man plucketh them away, as though I were too weak to keep the sheep. For I and the Father are one",
-   "quotes": "chrysostom.JHN.10.27-30.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.35.1",
-   "at": 533,
-   "words": 14,
-   "text": "by grace are not found fault with for calling themselves gods, how can He",
-   "quotes": "chrysostom.JHN.10.33-36.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.36.2",
-   "at": 19,
-   "words": 31,
-   "text": "There is a sanctification that is common to all believers. But here Christ claims for Himself something far more excellent : namely, that He alone was separated from all others, that the",
-   "quotes": "calvin.JHN.10.36.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.40.1",
-   "at": 830,
-   "words": 23,
-   "text": "The Bishop of our souls came not to be fixed in one See, but to go about from place to place doing good",
-   "quotes": "henry.JHN.10.40.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.42.1",
-   "at": 1344,
-   "words": 15,
-   "text": "to bring a man into proper order, and to mould his soul as she will",
-   "quotes": "chrysostom/61#iv.lxiii-p49",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.42.1",
-   "at": 1505,
-   "words": 43,
-   "text": "of reconciliation and Gospel grace is most likely to be prosperous. Where John has been acceptable, Jesus will not be unacceptable. The jubilee trumpet sounds sweetest in the ears of those who, in the day of atonement, have afflicted their souls for sin",
-   "quotes": "henry.JHN.10.42.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.10.8.2",
-   "at": 376,
-   "words": 34,
-   "text": "That no man may be moved by the consideration, that there have been teachers in all ages who gave themselves no concern whatever about directing men to Christ, Christ expressly states that it is",
-   "quotes": "calvin.JHN.10.8.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.15.3",
-   "at": 1193,
-   "words": 17,
-   "text": "It is beautifully consonant with Divine propriety, that no one is ever read of, as having died",
-   "quotes": "bengel.JHN.11.12-15.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.20.3",
-   "at": 75,
-   "words": 13,
-   "text": "temper proved a snare to her, made her less able to grapple with",
-   "quotes": "henry.JHN.11.20.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.21.1",
-   "at": 1346,
-   "words": 29,
-   "text": "trouble by fancying what might have been. If such a method had been taken, such a physician employed, my friend had not died ! which is more than we know",
-   "quotes": "henry.JHN.11.23.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.27.2",
-   "at": 1659,
-   "words": 21,
-   "text": "it was some great thing, but did not perceive the whole meaning, so that when asked one thing she answered another",
-   "quotes": "chrysostom.JHN.11.27.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.38.1",
-   "at": 871,
-   "words": 15,
-   "text": "the violent tyranny of death, which He had to conquer, is placed before His eyes",
-   "quotes": "calvin.JHN.11.38.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.4.2",
-   "at": 334,
-   "words": 17,
-   "text": "The expression that in this passage denotes not cause, but consequence. The sickness happened from other causes",
-   "quotes": "chrysostom.JHN.11.4.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.48.3",
-   "at": 1593,
-   "words": 21,
-   "text": "their wickedness by a plausible disguise,— their zeal for the public good. The fear that chiefly distressed them was that their",
-   "quotes": "calvin.JHN.11.48.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.49.2",
-   "at": 407,
-   "words": 19,
-   "text": "others made matter of doubt, and put forth in the way of deliberation, this man cried aloud shamelessly, openly",
-   "quotes": "chrysostom.JHN.11.49-50.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.50.2",
-   "at": 909,
-   "words": 12,
-   "text": "from what is lawful, since we ought not to expect any prosperity",
-   "quotes": "calvin.JHN.11.49.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.11.6.2",
-   "at": 704,
-   "words": 11,
-   "text": "it was a lethargy, a fainting, a fit, but not death",
-   "quotes": "chrysostom.JHN.11.6-7.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.16.2",
-   "at": 1325,
-   "words": 16,
-   "text": "did it occur to the disciples that Christ did not do these things rashly, and that",
-   "quotes": "calvin.JHN.12.16.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.21.3",
-   "at": 806,
-   "words": 18,
-   "text": "engaged in the inner part of the temple, to which an entrance was not open to the Greeks",
-   "quotes": "bengel.JHN.12.21.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.3.3",
-   "at": 390,
-   "words": 19,
-   "text": "the head, and on this account Pliny reckons it an instance of excessive luxury that some anointed the ankles",
-   "quotes": "calvin.JHN.12.2.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.38.1",
-   "at": 350,
-   "words": 21,
-   "text": "It was not because Isaiah spake that they believed not, but because they were not about to believe, that he spake",
-   "quotes": "chrysostom.JHN.12.38-39.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.39.2",
-   "at": 167,
-   "words": 14,
-   "text": "I cannot love this or that person, calling the force of his will power",
-   "quotes": "chrysostom.JHN.12.39-41.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.45.2",
-   "at": 493,
-   "words": 18,
-   "text": "seeth Him that sent me,\" — \" What then? Is God a body? By no means. The seeing of which",
-   "quotes": "chrysostom.JHN.12.45-46.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.48.2",
-   "at": 1030,
-   "words": 11,
-   "text": "a savour of life to some, and of death to others",
-   "quotes": "henry-matthew.MAT.13.11-17.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.5.2",
-   "at": 17,
-   "words": 23,
-   "text": "Coldness of love to Christ, and a secret contempt of serious piety, when they appear in professors of religion, are sad presages of",
-   "quotes": "henry.JHN.12.4-5.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.12.7.2",
-   "at": 241,
-   "words": 18,
-   "text": "are absurd interpreters who infer from Christ's reply, that costly and magnificent worship is pleasing to God",
-   "quotes": "calvin.JHN.12.7.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.13.26.2",
-   "at": 401,
-   "words": 18,
-   "text": "after, by what a wide gulf did glory separate Jesus from Judas, and destruction separate Judas from Jesus",
-   "quotes": "bengel.JHN.13.26.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.13.27.2",
-   "at": 1013,
-   "words": 32,
-   "text": "is not the expression of one commanding, nor advising, but of one reproaching, and showing him that He desired to correct him ; but that since he was incorrigible. He let him go",
-   "quotes": "chrysostom.JHN.13.28.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.13.27.2",
-   "at": 1339,
-   "words": 24,
-   "text": "back, but to no purpose. Now He addresses him as a desperate man\": ' Go to destruction, since you have resolved to go to destruction",
-   "quotes": "calvin.JHN.13.27.3",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.13.32.2",
-   "at": 1011,
-   "words": 13,
-   "text": "So the sun was darkened, the rocks rent, the veil of the temple",
-   "quotes": "chrysostom.JHN.13.32.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.14.27.1",
-   "at": 411,
-   "words": 24,
-   "text": "His clothes fell to the soldiers. His mother He left to the care of John. But what should He leave to His poor disciples",
-   "quotes": "henry.JHN.14.27.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.15.16.2",
-   "at": 25,
-   "words": 19,
-   "text": "the subject now in hand is not the ordinary election of believers, by which they are adopted to be",
-   "quotes": "calvin.JHN.15.16.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.16.2.1",
-   "at": 1063,
-   "words": 16,
-   "text": "alarmed at the Pope's excommunications, with which he thunders against us on account of the",
-   "quotes": "calvin.JHN.16.2.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.16.7.2",
-   "at": 864,
-   "words": 35,
-   "text": "Far more advantageous and far more desirable is that presence of Christ, by which He communicates Himself to us through the grace and power of His Spirit, than if He were present before our eyes",
-   "quotes": "calvin.JHN.16.7.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.17.1.2",
-   "at": 346,
-   "words": 18,
-   "text": "holds out an example to teachers, not to employ themselves only in sowing the Word, but by mingling",
-   "quotes": "calvin.JHN.17.1.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.17.17.3",
-   "at": 1634,
-   "words": 35,
-   "text": "grace, we ought to infer from Christ's words that sanctification is not instantly completed in us on the first day, but that we make progress in it through the whole course of our life",
-   "quotes": "calvin.JHN.17.17.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.1.1",
-   "at": 247,
-   "words": 23,
-   "text": "the office of the priest was to teach and pray and offer sacrifice. Christ, after teaching and praying, applies Himself to make atonement",
-   "quotes": "henry.JHN.18.1-2.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.11.3",
-   "at": 1139,
-   "words": 16,
-   "text": "not seek remedies for diseases and any other kind of distresses, lest we reject the cup",
-   "quotes": "calvin.JHN.18.11.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.13.3",
-   "at": 1007,
-   "words": 19,
-   "text": "It was the ruin of Caiaphas that he was high priest that year, and so became a ringleader in",
-   "quotes": "henry.JHN.18.13.3",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.17.3",
-   "at": 164,
-   "words": 61,
-   "text": "endure the questioning of a door-keeper ? Is it a soldier who questions thee ? Is it one of those who seized Him ? No ; it is a mean and abject door-keeper. Nor is the questioning of a rough kind. She saith not. Art thou a disciple of that cheat and corrupter, — but of that man ; which was the expression rather of",
-   "quotes": "chrysostom.JHN.18.17-18.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.20.1",
-   "at": 1077,
-   "words": 14,
-   "text": "doctrine, which- was always the same, though the form of teaching it was various",
-   "quotes": "calvin.JHN.18.20.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.24.3",
-   "at": 1465,
-   "words": 26,
-   "text": "about His doctrine ; and having heard Him, sent Him to Caiaphas ; and he having in his turn questioned Him, and discovered nothing, sent Him to Pilate",
-   "quotes": "chrysostom.JHN.18.29-30.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.27.1",
-   "at": 313,
-   "words": 17,
-   "text": "conscience has been laid asleep, he who has accustomed himself to despise God will think nothing unlawful",
-   "quotes": "calvin.JHN.18.25.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.3.1",
-   "at": 1770,
-   "words": 11,
-   "text": "it is plain that at this time He voluntarily surrendered Himself",
-   "quotes": "chrysostom.JHN.18.3-4.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.39.2",
-   "at": 1255,
-   "words": 12,
-   "text": "they would demand the release of Jesus ; and this would stop the",
-   "quotes": "henry.JHN.18.39.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.4.2",
-   "at": 561,
-   "words": 15,
-   "text": "He came to this world to suffer, and went to the other world to reign",
-   "quotes": "henry.JHN.18.4.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.18.9.2",
-   "at": 163,
-   "words": 14,
-   "text": "Consider how great their weakness was. What do we think they would have done",
-   "quotes": "calvin.JHN.18.9.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.19.1.1",
-   "at": 1526,
-   "words": 20,
-   "text": "Being anxious to stay the evil at this point, he scourged Him, and permitted to be done what was done",
-   "quotes": "chrysostom.JHN.18.39-40.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.19.16.2",
-   "at": 1689,
-   "words": 14,
-   "text": "than with all possible expedition the prosecutors, having gained their point, resolved to lose",
-   "quotes": "henry.JHN.19.16.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.19.20.1",
-   "at": 1391,
-   "words": 28,
-   "text": "In the Hebrew, the oracles of God were recorded ; in Greek, the learning of the philosophers ; and in Latin, the laws of the empire. In each of these",
-   "quotes": "henry.JHN.19.20.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.19.23.3",
-   "at": 1474,
-   "words": 26,
-   "text": "clothes, having heard of cures wrought by the touch of the hem of His garment, or expecting that His admirers would give any money for them",
-   "quotes": "henry.JHN.19.23-24.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.19.24.2",
-   "at": 491,
-   "words": 13,
-   "text": "those who opposed Luther's separation from the Church of Rome, urged much",
-   "quotes": "henry.JHN.19.23-24.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.19.28.3",
-   "at": 1397,
-   "words": 17,
-   "text": "The torments of hell are represented by a violent thirst, in the complaint of the rich man",
-   "quotes": "henry.JHN.19.28.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.20.14.1",
-   "at": 1460,
-   "words": 16,
-   "text": "their Ruler, showed immediately by their bearing, their look, their movements, that they saw the Lord",
-   "quotes": "chrysostom.JHN.20.14.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.20.16.2",
-   "at": 1060,
-   "words": 24,
-   "text": "laid Him ? ' she turned to the angels to ask why they were astonished ; and that then Christ, by calling her by name, turned her",
-   "quotes": "chrysostom.JHN.20.16.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.20.24.1",
-   "at": 772,
-   "words": 15,
-   "text": "They hide no faults, either their own or others ; but record them with great veracity",
-   "quotes": "chrysostom.JHN.20.24-25.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.20.7.2",
-   "at": 305,
-   "words": 43,
-   "text": "They would have taken the body as it was. On this account, John tells us, by anticipation, that it was buried with much myrrh, which glues linen to the body not less firmly than lead, in order that when thou hearest that the",
-   "quotes": "chrysostom.JHN.20.2-7.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.1.2",
-   "at": 118,
-   "words": 13,
-   "text": "unless He condescended, because His body was henceforth incorruptible, and of unmixed purity",
-   "quotes": "chrysostom.JHN.21.1.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.12.2",
-   "at": 981,
-   "words": 18,
-   "text": "concerning it. But fear, and their knowledge that He was not some other but the same, checked the",
-   "quotes": "chrysostom.JHN.21.12.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.2.2",
-   "at": 435,
-   "words": 26,
-   "text": "is named next to Peter, as if he now kept closer to the meetings of the Apostles than ever. It is well if losses by our",
-   "quotes": "henry.JHN.21.2.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.21.3",
-   "at": 514,
-   "words": 52,
-   "text": "what times shall he be reserved for ? ' Whereas, if God, by His grace, enable us to persevere to the end, and finish well, and get safely to heaven, we need not ask, * What shall be the lot of those that shall come after us ? Is it not well if peace and truth",
-   "quotes": "henry.JHN.21.21.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.23.2",
-   "at": 97,
-   "words": 48,
-   "text": "faith upon it. Here was a tradition, an apostolical tradition, a saying that went abroad among the brethren. It was early ; it was common ; it was public ; and yet it was false. How little then are those unwritten traditions to be relied upon, which the Council of Trent",
-   "quotes": "henry.JHN.21.23.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.25.1",
-   "at": 1201,
-   "words": 16,
-   "text": "did was worth our notice, and capable of being improved. He never spoke an idle word",
-   "quotes": "henry.JHN.21.25.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.3.1",
-   "at": 1060,
-   "words": 14,
-   "text": "with them continually, nor was the Spirit yet given, nor they at that time",
-   "quotes": "chrysostom.JHN.21.1.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.21.3.2",
-   "at": 24,
-   "words": 26,
-   "text": "had not yet been enjoined to appear in public, for the discharge of his office of teaching, but had only been reminded of his future calling",
-   "quotes": "calvin.JHN.21.3.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.4.30.1",
-   "at": 532,
-   "words": 40,
-   "text": "she would have acted inconsiderately if she had assumed the office of a teacher; but when she desires nothing more than to excite her fellow-citizens to hear Christ speaking, we will not say that she forgot herself, or proceeded",
-   "quotes": "calvin.JHN.4.28.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.4.48.2",
-   "at": 31,
-   "words": 15,
-   "text": "meaning is, Ye have not yet the right faith, but still feel towards me as",
-   "quotes": "chrysostom.JHN.4.48-50.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.4.48.2",
-   "at": 311,
-   "words": 13,
-   "text": "came and entreated was nothing wonderful, for parents in their great affection are",
-   "quotes": "chrysostom.JHN.4.48.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.4.50.2",
-   "at": 427,
-   "words": 25,
-   "text": "clearly that even when absent He could heal. He showeth that even this was possible unto Him, in order that this man might gain, from",
-   "quotes": "chrysostom.JHN.4.48-50.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.4.54.1",
-   "at": 610,
-   "words": 22,
-   "text": "of the Samaritans, by showing that even when a second miracle had been wrought, they who beheld it had not yet reached",
-   "quotes": "chrysostom.JHN.4.54.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.5.17.3",
-   "at": 398,
-   "words": 32,
-   "text": "seeds, and in our own bodies and those of irrational beings, and all the rest, by means of which this universe is made up, then learn the ceaseless working of the Father",
-   "quotes": "chrysostom.JHN.5.17.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.5.24.2",
-   "at": 1319,
-   "words": 30,
-   "text": "our rest. We must believe on God as having sent Jesus Christ, and recommended Himself to our faith and love, by manifesting His glory in the face of Jesus Christ",
-   "quotes": "henry.JHN.5.24.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.5.30.1",
-   "at": 1239,
-   "words": 25,
-   "text": "say, it is impossible for God to do wrong, we do not impute to Him any weakness, but confess in Him an unutterable power; so",
-   "quotes": "chrysostom.JHN.5.19.2",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.5.30.2",
-   "at": 768,
-   "words": 17,
-   "text": "nothing else than that it is impossible for Him to desire anything save what the Father desireth",
-   "quotes": "chrysostom/39#iv.xli-p66",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.5.30.3",
-   "at": 35,
-   "words": 35,
-   "text": "implieth is of this kind : — not that the will of the Father is one and His own another, but that as one will in one mind, so is Mine own will and My Father's",
-   "quotes": "chrysostom/39#iv.xli-p66",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.5.35.1",
-   "at": 624,
-   "words": 15,
-   "text": "signifying that he had not light of himself, but by the grace of the Spirit",
-   "quotes": "chrysostom.JHN.5.35.2",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.5.39.2",
-   "at": 433,
-   "words": 21,
-   "text": "were not on the surface, nor were they cast forth to open view, but lay like some treasure hidden very deep",
-   "quotes": "chrysostom.JHN.5.39-40.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.6.19.1",
-   "at": 1155,
-   "words": 11,
-   "text": "there were. But in Scripture he imitates popular modes of expression",
-   "quotes": "bengel.JHN.6.19-22.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.6.21.3",
-   "at": 912,
-   "words": 11,
-   "text": "that \" His flesh was meat indeed and his blood drink indeed",
-   "quotes": "haydock-mark.MRK.14.22.2",
-   "author": "haydock",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.6.40.3",
-   "at": 234,
-   "words": 20,
-   "text": "whoever he be that is not satisfied with Christ, but indulges in curious inquiries about eternal predestination, such a person",
-   "quotes": "calvin.JHN.6.40.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.6.40.3",
-   "at": 430,
-   "words": 25,
-   "text": "who seek their own salvation, or that of others, in the whirlpool of predestination, not keeping the way of salvation which is exhibited to them",
-   "quotes": "calvin.JHN.6.40.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.7.16.2",
-   "at": 203,
-   "words": 12,
-   "text": "reality one, it would not be said, ' My doctrine is not mine",
-   "quotes": "augustine/29#iii.xxx-p14",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.7.7.2",
-   "at": 1564,
-   "words": 16,
-   "text": "Those who please all men, at all times, ought deservedly to look on themselves with suspicion",
-   "quotes": "bengel.JHN.7.5-7.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.14.1",
-   "at": 1502,
-   "words": 12,
-   "text": "He ever mingleth lowly words with sublime, and even these He veileth",
-   "quotes": "chrysostom.JHN.8.19.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.20.1",
-   "at": 317,
-   "words": 15,
-   "text": "the treasury was a part of the temple where the sacred offerings were laid up",
-   "quotes": "calvin.JHN.8.20.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.28.1",
-   "at": 1329,
-   "words": 25,
-   "text": "as hitherto, then ye shall know that He doth this to avenge Me, and because He is wroth with those who would not hear Me",
-   "quotes": "chrysostom.JHN.8.28-29.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.29.2",
-   "at": 95,
-   "words": 30,
-   "text": "that we may not give way on account of the small number of believers: for though the whole world be opposed to His doctrine, still we are not alone. Hence",
-   "quotes": "calvin.JHN.8.29.2",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.30.1",
-   "at": 1224,
-   "words": 33,
-   "text": "by chance, being pleased and refreshed by the humility of the words. For that they had not perfect faith, the Evangelist shows by their speeches after this, in which they insult him again",
-   "quotes": "chrysostom.JHN.8.30.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.33.2",
-   "at": 880,
-   "words": 24,
-   "text": "Carnal hearts are sensible of no other grievances than those that molest the body and injure their secular affairs. Talk to them of encroachments",
-   "quotes": "henry.JHN.8.33.4",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.35.3",
-   "at": 76,
-   "words": 15,
-   "text": "as not being master of the house; ' but the Son is master of the house",
-   "quotes": "chrysostom.JHN.8.35-36.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.51.3",
-   "at": 105,
-   "words": 14,
-   "text": "the death of hell, the death of damnation with the devil and his angels",
-   "quotes": "augustine/43#iii.xliv-p33",
-   "author": "augustine",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.58.2",
-   "at": 66,
-   "words": 30,
-   "text": "I AM. As the Father useth this expression I AM, so also doth Christ, for it signifieth continuous being, irrespective of all time. On which account the expression seemed to",
-   "quotes": "chrysostom.JHN.8.58-59.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.8.6.3",
-   "at": 710,
-   "words": 34,
-   "text": "while another was speaking to him, were to draw lines on the wall, or to turn his back, or to show by any other sign, that he was not attending to what was said",
-   "quotes": "calvin.JHN.8.6.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.9.1.3",
-   "at": 1217,
-   "words": 15,
-   "text": "the temple, and healed the blind, mitigating their rage by His absence ; and by working",
-   "quotes": "chrysostom.JHN.9.1-2.1",
-   "author": "chrysostom",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.9.3.3",
-   "at": 58,
-   "words": 32,
-   "text": "not appear till a great while after the event, perhaps many years after. The sentences In the book of Providence are sometimes long, and you must read a great way before you",
-   "quotes": "henry.JHN.9.3.2",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.9.32-33.2",
-   "at": 99,
-   "words": 29,
-   "text": "we learn that we are not ' always to be led by the authority of councils, popes, or bishops, and that it is not absurd for laymen sometimes to vary",
-   "quotes": "henry.JHN.9.31-33.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.9.34.2",
-   "at": 589,
-   "words": 20,
-   "text": "are not subject to Christ are deprived of the lawful power of excommunicating. Nor ought we to dread being excluded",
-   "quotes": "calvin.JHN.9.22.3",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "ryle.JHN.9.4.2",
-   "at": 1159,
-   "words": 16,
-   "text": "universal rule, that to every man the course of his life may be called his day",
-   "quotes": "calvin.JHN.9.4.1",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-ephesians.EPH.1.6.56",
-   "at": 1363,
-   "words": 11,
-   "text": "where their worm dies not, and their fire is not quenched",
-   "quotes": "henry-isaiah.ISA.66.22.6",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-ephesians.EPH.1.7.59",
-   "at": 838,
-   "words": 12,
-   "text": "the worm that dies not and the fire that is not quenched",
-   "quotes": "henry-job.JOB.21.26.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-ephesians.EPH.2.9-10.24",
-   "at": 835,
-   "words": 12,
-   "text": "the love of God, shed abroad in the heart by the Holy",
-   "quotes": "bridges-proverbs.PRO.23.26-28.3",
-   "author": "bridges",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-ephesians.EPH.6.15.10",
-   "at": 814,
-   "words": 25,
-   "text": "give His angels charge over you, to keep you in all your ways. They shall bear you up in their hands, lest you dash your",
-   "quotes": "henry-hebrews.HEB.1.13-14.2",
-   "author": "tong",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-psalms.PSA.18.27.1",
-   "at": 847,
-   "words": 76,
-   "text": "you.\" As if he had said that their obstinacy and stubbornness would make him on his part forget his accustomed forbearance and gentleness, and cast himself recklessly or at random against them. We see then what the stubborn at length gain by their obduracy ; it is this, that God hardens himself still more to break them in pieces, and if they are of stone, he causes them to feel that he has the hardness of iron",
-   "quotes": "calvin-psalms.PSA.18.26.3",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-psalms.PSA.19.13.1",
-   "at": 1466,
-   "words": 13,
-   "text": "that there is no hope of pardon but in complying with that decree",
-   "quotes": "calvin-psalms.PSA.19.13.5",
-   "author": "calvin",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-psalms.PSA.55.7.1",
-   "at": 346,
-   "words": 18,
-   "text": "for a lodge in some vast wilderness, Some boundless contiguity of shade, Where rumour of oppression and deceit",
-   "quotes": "bridges-ecclesiastes.ECC.4.1-3.2",
-   "author": "bridges",
-   "status": "detected"
-  },
-  {
-   "in": "spurgeon-psalms.PSA.62.12.1",
-   "at": 356,
-   "words": 12,
-   "text": "he speaks, and it is done ; he commands, and it stands fast",
-   "quotes": "keil-genesis.GEN.1.3.1",
-   "author": "keil",
-   "status": "detected"
-  },
-  {
-   "in": "wesley-matthew.MAT.26.25.1",
-   "at": 4,
-   "words": 11,
-   "text": "Thou hast said - That is, it is as thou hast said",
-   "quotes": "henry-matthew.MAT.26.25.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "wesley-matthew.MAT.27.56.1",
-   "at": 29,
-   "words": 12,
-   "text": "so called, to distinguish him from the other James, the brother of",
-   "quotes": "henry-acts.ACT.12.2.1",
-   "author": "henry",
-   "status": "detected"
-  },
-  {
-   "in": "wesley-romans.ROM.16.25.1",
-   "at": 142,
-   "words": 16,
-   "text": "the power of God, the gospel, Jesus Christ, the scriptures, the obedience of faith, all nations",
-   "quotes": "bengel-romans.ROM.16.25.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "wesley-romans.ROM.8.23.1",
-   "at": 26,
-   "words": 15,
-   "text": "the first-fruits of the Spirit - That is, the Spirit, who is the first-fruits",
-   "quotes": "bengel-romans.ROM.8.23.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "wesley-romans.ROM.8.38.1",
-   "at": 68,
-   "words": 11,
-   "text": "in an admirable order: - Neither death\" shall hurt us; For \"Christ",
-   "quotes": "bengel-romans.ROM.8.38.2",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "wesley.JHN.10.7.1",
-   "at": 8,
-   "words": 11,
-   "text": "the door - Christ is both the Door and the Shepherd, and",
-   "quotes": "bengel.JHN.10.6-8.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "wesley.JHN.17.26.1",
-   "at": 117,
-   "words": 14,
-   "text": "thou and thy love, and I and my love, may be in them - That",
-   "quotes": "bengel.JHN.17.25-26.1",
-   "author": "bengel",
-   "status": "detected"
-  },
-  {
-   "in": "westcott.JHN.1.29.6",
-   "at": 110,
-   "words": 12,
-   "text": "O Lamb of God that takest away the sins of the world",
-   "quotes": "rossetti-revelation.REV.5.6.5",
-   "author": "rossetti",
-   "status": "detected"
-  },
-  {
-   "in": "westcott.JHN.20.23.3",
-   "at": 0,
-   "words": 11,
-   "text": "This is the only place in St John's Gospel where",
-   "quotes": "ryle.JHN.8.3.1",
-   "author": "ryle",
-   "status": "detected"
-  },
-  {
-   "in": "westcott.JHN.8.58.1",
-   "at": 0,
-   "words": 11,
-   "text": "There can be no doubt as to the meaning of the",
-   "quotes": "calvin-psalms.PSA.132.17.1",
-   "author": "calvin",
-   "status": "detected"
-  }
+ {"in": "augustine-psalms.PSA.34.9.1", "at": 324, "words": 11, "text": "Except a man eat My Flesh and drink My Blood, he", "quotes": "chrysostom.JHN.6.53.1", "author": "chrysostom", "status": "detected"},
+ {"in": "augustine-psalms.PSA.87.4.2", "at": 268, "words": 15, "text": "people, and thy father’s house, so shall the king have pleasure in thy beauty", "quotes": "chrysostom-matthew.MAT.1.3.7", "author": "chrysostom", "status": "detected"},
+ {"in": "augustine.JHN.6.63.1", "at": 272, "words": 11, "text": "Except a man eat my flesh, and drink my blood, he", "quotes": "chrysostom.JHN.6.53.1", "author": "chrysostom", "status": "detected"},
+ {"in": "bellarmine-psalms.PSA.102.13.1", "at": 0, "words": 12, "text": "This is the second part of the Psalm, in which the prophet", "quotes": "calvin-psalms.PSA.28.6.1", "author": "calvin", "status": "detected"},
+ {"in": "bellarmine-psalms.PSA.63.12.2", "at": 54, "words": 11, "text": "lest the Romans should come and take away their place and", "quotes": "chrysostom.JHN.11.49-50.1", "author": "chrysostom", "status": "detected"},
+ {"in": "bellarmine-psalms.PSA.89.39.1", "at": 0, "words": 12, "text": "This is the second part of the Psalm, in which the prophet", "quotes": "calvin-psalms.PSA.28.6.1", "author": "calvin", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.1.3.2", "at": 871, "words": 17, "text": "needs not the sun, for the glory of God is its light, where there is work without", "quotes": "henry-ecclesiastes.ECC.1.3.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.2.18-23.3", "at": 390, "words": 15, "text": "are, that make themselves drudges to the world, and do not make God their rest", "quotes": "henry-ecclesiastes.ECC.2.17.2", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.3.11.1", "at": 997, "words": 17, "text": "joyfully the spoiling of their goods; knowing in themselves, that they had in heaven a better and", "quotes": "henry-acts.ACT.27.12-20.6", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.3.21.1", "at": 386, "words": 30, "text": "there is an end of it ; whereas the soul of a man is then like a candle taken out of a dark lantern, which leaves the lantern useless indeed, but", "quotes": "henry-ecclesiastes.ECC.3.19.3", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.4.9-12.1", "at": 713, "words": 11, "text": "The pleasure and advantage of holy love will be an abundant", "quotes": "henry-ecclesiastes.ECC.4.7-12.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.5.9-11.1", "at": 874, "words": 12, "text": "Nature is content with little, grace with less, but lust with nothing", "quotes": "henry-ecclesiastes.ECC.5.9.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.6.1-2.1", "at": 905, "words": 21, "text": "Because he has not the will to serve God with it, God denies him the power to serve himself with it", "quotes": "henry-ecclesiastes.ECC.6.1-6.2", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.6.1-2.2", "at": 339, "words": 23, "text": "though it be but an image, if it be a golden image, all people, nations, and languages, will fall down and worship it", "quotes": "henry-ecclesiastes.ECC.6.2.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.6.3-6.1", "at": 611, "words": 34, "text": "Better is the fruit that drops from the tree before it is ripe, than that which is left to hang on till it is rotten. Job in his passion thinks the condition of an", "quotes": "henry-ecclesiastes.ECC.6.1-6.5", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.7.12.2", "at": 1052, "words": 15, "text": "reason to be thankful that they are not worse ; but that even in’ the worst", "quotes": "henry-ecclesiastes.ECC.7.10.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-ecclesiastes.ECC.7.2.1", "at": 1045, "words": 17, "text": "It will do us more good to go to a funeral, than to go to a festival", "quotes": "henry-ecclesiastes.ECC.7.2.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.18.5.1", "at": 651, "words": 26, "text": "it is an offence to God, an affront to justice, a wrong to mankind, and a real service done to the kingdom of sin and Satan", "quotes": "henry-proverbs.PRO.18.5.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.22.26-27.1", "at": 1219, "words": 11, "text": "our own rashness and folly, we cannot but take it heavily", "quotes": "henry-proverbs.PRO.22.26-27.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.26.18-19.1", "at": 958, "words": 11, "text": "must repent in earnest ; or his sin will be his ruin", "quotes": "henry-proverbs.PRO.26.18-19.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.28.23.1", "at": 337, "words": 30, "text": "He that cries out against his surgeon for hurting him, when he is searching his wound, will yet pay him well, and thank him too, when he has cured it", "quotes": "henry-proverbs.PRO.28.23.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.28.6.1", "at": 377, "words": 11, "text": "A man may walk in his uprightness and yet be poor", "quotes": "henry-proverbs.PRO.28.6.1", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.3.31-32.1", "at": 401, "words": 12, "text": "abhors those who have thus marred themselves. They are not only abominable", "quotes": "henry-proverbs.PRO.3.31.2", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.31.28-31.3", "at": 1489, "words": 31, "text": "is shut up this looking-glass for ladies, which they are desired to open and dress themselves by ; and if they do so, their adorning will be found to praise, and", "quotes": "henry-proverbs.PRO.31.28.3", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.8.24-31.1", "at": 1526, "words": 23, "text": "and advanced to be the Wisdom and Power of the Father, Light and Life, and All in All, both in the creation and", "quotes": "henry-proverbs.PRO.8.22-31.2", "author": "henry", "status": "detected"},
+ {"in": "bridges-proverbs.PRO.8.34-36.2", "at": 929, "words": 36, "text": "that hate me love death' They love that which will be their death, and put that from them which would be their life. Sinners die, because they will die ; which leaves them inexcusable, makes their condemnation", "quotes": "henry-proverbs.PRO.8.36.1", "author": "henry", "status": "detected"},
+ {"in": "calvin-matthew.MAT.24.30.3", "at": 68, "words": 12, "text": "that he will send his angels to gather his elect from the", "quotes": "augustine/118#iii.cxix-p10", "author": "augustine", "status": "detected"},
+ {"in": "cyril-luke.LUK.18.9-14.1", "at": 44, "words": 11, "text": "who trust in themselves that they are righteous, and despise others", "quotes": "augustine-psalms.PSA.141.4.1", "author": "augustine", "status": "detected"},
+ {"in": "godet-romans.ROM.1.17.2", "at": 747, "words": 13, "text": "that we are restored to life, because God freely reconciles us to Himself", "quotes": "calvin-romans.ROM.1.17.2", "author": "calvin", "status": "detected"},
+ {"in": "haydock-matthew.MAT.27.5.1", "at": 705, "words": 12, "text": "I will not the death of a sinner, but rather that he", "quotes": "augustine-psalms.PSA.145.9.1", "author": "augustine", "status": "detected"},
+ {"in": "haydock-matthew.MAT.9.5.1", "at": 922, "words": 11, "text": "as much as the soul is more excellent than the body", "quotes": "henry-psalms.PSA.147.14.1", "author": "henry", "status": "detected"},
+ {"in": "haydock-matthew.MAT.9.5.1", "at": 930, "words": 11, "text": "as the soul is more excellent than the body, so much", "quotes": "calvin-isaiah.ISA.30.21.1", "author": "calvin", "status": "detected"},
+ {"in": "henry-1peter.1PE.4.15.1", "at": 1018, "words": 12, "text": "It is not the suffering, but the cause, that makes the martyr", "quotes": "henry-mark.MRK.10.24.3", "author": "henry", "status": "detected"},
+ {"in": "henry-2corinthians.2CO.1.7.1", "at": 1709, "words": 11, "text": "He that can do this can do any thing, can do", "quotes": "henry-matthew.MAT.8.27.1", "author": "henry", "status": "detected"},
+ {"in": "henry-2corinthians.2CO.12.7.2", "at": 877, "words": 11, "text": "is a salve for every sore, a remedy for every malady", "quotes": "henry-matthew.MAT.10.1.5", "author": "henry", "status": "detected"},
+ {"in": "henry-2timothy.2TI.2.19-21.1", "at": 924, "words": 12, "text": "the Lord knows those that are his, and those that are not", "quotes": "henry.JHN.13.10-11.1", "author": "henry", "status": "detected"},
+ {"in": "henry-2timothy.2TI.4.16-22.1", "at": 423, "words": 12, "text": "We need no more to make us happy than to have the", "quotes": "henry-psalms.PSA.57.4.1", "author": "henry", "status": "detected"},
+ {"in": "henry-acts.ACT.18.12-13.2", "at": 119, "words": 12, "text": "for he came not to destroy the law, but to fulfil it", "quotes": "augustine-sermon-mount.MAT.5.27.1", "author": "augustine", "status": "detected"},
+ {"in": "henry-acts.ACT.2.25-28.3", "at": 756, "words": 11, "text": "power to lay down his life and to take it again", "quotes": "augustine-psalms.PSA.64.3.1", "author": "augustine", "status": "detected"},
+ {"in": "henry-acts.ACT.20.34.1", "at": 178, "words": 12, "text": "have ministered to my necessities, and to those that were with me", "quotes": "chrysostom-2timothy.2TI.4.21.3", "author": "chrysostom", "status": "detected"},
+ {"in": "henry-acts.ACT.6.2.3", "at": 1269, "words": 11, "text": "able men, fearing God; men of truth, and hating covetousness; and", "quotes": "calvin-isaiah.ISA.32.1.2", "author": "calvin", "status": "detected"},
+ {"in": "henry-colossians.COL.1.12-29.2", "at": 444, "words": 14, "text": "If we have the comfort of it, he must have the glory of it", "quotes": "henry-luke.LUK.2.13-14.2", "author": "henry", "status": "detected"},
+ {"in": "henry-colossians.COL.1.3-8.1", "at": 471, "words": 15, "text": "whatever is the matter of our rejoicing ought to be the matter of our thanksgiving", "quotes": "henry-genesis.GEN.29.31.3", "author": "henry", "status": "detected"},
+ {"in": "henry-colossians.COL.1.3-8.1", "at": 480, "words": 14, "text": "is the matter of our rejoicing ought to be the matter of our thanksgiving", "quotes": "henry-isaiah.ISA.52.7-12.4", "author": "henry", "status": "detected"},
+ {"in": "henry-colossians.COL.3.12-17.2", "at": 1420, "words": 12, "text": "Forgive us our trespasses, as we forgive those who trespass against us", "quotes": "henry-ephesians.EPH.4.17-32.7", "author": "rosewell", "status": "detected"},
+ {"in": "henry-colossians.COL.3.12.1", "at": 199, "words": 11, "text": "not only cease to do evil, but learn to do well", "quotes": "henry-psalms.PSA.4.6.1", "author": "henry", "status": "detected"},
+ {"in": "henry-colossians.COL.3.14.3", "at": 1341, "words": 11, "text": "the Mediator of our praises as well as of our prayers", "quotes": "henry-psalms.PSA.69.31-32.1", "author": "henry", "status": "detected"},
+ {"in": "henry-colossians.COL.3.3.2", "at": 969, "words": 11, "text": "Christ there will be a general meeting of all the saints", "quotes": "henry-matthew.MAT.24.31.2", "author": "henry", "status": "detected"},
+ {"in": "henry-ephesians.EPH.4.17-32.4", "at": 1327, "words": 11, "text": "though anger may come into the bosom of a wise man", "quotes": "henry-ecclesiastes.ECC.7.9.1", "author": "henry", "status": "detected"},
+ {"in": "henry-ephesians.EPH.4.22-24.1", "at": 1771, "words": 11, "text": "cease to do evil, but we must learn to do well", "quotes": "henry-isaiah.ISA.1.16.2", "author": "henry", "status": "detected"},
+ {"in": "henry-ephesians.EPH.6.10-18.1", "at": 1678, "words": 11, "text": "enable us to do that which of ourselves we cannot do", "quotes": "henry-matthew.MAT.2.9-10.1", "author": "henry", "status": "detected"},
+ {"in": "henry-galatians.GAL.5.17.7", "at": 1457, "words": 17, "text": "It is not enough that we cease to do evil, but we must learn to do well", "quotes": "henry-isaiah.ISA.1.16.2", "author": "henry", "status": "detected"},
+ {"in": "henry-galatians.GAL.5.17.7", "at": 1482, "words": 11, "text": "cease to do evil, but we must learn to do well", "quotes": "henry-ephesians.EPH.4.22-24.1", "author": "rosewell", "status": "detected"},
+ {"in": "henry-galatians.GAL.6.6.1", "at": 1276, "words": 13, "text": "It is the duty of those who are taught in the word to", "quotes": "henry-luke.LUK.8.2-3.3", "author": "henry", "status": "detected"},
+ {"in": "henry-hebrews.HEB.10.7.1", "at": 635, "words": 12, "text": "that the seed of the woman should break the serpent's head", "quotes": "henry-luke.LUK.1.70.1", "author": "henry", "status": "detected"},
+ {"in": "henry-hebrews.HEB.12.3.1", "at": 1572, "words": 12, "text": "that he should make peace between God and man, that he should", "quotes": "calvin-acts.ACT.1.1.1", "author": "calvin", "status": "detected"},
+ {"in": "henry-hebrews.HEB.12.4.2", "at": 1247, "words": 11, "text": "what shall we do in the swellings of Jordan? Jer. xii", "quotes": "henry-matthew.MAT.24.6-7.4", "author": "henry", "status": "detected"},
+ {"in": "henry-james.JAS.2.1.1", "at": 556, "words": 16, "text": "he is the brightness of his Father's glory, and the express image of his person", "quotes": "henry-psalms.PSA.2.7-9.3", "author": "henry", "status": "detected"},
+ {"in": "henry-james.JAS.2.14-26.1", "at": 163, "words": 11, "text": "the temper of their minds and the tenour of their lives", "quotes": "henry-luke.LUK.13.6-9.1", "author": "henry", "status": "detected"},
+ {"in": "henry-luke.LUK.21.14-15.2", "at": 317, "words": 11, "text": "but that he will give them a mouth and wisdom to", "quotes": "calvin-mark.MRK.13.11.1", "author": "calvin", "status": "detected"},
+ {"in": "henry-mark.MRK.12.42.2", "at": 813, "words": 14, "text": "according to what a man has, and not according to what he has not", "quotes": "cyril-luke.LUK.18.28-30.3", "author": "cyril", "status": "detected"},
+ {"in": "henry-philippians.PHP.1.24.1", "at": 408, "words": 11, "text": "as long as God has any work for them to do", "quotes": "henry-acts.ACT.27.21-44.7", "author": "henry", "status": "detected"},
+ {"in": "henry-philippians.PHP.1.27.1", "at": 1709, "words": 11, "text": "If religion is worth any thing, it is worth every thing", "quotes": "henry-revelation.REV.3.14-22.2", "author": "tong", "status": "detected"},
+ {"in": "henry-philippians.PHP.1.3-6.2", "at": 129, "words": 14, "text": "is the matter of our rejoicing ought to be the matter of our thanksgiving", "quotes": "henry-genesis.GEN.29.31.3", "author": "henry", "status": "detected"},
+ {"in": "henry-philippians.PHP.2.1-11.1", "at": 369, "words": 17, "text": "is the law of Christ's kingdom, the lesson of his school, the livery of his family", "quotes": "henry-ephesians.EPH.4.2-16.1", "author": "rosewell", "status": "detected"},
+ {"in": "henry-philippians.PHP.2.6.4", "at": 118, "words": 12, "text": "His exaltation was the reward of his humiliation. Because he humbled himself", "quotes": "henry-psalms.PSA.110.7.1", "author": "henry", "status": "detected"},
+ {"in": "henry-philippians.PHP.3.4-8.2", "at": 655, "words": 11, "text": "I was zealous towards God, as you all are this day", "quotes": "henry-acts.ACT.22.3-21.4", "author": "henry", "status": "detected"},
+ {"in": "henry-philippians.PHP.4.10-19.6", "at": 1139, "words": 13, "text": "the more we do for God the more we are indebted to him", "quotes": "henry-matthew.MAT.25.20.1", "author": "henry", "status": "detected"},
+ {"in": "henry-philippians.PHP.4.8.1", "at": 37, "words": 12, "text": "a good name, a name for good things with God and good", "quotes": "henry-2chronicles.2CH.26.7.1", "author": "henry", "status": "detected"},
+ {"in": "henry-philippians.PHP.4.8.1", "at": 1221, "words": 11, "text": "praise be of men or no, it will be of God", "quotes": "henry-job.JOB.1.20-22.8", "author": "henry", "status": "detected"},
+ {"in": "henry-proverbs.PRO.22.22-23.1", "at": 791, "words": 11, "text": "and therefore we ought to be the more careful not to", "quotes": "calvin-luke.LUK.18.34.1", "author": "calvin", "status": "detected"},
+ {"in": "henry-revelation.REV.1.17.1", "at": 272, "words": 12, "text": "for us that God speaks to us by men like ourselves, whose", "quotes": "henry-matthew.MAT.17.1-13.11", "author": "henry", "status": "detected"},
+ {"in": "henry-revelation.REV.20.11-15.2", "at": 922, "words": 11, "text": "will be justified when he speaks and clear when he judges", "quotes": "henry-job.JOB.34.20.4", "author": "henry", "status": "detected"},
+ {"in": "henry-revelation.REV.22.6-19.2", "at": 378, "words": 12, "text": "be a savour of life to some and of death to others", "quotes": "henry-matthew.MAT.13.11-17.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.1.16-17.1", "at": 1473, "words": 11, "text": "the Gentiles, as well as the glory of his people Israel", "quotes": "henry-matthew.MAT.8.5-13.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.1.8.1", "at": 706, "words": 18, "text": "our friends; for every creature is that to us, and no more, which God makes it to be", "quotes": "henry-genesis.GEN.43.15-25.3", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.1.8.2", "at": 576, "words": 13, "text": "a good name, a name for good things with God and good people", "quotes": "henry-2chronicles.2CH.26.7.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.10.2.1", "at": 402, "words": 13, "text": "to put the best construction upon words and actions, that they will bear", "quotes": "henry-luke.LUK.5.17-26.4", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.11.11.1", "at": 1334, "words": 12, "text": "evil, meat out of the eater, and sweetness out of the strong", "quotes": "henry-acts.ACT.15.36-41.6", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.11.11.1", "at": 1340, "words": 11, "text": "meat out of the eater, and sweetness out of the strong", "quotes": "henry-matthew.MAT.15.25.4", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.13.11-14.2", "at": 691, "words": 13, "text": "Sinful works are works of darkness; they come from the darkness of ignorance", "quotes": "henry-ephesians.EPH.5.5.4", "author": "rosewell", "status": "detected"},
+ {"in": "henry-romans.ROM.14.15.2", "at": 421, "words": 11, "text": "The beginning of sin is as the letting forth of water", "quotes": "henry-2chronicles.2CH.16.1-6.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.15.23-24.4", "at": 460, "words": 11, "text": "all the saints, and none but saints, and saints made perfect", "quotes": "henry-psalms.PSA.1.5.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.15.23-24.4", "at": 1291, "words": 12, "text": "We cannot expect too little from man, nor too much from God", "quotes": "henry-genesis.GEN.18.33.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.15.5-6.2", "at": 1583, "words": 21, "text": "We are taught to pray that the will of God may be done on earth as it is done in heaven", "quotes": "henry-revelation.REV.16.1-7.1", "author": "tong", "status": "detected"},
+ {"in": "henry-romans.ROM.15.9-12.4", "at": 298, "words": 14, "text": "Christ, as God, was David's root; Christ, as man, was David's offspring", "quotes": "henry-matthew.MAT.22.46.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.16.18.5", "at": 1168, "words": 12, "text": "that the seed of the woman should break the serpent's head", "quotes": "henry-hebrews.HEB.10.7.1", "author": "tong", "status": "detected"},
+ {"in": "henry-romans.ROM.16.25-27.5", "at": 1352, "words": 13, "text": "Christ, in the gospel, is the same yesterday, to-day, and for ever", "quotes": "henry-matthew.MAT.10.7.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.2.11.1", "at": 373, "words": 15, "text": "that in every nation he that fears God, and works righteousness, is accepted of him", "quotes": "henry-isaiah.ISA.56.7.3", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.2.11.1", "at": 378, "words": 14, "text": "in every nation he that fears God, and works righteousness, is accepted of him", "quotes": "henry-psalms.PSA.128.1-6.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.2.11.1", "at": 394, "words": 11, "text": "he that fears God, and works righteousness, is accepted of him", "quotes": "henry-acts.ACT.10.34-43.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.2.12-16.2", "at": 1061, "words": 17, "text": "esto,\n\nNil conscire sibi————\n\nBe this thy brazen bulwark of defence,\n\nStill to preserve thy conscious innocence", "quotes": "henry-acts.ACT.23.1-5.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.2.21-24.1", "at": 722, "words": 12, "text": "so well that it is a pity they should ever come out", "quotes": "henry-matthew.MAT.23.4-7.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.3.18.1", "at": 439, "words": 12, "text": "Where no fear of God is, no good is to be expected", "quotes": "henry-job.JOB.15.4.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.4.1-8.2", "at": 963, "words": 16, "text": "does not make the sin not to have been, or not to have been sin), but", "quotes": "henry-isaiah.ISA.38.17.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.5.1-5.3", "at": 1423, "words": 11, "text": "meat out of the eater, and sweetness out of the strong", "quotes": "henry-acts.ACT.15.36-41.6", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.5.2.2", "at": 646, "words": 11, "text": "that he who has begun the good work will perform it", "quotes": "calvin-psalms.PSA.138.8.2", "author": "calvin", "status": "detected"},
+ {"in": "henry-romans.ROM.6.14.1", "at": 1298, "words": 13, "text": "which is herein well ordered, that every transgression in the covenant does not", "quotes": "henry-jeremiah.JER.24.7.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.7.7.1", "at": 1422, "words": 11, "text": "Thus the law is a schoolmaster, to bring us to Christ", "quotes": "henry-joshua.JOS.1.2.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.8.14.1", "at": 511, "words": 12, "text": "It is the undoubted character of all true believers that they are", "quotes": "henry-song.SNG.2.14-17.3", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.8.17.1", "at": 714, "words": 12, "text": "we shall not, we cannot, be losers by him in the end", "quotes": "henry-luke.LUK.21.18.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.8.29-30.4", "at": 557, "words": 11, "text": "in spite of all the opposition of the powers of darkness", "quotes": "henry-matthew.MAT.16.18-19.7", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.8.31-39.1", "at": 469, "words": 16, "text": "wondering at the height and depth, and length and breadth, of the love of Christ, which", "quotes": "henry-song.SNG.4.8-14.6", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.9.15-16.2", "at": 1368, "words": 12, "text": "for he is found of those that sought him not (Isa. lxv", "quotes": "henry-luke.LUK.8.4.1", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.9.25-29.2", "at": 354, "words": 15, "text": "thing for God to abandon to ruin a great many of the seed of Abraham", "quotes": "henry-isaiah.ISA.10.20-23.2", "author": "henry", "status": "detected"},
+ {"in": "henry-romans.ROM.9.4-5.1", "at": 78, "words": 12, "text": "the seed of Abraham, God's friend, and of Jacob his chosen", "quotes": "henry-jeremiah.JER.2.14-19.1", "author": "henry", "status": "detected"},
+ {"in": "henry-song.SNG.8.6.2", "at": 458, "words": 11, "text": "He loved us, and gave himself for us. The love of", "quotes": "calvin-galatians.GAL.2.20.4", "author": "calvin", "status": "detected"},
+ {"in": "hodge-romans.ROM.16.5.1", "at": 531, "words": 14, "text": "Salute my well beloved Epenetus, who is the first fruits of Achaia unto Christ", "quotes": "chrysostom-romans.ROM.16.5.5", "author": "chrysostom", "status": "detected"},
+ {"in": "jfb-1john.1JN.1.8.1", "at": 113, "words": 11, "text": "thyself a sinner, the truth is in thee; for the truth", "quotes": "augustine-1john.1JN.1.8.1", "author": "augustine", "status": "detected"},
+ {"in": "jfb-1john.1JN.3.14.1", "at": 837, "words": 15, "text": "hidden; when the Lord shall come, then shall he appear in glory. For he has", "quotes": "augustine-1john.1JN.3.14.1", "author": "augustine", "status": "detected"},
+ {"in": "jfb-1john.1JN.5.4.1", "at": 558, "words": 11, "text": "Him is called, in the singular number and neuter gender, all", "quotes": "bengel.JHN.17.2.1", "author": "bengel", "status": "detected"},
+ {"in": "jfb-2timothy.2TI.3.13.1", "at": 788, "words": 13, "text": "deceiving, and being deceived—He who has once begun to deceive others, is", "quotes": "wesley-2timothy.2TI.3.13.1", "author": "wesley", "status": "detected"},
+ {"in": "jfb-ecclesiastes.ECC.6.3.1", "at": 426, "words": 13, "text": "the fruit that drops from the tree before it is ripe than that", "quotes": "bridges-ecclesiastes.ECC.6.3-6.1", "author": "bridges", "status": "detected"},
+ {"in": "jfb-ephesians.EPH.1.13.1", "at": 629, "words": 13, "text": "of \"the love of God shed abroad in the heart by the Holy", "quotes": "spurgeon-ephesians.EPH.2.9-10.24", "author": "spurgeon", "status": "detected"},
+ {"in": "jfb-ephesians.EPH.1.13.1", "at": 633, "words": 13, "text": "the love of God shed abroad in the heart by the Holy Ghost", "quotes": "bridges-proverbs.PRO.23.26-28.3", "author": "bridges", "status": "detected"},
+ {"in": "jfb-ephesians.EPH.1.17.1", "at": 273, "words": 13, "text": "The Father of that infinite glory which shines in the face of Christ", "quotes": "wesley-ephesians.EPH.1.17.1", "author": "wesley", "status": "detected"},
+ {"in": "jfb-exodus.EXO.25.17.1", "at": 233, "words": 15, "text": "the demands of the law, covers our transgressions, and comes between us and the curse", "quotes": "henry-exodus.EXO.25.17-21.1", "author": "henry", "status": "detected"},
+ {"in": "jfb-exodus.EXO.40.38.1", "at": 459, "words": 11, "text": "the church had divine revelation for its guide from the first", "quotes": "henry-exodus.EXO.40.34-38.4", "author": "henry", "status": "detected"},
+ {"in": "jfb-genesis.GEN.31.14.1", "at": 369, "words": 13, "text": "will never be their hindrances in doing that to which God calls them", "quotes": "henry-genesis.GEN.31.14-16.1", "author": "henry", "status": "detected"},
+ {"in": "jfb-hebrews.HEB.11.13-16.1", "at": 745, "words": 11, "text": "the seed of the woman shall bruise the serpent's head", "quotes": "spurgeon-ephesians.EPH.2.13.7", "author": "spurgeon", "status": "detected"},
+ {"in": "jfb-hebrews.HEB.6.18.1", "at": 806, "words": 11, "text": "for in Him all the saints are justified and shall glory", "quotes": "henry-joshua.JOS.20.7.2", "author": "henry", "status": "detected"},
+ {"in": "jfb-jeremiah.JER.28.13.1", "at": 404, "words": 12, "text": "cross in our way, than to pull a heavier on our own", "quotes": "henry-jeremiah.JER.27.3.4", "author": "henry", "status": "detected"},
+ {"in": "jfb-jeremiah.JER.29.7.1", "at": 429, "words": 11, "text": "we may have, because we have not all we would have", "quotes": "henry-jeremiah.JER.29.5-6.1", "author": "henry", "status": "detected"},
+ {"in": "lapide.JHN.10.38.1", "at": 338, "words": 17, "text": "in us. But can we say, ' I and God are one ? ' Thou art in God, because God", "quotes": "augustine.JHN.10.37-38.1", "author": "augustine", "status": "detected"},
+ {"in": "lapide.JHN.13.20.1", "at": 84, "words": 12, "text": "receives Me ; and he that receives Me receives Him that sent Me", "quotes": "cyril-luke.LUK.16.1-9.5", "author": "cyril", "status": "detected"},
+ {"in": "lapide.JHN.21.17.1", "at": 738, "words": 20, "text": "than Present Life. Let it be the office of love to feed the Lord's flock, if it was the", "quotes": "augustine.JHN.21.15-17.2", "author": "augustine", "status": "detected"},
+ {"in": "lapide.JHN.7.16.1", "at": 903, "words": 21, "text": "not His own, because He is the Word of the Father. For what is so much thine as thyself? and what", "quotes": "augustine.JHN.7.16.1", "author": "augustine", "status": "detected"},
+ {"in": "lapide.JHN.7.48.1", "at": 346, "words": 15, "text": "They who knew not the law, believed on Him who had sent the law, and", "quotes": "augustine.JHN.7.40-49.1", "author": "augustine", "status": "detected"},
+ {"in": "lapide.JHN.8.34.1", "at": 643, "words": 12, "text": "from itself; it has no place to go to, it follows itself", "quotes": "augustine.JHN.8.34.2", "author": "augustine", "status": "detected"},
+ {"in": "rossetti-revelation.REV.12.2.1", "at": 641, "words": 12, "text": "I will think upon Rahab and Babylon : with them that know me", "quotes": "augustine-psalms.PSA.87.4.1", "author": "augustine", "status": "detected"},
+ {"in": "rossetti-revelation.REV.13.10.1", "at": 1227, "words": 42, "text": "disobedient to parents, unthankful, unholy, without natural affection, truce-breakers, false accusers, incontinent, fierce, despisers of those that are good, traitors, heady, high-minded, lovers of pleasure more than lovers of God ; having a form of godliness, but denying the power thereof", "quotes": "chrysostom-2timothy.2TI.3.1.1", "author": "chrysostom", "status": "detected"},
+ {"in": "rossetti-revelation.REV.15.8.3", "at": 1606, "words": 12, "text": "overcome the sharpness of death : Thou didst open the Kingdom of Heaven", "quotes": "bridges-proverbs.PRO.14.35.9", "author": "bridges", "status": "detected"},
+ {"in": "rossetti-revelation.REV.21.4.3", "at": 484, "words": 18, "text": "thine own people, and thy father's house. So shall the King have pleasure in thy beauty : for", "quotes": "augustine-psalms.PSA.87.4.2", "author": "augustine", "status": "detected"},
+ {"in": "rossetti-revelation.REV.21.4.3", "at": 494, "words": 15, "text": "people, and thy father's house. So shall the King have pleasure in thy beauty", "quotes": "chrysostom-matthew.MAT.1.3.7", "author": "chrysostom", "status": "detected"},
+ {"in": "rossetti-revelation.REV.3.3.3", "at": 138, "words": 13, "text": "even as it were a sparrow, that sitteth alone upon the house-top", "quotes": "augustine-psalms.PSA.102.7.4", "author": "augustine", "status": "detected"},
+ {"in": "rossetti-revelation.REV.3.7.10", "at": 592, "words": 12, "text": "overcome the sharpness of death : Thou didst open the kingdom of heaven", "quotes": "bridges-proverbs.PRO.14.35.9", "author": "bridges", "status": "detected"},
+ {"in": "rossetti-revelation.REV.3.7.6", "at": 203, "words": 16, "text": "Like as the hart desireth the water-brooks : so longeth my soul after Thee, O God", "quotes": "augustine-psalms.PSA.42.1.1", "author": "augustine", "status": "detected"},
+ {"in": "rossetti-revelation.REV.3.7.6", "at": 286, "words": 23, "text": "My soul is athirst for God, yea, even for the Living God : when shall I come to appear before the presence of God", "quotes": "lapide.JHN.19.28.1", "author": "lapide", "status": "detected"},
+ {"in": "rossetti-revelation.REV.4.5.1", "at": 329, "words": 13, "text": "There is neither speech nor language : but their voices are heard among them", "quotes": "augustine-psalms.PSA.144.7.1", "author": "augustine", "status": "detected"},
+ {"in": "ryle-mark.MRK.11.22-26.4", "at": 610, "words": 12, "text": "forgive us our trespasses as we forgive them that trespass against us", "quotes": "henry-matthew.MAT.18.21-35.1", "author": "henry", "status": "detected"},
+ {"in": "ryle-mark.MRK.12.13-17.3", "at": 711, "words": 17, "text": "which it is fit should be done, while it is not at all fit that they should", "quotes": "henry-mark.MRK.12.13-17.3", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.1.14.4", "at": 1058, "words": 39, "text": "belong to similarity or comparison, but to confirmation and unquestionable definition, as though he said, we beheld glory such as it was becoming and likely that He should possess, who is the only begotten and true Son of God", "quotes": "chrysostom/12#iv.xiv-p21", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.10.1.2", "at": 40, "words": 28, "text": "to scrutinize too closely every part of this parable. Let us rest satisfied with this general view, that as Christ states a resemblance between the Church and a", "quotes": "calvin.JHN.10.1.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.10.12-13.3", "at": 1412, "words": 24, "text": "whatever, shrinks from encountering the wolves? This was anciently debated as a practical question, when tyrants raged cruelly against the Church. Tertullian and others", "quotes": "calvin.JHN.10.12.3", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.10.18.1", "at": 787, "words": 28, "text": "and without any act of violence done to Himself, could disengage them from each other. Having voluntarily taken up a body, he could voluntarily lay it down again", "quotes": "henry.JHN.10.18.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.10.25.1", "at": 310, "words": 14, "text": "pretended that they only doubted, but Christ tells them that they did not believe", "quotes": "henry.JHN.10.25.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.10.29.1", "at": 1356, "words": 12, "text": "Our salvation is certain, because it is in the hand of God", "quotes": "calvin.JHN.10.28.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.10.30.2", "at": 950, "words": 45, "text": "He addeth, ' I and the Father are one.' As though He had said, I did not assert that on account of the Father no man plucketh them away, as though I were too weak to keep the sheep. For I and the Father are one", "quotes": "chrysostom.JHN.10.27-30.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.10.35.1", "at": 533, "words": 14, "text": "by grace are not found fault with for calling themselves gods, how can He", "quotes": "chrysostom.JHN.10.33-36.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.10.36.2", "at": 19, "words": 31, "text": "There is a sanctification that is common to all believers. But here Christ claims for Himself something far more excellent : namely, that He alone was separated from all others, that the", "quotes": "calvin.JHN.10.36.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.10.40.1", "at": 830, "words": 23, "text": "The Bishop of our souls came not to be fixed in one See, but to go about from place to place doing good", "quotes": "henry.JHN.10.40.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.10.42.1", "at": 1344, "words": 15, "text": "to bring a man into proper order, and to mould his soul as she will", "quotes": "chrysostom/61#iv.lxiii-p49", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.10.42.1", "at": 1505, "words": 43, "text": "of reconciliation and Gospel grace is most likely to be prosperous. Where John has been acceptable, Jesus will not be unacceptable. The jubilee trumpet sounds sweetest in the ears of those who, in the day of atonement, have afflicted their souls for sin", "quotes": "henry.JHN.10.42.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.10.8.2", "at": 376, "words": 34, "text": "That no man may be moved by the consideration, that there have been teachers in all ages who gave themselves no concern whatever about directing men to Christ, Christ expressly states that it is", "quotes": "calvin.JHN.10.8.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.11.15.3", "at": 1193, "words": 17, "text": "It is beautifully consonant with Divine propriety, that no one is ever read of, as having died", "quotes": "bengel.JHN.11.12-15.1", "author": "bengel", "status": "detected"},
+ {"in": "ryle.JHN.11.20.3", "at": 75, "words": 13, "text": "temper proved a snare to her, made her less able to grapple with", "quotes": "henry.JHN.11.20.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.11.21.1", "at": 1346, "words": 29, "text": "trouble by fancying what might have been. If such a method had been taken, such a physician employed, my friend had not died ! which is more than we know", "quotes": "henry.JHN.11.23.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.11.27.2", "at": 1659, "words": 21, "text": "it was some great thing, but did not perceive the whole meaning, so that when asked one thing she answered another", "quotes": "chrysostom.JHN.11.27.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.11.38.1", "at": 871, "words": 15, "text": "the violent tyranny of death, which He had to conquer, is placed before His eyes", "quotes": "calvin.JHN.11.38.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.11.4.2", "at": 334, "words": 17, "text": "The expression that in this passage denotes not cause, but consequence. The sickness happened from other causes", "quotes": "chrysostom.JHN.11.4.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.11.48.3", "at": 1593, "words": 21, "text": "their wickedness by a plausible disguise,— their zeal for the public good. The fear that chiefly distressed them was that their", "quotes": "calvin.JHN.11.48.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.11.49.2", "at": 407, "words": 19, "text": "others made matter of doubt, and put forth in the way of deliberation, this man cried aloud shamelessly, openly", "quotes": "chrysostom.JHN.11.49-50.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.11.50.2", "at": 909, "words": 12, "text": "from what is lawful, since we ought not to expect any prosperity", "quotes": "calvin.JHN.11.49.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.11.6.2", "at": 704, "words": 11, "text": "it was a lethargy, a fainting, a fit, but not death", "quotes": "chrysostom.JHN.11.6-7.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.12.16.2", "at": 1325, "words": 16, "text": "did it occur to the disciples that Christ did not do these things rashly, and that", "quotes": "calvin.JHN.12.16.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.12.21.3", "at": 806, "words": 18, "text": "engaged in the inner part of the temple, to which an entrance was not open to the Greeks", "quotes": "bengel.JHN.12.21.1", "author": "bengel", "status": "detected"},
+ {"in": "ryle.JHN.12.3.3", "at": 390, "words": 19, "text": "the head, and on this account Pliny reckons it an instance of excessive luxury that some anointed the ankles", "quotes": "calvin.JHN.12.2.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.12.38.1", "at": 350, "words": 21, "text": "It was not because Isaiah spake that they believed not, but because they were not about to believe, that he spake", "quotes": "chrysostom.JHN.12.38-39.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.12.39.2", "at": 167, "words": 14, "text": "I cannot love this or that person, calling the force of his will power", "quotes": "chrysostom.JHN.12.39-41.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.12.45.2", "at": 493, "words": 18, "text": "seeth Him that sent me,\" — \" What then? Is God a body? By no means. The seeing of which", "quotes": "chrysostom.JHN.12.45-46.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.12.48.2", "at": 1030, "words": 11, "text": "a savour of life to some, and of death to others", "quotes": "henry-matthew.MAT.13.11-17.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.12.5.2", "at": 17, "words": 23, "text": "Coldness of love to Christ, and a secret contempt of serious piety, when they appear in professors of religion, are sad presages of", "quotes": "henry.JHN.12.4-5.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.12.7.2", "at": 241, "words": 18, "text": "are absurd interpreters who infer from Christ's reply, that costly and magnificent worship is pleasing to God", "quotes": "calvin.JHN.12.7.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.13.26.2", "at": 401, "words": 18, "text": "after, by what a wide gulf did glory separate Jesus from Judas, and destruction separate Judas from Jesus", "quotes": "bengel.JHN.13.26.1", "author": "bengel", "status": "detected"},
+ {"in": "ryle.JHN.13.27.2", "at": 1013, "words": 32, "text": "is not the expression of one commanding, nor advising, but of one reproaching, and showing him that He desired to correct him ; but that since he was incorrigible. He let him go", "quotes": "chrysostom.JHN.13.28.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.13.27.2", "at": 1339, "words": 24, "text": "back, but to no purpose. Now He addresses him as a desperate man\": ' Go to destruction, since you have resolved to go to destruction", "quotes": "calvin.JHN.13.27.3", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.13.32.2", "at": 1011, "words": 13, "text": "So the sun was darkened, the rocks rent, the veil of the temple", "quotes": "chrysostom.JHN.13.32.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.14.27.1", "at": 411, "words": 24, "text": "His clothes fell to the soldiers. His mother He left to the care of John. But what should He leave to His poor disciples", "quotes": "henry.JHN.14.27.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.15.16.2", "at": 25, "words": 19, "text": "the subject now in hand is not the ordinary election of believers, by which they are adopted to be", "quotes": "calvin.JHN.15.16.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.16.2.1", "at": 1063, "words": 16, "text": "alarmed at the Pope's excommunications, with which he thunders against us on account of the", "quotes": "calvin.JHN.16.2.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.16.7.2", "at": 864, "words": 35, "text": "Far more advantageous and far more desirable is that presence of Christ, by which He communicates Himself to us through the grace and power of His Spirit, than if He were present before our eyes", "quotes": "calvin.JHN.16.7.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.17.1.2", "at": 346, "words": 18, "text": "holds out an example to teachers, not to employ themselves only in sowing the Word, but by mingling", "quotes": "calvin.JHN.17.1.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.17.17.3", "at": 1634, "words": 35, "text": "grace, we ought to infer from Christ's words that sanctification is not instantly completed in us on the first day, but that we make progress in it through the whole course of our life", "quotes": "calvin.JHN.17.17.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.18.1.1", "at": 247, "words": 23, "text": "the office of the priest was to teach and pray and offer sacrifice. Christ, after teaching and praying, applies Himself to make atonement", "quotes": "henry.JHN.18.1-2.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.18.11.3", "at": 1139, "words": 16, "text": "not seek remedies for diseases and any other kind of distresses, lest we reject the cup", "quotes": "calvin.JHN.18.11.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.18.13.3", "at": 1007, "words": 19, "text": "It was the ruin of Caiaphas that he was high priest that year, and so became a ringleader in", "quotes": "henry.JHN.18.13.3", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.18.17.3", "at": 164, "words": 61, "text": "endure the questioning of a door-keeper ? Is it a soldier who questions thee ? Is it one of those who seized Him ? No ; it is a mean and abject door-keeper. Nor is the questioning of a rough kind. She saith not. Art thou a disciple of that cheat and corrupter, — but of that man ; which was the expression rather of", "quotes": "chrysostom.JHN.18.17-18.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.18.20.1", "at": 1077, "words": 14, "text": "doctrine, which- was always the same, though the form of teaching it was various", "quotes": "calvin.JHN.18.20.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.18.24.3", "at": 1465, "words": 26, "text": "about His doctrine ; and having heard Him, sent Him to Caiaphas ; and he having in his turn questioned Him, and discovered nothing, sent Him to Pilate", "quotes": "chrysostom.JHN.18.29-30.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.18.27.1", "at": 313, "words": 17, "text": "conscience has been laid asleep, he who has accustomed himself to despise God will think nothing unlawful", "quotes": "calvin.JHN.18.25.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.18.3.1", "at": 1770, "words": 11, "text": "it is plain that at this time He voluntarily surrendered Himself", "quotes": "chrysostom.JHN.18.3-4.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.18.39.2", "at": 1255, "words": 12, "text": "they would demand the release of Jesus ; and this would stop the", "quotes": "henry.JHN.18.39.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.18.4.2", "at": 561, "words": 15, "text": "He came to this world to suffer, and went to the other world to reign", "quotes": "henry.JHN.18.4.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.18.9.2", "at": 163, "words": 14, "text": "Consider how great their weakness was. What do we think they would have done", "quotes": "calvin.JHN.18.9.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.19.1.1", "at": 1526, "words": 20, "text": "Being anxious to stay the evil at this point, he scourged Him, and permitted to be done what was done", "quotes": "chrysostom.JHN.18.39-40.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.19.16.2", "at": 1689, "words": 14, "text": "than with all possible expedition the prosecutors, having gained their point, resolved to lose", "quotes": "henry.JHN.19.16.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.19.20.1", "at": 1391, "words": 28, "text": "In the Hebrew, the oracles of God were recorded ; in Greek, the learning of the philosophers ; and in Latin, the laws of the empire. In each of these", "quotes": "henry.JHN.19.20.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.19.23.3", "at": 1474, "words": 26, "text": "clothes, having heard of cures wrought by the touch of the hem of His garment, or expecting that His admirers would give any money for them", "quotes": "henry.JHN.19.23-24.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.19.24.2", "at": 491, "words": 13, "text": "those who opposed Luther's separation from the Church of Rome, urged much", "quotes": "henry.JHN.19.23-24.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.19.28.3", "at": 1397, "words": 17, "text": "The torments of hell are represented by a violent thirst, in the complaint of the rich man", "quotes": "henry.JHN.19.28.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.20.14.1", "at": 1460, "words": 16, "text": "their Ruler, showed immediately by their bearing, their look, their movements, that they saw the Lord", "quotes": "chrysostom.JHN.20.14.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.20.16.2", "at": 1060, "words": 24, "text": "laid Him ? ' she turned to the angels to ask why they were astonished ; and that then Christ, by calling her by name, turned her", "quotes": "chrysostom.JHN.20.16.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.20.24.1", "at": 772, "words": 15, "text": "They hide no faults, either their own or others ; but record them with great veracity", "quotes": "chrysostom.JHN.20.24-25.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.20.7.2", "at": 305, "words": 43, "text": "They would have taken the body as it was. On this account, John tells us, by anticipation, that it was buried with much myrrh, which glues linen to the body not less firmly than lead, in order that when thou hearest that the", "quotes": "chrysostom.JHN.20.2-7.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.21.1.2", "at": 118, "words": 13, "text": "unless He condescended, because His body was henceforth incorruptible, and of unmixed purity", "quotes": "chrysostom.JHN.21.1.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.21.12.2", "at": 981, "words": 18, "text": "concerning it. But fear, and their knowledge that He was not some other but the same, checked the", "quotes": "chrysostom.JHN.21.12.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.21.2.2", "at": 435, "words": 26, "text": "is named next to Peter, as if he now kept closer to the meetings of the Apostles than ever. It is well if losses by our", "quotes": "henry.JHN.21.2.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.21.21.3", "at": 514, "words": 52, "text": "what times shall he be reserved for ? ' Whereas, if God, by His grace, enable us to persevere to the end, and finish well, and get safely to heaven, we need not ask, * What shall be the lot of those that shall come after us ? Is it not well if peace and truth", "quotes": "henry.JHN.21.21.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.21.23.2", "at": 97, "words": 48, "text": "faith upon it. Here was a tradition, an apostolical tradition, a saying that went abroad among the brethren. It was early ; it was common ; it was public ; and yet it was false. How little then are those unwritten traditions to be relied upon, which the Council of Trent", "quotes": "henry.JHN.21.23.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.21.25.1", "at": 1201, "words": 16, "text": "did was worth our notice, and capable of being improved. He never spoke an idle word", "quotes": "henry.JHN.21.25.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.21.3.1", "at": 1060, "words": 14, "text": "with them continually, nor was the Spirit yet given, nor they at that time", "quotes": "chrysostom.JHN.21.1.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.21.3.2", "at": 24, "words": 26, "text": "had not yet been enjoined to appear in public, for the discharge of his office of teaching, but had only been reminded of his future calling", "quotes": "calvin.JHN.21.3.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.4.30.1", "at": 532, "words": 40, "text": "she would have acted inconsiderately if she had assumed the office of a teacher; but when she desires nothing more than to excite her fellow-citizens to hear Christ speaking, we will not say that she forgot herself, or proceeded", "quotes": "calvin.JHN.4.28.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.4.48.2", "at": 31, "words": 15, "text": "meaning is, Ye have not yet the right faith, but still feel towards me as", "quotes": "chrysostom.JHN.4.48-50.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.4.48.2", "at": 311, "words": 13, "text": "came and entreated was nothing wonderful, for parents in their great affection are", "quotes": "chrysostom.JHN.4.48.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.4.50.2", "at": 427, "words": 25, "text": "clearly that even when absent He could heal. He showeth that even this was possible unto Him, in order that this man might gain, from", "quotes": "chrysostom.JHN.4.48-50.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.4.54.1", "at": 610, "words": 22, "text": "of the Samaritans, by showing that even when a second miracle had been wrought, they who beheld it had not yet reached", "quotes": "chrysostom.JHN.4.54.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.5.17.3", "at": 398, "words": 32, "text": "seeds, and in our own bodies and those of irrational beings, and all the rest, by means of which this universe is made up, then learn the ceaseless working of the Father", "quotes": "chrysostom.JHN.5.17.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.5.24.2", "at": 1319, "words": 30, "text": "our rest. We must believe on God as having sent Jesus Christ, and recommended Himself to our faith and love, by manifesting His glory in the face of Jesus Christ", "quotes": "henry.JHN.5.24.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.5.30.1", "at": 1239, "words": 25, "text": "say, it is impossible for God to do wrong, we do not impute to Him any weakness, but confess in Him an unutterable power; so", "quotes": "chrysostom.JHN.5.19.2", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.5.30.2", "at": 768, "words": 17, "text": "nothing else than that it is impossible for Him to desire anything save what the Father desireth", "quotes": "chrysostom/39#iv.xli-p66", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.5.30.3", "at": 35, "words": 35, "text": "implieth is of this kind : — not that the will of the Father is one and His own another, but that as one will in one mind, so is Mine own will and My Father's", "quotes": "chrysostom/39#iv.xli-p66", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.5.35.1", "at": 624, "words": 15, "text": "signifying that he had not light of himself, but by the grace of the Spirit", "quotes": "chrysostom.JHN.5.35.2", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.5.39.2", "at": 433, "words": 21, "text": "were not on the surface, nor were they cast forth to open view, but lay like some treasure hidden very deep", "quotes": "chrysostom.JHN.5.39-40.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.6.19.1", "at": 1155, "words": 11, "text": "there were. But in Scripture he imitates popular modes of expression", "quotes": "bengel.JHN.6.19-22.1", "author": "bengel", "status": "detected"},
+ {"in": "ryle.JHN.6.21.3", "at": 912, "words": 11, "text": "that \" His flesh was meat indeed and his blood drink indeed", "quotes": "haydock-mark.MRK.14.22.2", "author": "haydock", "status": "detected"},
+ {"in": "ryle.JHN.6.40.3", "at": 234, "words": 20, "text": "whoever he be that is not satisfied with Christ, but indulges in curious inquiries about eternal predestination, such a person", "quotes": "calvin.JHN.6.40.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.6.40.3", "at": 430, "words": 25, "text": "who seek their own salvation, or that of others, in the whirlpool of predestination, not keeping the way of salvation which is exhibited to them", "quotes": "calvin.JHN.6.40.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.7.16.2", "at": 203, "words": 12, "text": "reality one, it would not be said, ' My doctrine is not mine", "quotes": "augustine/29#iii.xxx-p14", "author": "augustine", "status": "detected"},
+ {"in": "ryle.JHN.7.7.2", "at": 1564, "words": 16, "text": "Those who please all men, at all times, ought deservedly to look on themselves with suspicion", "quotes": "bengel.JHN.7.5-7.1", "author": "bengel", "status": "detected"},
+ {"in": "ryle.JHN.8.14.1", "at": 1502, "words": 12, "text": "He ever mingleth lowly words with sublime, and even these He veileth", "quotes": "chrysostom.JHN.8.19.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.8.20.1", "at": 317, "words": 15, "text": "the treasury was a part of the temple where the sacred offerings were laid up", "quotes": "calvin.JHN.8.20.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.8.28.1", "at": 1329, "words": 25, "text": "as hitherto, then ye shall know that He doth this to avenge Me, and because He is wroth with those who would not hear Me", "quotes": "chrysostom.JHN.8.28-29.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.8.29.2", "at": 95, "words": 30, "text": "that we may not give way on account of the small number of believers: for though the whole world be opposed to His doctrine, still we are not alone. Hence", "quotes": "calvin.JHN.8.29.2", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.8.30.1", "at": 1224, "words": 33, "text": "by chance, being pleased and refreshed by the humility of the words. For that they had not perfect faith, the Evangelist shows by their speeches after this, in which they insult him again", "quotes": "chrysostom.JHN.8.30.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.8.33.2", "at": 880, "words": 24, "text": "Carnal hearts are sensible of no other grievances than those that molest the body and injure their secular affairs. Talk to them of encroachments", "quotes": "henry.JHN.8.33.4", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.8.35.3", "at": 76, "words": 15, "text": "as not being master of the house; ' but the Son is master of the house", "quotes": "chrysostom.JHN.8.35-36.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.8.51.3", "at": 105, "words": 14, "text": "the death of hell, the death of damnation with the devil and his angels", "quotes": "augustine/43#iii.xliv-p33", "author": "augustine", "status": "detected"},
+ {"in": "ryle.JHN.8.58.2", "at": 66, "words": 30, "text": "I AM. As the Father useth this expression I AM, so also doth Christ, for it signifieth continuous being, irrespective of all time. On which account the expression seemed to", "quotes": "chrysostom.JHN.8.58-59.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.8.6.3", "at": 710, "words": 34, "text": "while another was speaking to him, were to draw lines on the wall, or to turn his back, or to show by any other sign, that he was not attending to what was said", "quotes": "calvin.JHN.8.6.1", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.9.1.3", "at": 1217, "words": 15, "text": "the temple, and healed the blind, mitigating their rage by His absence ; and by working", "quotes": "chrysostom.JHN.9.1-2.1", "author": "chrysostom", "status": "detected"},
+ {"in": "ryle.JHN.9.3.3", "at": 58, "words": 32, "text": "not appear till a great while after the event, perhaps many years after. The sentences In the book of Providence are sometimes long, and you must read a great way before you", "quotes": "henry.JHN.9.3.2", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.9.32-33.2", "at": 99, "words": 29, "text": "we learn that we are not ' always to be led by the authority of councils, popes, or bishops, and that it is not absurd for laymen sometimes to vary", "quotes": "henry.JHN.9.31-33.1", "author": "henry", "status": "detected"},
+ {"in": "ryle.JHN.9.34.2", "at": 589, "words": 20, "text": "are not subject to Christ are deprived of the lawful power of excommunicating. Nor ought we to dread being excluded", "quotes": "calvin.JHN.9.22.3", "author": "calvin", "status": "detected"},
+ {"in": "ryle.JHN.9.4.2", "at": 1159, "words": 16, "text": "universal rule, that to every man the course of his life may be called his day", "quotes": "calvin.JHN.9.4.1", "author": "calvin", "status": "detected"},
+ {"in": "spurgeon-ephesians.EPH.1.6.56", "at": 1363, "words": 11, "text": "where their worm dies not, and their fire is not quenched", "quotes": "henry-isaiah.ISA.66.22.6", "author": "henry", "status": "detected"},
+ {"in": "spurgeon-ephesians.EPH.1.7.59", "at": 838, "words": 12, "text": "the worm that dies not and the fire that is not quenched", "quotes": "henry-job.JOB.21.26.1", "author": "henry", "status": "detected"},
+ {"in": "spurgeon-ephesians.EPH.2.9-10.24", "at": 835, "words": 12, "text": "the love of God, shed abroad in the heart by the Holy", "quotes": "bridges-proverbs.PRO.23.26-28.3", "author": "bridges", "status": "detected"},
+ {"in": "spurgeon-ephesians.EPH.6.15.10", "at": 814, "words": 25, "text": "give His angels charge over you, to keep you in all your ways. They shall bear you up in their hands, lest you dash your", "quotes": "henry-hebrews.HEB.1.13-14.2", "author": "tong", "status": "detected"},
+ {"in": "spurgeon-psalms.PSA.18.27.1", "at": 847, "words": 76, "text": "you.\" As if he had said that their obstinacy and stubbornness would make him on his part forget his accustomed forbearance and gentleness, and cast himself recklessly or at random against them. We see then what the stubborn at length gain by their obduracy ; it is this, that God hardens himself still more to break them in pieces, and if they are of stone, he causes them to feel that he has the hardness of iron", "quotes": "calvin-psalms.PSA.18.26.3", "author": "calvin", "status": "detected"},
+ {"in": "spurgeon-psalms.PSA.19.13.1", "at": 1466, "words": 13, "text": "that there is no hope of pardon but in complying with that decree", "quotes": "calvin-psalms.PSA.19.13.5", "author": "calvin", "status": "detected"},
+ {"in": "spurgeon-psalms.PSA.55.7.1", "at": 346, "words": 18, "text": "for a lodge in some vast wilderness, Some boundless contiguity of shade, Where rumour of oppression and deceit", "quotes": "bridges-ecclesiastes.ECC.4.1-3.2", "author": "bridges", "status": "detected"},
+ {"in": "spurgeon-psalms.PSA.62.12.1", "at": 356, "words": 12, "text": "he speaks, and it is done ; he commands, and it stands fast", "quotes": "keil-genesis.GEN.1.3.1", "author": "keil", "status": "detected"},
+ {"in": "wesley-matthew.MAT.26.25.1", "at": 4, "words": 11, "text": "Thou hast said - That is, it is as thou hast said", "quotes": "henry-matthew.MAT.26.25.1", "author": "henry", "status": "detected"},
+ {"in": "wesley-matthew.MAT.27.56.1", "at": 29, "words": 12, "text": "so called, to distinguish him from the other James, the brother of", "quotes": "henry-acts.ACT.12.2.1", "author": "henry", "status": "detected"},
+ {"in": "wesley-romans.ROM.16.25.1", "at": 142, "words": 16, "text": "the power of God, the gospel, Jesus Christ, the scriptures, the obedience of faith, all nations", "quotes": "bengel-romans.ROM.16.25.1", "author": "bengel", "status": "detected"},
+ {"in": "wesley-romans.ROM.8.23.1", "at": 26, "words": 15, "text": "the first-fruits of the Spirit - That is, the Spirit, who is the first-fruits", "quotes": "bengel-romans.ROM.8.23.1", "author": "bengel", "status": "detected"},
+ {"in": "wesley-romans.ROM.8.38.1", "at": 68, "words": 11, "text": "in an admirable order: - Neither death\" shall hurt us; For \"Christ", "quotes": "bengel-romans.ROM.8.38.2", "author": "bengel", "status": "detected"},
+ {"in": "wesley.JHN.10.7.1", "at": 8, "words": 11, "text": "the door - Christ is both the Door and the Shepherd, and", "quotes": "bengel.JHN.10.6-8.1", "author": "bengel", "status": "detected"},
+ {"in": "wesley.JHN.17.26.1", "at": 117, "words": 14, "text": "thou and thy love, and I and my love, may be in them - That", "quotes": "bengel.JHN.17.25-26.1", "author": "bengel", "status": "detected"},
+ {"in": "westcott.JHN.1.29.6", "at": 110, "words": 12, "text": "O Lamb of God that takest away the sins of the world", "quotes": "rossetti-revelation.REV.5.6.5", "author": "rossetti", "status": "detected"},
+ {"in": "westcott.JHN.20.23.3", "at": 0, "words": 11, "text": "This is the only place in St John's Gospel where", "quotes": "ryle.JHN.8.3.1", "author": "ryle", "status": "detected"},
+ {"in": "westcott.JHN.8.58.1", "at": 0, "words": 11, "text": "There can be no doubt as to the meaning of the", "quotes": "calvin-psalms.PSA.132.17.1", "author": "calvin", "status": "detected"}
  ]
 }

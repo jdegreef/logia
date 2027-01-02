@@ -237,11 +237,13 @@ def expand(start, end):
 
 
 def cited():
-    """{excerpt id: set of (book, chapter, verse) it cites}."""
+    """{excerpt id: set of (book, chapter, verse) it cites}, by a printed
+    reference: not the links find_refs.py made from this list (found: words),
+    or a second run would drop them."""
     out = collections.defaultdict(set)
     for p in glob.glob(os.path.join(ROOT, "library", "citations", "*", "*.json")):
         for c in A.load(p)["citations"]:
-            if c.get("start") and c.get("end"):
+            if c.get("start") and c.get("end") and c.get("found") != "words":
                 out[c["in"]] |= expand(c["start"], c["end"])
     return out
 
