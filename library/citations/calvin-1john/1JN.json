@@ -1,0 +1,537 @@
+{
+ "work": "calvin-1john",
+ "book": "1JN",
+ "citations": [
+  {
+   "in": "calvin-1john.1JN.1.1.3",
+   "at": 998,
+   "text": "the first chapter of",
+   "start": "JHN.1.14",
+   "end": "JHN.1.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.1.3.1",
+   "at": 1575,
+   "text": "the seventeenth chapter of his gospel",
+   "start": "JHN.17.20",
+   "end": "JHN.17.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.1.4.1",
+   "at": 305,
+   "text": "Matthew 6:21",
+   "start": "MAT.6.21",
+   "end": "MAT.6.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.1.4.1",
+   "at": 575,
+   "text": "Psalm 16:5, 6",
+   "start": "PSA.16.5",
+   "end": "PSA.16.6",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.1.4.1",
+   "at": 707,
+   "text": "Philippians 3:8",
+   "start": "PHP.3.8",
+   "end": "PHP.3.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.1.9.2",
+   "at": 1063,
+   "text": "Colossians 1:22",
+   "start": "COL.1.22",
+   "end": "COL.1.22",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.1.9.2",
+   "at": 1183,
+   "text": "Ephesians 5:27",
+   "start": "EPH.5.27",
+   "end": "EPH.5.27",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.1.4",
+   "at": 494,
+   "text": "Hebrews 7:26",
+   "start": "HEB.7.26",
+   "end": "HEB.7.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.3.2",
+   "at": 1015,
+   "text": "2 Corinthians 3:18",
+   "start": "2CO.3.18",
+   "end": "2CO.3.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.5.1",
+   "at": 620,
+   "text": "Deuteronomy 10:12",
+   "start": "DEU.10.12",
+   "end": "DEU.10.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.5.1",
+   "at": 743,
+   "text": "Deuteronomy 30:19, 20",
+   "start": "DEU.30.19",
+   "end": "DEU.30.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.8.3",
+   "at": 342,
+   "text": "Philippians 3:12",
+   "start": "PHP.3.12",
+   "end": "PHP.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.10.1",
+   "at": 13,
+   "text": "the third chapter",
+   "start": "1JN.3.11",
+   "end": "1JN.3.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.10.1",
+   "at": 622,
+   "text": "Romans 13:8",
+   "start": "ROM.13.8",
+   "end": "ROM.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.10.1",
+   "at": 729,
+   "text": "Matthew 23:23",
+   "start": "MAT.23.23",
+   "end": "MAT.23.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.11.1",
+   "at": 212,
+   "text": "the thirteenth chapter of the First Epistle to the Corinthians",
+   "start": "1CO.13.1",
+   "end": "1CO.13.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.12.2",
+   "at": 445,
+   "text": "Philippians 2:1",
+   "start": "PHP.2.1",
+   "end": "PHP.2.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.13.2",
+   "at": 169,
+   "text": "Hebrews 13:8",
+   "start": "HEB.13.8",
+   "end": "HEB.13.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.16.1",
+   "at": 974,
+   "text": "Romans 13:14",
+   "start": "ROM.13.14",
+   "end": "ROM.13.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.18.3",
+   "at": 348,
+   "text": "2 Thessalonians 2:3",
+   "start": "2TH.2.3",
+   "end": "2TH.2.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.19.2",
+   "at": 200,
+   "text": "2 Timothy 2:19",
+   "start": "2TI.2.19",
+   "end": "2TI.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.20.1",
+   "at": 462,
+   "text": "Romans 15:14, 15",
+   "start": "ROM.15.14",
+   "end": "ROM.15.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.20.2",
+   "at": 416,
+   "text": "Daniel 9:24",
+   "start": "DAN.9.24",
+   "end": "DAN.9.24",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.23.1",
+   "at": 613,
+   "text": "Hebrews 1:3",
+   "start": "HEB.1.3",
+   "end": "HEB.1.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.2.23.2",
+   "at": 1065,
+   "text": "Colossians 2:19",
+   "start": "COL.2.19",
+   "end": "COL.2.19",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.1.1",
+   "at": 1169,
+   "text": "Romans 12:1",
+   "start": "ROM.12.1",
+   "end": "ROM.12.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.2.2",
+   "at": 900,
+   "text": "Colossians 3:3,4",
+   "start": "COL.3.3",
+   "end": "COL.3.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.2.3",
+   "at": 265,
+   "text": "Philippians 3:21",
+   "start": "PHP.3.21",
+   "end": "PHP.3.21",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.2.3",
+   "at": 1077,
+   "text": "Exodus 33:20",
+   "start": "EXO.33.20",
+   "end": "EXO.33.20",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.2.4",
+   "at": 274,
+   "text": "Exodus 33:23",
+   "start": "EXO.33.23",
+   "end": "EXO.33.23",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.5.1",
+   "at": 366,
+   "text": "John 1:29",
+   "start": "JHN.1.29",
+   "end": "JHN.1.29",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.7.1",
+   "at": 480,
+   "text": "Galatians 5:25",
+   "start": "GAL.5.25",
+   "end": "GAL.5.25",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.9.3",
+   "at": 1174,
+   "text": "the fifty-first Psalm",
+   "start": "PSA.51.12",
+   "end": "PSA.51.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.17.2",
+   "at": 348,
+   "text": "Psalm 16:2",
+   "start": "PSA.16.2",
+   "end": "PSA.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.20.1",
+   "at": 672,
+   "text": "1 Corinthians 4:4",
+   "start": "1CO.4.4",
+   "end": "1CO.4.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.21.1",
+   "at": 244,
+   "text": "Proverbs 16:2",
+   "start": "PRO.16.2",
+   "end": "PRO.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.21.1",
+   "at": 696,
+   "text": "Ephesians 3:12",
+   "start": "EPH.3.12",
+   "end": "EPH.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.21.1",
+   "at": 810,
+   "text": "Romans 5:1",
+   "start": "ROM.5.1",
+   "end": "ROM.5.1",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.3.23.3",
+   "at": 381,
+   "text": "Romans 10:14",
+   "start": "ROM.10.14",
+   "end": "ROM.10.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.4.10.1",
+   "at": 146,
+   "text": "Romans 5:8",
+   "start": "ROM.5.8",
+   "end": "ROM.5.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.4.11.1",
+   "at": 334,
+   "text": "Ephesians 5:2",
+   "start": "EPH.5.2",
+   "end": "EPH.5.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.4.12.1",
+   "at": 52,
+   "text": "the first chapter",
+   "start": "JHN.1.18",
+   "end": "JHN.1.18",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.4.20.1",
+   "at": 501,
+   "text": "1 Peter 1:8",
+   "start": "1PE.1.8",
+   "end": "1PE.1.8",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.4.20.1",
+   "at": 957,
+   "text": "Psalm 16:2",
+   "start": "PSA.16.2",
+   "end": "PSA.16.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.1.2",
+   "at": 419,
+   "text": "John 1:13",
+   "start": "JHN.1.13",
+   "end": "JHN.1.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.1.2",
+   "at": 585,
+   "text": "1 Corinthians 2:12",
+   "start": "1CO.2.12",
+   "end": "1CO.2.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.3.1",
+   "at": 550,
+   "text": "Acts 15:2",
+   "start": "ACT.15.2",
+   "end": "ACT.15.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.3.1",
+   "at": 768,
+   "text": "Romans 7:14",
+   "start": "ROM.7.14",
+   "end": "ROM.7.14",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.3.3",
+   "at": 380,
+   "text": "Psalm 130:4",
+   "start": "PSA.130.4",
+   "end": "PSA.130.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.5.1",
+   "at": 230,
+   "text": "Philippians 4:13",
+   "start": "PHP.4.13",
+   "end": "PHP.4.13",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.8.1",
+   "at": 844,
+   "text": "Romans 1:4",
+   "start": "ROM.1.4",
+   "end": "ROM.1.4",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.12.1",
+   "at": 898,
+   "text": "Luke 16:15",
+   "start": "LUK.16.15",
+   "end": "LUK.16.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.12.2",
+   "at": 71,
+   "text": "Acts 10:2",
+   "start": "ACT.10.2",
+   "end": "ACT.10.2",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.14.1",
+   "at": 221,
+   "text": "Ephesians 3:12",
+   "start": "EPH.3.12",
+   "end": "EPH.3.12",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.14.1",
+   "at": 302,
+   "text": "Romans 8:15",
+   "start": "ROM.8.15",
+   "end": "ROM.8.15",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.14.2",
+   "at": 1158,
+   "text": "Romans 8:26",
+   "start": "ROM.8.26",
+   "end": "ROM.8.26",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.20.1",
+   "at": 1123,
+   "text": "John 17:3",
+   "start": "JHN.17.3",
+   "end": "JHN.17.3",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.20.2",
+   "at": 360,
+   "text": "Colossians 2:9",
+   "start": "COL.2.9",
+   "end": "COL.2.9",
+   "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1john.1JN.5.20.2",
+   "at": 634,
+   "text": "2 Corinthians 4:6",
+   "start": "2CO.4.6",
+   "end": "2CO.4.6",
+   "found": "source",
+   "status": "detected"
+  }
+ ]
+}

@@ -19,6 +19,7 @@ BOOKS = {
     '2TI': ('2timothy', '2Tim', '2Ti'),
     'JAS': ('james', 'Jas', 'Jas'),
     '1PE': ('1peter', '1Pet', '1Pe'),
+    '1JN': ('1john', '1John', '1Jo'),   # added later, for calvin-1john
 }
 
 
