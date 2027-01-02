@@ -2,10 +2,10 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 98607,
-   "marked": 92803,
-   "right": 87774,
-   "caught": 89981,
+   "found": 99638,
+   "marked": 93744,
+   "right": 88646,
+   "caught": 90914,
    "precision": 0.89,
    "recall": 0.97
   },
@@ -705,6 +705,14 @@
     "caught": 1971,
     "precision": 0.81,
     "recall": 0.995
+   },
+   "jfb-john": {
+    "found": 1031,
+    "marked": 941,
+    "right": 872,
+    "caught": 933,
+    "precision": 0.846,
+    "recall": 0.991
    },
    "jfb-joshua": {
     "found": 368,
