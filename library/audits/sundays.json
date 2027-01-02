@@ -1,0 +1,2671 @@
+{
+ "about": "The Revised Common Lectionary's days in the 52 weeks from the date below, each reading with how many works Logia holds on it, and the readings with none or one ('thin'); 'books' counts the thin readings by book, so the books that would fill the most this year come first (scripts/plan_library.py).",
+ "from": "2027-01-02",
+ "days": 72,
+ "thin_readings": 62,
+ "books": [
+  {
+   "book": "1 Samuel",
+   "thin_readings": 10
+  },
+  {
+   "book": "2 Samuel",
+   "thin_readings": 8
+  },
+  {
+   "book": "Wisdom of Solomon",
+   "thin_readings": 5
+  },
+  {
+   "book": "Deuteronomy",
+   "thin_readings": 4
+  },
+  {
+   "book": "1 Kings",
+   "thin_readings": 4
+  },
+  {
+   "book": "Joel",
+   "thin_readings": 3
+  },
+  {
+   "book": "Numbers",
+   "thin_readings": 3
+  },
+  {
+   "book": "Ezekiel",
+   "thin_readings": 3
+  },
+  {
+   "book": "Malachi",
+   "thin_readings": 2
+  },
+  {
+   "book": "2 Kings",
+   "thin_readings": 2
+  },
+  {
+   "book": "Lamentations",
+   "thin_readings": 2
+  },
+  {
+   "book": "Amos",
+   "thin_readings": 2
+  },
+  {
+   "book": "1 Timothy",
+   "thin_readings": 2
+  },
+  {
+   "book": "Ruth",
+   "thin_readings": 2
+  },
+  {
+   "book": "Daniel",
+   "thin_readings": 2
+  },
+  {
+   "book": "Titus",
+   "thin_readings": 2
+  },
+  {
+   "book": "Sirach",
+   "thin_readings": 1
+  },
+  {
+   "book": "Jonah",
+   "thin_readings": 1
+  },
+  {
+   "book": "Esther",
+   "thin_readings": 1
+  },
+  {
+   "book": "Baruch",
+   "thin_readings": 1
+  },
+  {
+   "book": "Zephaniah",
+   "thin_readings": 1
+  },
+  {
+   "book": "Micah",
+   "thin_readings": 1
+  }
+ ],
+ "sundays": [
+  {
+   "date": "2027-01-03",
+   "day": "Second Sunday after Christmas Day",
+   "year": "B",
+   "page": "/readings/second-sunday-after-christmas-day-year-b/",
+   "thin": [
+    "Sirach 24:1-12",
+    "Wisdom of Solomon 10:15-21"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Jeremiah 31:7-14",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Sirach 24:1-12",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 147:12-20",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Wisdom of Solomon 10:15-21",
+     "works": 0
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 1:3-14",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 1:(1-9), 10-18",
+     "works": 12
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "day": "Epiphany of the Lord",
+   "year": "B",
+   "page": "/readings/epiphany-of-the-lord-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 60:1-6",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 72:1-7, 10-14",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 3:1-12",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "Matthew 2:1-12",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "day": "Baptism of the Lord",
+   "year": "B",
+   "page": "/readings/baptism-of-the-lord-first-sunday-after-the-epiphany-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Genesis 1:1-5",
+     "works": 6
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 29",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Acts 19:1-7",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 1:4-11",
+     "works": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "day": "Second Sunday after the Epiphany",
+   "year": "B",
+   "page": "/readings/second-sunday-after-the-epiphany-year-b/",
+   "thin": [
+    "1 Samuel 3:1-10, (11-20)"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 3:1-10, (11-20)",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 139:1-6, 13-18",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 6:12-20",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 1:43-51",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "day": "Third Sunday after the Epiphany",
+   "year": "B",
+   "page": "/readings/third-sunday-after-the-epiphany-year-b/",
+   "thin": [
+    "Jonah 3:1-5, 10"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Jonah 3:1-5, 10",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 62:5-12",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 7:29-31",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 1:14-20",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "day": "Fourth Sunday after the Epiphany",
+   "year": "B",
+   "page": "/readings/fourth-sunday-after-the-epiphany-year-b/",
+   "thin": [
+    "Deuteronomy 18:15-20"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Deuteronomy 18:15-20",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 111",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 8:1-13",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 1:21-28",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "day": "Presentation of the Lord",
+   "year": "B",
+   "page": "/readings/presentation-of-the-lord-year-b/",
+   "thin": [
+    "Malachi 3:1-4"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Malachi 3:1-4",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 84",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 24:7-10",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 2:14-18",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 2:22-40",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "day": "Transfiguration Sunday",
+   "year": "B",
+   "page": "/readings/transfiguration-sunday-last-sunday-before-lent-year-b/",
+   "thin": [
+    "2 Kings 2:1-12"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Kings 2:1-12",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 50:1-6",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 4:3-6",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 9:2-9",
+     "works": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "day": "Ash Wednesday",
+   "year": "B",
+   "page": "/readings/ash-wednesday-year-b/",
+   "thin": [
+    "Joel 2:1-2, 12-17"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Joel 2:1-2, 12-17",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 58:1-12",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 51:1-17",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 5:20b-6:10",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Matthew 6:1-6, 16-21",
+     "works": 9
+    }
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "day": "First Sunday in Lent",
+   "year": "B",
+   "page": "/readings/first-sunday-in-lent-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Genesis 9:8-17",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 25:1-10",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Peter 3:18-22",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 1:9-15",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "day": "Second Sunday in Lent",
+   "year": "B",
+   "page": "/readings/second-sunday-in-lent-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Genesis 17:1-7, 15-16",
+     "works": 4
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 22:23-31",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Romans 4:13-25",
+     "works": 8
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 8:31-38",
+     "works": 7
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 9:2-9",
+     "works": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "day": "Third Sunday in Lent",
+   "year": "B",
+   "page": "/readings/third-sunday-in-lent-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Exodus 20:1-17",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 19",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 1:18-25",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 2:13-22",
+     "works": 12
+    }
+   ]
+  },
+  {
+   "date": "2027-03-07",
+   "day": "Fourth Sunday in Lent",
+   "year": "B",
+   "page": "/readings/fourth-sunday-in-lent-year-b/",
+   "thin": [
+    "Numbers 21:4-9"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Numbers 21:4-9",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 107:1-3, 17-22",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 2:1-10",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 3:14-21",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "day": "Fifth Sunday in Lent",
+   "year": "B",
+   "page": "/readings/fifth-sunday-in-lent-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Jeremiah 31:31-34",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 51:1-12",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 119:9-16",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 5:5-10",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 12:20-33",
+     "works": 10
+    }
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "day": "Liturgy of the Palms",
+   "year": "B",
+   "page": "/readings/liturgy-of-the-passion-sixth-sunday-in-lent-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "epistle",
+     "reading": "Psalm 118:1-2, 19-29",
+     "works": 7
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 11:1-11",
+     "works": 7
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 12:12-16",
+     "works": 10
+    }
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "day": "Liturgy of the Passion",
+   "year": "B",
+   "page": "/readings/liturgy-of-the-passion-sixth-sunday-in-lent-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 50:4-9a",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 31:9-16",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Philippians 2:5-11",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 14:1-15:47",
+     "works": 8
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 15:1-39, (40-47)",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-03-22",
+   "day": "Monday of Holy Week",
+   "year": "B",
+   "page": "/readings/monday-of-holy-week-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 42:1-9",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 36:5-11",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 9:11-15",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 12:1-11",
+     "works": 10
+    }
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "day": "Tuesday of Holy Week",
+   "year": "B",
+   "page": "/readings/tuesday-of-holy-week-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 49:1-7",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 71:1-14",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 1:18-31",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 12:20-36",
+     "works": 10
+    }
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "day": "Wednesday of Holy Week",
+   "year": "B",
+   "page": "/readings/wednesday-of-holy-week-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 50:4-9a",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 70",
+     "works": 6
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 12:1-3",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 13:21-32",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "day": "Maundy Thursday",
+   "year": "B",
+   "page": "/readings/maundy-thursday-holy-thursday-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Exodus 12:1-4, (5-10), 11-14",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 116:1-2, 12-19",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 11:23-26",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 13:1-17, 31b-35",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-03-26",
+   "day": "Good Friday",
+   "year": "B",
+   "page": "/readings/good-friday-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 52:13-53:12",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 22",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 10:16-25",
+     "works": 4
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 4:14-16; 5:7-9",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 18:1-19:42",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "day": "Holy Saturday",
+   "year": "B",
+   "page": "/readings/holy-saturday-year-b/",
+   "thin": [
+    "Lamentations 3:1-9, 19-24"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Job 14:1-14",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Lamentations 3:1-9, 19-24",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 31:1-4, 15-16",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Peter 4:1-8",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Matthew 27:57-66",
+     "works": 8
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 19:38-42",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "day": "Easter Evening",
+   "year": "B",
+   "page": "/readings/resurrection-of-the-lord-easter-day-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 25:6-9",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 114",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 5:6b-8",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 24:13-49",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "day": "Resurrection of the Lord",
+   "year": "B",
+   "page": "/readings/resurrection-of-the-lord-easter-day-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 10:34-43",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 25:6-9",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 118:1-2, 14-24",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 15:1-11",
+     "works": 5
+    },
+    {
+     "kind": "epistle",
+     "reading": "Acts 10:34-43",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 20:1-18",
+     "works": 11
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 16:1-8",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-04-04",
+   "day": "Second Sunday of Easter",
+   "year": "B",
+   "page": "/readings/second-sunday-of-easter-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 4:32-35",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 133",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 John 1:1-2:2",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 20:19-31",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "day": "Third Sunday of Easter",
+   "year": "B",
+   "page": "/readings/third-sunday-of-easter-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 3:12-19",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 4",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 John 3:1-7",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 24:36b-48",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "day": "Fourth Sunday of Easter",
+   "year": "B",
+   "page": "/readings/fourth-sunday-of-easter-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 4:5-12",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 23",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 John 3:16-24",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 10:11-18",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "day": "Fifth Sunday of Easter",
+   "year": "B",
+   "page": "/readings/fifth-sunday-of-easter-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 8:26-40",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 22:25-31",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 John 4:7-21",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 15:1-8",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "day": "Sixth Sunday of Easter",
+   "year": "B",
+   "page": "/readings/sixth-sunday-of-easter-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 10:44-48",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 98",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 John 5:1-6",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 15:9-17",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-05-06",
+   "day": "Ascension of the Lord",
+   "year": "B",
+   "page": "/readings/ascension-of-the-lord-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 1:1-11",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 47",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 93",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 1:15-23",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 24:44-53",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "day": "Seventh Sunday of Easter",
+   "year": "B",
+   "page": "/readings/seventh-sunday-of-easter-if-ascension-not-observed-here-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 1:15-17, 21-26",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 1",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 John 5:9-13",
+     "works": 3
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 17:6-19",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-05-16",
+   "day": "Day of Pentecost",
+   "year": "B",
+   "page": "/readings/day-of-pentecost-year-b/",
+   "thin": [
+    "Ezekiel 37:1-14"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Acts 2:1-21",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Ezekiel 37:1-14",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 104:24-34, 35b",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Romans 8:22-27",
+     "works": 8
+    },
+    {
+     "kind": "epistle",
+     "reading": "Acts 2:1-21",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 15:26-27; 16:4b-15",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-05-23",
+   "day": "Trinity Sunday",
+   "year": "B",
+   "page": "/readings/trinity-sunday-first-sunday-after-pentecost-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 6:1-8",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 29",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Romans 8:12-17",
+     "works": 8
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 3:1-17",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-05-30",
+   "day": "Proper 4 (9)",
+   "year": "B",
+   "page": "/readings/proper-4-9-second-sunday-after-pentecost-year-b/",
+   "thin": [
+    "1 Samuel 3:1-10, (11-20)",
+    "Deuteronomy 5:12-15"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 3:1-10, (11-20)",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 139:1-6, 13-18",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Deuteronomy 5:12-15",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 81:1-10",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 4:5-12",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 2:23-3:6",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-05-31",
+   "day": "Visitation of Mary to Elizabeth",
+   "year": "B",
+   "page": "/readings/visitation-of-mary-to-elizabeth-year-b/",
+   "thin": [
+    "1 Samuel 2:1-10"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 2:1-10",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 113",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Romans 12:9-16b",
+     "works": 8
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 1:39-57",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-06-06",
+   "day": "Proper 5 (10)",
+   "year": "B",
+   "page": "/readings/proper-5-10-third-sunday-after-pentecost-year-b/",
+   "thin": [
+    "1 Samuel 8:4-11, (12-15), 16-20, (11:14-15)"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 8:4-11, (12-15), 16-20, (11:14-15)",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 138",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Genesis 3:8-15",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 130",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 4:13-5:1",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 3:20-35",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-06-13",
+   "day": "Proper 6 (11)",
+   "year": "B",
+   "page": "/readings/proper-6-11-fourth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "1 Samuel 15:34 – 16:13",
+    "Ezekiel 17:22-24"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 15:34 – 16:13",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 20",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Ezekiel 17:22-24",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 92:1-4, 12-15",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 5:6-10, (11-13), 14-17",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 4:26-34",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-06-20",
+   "day": "Proper 7 (12)",
+   "year": "B",
+   "page": "/readings/proper-7-12-fifth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "1 Samuel 17:(1a, 4-11, 19-23), 32-49",
+    "1 Samuel 17:57-18:5, 18:10-16"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 17:(1a, 4-11, 19-23), 32-49",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 9:9-20",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 17:57-18:5, 18:10-16",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 133",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Job 38:1-11",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 107:1-3, 23-32",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 6:1-13",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 4:35-41",
+     "works": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-06-27",
+   "day": "Proper 8 (13)",
+   "year": "B",
+   "page": "/readings/proper-8-13-sixth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 1:1, 17-27",
+    "Wisdom of Solomon 1:13-15, 2:23-24",
+    "Lamentations 3:22-33"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 1:1, 17-27",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 130",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Wisdom of Solomon 1:13-15, 2:23-24",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Lamentations 3:22-33",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 30",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 8:7-15",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 5:21-43",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-07-04",
+   "day": "Proper 9 (14)",
+   "year": "B",
+   "page": "/readings/proper-9-14-seventh-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 5:1-5, 9-10",
+    "Ezekiel 2:1-5"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 5:1-5, 9-10",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 48",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Ezekiel 2:1-5",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 123",
+     "works": 6
+    },
+    {
+     "kind": "epistle",
+     "reading": "2 Corinthians 12:2-10",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 6:1-13",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-07-11",
+   "day": "Proper 10 (15)",
+   "year": "B",
+   "page": "/readings/proper-10-15-eighth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 6:1-5, 12b-19",
+    "Amos 7:7-15"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 6:1-5, 12b-19",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 24",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Amos 7:7-15",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 85:8-13",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 1:3-14",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 6:14-29",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-07-18",
+   "day": "Proper 11 (16)",
+   "year": "B",
+   "page": "/readings/proper-11-16-ninth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 7:1-14a"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 7:1-14a",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 89:20-37",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Jeremiah 23:1-6",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 23",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 2:11-22",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 6:30-34, 53-56",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-07-25",
+   "day": "Proper 12 (17)",
+   "year": "B",
+   "page": "/readings/proper-12-17-tenth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 11:1-15",
+    "2 Kings 4:42-44"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 11:1-15",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 14",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Kings 4:42-44",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 145:10-18",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 3:14-21",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 6:1-21",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-08-01",
+   "day": "Proper 13 (18)",
+   "year": "B",
+   "page": "/readings/proper-13-18-eleventh-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 11:26 – 12:13a"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 11:26 – 12:13a",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 51:1-12",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Exodus 16:2-4, 9-15",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 78:23-29",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 4:1-16",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 6:24-35",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-08-08",
+   "day": "Proper 14 (19)",
+   "year": "B",
+   "page": "/readings/proper-14-19-twelfth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 18:5-9, 15, 31-33",
+    "1 Kings 19:4-8"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 18:5-9, 15, 31-33",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 130",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Kings 19:4-8",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 34:1-8",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 4:25-5:2",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 6:35, 41-51",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-08-15",
+   "day": "Proper 15 (20)",
+   "year": "B",
+   "page": "/readings/proper-15-20-thirteenth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "1 Kings 2:10-12; 3:3-14"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Kings 2:10-12; 3:3-14",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 111",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Proverbs 9:1-6",
+     "works": 4
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 34:9-14",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 5:15-20",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 6:51-58",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-08-22",
+   "day": "Proper 16 (21)",
+   "year": "B",
+   "page": "/readings/proper-16-21-fourteenth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "1 Kings 8:(1,6,10-11), 22-30, 41-43"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Kings 8:(1,6,10-11), 22-30, 41-43",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 84",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Joshua 24:1-2a, 14-18",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 34:15-22",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Ephesians 6:10-20",
+     "works": 6
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 6:56-69",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-08-29",
+   "day": "Proper 17 (22)",
+   "year": "B",
+   "page": "/readings/proper-17-22-fifteenth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "Deuteronomy 4:1-2, 6-9"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Song of Solomon 2:8-13",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 45:1-2, 6-9",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Deuteronomy 4:1-2, 6-9",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 15",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "James 1:17-27",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 7:1-8, 14-15, 21-23",
+     "works": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-09-05",
+   "day": "Proper 18 (23)",
+   "year": "B",
+   "page": "/readings/proper-18-23-sixteenth-sunday-after-pentecost-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Proverbs 22:1-2, 8-9, 22-23",
+     "works": 4
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 125",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 35:4-7a",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 146",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "James 2:1-10, (11-13), 14-17",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 7:24-37",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-09-12",
+   "day": "Proper 19 (24)",
+   "year": "B",
+   "page": "/readings/proper-19-24-seventeenth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "Wisdom of Solomon 7:26 – 8:1"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Proverbs 1:20-33",
+     "works": 4
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 19",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Wisdom of Solomon 7:26 – 8:1",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 50:4-9a",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 116:1-9",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "James 3:1-12",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 8:27-38",
+     "works": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-09-14",
+   "day": "Holy Cross",
+   "year": "B",
+   "page": "/readings/holy-cross-year-b/",
+   "thin": [
+    "Numbers 21:4b-9"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Numbers 21:4b-9",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 98:1-5",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 78:1-2, 34-38",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Corinthians 1:18-24",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 3:13-17",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-09-19",
+   "day": "Proper 20 (25)",
+   "year": "B",
+   "page": "/readings/proper-20-25-eighteenth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "Wisdom of Solomon 1:16-2:1, 12-22"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Proverbs 31:10-31",
+     "works": 4
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 1",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Wisdom of Solomon 1:16-2:1, 12-22",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Jeremiah 11:18-20",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 54",
+     "works": 6
+    },
+    {
+     "kind": "epistle",
+     "reading": "James 3:13-4:3, 7-8a",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 9:30-37",
+     "works": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-09-26",
+   "day": "Proper 21 (26)",
+   "year": "B",
+   "page": "/readings/proper-21-26-nineteenth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "Esther 7:1-6, 9-10; 9:20-22",
+    "Numbers 11:4-6, 10-16, 24-29"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Esther 7:1-6, 9-10; 9:20-22",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 124",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Numbers 11:4-6, 10-16, 24-29",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 19:7-14",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "James 5:13-20",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 9:38-50",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-10-03",
+   "day": "Proper 22 (27)",
+   "year": "B",
+   "page": "/readings/proper-22-27-twentieth-sunday-after-pentecost-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Job 1:1, 2:1-10",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 26",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Genesis 2:18-24",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 8",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 1:1-4, 2:5-12",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 10:2-16",
+     "works": 6
+    }
+   ]
+  },
+  {
+   "date": "2027-10-10",
+   "day": "Proper 23 (28)",
+   "year": "B",
+   "page": "/readings/proper-23-28-twenty-first-sunday-after-pentecost-year-b/",
+   "thin": [
+    "Amos 5:6-7, 10-15"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Job 23:1-9, 16-17",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 22:1-15",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Amos 5:6-7, 10-15",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 90:12-17",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 4:12-16",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 10:17-31",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-10-11",
+   "day": "Canadian Thanksgiving Day",
+   "year": "B",
+   "page": "/readings/canadian-thanksgiving-day-year-b/",
+   "thin": [
+    "Joel 2:21-27",
+    "1 Timothy 2:1-7"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Joel 2:21-27",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 126",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Timothy 2:1-7",
+     "works": 0
+    },
+    {
+     "kind": "gospel",
+     "reading": "Matthew 6:25-33",
+     "works": 9
+    }
+   ]
+  },
+  {
+   "date": "2027-10-17",
+   "day": "Proper 24 (29)",
+   "year": "B",
+   "page": "/readings/proper-24-29-twenty-second-sunday-after-pentecost-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Job 38:1-7, (34-41)",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 104:1-9, 24, 35c",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 53:4-12",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 91:9-16",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 5:1-10",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 10:35-45",
+     "works": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-10-24",
+   "day": "Proper 25 (30)",
+   "year": "B",
+   "page": "/readings/proper-25-30-twenty-third-sunday-after-pentecost-year-b/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Job 42:1-6, 10-17",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 34:1-8, (19-22)",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Jeremiah 31:7-9",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 126",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 7:23-28",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 10:46-52",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-10-31",
+   "day": "Proper 26 (31)",
+   "year": "B",
+   "page": "/readings/proper-26-31-twenty-fourth-sunday-after-pentecost-if-all-saints-not-observed-on-this-day-year-b/",
+   "thin": [
+    "Ruth 1:1-18",
+    "Deuteronomy 6:1-9"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Ruth 1:1-18",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 146",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Deuteronomy 6:1-9",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 119:1-8",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 9:11-14",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 12:28-34",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-11-01",
+   "day": "All Saints Day",
+   "year": "B",
+   "page": "/readings/all-saints-day-sometimes-observed-on-first-sunday-in-november-year-b/",
+   "thin": [
+    "Wisdom of Solomon 3:1-9"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Wisdom of Solomon 3:1-9",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 24",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 25:6-9",
+     "works": 3
+    },
+    {
+     "kind": "epistle",
+     "reading": "Revelation 21:1-6a",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 11:32-44",
+     "works": 10
+    }
+   ]
+  },
+  {
+   "date": "2027-11-07",
+   "day": "Proper 27 (32)",
+   "year": "B",
+   "page": "/readings/proper-27-32-twenty-fifth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "Ruth 3:1-5; 4:13-17",
+    "1 Kings 17:8-16"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Ruth 3:1-5; 4:13-17",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 127",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Kings 17:8-16",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 146",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 9:24-28",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 12:38-44",
+     "works": 8
+    }
+   ]
+  },
+  {
+   "date": "2027-11-14",
+   "day": "Proper 28 (33)",
+   "year": "B",
+   "page": "/readings/proper-28-33-twenty-sixth-sunday-after-pentecost-year-b/",
+   "thin": [
+    "1 Samuel 1:4-20",
+    "1 Samuel 2:1-10",
+    "Daniel 12:1-3"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 1:4-20",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 2:1-10",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Daniel 12:1-3",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 16",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 10:11-14, (15-18), 19-25",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Mark 13:1-8",
+     "works": 7
+    }
+   ]
+  },
+  {
+   "date": "2027-11-21",
+   "day": "Reign of Christ - Proper 29 (34)",
+   "year": "B",
+   "page": "/readings/reign-of-christ-proper-29-34-twenty-seventh-sunday-after-pentecost-year-b/",
+   "thin": [
+    "2 Samuel 23:1-7",
+    "Daniel 7:9-10, 13-14"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "2 Samuel 23:1-7",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 132:1-12, (13-18)",
+     "works": 7
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Daniel 7:9-10, 13-14",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 93",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Revelation 1:4b-8",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 18:33-37",
+     "works": 11
+    }
+   ]
+  },
+  {
+   "date": "2027-11-25",
+   "day": "Thanksgiving Day",
+   "year": "B",
+   "page": "/readings/thanksgiving-day-year-b/",
+   "thin": [
+    "Joel 2:21-27",
+    "1 Timothy 2:1-7"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Joel 2:21-27",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 126",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Timothy 2:1-7",
+     "works": 0
+    },
+    {
+     "kind": "gospel",
+     "reading": "Matthew 6:25-33",
+     "works": 9
+    }
+   ]
+  },
+  {
+   "date": "2027-11-28",
+   "day": "First Sunday of Advent",
+   "year": "C",
+   "page": "/readings/first-sunday-of-advent-year-c/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Jeremiah 33:14-16",
+     "works": 2
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 25:1-10",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "1 Thessalonians 3:9-13",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 21:25-36",
+     "works": 4
+    }
+   ]
+  },
+  {
+   "date": "2027-12-05",
+   "day": "Second Sunday of Advent",
+   "year": "C",
+   "page": "/readings/second-sunday-of-advent-year-c/",
+   "thin": [
+    "Baruch 5:1-9",
+    "Malachi 3:1-4"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Baruch 5:1-9",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Malachi 3:1-4",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Luke 1:68-79",
+     "works": 5
+    },
+    {
+     "kind": "epistle",
+     "reading": "Philippians 1:3-11",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 3:1-6",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-12-12",
+   "day": "Third Sunday of Advent",
+   "year": "C",
+   "page": "/readings/third-sunday-of-advent-year-c/",
+   "thin": [
+    "Zephaniah 3:14-20"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Zephaniah 3:14-20",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 12:2-6",
+     "works": 3
+    },
+    {
+     "kind": "epistle",
+     "reading": "Philippians 4:4-7",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 3:7-18",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-12-19",
+   "day": "Fourth Sunday of Advent",
+   "year": "C",
+   "page": "/readings/fourth-sunday-of-advent-year-c/",
+   "thin": [
+    "Micah 5:2-5a"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Micah 5:2-5a",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Luke 1:46b-55",
+     "works": 5
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 80:1-7",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 10:5-10",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 1:39-45, (46-55)",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-12-24",
+   "day": "Nativity of the Lord - Proper I",
+   "year": "C",
+   "page": "/readings/nativity-of-the-lord-proper-i-christmas-eve-morn-or-mid-day-year-c/",
+   "thin": [
+    "Titus 2:11-14"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 9:2-7",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 96",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Titus 2:11-14",
+     "works": 0
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 2:1-14, (15-20)",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-12-25",
+   "day": "Nativity of the Lord - Proper II",
+   "year": "C",
+   "page": "/readings/nativity-of-the-lord-proper-iii-christmas-eve-morn-or-mid-day-year-c/",
+   "thin": [
+    "Titus 3:4-7"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 62:6-12",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 97",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Titus 3:4-7",
+     "works": 0
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 2:(1-7), 8-20",
+     "works": 5
+    }
+   ]
+  },
+  {
+   "date": "2027-12-25",
+   "day": "Nativity of the Lord - Proper III",
+   "year": "C",
+   "page": "/readings/nativity-of-the-lord-proper-iii-christmas-eve-morn-or-mid-day-year-c/",
+   "thin": [],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "Isaiah 52:7-10",
+     "works": 3
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 98",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Hebrews 1:1-4, (5-12)",
+     "works": 4
+    },
+    {
+     "kind": "gospel",
+     "reading": "John 1:1-14",
+     "works": 12
+    }
+   ]
+  },
+  {
+   "date": "2027-12-26",
+   "day": "First Sunday after Christmas Day",
+   "year": "C",
+   "page": "/readings/first-sunday-after-christmas-day-year-c/",
+   "thin": [
+    "1 Samuel 2:18-20, 26"
+   ],
+   "readings": [
+    {
+     "kind": "first_and_psalm",
+     "reading": "1 Samuel 2:18-20, 26",
+     "works": 0
+    },
+    {
+     "kind": "first_and_psalm",
+     "reading": "Psalm 148",
+     "works": 7
+    },
+    {
+     "kind": "epistle",
+     "reading": "Colossians 3:12-17",
+     "works": 5
+    },
+    {
+     "kind": "gospel",
+     "reading": "Luke 2:41-52",
+     "works": 5
+    }
+   ]
+  }
+ ]
+}

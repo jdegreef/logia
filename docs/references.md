@@ -108,7 +108,11 @@ cites:
   with no number ("Tim. iii. 16") is not guessed; a verse past the end of its
   chapter is a misreading ("ver. 1 7" for 17) and is left out; a "Ver. 13."
   that opens a paragraph on verse 13 is the excerpt's heading, not a
-  citation.
+  citation. `words` is a quotation of Scripture with no reference printed
+  by it: ten or more words that match one verse of the KJV, ASV, Douay or
+  Open Word Bible, found by `scripts/audit_connections.py scripture`
+  (`library/audits/scripture.json`) and linked by `find_refs.py` where the
+  excerpt has no printed reference on the same words.
 - `status` is `detected` until a person checks it: `reviewed`, or `rejected`
   for a false match. Rejected citations stay in the file, so they are not
   found again, and are not shown. Running the script again keeps every

@@ -1145,6 +1145,9 @@ def build(lib, write, pages):
     page_at("/widget/", widget_page(lib))
     write("/widget.js", widget_js())
     write("/widget/sundays.json", json.dumps(widget_sundays(lib), ensure_ascii=False, separators=(",", ":")))
+    import build_links
+    build_links.setup(B)
+    build_links.build(lib, page_at)
 
 
 def prepare(lib):

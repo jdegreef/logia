@@ -82,6 +82,7 @@ is weak), ships as `ai_draft`, and is approved by a native-speaking reviewer.
     python3 scripts/verify_sources.py
     python3 -m unittest discover -s tests -t .
     python3 scripts/build_site.py
+    node scripts/search_eval.js --check
     node scripts/footer_budget.js
     node scripts/header_budget.js
     python3 scripts/page_weight.py

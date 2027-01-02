@@ -3,6 +3,7 @@ write them to library/audits/ (docs/audits.md explains each list).
 
     python3 scripts/audit_connections.py             # both lists
     python3 scripts/audit_connections.py scripture   # scripture.json only
+    python3 scripts/audit_connections.py disagreements
 
 Like scripts/audit_library.py it changes nothing in the library: each entry
 is a lead for a person to check, with the words that make the link copied
@@ -21,6 +22,13 @@ from the excerpt as it reads.
   the Open Word Bible, where the excerpt neither sits on that verse nor cites
   it (library/citations/). Each could become a citation once a person has
   checked it.
+- disagreements.json: passages where commentators of different families of
+  tradition (library/families.json) argue against another church's reading
+  in so many words ("the Papists", "the Calvinists", "transubstantiation",
+  "justified by faith alone"), ranked by how many families take part, as
+  candidates for new /differ/ pages. Passages that already have a page are
+  left out. A person decides whether the churches really read it
+  differently, and writes nothing on the page but its framing note.
 """
 import collections
 import glob
@@ -138,7 +146,7 @@ def quotations(docs, fives, works):
             if h in shared:
                 where[h].append(n)
     pairs = collections.Counter()
-    for h, ns in where.items():
+    for ns in where.values():
         if len(ns) > MAX_DOCS:
             continue
         for a in ns:
@@ -285,7 +293,8 @@ def scripture(idx):
     per_work = collections.Counter(r["in"].split(".")[0] for r in rows)
     write("scripture.json", {
         "about": "Scripture an excerpt quotes, 8 words or more of one verse in the KJV, ASV, Douay-Rheims or Open "
-                 "Word Bible, where the excerpt neither sits on that verse nor cites it (scripts/audit_connections.py). "
+                 "Word Bible, where the excerpt neither sits on that verse nor cites it "
+                 "(scripts/audit_connections.py). "
                  "Verses are placed by the Hebrew numbering, as Logia's are. Each is a lead for a person to check.",
         "count": len(rows),
         "by_work": dict(per_work.most_common()),
@@ -294,9 +303,85 @@ def scripture(idx):
     return rows
 
 
+# Words by which a commentator argues with another church, and the side
+# they come from. They are signs of an argument, not of who is right.
+POLEMIC = {
+    "against_rome": r"\b(?:Papists?|Popish|Popery|Romanists?|Church of Rome|Council of Trent|Tridentine|"
+                    r"the Pope|transubstantiation|purgatory|works of supererogation|Mass(?:es)?\b(?! of)|"
+                    r"worship(?:ping)? of (?:the )?(?:saints|images|Mary)|invocation of saints|Sophists|schoolmen)",
+    "against_reform": r"\b(?:Calvinists?|Lutherans?|Protestants?|the Reformers|heretics of (?:our|this|the present) "
+                      r"(?:day|time|age)|modern heretics|innovators|sectaries|Beza|Zuinglius|Zwingli|"
+                      r"faith alone|justified by faith only|private interpretation|Bible only)",
+    "doctrine": r"\b(?:real presence|figurative(?:ly)?|sacrament(?:al)?|baptismal regeneration|free[- ]will|"
+                r"predestinat\w+|reprobat\w+|election|perseverance|merit(?:s|orious)?|infused|imputed|"
+                r"perpetual virginity|ever[- ]virgin|primacy|keys|succession|tradition)",
+}
+
+
+def disagreements(works, authors):
+    import differ
+    fam = differ.families()
+    pats = {k: re.compile(v, re.I) for k, v in POLEMIC.items()}
+    held = []
+    for d in differ.pages():
+        if "start" in d:
+            held.append((d["start"], d["end"]))
+
+    def ref(r):
+        b, c, v = r.split(".")
+        return b, int(c), int(v)
+
+    def covered(b, c, v):
+        return any(ref(s)[0] == b and ref(s)[1:] <= (c, v) <= ref(e)[1:] for s, e in held)
+
+    verses = collections.defaultdict(lambda: {"families": set(), "hits": []})
+    for work, e, text in A.excerpts():
+        if work in CATENAS:
+            continue
+        a = authors.get(works[work]["author"], {})
+        f = differ.family(a.get("tradition", ""), fam)
+        b, c, v = ref(e["start"])
+        key = (b, c, v)
+        verses[key]["families"].add(f)
+        for kind, pat in pats.items():
+            for m in pat.finditer(text):
+                verses[key]["hits"].append((kind, f, e["id"], m.start(), text[max(0, m.start() - 80):m.end() + 80]))
+    rows = []
+    for (b, c, v), d in verses.items():
+        if covered(b, c, v):
+            continue
+        sides = {k for k, _f, *_r in d["hits"]}
+        arguing = {f for k, f, *_r in d["hits"] if k != "doctrine"}
+        if not (sides & {"against_rome", "against_reform"}) or "doctrine" not in sides:
+            continue
+        kinds = {x["kind"] for x in fam["families"] if x["id"] in d["families"]}
+        score = len(d["families"]) + 2 * len(arguing) + (2 if {"against_rome", "against_reform"} <= sides else 0)
+        rows.append({
+            "verse": f"{b}.{c}.{v}", "score": score,
+            "families": sorted(x for x in d["families"] if x),
+            "has_all_three": {"catholic", "protestant"} <= kinds and "early" in d["families"],
+            "signs": [{"kind": k, "family": f, "in": i, "at": at, "context": ctx}
+                      for k, f, i, at, ctx in d["hits"][:12]],
+        })
+    rows.sort(key=lambda r: (-r["score"], r["verse"]))
+    write("disagreements.json", {
+        "about": "Verses where a commentator argues against another church's reading in so many words (a sign of "
+                 "an argument, such as 'the Papists' or 'the Calvinists', and a word of doctrine), ranked by how "
+                 "many families of tradition comment on the verse and take part; verses a /differ/ page already "
+                 "covers are left out (scripts/audit_connections.py). Candidates for a person to judge, not findings.",
+        "count": len(rows),
+        "verses": rows,
+    }, "verses")
+    return rows
+
+
 def main(argv):
     only = argv[0] if argv else None
     works, authors = meta()
+    if only == "disagreements":
+        d = disagreements(works, authors)
+        print(f"disagreements.json: {len(d)} verses")
+        return
     if only == "scripture":
         s = scripture(scripture_index())
         print(f"scripture.json: {len(s)} unmarked quotations")
@@ -311,6 +396,8 @@ def main(argv):
     del toks, pairs, fives
     s = scripture(scripture_index())
     print(f"scripture.json: {len(s)} unmarked quotations")
+    d = disagreements(works, authors)
+    print(f"disagreements.json: {len(d)} verses")
 
 
 if __name__ == "__main__":

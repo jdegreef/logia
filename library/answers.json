@@ -1,0 +1,99 @@
+{
+ "about": "Common questions, each answered only by excerpts of the commentators, at /answers/<id>/ (scripts/build_links.py). A question chooses excerpts that speak to it, from as many traditions as the library holds on the passage, and never shortens them; the question's words are in i18n/<lang>.json under answers.q. Chosen by Claude, so status is ai_draft until a named person reviews the choice.",
+ "status": "ai_draft",
+ "reviewed_by": null,
+ "answers": [
+  {
+   "id": "beloved-disciple",
+   "excerpts": [
+    "augustine.JHN.13.23.1",
+    "lapide.JHN.13.23.1",
+    "henry.JHN.13.23.2",
+    "ryle.JHN.13.23.1",
+    "wesley.JHN.13.23.1"
+   ]
+  },
+  {
+   "id": "blasphemy-against-the-spirit",
+   "excerpts": [
+    "chrysostom-matthew.MAT.12.31.2",
+    "haydock-matthew.MAT.12.31.1",
+    "calvin-matthew.MAT.12.31.6",
+    "wesley-matthew.MAT.12.31.1",
+    "jfb-matthew.MAT.12.31.1"
+   ]
+  },
+  {
+   "id": "thorn-in-the-flesh",
+   "excerpts": [
+    "chrysostom-2corinthians.2CO.12.7.2",
+    "henry-2corinthians.2CO.12.7.1",
+    "jfb-2corinthians.2CO.12.7.1",
+    "wesley-2corinthians.2CO.12.7.1"
+   ]
+  },
+  {
+   "id": "melchizedek",
+   "excerpts": [
+    "chrysostom-hebrews.HEB.7.1-3.2",
+    "calvin-hebrews.HEB.7.3.1",
+    "henry-hebrews.HEB.7.1-10.2",
+    "jfb-hebrews.HEB.7.3.3"
+   ]
+  },
+  {
+   "id": "number-of-the-beast",
+   "excerpts": [
+    "victorinus-revelation.REV.13.18.1",
+    "henry-revelation.REV.13.11-18.3",
+    "wesley-revelation.REV.13.18.1",
+    "jfb-revelation.REV.13.18.3"
+   ]
+  },
+  {
+   "id": "wise-men",
+   "excerpts": [
+    "calvin-matthew.MAT.2.1.3",
+    "haydock-matthew.MAT.2.1.1",
+    "henry-matthew.MAT.2.1-8.3",
+    "ryle-matthew.MAT.2.1-12.1",
+    "jfb-matthew.MAT.2.1.1"
+   ]
+  },
+  {
+   "id": "let-us-make-man",
+   "excerpts": [
+    "calvin-genesis.GEN.1.26.2",
+    "haydock-genesis.GEN.1.26.1",
+    "henry-genesis.GEN.1.26-28.2",
+    "keil-genesis.GEN.1.24-31.1"
+   ]
+  },
+  {
+   "id": "sons-of-god",
+   "excerpts": [
+    "haydock-genesis.GEN.6.2.1",
+    "henry-genesis.GEN.6.1-2.1",
+    "jfb-genesis.GEN.6.2.1"
+   ]
+  },
+  {
+   "id": "wrote-on-the-ground",
+   "excerpts": [
+    "calvin.JHN.8.6.1",
+    "henry.JHN.8.6.1",
+    "ryle.JHN.8.6.2",
+    "wesley.JHN.8.6.1",
+    "westcott.JHN.8.6.1"
+   ]
+  },
+  {
+   "id": "sin-unto-death",
+   "excerpts": [
+    "henry-1john.1JN.5.14-17.4",
+    "jfb-1john.1JN.5.16.2",
+    "wesley-1john.1JN.5.16.1"
+   ]
+  }
+ ]
+}

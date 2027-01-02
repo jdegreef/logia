@@ -244,6 +244,30 @@ def check_creeds(only, files):
     return total, bad
 
 
+def scan_reading(path):
+    """An originals source as the notes read it: (its letters, its text)."""
+    return scan_reading_text(source_original(path))
+
+
+def scan_reading_text(text):
+    # The page's furniture is left out, as the notes leave it out: a
+    # running head ("JOH. I, 4—7. 207"), a page number, a footnote
+    # ("1) ..." to the end of its paragraph); then a word broken at a
+    # line end, across the furniture, is joined.
+    kept, note = [], False
+    for line in text.split("\n"):
+        if not line.strip():
+            note = False
+            continue
+        if re.match(r"^\s*\S{0,4}\s*J[O0][HB][.,:;]?\s|^\s*[\dIVXL\W]{1,4}\s*$", line):
+            continue
+        note = note or bool(re.match(r"^\s*(?:\d{1,2}|\*)\)\s(?![vVΥνυγyY]\W)", line))
+        if not note:
+            kept.append(line)
+    raw = re.sub(r"[-=][ \t]*\n[ \t]*", "", "\n".join(kept))
+    return letters(raw), raw
+
+
 def check_originals(only, files):
     """The original-language notes (library/originals/, from
     scripts/extract_originals.py) are checked like a scan excerpt, paragraph
@@ -259,24 +283,7 @@ def check_originals(only, files):
                 bad += 1
                 print(f"{os.path.relpath(path, ROOT)}: source {key} is not in sources/manifest.json")
         metas = [files[o["work"]][k] for k in o["sources"] if k in files.get(o["work"], {})]
-        read = []
-        for m in metas:
-            # The page's furniture is left out, as the notes leave it out: a
-            # running head ("JOH. I, 4—7. 207"), a page number, a footnote
-            # ("1) ..." to the end of its paragraph); then a word broken at a
-            # line end, across the furniture, is joined.
-            kept, note = [], False
-            for line in source_original(os.path.join(ROOT, m["path"])).split("\n"):
-                if not line.strip():
-                    note = False
-                    continue
-                if re.match(r"^\s*\S{0,4}\s*J[O0][HB][.,:;]?\s|^\s*[\dIVXL\W]{1,4}\s*$", line):
-                    continue
-                note = note or bool(re.match(r"^\s*(?:\d{1,2}|\*)\)\s(?![vVΥνυγyY]\W)", line))
-                if not note:
-                    kept.append(line)
-            raw = re.sub(r"[-=][ \t]*\n[ \t]*", "", "\n".join(kept))
-            read.append((letters(raw), raw))
+        read = [scan_reading(os.path.join(ROOT, m["path"])) for m in metas]
         for verse, texts in o["verses"].items():
             for text in texts:
                 paras += 1

@@ -29,7 +29,7 @@ RESERVED = {"about", "ai", "api", "comm", "commentators", "creeds", "data", "dif
             "feeds", "fonts", "glossary", "icons", "linker", "new", "offline", "open-data", "panel", "plans",
             "quiz", "random", "read", "readings", "review", "saved", "search", "sheets", "signed-in", "topics",
             "translators", "votd", "widget", "works", "most-discussed", "who-names-whom", "colophon", "design",
-            "cards", "portraits", "parts", "words", "loved", "advent"}
+            "cards", "portraits", "parts", "words", "loved", "advent", "people", "answers"}
 # The feast days' pages sit at the top too (/christmas/, /annunciation/).
 RESERVED |= {v["path"].strip("/").split("/")[0]
              for v in json.loads((ROOT / "i18n" / "en.json").read_text(encoding="utf-8"))["occasions"].values()

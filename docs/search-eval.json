@@ -1,0 +1,4 @@
+{
+ "about": "The floor for node scripts/search_eval.js --check: the share of tests/search/queries.json whose first suggestion leads where it should. Raise it when the search gets better; it fails CI when a change makes the search box worse.",
+ "floor": 0.98
+}
