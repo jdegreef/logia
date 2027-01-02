@@ -1,0 +1,102 @@
+{
+ "work": "keil-exodus",
+ "about": "Scan misreadings in the source text, corrected at build time to match the printed page. Entries keep the scan's text; each pair is applied in order to every entry of this work.",
+ "corrections": [
+  {
+   "from": "tlie",
+   "to": "the"
+  },
+  {
+   "from": "Tlie",
+   "to": "The"
+  },
+  {
+   "from": "Yers.",
+   "to": "Vers."
+  },
+  {
+   "from": "Yer.",
+   "to": "Ver."
+  },
+  {
+   "from": "Dent.",
+   "to": "Deut."
+  },
+  {
+   "from": "fi'om",
+   "to": "from"
+  },
+  {
+   "from": "wei'e",
+   "to": "were"
+  },
+  {
+   "from": "tliis",
+   "to": "this"
+  },
+  {
+   "from": "slialt",
+   "to": "shalt"
+  },
+  {
+   "from": "lioly",
+   "to": "holy"
+  },
+  {
+   "from": "wlio",
+   "to": "who"
+  },
+  {
+   "from": "witli",
+   "to": "with"
+  },
+  {
+   "from": "tliat",
+   "to": "that"
+  },
+  {
+   "from": "loork",
+   "to": "work"
+  },
+  {
+   "from": "loith",
+   "to": "with"
+  },
+  {
+   "from": "loere",
+   "to": "were"
+  },
+  {
+   "from": " ai'e ",
+   "to": " are "
+  },
+  {
+   "from": "Jeliovah",
+   "to": "Jehovah"
+  },
+  {
+   "from": "Eephidim",
+   "to": "Rephidim"
+  },
+  {
+   "from": "Eed Sea",
+   "to": "Red Sea"
+  },
+  {
+   "from": "Avhich",
+   "to": "which"
+  },
+  {
+   "from": "liis ",
+   "to": "his "
+  },
+  {
+   "from": "thougli",
+   "to": "though"
+  },
+  {
+   "from": "whicli",
+   "to": "which"
+  }
+ ]
+}
