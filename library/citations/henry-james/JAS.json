@@ -12,6 +12,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-james.JAS.1.1.1",
+   "at": 1207,
+   "text": "that Jesus Christ is Lord, to the glory of God the Father",
+   "start": "PHP.2.11",
+   "end": "PHP.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-james.JAS.1.1.2",
    "at": 190,
    "text": "Acts viii",
@@ -84,6 +93,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-james.JAS.1.2-12.2",
+   "at": 736,
+   "text": "to be rich in faith and heirs of the kingdom",
+   "start": "JAS.2.5",
+   "end": "JAS.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-james.JAS.1.3.1",
    "at": 125,
    "text": "v. 3",
@@ -129,6 +147,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-james.JAS.1.3.3",
+   "at": 918,
+   "text": "in whom are all the treasures of wisdom and knowledge",
+   "start": "COL.2.3",
+   "end": "COL.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-james.JAS.1.3.4",
    "at": 870,
    "text": "v. 6",
@@ -153,6 +180,15 @@
    "start": "JAS.1.8",
    "end": "JAS.1.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-james.JAS.1.3.5",
+   "at": 122,
+   "text": "He that wavereth is like a wave of the sea, driven with the wind, and tossed",
+   "start": "JAS.1.6",
+   "end": "JAS.1.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -336,6 +372,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-james.JAS.1.21.2",
+   "at": 1582,
+   "text": "it is the power of God unto salvation to every one that believeth",
+   "start": "ROM.1.16",
+   "end": "ROM.1.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-james.JAS.1.22.1",
    "at": 51,
    "text": "v. 22",
@@ -390,6 +435,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-james.JAS.1.22.4",
+   "at": 1044,
+   "text": "not a forgetful hearer, but a doer of the work",
+   "start": "JAS.1.25",
+   "end": "JAS.1.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-james.JAS.1.27.1",
    "at": 143,
    "text": "v. 27",
@@ -405,6 +459,15 @@
    "start": "1JN.3.10",
    "end": "1JN.3.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-james.JAS.1.27.2",
+   "at": 495,
+   "text": "the lust of the eyes, and the pride of life",
+   "start": "1JN.2.16",
+   "end": "1JN.2.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -567,6 +630,15 @@
    "start": "JAS.2.11",
    "end": "JAS.2.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-james.JAS.2.8-13.4",
+   "at": 865,
+   "text": "that continueth not in all things that are written in the",
+   "start": "GAL.3.10",
+   "end": "GAL.3.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -957,6 +1029,24 @@
    "status": "detected"
   },
   {
+   "in": "henry-james.JAS.3.13-18.6",
+   "at": 1605,
+   "text": "light is sown for the righteous, and gladness for the upright in heart",
+   "start": "PSA.97.11",
+   "end": "PSA.97.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "henry-james.JAS.3.13-18.6",
+   "at": 1677,
+   "text": "and the work of righteousness shall be peace, and the effect of righteousness quietness and assurance for ever",
+   "start": "ISA.32.17",
+   "end": "ISA.32.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-james.JAS.4.1-10.1",
    "at": 500,
    "text": "v. 1",
@@ -1317,6 +1407,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-james.JAS.5.1-3.5",
+   "at": 256,
+   "text": "have nourished your hearts as in a day of slaughter",
+   "start": "JAS.5.5",
+   "end": "JAS.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-james.JAS.5.7.1",
    "at": 36,
    "text": "v. 7",
@@ -1359,6 +1458,15 @@
    "start": "PSA.73.2",
    "end": "PSA.73.3",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-james.JAS.5.7.1",
+   "at": 468,
+   "text": "a little while, and he that shall come will come, and will not tarry",
+   "start": "HEB.10.37",
+   "end": "HEB.10.37",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1458,6 +1566,15 @@
    "start": "JAS.5.15",
    "end": "JAS.5.15",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-james.JAS.5.12-20.3",
+   "at": 1699,
+   "text": "sin no more, lest a worse thing come unto thee",
+   "start": "JHN.5.14",
+   "end": "JHN.5.14",
+   "found": "words",
    "status": "detected"
   },
   {

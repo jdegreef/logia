@@ -242,7 +242,23 @@ def load(path):
         return json.load(f)
 
 
-CATALOG = load(os.path.join(ROOT, "i18n", f"{LANG}.json"))
+def catalog(lang):
+    """i18n/<lang>.json over i18n/en.json: a string another language's
+    catalog doesn't have yet (i18n/es.json is a partial AI draft) reads in
+    English. The catalog's "_about" (its status and reviewer) is not text."""
+    own = load(os.path.join(ROOT, "i18n", f"{lang}.json"))
+    own.pop("_about", None)
+    if lang == "en":
+        return own
+
+    def over(base, top):
+        for k, v in top.items():
+            base[k] = over(base.get(k, {}), v) if isinstance(v, dict) and isinstance(base.get(k), dict) else v
+        return base
+    return over(load(os.path.join(ROOT, "i18n", "en.json")), own)
+
+
+CATALOG = catalog(LANG)
 # The names people search for: a work's common name, a passage's
 # traditional one (library/names.json; scripts/redirects.py reads it too).
 NAMES = load(os.path.join(ROOT, "library", "names.json"))
@@ -461,6 +477,8 @@ class Library:
         # (scripts/extract_originals.py): {(work, book): file}.
         self.originals = {}
         for p in glob.glob(os.path.join(ROOT, "library", "originals", "*", "*.json")):
+            if os.path.basename(p).count(".") > 1:
+                continue    # <BOOK>.<lang>.json: another language's text, for that language's pages
             o = load(p)
             self.originals[(o["work"], o["book"])] = o
         self.comments = []
@@ -3289,7 +3307,7 @@ def who_names_page(lib):
 <section class="lg-block" id="most"><h2>{e(t("names.most"))}</h2><ul class="lg-pbars lg-bars-gold">{most}</ul></section>
 <section class="lg-block" id="each"><h2>{e(t("names.each"))}</h2><div class="lg-names-grid">{blocks}</div></section>
 {f'<section class="lg-block" id="catena"><h2>{e(t("names.catena"))}</h2><p class="lg-quiet">{e(t("names.catena_note"))}</p><ul class="lg-names-cat">{catena}</ul></section>' if catena else ""}
-<section class="lg-block"><h2>{e(t("names.how_title"))}</h2><p>{e(t("names.how"))}</p></section>
+<section class="lg-block"><h2>{e(t("names.how_title"))}</h2><p>{e(t("names.how"))}</p><p><a href="/people/">{e(t("people.heading"))}</a></p></section>
 </article>"""
     return page(lib, t("names.heading"), body, "/who-names-whom/", current="/commentators/", description=t("names.dek"),
                 ld=(breadcrumbs((t("commentators.title"), "/commentators/"), (t("names.heading"), "/who-names-whom/")),))
@@ -9782,7 +9800,7 @@ def explore_page(lib):
 {fathers}
 <section class="lg-block" id="cited"><h2>{e(t("explore.cited"))}</h2><p class="lg-quiet">{e(t("explore.cited_note", n=f"{sum(cited.values()):,}"))}</p>
 <p>{t("explore.cited_top", list=top_line)}</p>
-<p><a class="lg-more" href="/explore/most-cited/">{e(t("nav.most_cited"))} {icon("arrow", 15)}</a> <a class="lg-more" href="/loved/">{e(t("loved.heading"))} {icon("arrow", 15)}</a> <a class="lg-more" href="/random/">{e(t("nav.random"))} {icon("arrow", 15)}</a></p>
+<p><a class="lg-more" href="/explore/most-cited/">{e(t("nav.most_cited"))} {icon("arrow", 15)}</a> <a class="lg-more" href="/loved/">{e(t("loved.heading"))} {icon("arrow", 15)}</a> <a class="lg-more" href="/random/">{e(t("nav.random"))} {icon("arrow", 15)}</a> <a class="lg-more" href="/people/">{e(t("people.heading"))} {icon("arrow", 15)}</a> <a class="lg-more" href="/answers/">{e(t("answers.heading"))} {icon("arrow", 15)}</a></p>
 <div class="lg-hm-wrap">{"".join(groups)}</div></section>
 <section class="lg-block" id="centuries"><h2>{e(t("explore.centuries"))}</h2><p class="lg-quiet">{e(t("explore.centuries_note"))}</p>
 <ol class="lg-xbars">{explore_bars(cent, max(words.values(), default=1))}</ol>

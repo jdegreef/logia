@@ -208,7 +208,7 @@ def main():
                 say(f"{where}: {x['start']}–{x['end']} is not a reference to a chapter that exists")
             elif s[0] != e[0] or s[1:] > e[1:]:
                 say(f"{where}: {x['start']}–{x['end']} is not a forward range in one book")
-            if x["found"] not in ("source", "pattern"):
+            if x["found"] not in ("source", "pattern", "words"):
                 say(f"{where}: found {x['found']!r}")
             if x["status"] not in CITATION_STATUSES:
                 say(f"{where}: status {x['status']!r}")

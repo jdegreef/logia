@@ -39,6 +39,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-1peter.1PE.1.10.3",
+   "at": 421,
+   "text": "have desired to see the things which ye see, and have not seen them",
+   "start": "LUK.10.24",
+   "end": "LUK.10.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-1peter.1PE.1.13.2",
    "at": 665,
    "text": "Luke 12:35",
@@ -54,6 +63,15 @@
    "start": "EPH.4.17",
    "end": "EPH.4.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1peter.1PE.1.14.2",
+   "at": 618,
+   "text": "darkened, being alienated from the life of God, because of the ignorance that is in them",
+   "start": "EPH.4.18",
+   "end": "EPH.4.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -252,6 +270,15 @@
    "start": "JHN.3.3",
    "end": "JHN.3.3",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1peter.1PE.1.25.2",
+   "at": 1616,
+   "text": "Say not in thine heart, Who shall ascend into heaven",
+   "start": "ROM.10.6",
+   "end": "ROM.10.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -531,6 +558,15 @@
    "start": "MAT.6.16",
    "end": "MAT.6.16",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-1peter.1PE.2.21.1",
+   "at": 1393,
+   "text": "Learn of me, for I am meek and lowly in heart",
+   "start": "MAT.11.29",
+   "end": "MAT.11.29",
+   "found": "words",
    "status": "detected"
   },
   {

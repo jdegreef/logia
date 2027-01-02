@@ -147,6 +147,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.1.2.1",
+   "at": 998,
+   "text": "desired to see the things which ye see, and have not seen them",
+   "start": "LUK.10.24",
+   "end": "LUK.10.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.1.3.1",
    "at": 0,
    "text": "Ver. 3",
@@ -189,6 +198,15 @@
    "start": "JHN.8.28",
    "end": "JHN.8.28",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.1.4.1",
+   "at": 1543,
+   "text": "shall no sign be given unto it, but the sign of Jonas",
+   "start": "MAT.16.4",
+   "end": "MAT.16.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -255,12 +273,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.1.5.1",
+   "at": 303,
+   "text": "Howbeit when He, the Spirit of Truth, is come, He will guide you into all truth",
+   "start": "JHN.16.13",
+   "end": "JHN.16.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.1.5.2",
    "at": 539,
    "text": "Acts iii. 6",
    "start": "ACT.3.6",
    "end": "ACT.3.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.1.5.2",
+   "at": 682,
+   "text": "among whom are ye also the called of Jesus Christ",
+   "start": "ROM.1.6",
+   "end": "ROM.1.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -387,6 +423,15 @@
    "start": "ROM.1.13",
    "end": "ROM.1.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.1.13.1",
+   "at": 1298,
+   "text": "shall the thing formed say to him that formed it, Why hast thou made me thus",
+   "start": "ROM.9.20",
+   "end": "ROM.9.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -759,6 +804,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.2.3.1",
+   "at": 755,
+   "text": "in themselves that recompense of their error which was meet",
+   "start": "ROM.1.27",
+   "end": "ROM.1.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.2.4.1",
    "at": 0,
    "text": "Ver. 4",
@@ -822,12 +876,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.2.10.2",
+   "at": 370,
+   "text": "According to thy hardness and impenitent heart thou treasurest up",
+   "start": "ROM.2.5",
+   "end": "ROM.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.10.2",
+   "at": 422,
+   "text": "treasurest up unto thyself wrath against the day of wrath;” and",
+   "start": "ROM.2.5",
+   "end": "ROM.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.2.11.1",
    "at": 0,
    "text": "Ver. 11",
    "start": "ROM.2.11",
    "end": "ROM.2.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.11.1",
+   "at": 694,
+   "text": "Glory and honor and peace to every man that worketh good, to the Jew first, and also to the Gentile",
+   "start": "ROM.2.10",
+   "end": "ROM.2.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -885,6 +966,51 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.2.16.1",
+   "at": 842,
+   "text": "For when the Gentiles, which have not the Law, do by nature the things contained in the Law",
+   "start": "ROM.2.14",
+   "end": "ROM.2.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.16.1",
+   "at": 1244,
+   "text": "For when the Gentiles, which have not the Law, do by nature the things contained in the Law, these",
+   "start": "ROM.2.14",
+   "end": "ROM.2.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.16.1",
+   "at": 1397,
+   "text": "show the work of the Law, written in their hearts, their conscience also bearing witness",
+   "start": "ROM.2.15",
+   "end": "ROM.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.16.2",
+   "at": 1303,
+   "text": "do such things, and doest the same, that thou shalt escape the judgment of God",
+   "start": "ROM.2.3",
+   "end": "ROM.2.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.16.3",
+   "at": 472,
+   "text": "thou treasurest up to thyself wrath against the day of wrath:” and",
+   "start": "ROM.2.5",
+   "end": "ROM.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.2.19.1",
    "at": 0,
    "text": "Ver. 19",
@@ -918,6 +1044,24 @@
    "start": "ROM.2.21",
    "end": "ROM.2.21",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.21.2",
+   "at": 778,
+   "text": "Which hast the form of knowledge and of the truth in the Law",
+   "start": "ROM.2.20",
+   "end": "ROM.2.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.21.2",
+   "at": 1285,
+   "text": "Thou that sayest a man should not commit adultery, dost thou commit adultery? Thou that abhorrest idols, dost thou commit sacrilege",
+   "start": "ROM.2.22",
+   "end": "ROM.2.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -963,6 +1107,15 @@
    "start": "ROM.2.25",
    "end": "ROM.2.25",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.25.2",
+   "at": 1248,
+   "text": "Thou that preachest a man should not steal, dost thou steal",
+   "start": "ROM.2.21",
+   "end": "ROM.2.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1035,6 +1188,15 @@
    "start": "JHN.7.22",
    "end": "JHN.7.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.2.29.1",
+   "at": 321,
+   "text": "For he is not a Jew which is one outwardly",
+   "start": "ROM.2.28",
+   "end": "ROM.2.28",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1224,6 +1386,15 @@
    "start": "ROM.3.24",
    "end": "ROM.3.25",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.3.24.2",
+   "at": 632,
+   "text": "That He might be just, and the justifier of him which believeth in Jesus",
+   "start": "ROM.3.26",
+   "end": "ROM.3.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1443,6 +1614,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.4.23.1",
+   "at": 90,
+   "text": "but for us also, to whom it shall be imputed, if we believe on Him that raised up Jesus our Lord from the dead",
+   "start": "ROM.4.24",
+   "end": "ROM.4.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.4.25.1",
    "at": 0,
    "text": "Ver. 25",
@@ -1533,6 +1713,42 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.5.13.1",
+   "at": 1746,
+   "text": "from Adam to Moses, even over them that had not sinned",
+   "start": "ROM.5.14",
+   "end": "ROM.5.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.5.13.2",
+   "at": 19,
+   "text": "After the similitude of Adam’s transgression, who is the figure of Him that was to come",
+   "start": "ROM.5.14",
+   "end": "ROM.5.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.5.13.2",
+   "at": 656,
+   "text": "As by one man sin entered into the world”—and",
+   "start": "ROM.5.12",
+   "end": "ROM.5.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.5.13.2",
+   "at": 749,
+   "text": "and, “Not as it was by one that sinned, so is the gift",
+   "start": "ROM.5.16",
+   "end": "ROM.5.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.5.15.1",
    "at": 0,
    "text": "Ver. 15",
@@ -1593,6 +1809,15 @@
    "start": "ROM.5.20",
    "end": "ROM.5.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.5.20.1",
+   "at": 1034,
+   "text": "we were kept under the Law, shut up unto the faith which should afterwards be revealed",
+   "start": "GAL.3.23",
+   "end": "GAL.3.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1683,6 +1908,15 @@
    "start": "ROM.6.6",
    "end": "ROM.6.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.6.6.1",
+   "at": 352,
+   "text": "We have been planted together in the likeness of His Death",
+   "start": "ROM.6.5",
+   "end": "ROM.6.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1902,12 +2136,48 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.7.2.1",
+   "at": 981,
+   "text": "Wherefore, my brethren, ye also are become dead to the Law",
+   "start": "ROM.7.4",
+   "end": "ROM.7.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.2.2",
+   "at": 1193,
+   "text": "if while her husband liveth, she be married to another man, she",
+   "start": "ROM.7.3",
+   "end": "ROM.7.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.7.2.3",
    "at": 640,
    "text": "Matt. xix. 7, 8",
    "start": "MAT.19.7",
    "end": "MAT.19.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.2.3",
+   "at": 1422,
+   "text": "are become dead to the Law by the Body of Christ",
+   "start": "ROM.7.4",
+   "end": "ROM.7.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.2.3",
+   "at": 1602,
+   "text": "that ye should be married to another, even to Him Who is raised from the dead",
+   "start": "ROM.7.4",
+   "end": "ROM.7.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2073,12 +2343,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.7.8.3",
+   "at": 446,
+   "text": "I had not known lust except the Law had said, Thou shalt not covet",
+   "start": "ROM.7.7",
+   "end": "ROM.7.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.7.9.1",
    "at": 0,
    "text": "Ver. 9",
    "start": "ROM.7.9",
    "end": "ROM.7.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.9.1",
+   "at": 1249,
+   "text": "And the commandment, which was ordained to life, I found to be unto death",
+   "start": "ROM.7.10",
+   "end": "ROM.7.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2097,6 +2385,15 @@
    "start": "ROM.7.12",
    "end": "ROM.7.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.12.1",
+   "at": 955,
+   "text": "how that the Law hath dominion over a man as long as he liveth",
+   "start": "ROM.7.1",
+   "end": "ROM.7.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2136,12 +2433,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.7.16.1",
+   "at": 694,
+   "text": "it is no more I that do it, but sin that dwelleth in me",
+   "start": "ROM.7.20",
+   "end": "ROM.7.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.16.3",
+   "at": 623,
+   "text": "is present with me; but how to perform that which is good, I find not",
+   "start": "ROM.7.18",
+   "end": "ROM.7.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.7.19.1",
    "at": 0,
    "text": "Ver. 19, 20",
    "start": "ROM.7.19",
    "end": "ROM.7.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.19.1",
+   "at": 122,
+   "text": "it is no more I that do it but sin that dwelleth in me",
+   "start": "ROM.7.17",
+   "end": "ROM.7.17",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2226,12 +2550,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.7.25.1",
+   "at": 314,
+   "text": "Who shall deliver me from the body of this death",
+   "start": "ROM.7.24",
+   "end": "ROM.7.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.25.1",
+   "at": 1771,
+   "text": "He which made them at the beginning, made them male and female",
+   "start": "MAT.19.4",
+   "end": "MAT.19.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.7.25.2",
    "at": 142,
    "text": "ib. v. 31",
    "start": "MAT.5.31",
    "end": "MAT.5.31",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.7.25.2",
+   "at": 1126,
+   "text": "now no condemnation to them which are in Christ Jesus, who walk not after the flesh",
+   "start": "ROM.8.1",
+   "end": "ROM.8.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2250,6 +2601,15 @@
    "start": "ROM.8.2",
    "end": "ROM.8.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.2.1",
+   "at": 1392,
+   "text": "Who shall deliver me from the body of this death",
+   "start": "ROM.7.24",
+   "end": "ROM.7.24",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2412,6 +2772,15 @@
    "start": "2CO.4.17",
    "end": "2CO.4.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.9.2",
+   "at": 5,
+   "text": "For it is not subject to the law of God",
+   "start": "ROM.8.7",
+   "end": "ROM.8.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2640,6 +3009,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.8.17.1",
+   "at": 525,
+   "text": "shall come from the East and from the West, and",
+   "start": "LUK.13.29",
+   "end": "LUK.13.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.8.18.1",
    "at": 0,
    "text": "Ver. 18",
@@ -2700,6 +3078,33 @@
    "start": "2PE.3.13",
    "end": "2PE.3.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.19.2",
+   "at": 309,
+   "text": "and they all shall wax old as doth a garment",
+   "start": "HEB.1.11",
+   "end": "HEB.1.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.19.2",
+   "at": 370,
+   "text": "shalt Thou fold them up, and they shall be changed",
+   "start": "HEB.1.12",
+   "end": "HEB.1.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.19.2",
+   "at": 852,
+   "text": "them up as a garment, and they shall be changed",
+   "start": "HEB.1.12",
+   "end": "HEB.1.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2952,6 +3357,33 @@
    "start": "2CO.12.10",
    "end": "2CO.12.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.28.1",
+   "at": 258,
+   "text": "the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us",
+   "start": "ROM.8.18",
+   "end": "ROM.8.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.28.1",
+   "at": 519,
+   "text": "we know not what we should pray for as we ought",
+   "start": "ROM.8.26",
+   "end": "ROM.8.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.8.28.1",
+   "at": 1577,
+   "text": "For we know not what we should pray for as we ought",
+   "start": "ROM.8.26",
+   "end": "ROM.8.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3225,6 +3657,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.9.4.2",
+   "at": 484,
+   "text": "I will give this land to thee and to thy",
+   "start": "GEN.48.4",
+   "end": "GEN.48.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.9.6.1",
    "at": 0,
    "text": "Ver. 6",
@@ -3243,12 +3684,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.9.6.1",
+   "at": 1325,
+   "text": "To whom pertaineth the adoption, and the glory, and the",
+   "start": "ROM.9.4",
+   "end": "ROM.9.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.9.6.3",
    "at": 1380,
    "text": "Phil. i. 23",
    "start": "PHP.1.23",
    "end": "PHP.1.23",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.6.3",
+   "at": 520,
+   "text": "Who shall separate us from the love of Christ? shall tribulation, or distress, or persecution, or famine",
+   "start": "ROM.8.35",
+   "end": "ROM.8.35",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3267,6 +3726,24 @@
    "start": "PHP.3.8",
    "end": "PHP.3.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.6.5",
+   "at": 1086,
+   "text": "to whom pertaineth the adoption, and the glory, and the",
+   "start": "ROM.9.4",
+   "end": "ROM.9.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.6.5",
+   "at": 1134,
+   "text": "and the giving of the Law, and the service of God, and the promises",
+   "start": "ROM.9.4",
+   "end": "ROM.9.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3369,6 +3846,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.9.9.1",
+   "at": 455,
+   "text": "into the Name of the Father and of the Son and of the Holy Ghost",
+   "start": "MAT.28.19",
+   "end": "MAT.28.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.9.1",
+   "at": 1371,
+   "text": "that it is not the children of the flesh that are",
+   "start": "ROM.9.8",
+   "end": "ROM.9.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.9.9.2",
    "at": 302,
    "text": "John i. 13",
@@ -3432,12 +3927,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.9.10.2",
+   "at": 261,
+   "text": "For they are not all Israel that are of Israel",
+   "start": "ROM.9.6",
+   "end": "ROM.9.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.9.10.4",
    "at": 0,
    "text": "Ver. 10",
    "start": "ROM.9.10",
    "end": "ROM.9.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.10.5",
+   "at": 53,
+   "text": "it was said unto her, The elder shall serve the younger",
+   "start": "ROM.9.12",
+   "end": "ROM.9.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.10.5",
+   "at": 314,
+   "text": "having done any good or evil, that the purpose of God according to election might stand",
+   "start": "ROM.9.11",
+   "end": "ROM.9.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3603,6 +4125,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.9.20.3",
+   "at": 36,
+   "text": "Hath not the potter power over the clay, of the same lump to make one vessel unto",
+   "start": "ROM.9.21",
+   "end": "ROM.9.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.9.20.5",
    "at": 1310,
    "text": "2 Cor. xiii. 7",
@@ -3612,12 +4143,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.9.20.6",
+   "at": 1610,
+   "text": "it is not of him that willeth, nor of him that runneth",
+   "start": "ROM.9.16",
+   "end": "ROM.9.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.9.20.7",
    "at": 404,
    "text": "1 Cor. xv. 10",
    "start": "1CO.15.10",
    "end": "1CO.15.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.20.7",
+   "at": 27,
+   "text": "it is not of him that willeth, nor of him that runneth",
+   "start": "ROM.9.16",
+   "end": "ROM.9.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3729,6 +4278,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.9.30.1",
+   "at": 367,
+   "text": "for they are not all Israel that are of Israel",
+   "start": "ROM.9.6",
+   "end": "ROM.9.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.30.2",
+   "at": 5,
+   "text": "For if Abraham was justified by works, he hath whereof to glory, but not before God",
+   "start": "ROM.4.2",
+   "end": "ROM.4.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.9.32.1",
    "at": 0,
    "text": "Ver. 32",
@@ -3744,6 +4311,24 @@
    "start": "ROM.9.33",
    "end": "ROM.9.33",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.33.1",
+   "at": 757,
+   "text": "of the children of Israel be as the sand of the",
+   "start": "ROM.9.27",
+   "end": "ROM.9.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.9.33.1",
+   "at": 928,
+   "text": "He hath called not of the Jews only, but also of the Gentiles",
+   "start": "ROM.9.24",
+   "end": "ROM.9.24",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3816,6 +4401,51 @@
    "start": "LEV.18.5",
    "end": "LEV.18.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.10.5.2",
+   "at": 1,
+   "text": "If thou confess with thy mouth the Lord Jesus, and believe in thy heart that God hath raised Him from the dead, thou shalt be saved",
+   "start": "ROM.10.9",
+   "end": "ROM.10.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.10.5.2",
+   "at": 401,
+   "text": "on this wise; Say not in thine heart, Who shall",
+   "start": "ROM.10.6",
+   "end": "ROM.10.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.10.5.2",
+   "at": 449,
+   "text": "go up into heaven? (that is, to bring Christ down",
+   "start": "ROM.10.6",
+   "end": "ROM.10.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.10.5.2",
+   "at": 501,
+   "text": "or, Who shall descend into the deep? (that is, to bring up Christ again from the dead",
+   "start": "ROM.10.7",
+   "end": "ROM.10.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.10.5.2",
+   "at": 1236,
+   "text": "Who against hope believed in hope, that he might become the father of many nations",
+   "start": "ROM.4.18",
+   "end": "ROM.4.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3909,6 +4539,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.10.14-15.1",
+   "at": 305,
+   "text": "I bear them record that they have a zeal of God, but not according to knowledge",
+   "start": "ROM.10.2",
+   "end": "ROM.10.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.10.16.1",
    "at": 0,
    "text": "Ver. 16, 17",
@@ -3963,6 +4602,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.10.19.1",
+   "at": 277,
+   "text": "How beautiful are the feet of them that preach the Gospel of peace",
+   "start": "ROM.10.15",
+   "end": "ROM.10.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.10.20.1",
    "at": 0,
    "text": "Ver. 20",
@@ -4005,6 +4653,15 @@
    "start": "ROM.9.30",
    "end": "ROM.9.31",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.10.21.1",
+   "at": 640,
+   "text": "I was found of them that sought me not, I was made manifest unto them",
+   "start": "ROM.10.20",
+   "end": "ROM.10.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4080,6 +4737,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.11.2.3",
+   "at": 1386,
+   "text": "Lord, they have killed Thy prophets, and digged down thine altars",
+   "start": "ROM.11.3",
+   "end": "ROM.11.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.2.4",
+   "at": 391,
+   "text": "Lord, they have killed Thy prophets, and digged down Thine altars; and I am left alone, and they seek my life",
+   "start": "ROM.11.3",
+   "end": "ROM.11.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.11.2.5",
    "at": 298,
    "text": "1 Thess. ii. 14, 15",
@@ -4116,6 +4791,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.11.2.5",
+   "at": 416,
+   "text": "But what saith the answer of God unto him? “I have reserved to Myself seven thousand men who have not bowed the knee to the image of Baal",
+   "start": "ROM.11.4",
+   "end": "ROM.11.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.2.5",
+   "at": 1129,
+   "text": "Even so then at this present time also, there is a remnant according to the election of grace",
+   "start": "ROM.11.5",
+   "end": "ROM.11.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.11.6.1",
    "at": 0,
    "text": "Ver. 6",
@@ -4131,6 +4824,15 @@
    "start": "DEU.5.29",
    "end": "DEU.5.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.6.1",
+   "at": 1520,
+   "text": "Even so then at this present time also there is a remnant according to the election of grace",
+   "start": "ROM.11.5",
+   "end": "ROM.11.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4176,6 +4878,24 @@
    "start": "LUK.11.19",
    "end": "LUK.11.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.8.1",
+   "at": 259,
+   "text": "What then? Israel hath not obtained that which he seeketh for",
+   "start": "ROM.11.7",
+   "end": "ROM.11.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.8.1",
+   "at": 754,
+   "text": "if I by Beelzebub cast out devils, by whom do your children cast them out",
+   "start": "MAT.12.27",
+   "end": "MAT.12.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4293,6 +5013,15 @@
    "start": "ACT.13.46",
    "end": "ACT.13.46",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.11.3",
+   "at": 562,
+   "text": "to take the children’s bread, and cast it to the dogs",
+   "start": "MRK.7.27",
+   "end": "MRK.7.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4563,6 +5292,24 @@
    "start": "ROM.11.34",
    "end": "ROM.11.35",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.34.1",
+   "at": 715,
+   "text": "For of Him, and through Him, and to Him, are all things",
+   "start": "ROM.11.36",
+   "end": "ROM.11.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.11.34.1",
+   "at": 1585,
+   "text": "Of whom is Christ according to the flesh, Who is over all God blessed",
+   "start": "ROM.9.5",
+   "end": "ROM.9.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4908,6 +5655,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.12.10.1",
+   "at": 246,
+   "text": "Ye are brethren, why do ye wrong one to another",
+   "start": "ACT.7.26",
+   "end": "ACT.7.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.12.11.1",
    "at": 0,
    "text": "Ver. 11",
@@ -4989,6 +5745,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.12.13.4",
+   "at": 1033,
+   "text": "Judas, betrayest thou the Son of Man with a kiss",
+   "start": "LUK.22.48",
+   "end": "LUK.22.48",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.12.13.5",
    "at": 1267,
    "text": "Matt. xxvi. 55",
@@ -5004,6 +5769,15 @@
    "start": "JHN.18.6",
    "end": "JHN.18.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.12.13.5",
+   "at": 1206,
+   "text": "are ye come out as against a thief with swords and staves",
+   "start": "LUK.22.52",
+   "end": "LUK.22.52",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5058,6 +5832,15 @@
    "start": "ISA.5.22",
    "end": "ISA.5.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.12.16.2",
+   "at": 380,
+   "text": "them that are wise in their own eyes, and prudent in their own sight",
+   "start": "ISA.5.21",
+   "end": "ISA.5.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5124,6 +5907,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.12.20.1",
+   "at": 450,
+   "text": "thou shalt heap coals of fire upon his head.” And",
+   "start": "PRO.25.22",
+   "end": "PRO.25.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.13.1.2",
    "at": 731,
    "text": "Prov. xix. 14",
@@ -5148,6 +5940,15 @@
    "start": "GEN.2.24",
    "end": "GEN.2.24",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.13.1.3",
+   "at": 641,
+   "text": "Whosoever therefore resisteth the power, resisteth the ordinance of God",
+   "start": "ROM.13.2",
+   "end": "ROM.13.2",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5214,6 +6015,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.13.7.1",
+   "at": 334,
+   "text": "not be afraid of the power? do that which is good",
+   "start": "ROM.13.3",
+   "end": "ROM.13.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.13.9.1",
    "at": 0,
    "text": "Ver. 9",
@@ -5256,6 +6066,15 @@
    "start": "ROM.13.12",
    "end": "ROM.13.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.13.12.3",
+   "at": 533,
+   "text": "not in chambering and wantonness, not in strife and envying",
+   "start": "ROM.13.13",
+   "end": "ROM.13.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5367,6 +6186,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.14.1-2.2",
+   "at": 776,
+   "text": "make not provision for the flesh to fulfil the lusts thereof",
+   "start": "ROM.13.14",
+   "end": "ROM.13.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.14.3.1",
    "at": 0,
    "text": "Ver. 3",
@@ -5427,6 +6255,15 @@
    "start": "GAL.1.9",
    "end": "GAL.1.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.14.5.1",
+   "at": 1779,
+   "text": "I fear lest by any means as the serpent beguiled Eve through his subtilty, so your minds should be corrupted",
+   "start": "2CO.11.3",
+   "end": "2CO.11.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5502,6 +6339,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.14.11.1",
+   "at": 475,
+   "text": "For we shall all stand before the judgment-seat of Christ",
+   "start": "ROM.14.10",
+   "end": "ROM.14.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.14.13.1",
    "at": 0,
    "text": "Ver. 13",
@@ -5526,6 +6372,15 @@
    "start": "ROM.14.16",
    "end": "ROM.14.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.14.16.1",
+   "at": 1040,
+   "text": "Neither if we eat are we the better, neither if we eat not are we the worse",
+   "start": "1CO.8.8",
+   "end": "1CO.8.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5628,12 +6483,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.14.22.1",
+   "at": 485,
+   "text": "Whosoever shall deny Me before men, him will I also deny",
+   "start": "MAT.10.33",
+   "end": "MAT.10.33",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.14.23.1",
    "at": 0,
    "text": "Ver. 23",
    "start": "ROM.14.23",
    "end": "ROM.14.23",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.14.23.1",
+   "at": 1116,
+   "text": "If thy brother be grieved with thy meat, now walkest thou not charitably",
+   "start": "ROM.14.15",
+   "end": "ROM.14.15",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5796,6 +6669,15 @@
    "start": "GEN.22.18",
    "end": "GEN.22.18",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.15.8.1",
+   "at": 856,
+   "text": "And that the Gentiles might glorify God for his mercy",
+   "start": "ROM.15.9",
+   "end": "ROM.15.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6015,6 +6897,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.15.18.1",
+   "at": 143,
+   "text": "through mighty signs and wonders, by the power of the Spirit of God",
+   "start": "ROM.15.19",
+   "end": "ROM.15.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.15.18.1",
+   "at": 1140,
+   "text": "signs and wonders, by the power of the Spirit of God",
+   "start": "ROM.15.19",
+   "end": "ROM.15.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.15.18.2",
+   "at": 515,
+   "text": "So that from Jerusalem, and round about unto Illyricum, I have fully preached the Gospel of Christ",
+   "start": "ROM.15.19",
+   "end": "ROM.15.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.15.20.1",
    "at": 0,
    "text": "Ver. 20",
@@ -6078,6 +6987,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.15.24.1",
+   "at": 373,
+   "text": "a great desire, these many years, to come unto you",
+   "start": "ROM.15.23",
+   "end": "ROM.15.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.15.24.2",
    "at": 351,
    "text": "Rom. i. 13",
@@ -6093,6 +7011,15 @@
    "start": "1CO.16.6",
    "end": "1CO.16.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.15.24.2",
+   "at": 1045,
+   "text": "Who is weak, and I am not weak? who is offended, and I burn not",
+   "start": "2CO.11.29",
+   "end": "2CO.11.29",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6210,6 +7137,15 @@
    "start": "2CO.8.1",
    "end": "2CO.8.1",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.15.25-27.1",
+   "at": 322,
+   "text": "a great desire, these many years, to come unto you",
+   "start": "ROM.15.23",
+   "end": "ROM.15.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6636,6 +7572,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.16.8.1",
+   "at": 600,
+   "text": "If any man preach any other gospel unto you than that ye have received, let him be accursed",
+   "start": "GAL.1.9",
+   "end": "GAL.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.16.9.1",
    "at": 0,
    "text": "Ver. 9",
@@ -6780,12 +7725,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-romans.ROM.16.16.4",
+   "at": 361,
+   "text": "on My right hand and on My left, is not mine to give",
+   "start": "MAT.20.23",
+   "end": "MAT.20.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-romans.ROM.16.16.5",
    "at": 264,
    "text": "1 Cor. xv. 41",
    "start": "1CO.15.41",
    "end": "1CO.15.41",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.16.16.5",
+   "at": 749,
+   "text": "Adam was not deceived but the woman being deceived was in the transgression",
+   "start": "1TI.2.14",
+   "end": "1TI.2.14",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6804,6 +7767,15 @@
    "start": "EZK.18.32",
    "end": "EZK.18.32",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-romans.ROM.16.17-18.1",
+   "at": 446,
+   "text": "And the God of peace shall bruise Satan under your feet shortly",
+   "start": "ROM.16.20",
+   "end": "ROM.16.20",
+   "found": "words",
    "status": "detected"
   },
   {

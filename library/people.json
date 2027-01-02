@@ -1,0 +1,260 @@
+{
+ "about": "People, teachings and councils the commentators name who have no commentary of their own in Logia, each a page at /people/<id>/ that gathers the excerpts naming them (scripts/build_links.py). \"match\" is the pattern their name is found by in the excerpts as they read; the names shown are in i18n/<lang>.json under people.names. A page shows only the commentators' own words around each name, and a name found by a pattern is not checked by a person, so a few may be someone else of the same name.",
+ "kinds": [
+  "teaching",
+  "council",
+  "writer"
+ ],
+ "people": [
+  {
+   "id": "arius",
+   "kind": "teaching",
+   "match": "\\bArius\\b|\\bArians?\\b|\\bArianism\\b"
+  },
+  {
+   "id": "pelagius",
+   "kind": "teaching",
+   "match": "\\bPelagi(?:us|ans?|anism)\\b"
+  },
+  {
+   "id": "nestorius",
+   "kind": "teaching",
+   "match": "\\bNestori(?:us|ans?)\\b"
+  },
+  {
+   "id": "eutyches",
+   "kind": "teaching",
+   "match": "\\bEutych(?:es|ians?)\\b"
+  },
+  {
+   "id": "marcion",
+   "kind": "teaching",
+   "match": "\\bMarcion(?:ites?)?\\b"
+  },
+  {
+   "id": "manichees",
+   "kind": "teaching",
+   "match": "\\bManich(?:ees?|æans?|aeans?|eans?|aeism|eism)\\b"
+  },
+  {
+   "id": "donatists",
+   "kind": "teaching",
+   "match": "\\bDonatists?\\b"
+  },
+  {
+   "id": "sabellius",
+   "kind": "teaching",
+   "match": "\\bSabelli(?:us|ans?)\\b"
+  },
+  {
+   "id": "novatians",
+   "kind": "teaching",
+   "match": "\\bNovati(?:an|ans|us)\\b"
+  },
+  {
+   "id": "montanus",
+   "kind": "teaching",
+   "match": "\\bMontan(?:us|ists?)\\b"
+  },
+  {
+   "id": "valentinus",
+   "kind": "teaching",
+   "match": "\\bValentin(?:us|ians)\\b"
+  },
+  {
+   "id": "gnostics",
+   "kind": "teaching",
+   "match": "\\bGnostics?\\b"
+  },
+  {
+   "id": "ebionites",
+   "kind": "teaching",
+   "match": "\\bEbionites?\\b"
+  },
+  {
+   "id": "socinians",
+   "kind": "teaching",
+   "match": "\\bSocin(?:us|ians?)\\b"
+  },
+  {
+   "id": "apollinaris",
+   "kind": "teaching",
+   "match": "\\bApollinar(?:is|ians)\\b"
+  },
+  {
+   "id": "photinus",
+   "kind": "teaching",
+   "match": "\\bPhotin(?:us|ians)\\b"
+  },
+  {
+   "id": "cerinthus",
+   "kind": "teaching",
+   "match": "\\bCerinth(?:us|ians)\\b"
+  },
+  {
+   "id": "simon-magus",
+   "kind": "teaching",
+   "match": "\\bSimon Magus\\b"
+  },
+  {
+   "id": "nicaea",
+   "kind": "council",
+   "match": "\\b(?:Council|Synod) of Nic(?:e|æa|aea|ea)\\b|\\bNicene (?:Council|Fathers|Creed)\\b"
+  },
+  {
+   "id": "ephesus-council",
+   "kind": "council",
+   "match": "\\bCouncil of Ephesus\\b"
+  },
+  {
+   "id": "chalcedon",
+   "kind": "council",
+   "match": "\\bChalcedon\\b"
+  },
+  {
+   "id": "trent",
+   "kind": "council",
+   "match": "\\bCouncil of Trent\\b|\\bTridentine\\b"
+  },
+  {
+   "id": "carthage",
+   "kind": "council",
+   "match": "\\bCouncil of Carthage\\b"
+  },
+  {
+   "id": "jerome",
+   "kind": "writer",
+   "match": "\\bJerome\\b|\\bHieronym"
+  },
+  {
+   "id": "ambrose",
+   "kind": "writer",
+   "match": "\\bAmbrose\\b"
+  },
+  {
+   "id": "tertullian",
+   "kind": "writer",
+   "match": "\\bTertullian\\b"
+  },
+  {
+   "id": "irenaeus",
+   "kind": "writer",
+   "match": "\\bIren(?:æ|ae|e)us\\b"
+  },
+  {
+   "id": "cyprian",
+   "kind": "writer",
+   "match": "\\bCyprian\\b"
+  },
+  {
+   "id": "athanasius",
+   "kind": "writer",
+   "match": "\\bAthanasius\\b"
+  },
+  {
+   "id": "gregory-nazianzen",
+   "kind": "writer",
+   "match": "\\bNazianzen\\b"
+  },
+  {
+   "id": "eusebius",
+   "kind": "writer",
+   "match": "\\bEusebius\\b"
+  },
+  {
+   "id": "justin",
+   "kind": "writer",
+   "match": "\\bJustin Martyr\\b"
+  },
+  {
+   "id": "clement-alexandria",
+   "kind": "writer",
+   "match": "\\bClement of Alexandria\\b|\\bClemens Alexandrinus\\b"
+  },
+  {
+   "id": "theophylact",
+   "kind": "writer",
+   "match": "\\bTheophylact\\b"
+  },
+  {
+   "id": "erasmus",
+   "kind": "writer",
+   "match": "\\bErasmus\\b"
+  },
+  {
+   "id": "beza",
+   "kind": "writer",
+   "match": "\\bBeza\\b"
+  },
+  {
+   "id": "grotius",
+   "kind": "writer",
+   "match": "\\bGrotius\\b"
+  },
+  {
+   "id": "josephus",
+   "kind": "writer",
+   "match": "\\bJosephus\\b"
+  },
+  {
+   "id": "philo",
+   "kind": "writer",
+   "match": "\\bPhilo\\b"
+  },
+  {
+   "id": "polycarp",
+   "kind": "writer",
+   "match": "\\bPolycarp\\b"
+  },
+  {
+   "id": "theodoret",
+   "kind": "writer",
+   "match": "\\bTheodoret\\b"
+  },
+  {
+   "id": "zwingli",
+   "kind": "writer",
+   "match": "\\bZwingl[ie]\\w*\\b"
+  },
+  {
+   "id": "melanchthon",
+   "kind": "writer",
+   "match": "\\bMelanc?(?:h)?thon\\b"
+  },
+  {
+   "id": "anselm",
+   "kind": "writer",
+   "match": "\\bAnselm\\b"
+  },
+  {
+   "id": "porphyry",
+   "kind": "writer",
+   "match": "\\bPorphyr(?:y|ius)\\b"
+  },
+  {
+   "id": "celsus",
+   "kind": "writer",
+   "match": "\\bCelsus\\b"
+  },
+  {
+   "id": "lyra",
+   "kind": "writer",
+   "match": "\\bLyra\\b|\\bLyranus\\b"
+  },
+  {
+   "id": "maldonatus",
+   "kind": "writer",
+   "match": "\\bMaldonat"
+  },
+  {
+   "id": "hilary",
+   "kind": "writer",
+   "match": "\\bHilary\\b"
+  },
+  {
+   "id": "bede",
+   "kind": "writer",
+   "match": "\\bBede\\b"
+  }
+ ]
+}

@@ -12,6 +12,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.1.1.3",
+   "at": 150,
+   "text": "The Book of the generation of Jesus Christ, the Son of David",
+   "start": "MAT.1.1",
+   "end": "MAT.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.1.1.4",
    "at": 190,
    "text": "Tit. ii. 13",
@@ -63,6 +72,15 @@
    "start": "PSA.103.20",
    "end": "PSA.103.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.1.4.1",
+   "at": 85,
+   "text": "All things were made by Him, and without Him was not anything made that",
+   "start": "JHN.1.3",
+   "end": "JHN.1.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -210,6 +228,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.1.14.2",
+   "at": 434,
+   "text": "Christ hath redeemed us from the curse of the law, being made a curse for us",
+   "start": "GAL.3.13",
+   "end": "GAL.3.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.1.14.3",
    "at": 130,
    "text": "Amos ix. 11",
@@ -225,6 +252,15 @@
    "start": "2KI.6.17",
    "end": "2KI.6.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.1.15.2",
+   "at": 728,
+   "text": "The latchet of whose shoes I am not worthy to unloose",
+   "start": "LUK.3.16",
+   "end": "LUK.3.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -399,6 +435,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.1.30.1",
+   "at": 18,
+   "text": "He of whom I said, He that cometh after me is preferred before me",
+   "start": "JHN.1.15",
+   "end": "JHN.1.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.1.32-33.1",
    "at": 501,
    "text": "Ver. 33",
@@ -459,6 +504,15 @@
    "start": "JHN.1.39",
    "end": "JHN.1.39",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.1.39.1",
+   "at": 37,
+   "text": "But the Son of Man hath not where to lay His head",
+   "start": "MAT.8.20",
+   "end": "MAT.8.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -687,6 +741,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.2.4-5.1",
+   "at": 657,
+   "text": "It is not meet to take the children’s bread, and to",
+   "start": "MRK.7.27",
+   "end": "MRK.7.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.2.9-10.1",
    "at": 1356,
    "text": "c. iv. 46",
@@ -759,6 +822,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.2.17-18.1",
+   "at": 933,
+   "text": "and adulterous generation seeketh after a sign; and there shall no sign be",
+   "start": "MAT.12.39",
+   "end": "MAT.12.39",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.2.19-22.1",
    "at": 468,
    "text": "Ver. 22",
@@ -774,6 +846,15 @@
    "start": "JHN.2.20",
    "end": "JHN.2.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.2.21-22.1",
+   "at": 877,
+   "text": "Declared to be the Son of God with power, according to the Spirit of holiness, by the Resurrection from the dead",
+   "start": "ROM.1.4",
+   "end": "ROM.1.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -867,6 +948,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.3.1-2.1",
+   "at": 299,
+   "text": "Search and look, for out of Galilee ariseth no prophet",
+   "start": "JHN.7.52",
+   "end": "JHN.7.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.3.2.1",
    "at": 689,
    "text": "Isa. xlii. 2, 3",
@@ -894,12 +984,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.3.3.1",
+   "at": 17,
+   "text": "verily, I say unto thee, Except a man be born",
+   "start": "JHN.3.5",
+   "end": "JHN.3.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.3.4.1",
    "at": 658,
    "text": "1 Cor. ii. 14",
    "start": "1CO.2.14",
    "end": "1CO.2.14",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.5.1",
+   "at": 428,
+   "text": "Verily I say unto thee, Except a man be born",
+   "start": "JHN.3.3",
+   "end": "JHN.3.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -966,6 +1074,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.3.11.1",
+   "at": 531,
+   "text": "That which is born of the flesh is flesh; and that which is born of the Spirit is spirit",
+   "start": "JHN.3.6",
+   "end": "JHN.3.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.13.1",
+   "at": 667,
+   "text": "We know that Thou art a teacher come from God",
+   "start": "JHN.3.2",
+   "end": "JHN.3.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.14.1",
+   "at": 515,
+   "text": "Was Paul crucified for you? or were ye baptized into the name of Paul",
+   "start": "1CO.1.13",
+   "end": "1CO.1.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.3.15.1",
    "at": 1093,
    "text": "1 Pet. ii. 22",
@@ -993,12 +1128,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.3.15.1",
+   "at": 10,
+   "text": "That whosoever believeth in Him should not perish, but have eternal life",
+   "start": "JHN.3.16",
+   "end": "JHN.3.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.15.1",
+   "at": 1185,
+   "text": "powers, He made a show of them openly, triumphing over them in it",
+   "start": "COL.2.15",
+   "end": "COL.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.3.16.1",
    "at": 536,
    "text": "Rom. v. 7",
    "start": "ROM.5.7",
    "end": "ROM.5.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.16.1",
+   "at": 82,
+   "text": "that whosoever believeth in Him should not perish, but have",
+   "start": "JHN.3.15",
+   "end": "JHN.3.15",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1056,6 +1218,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.3.18.2",
+   "at": 704,
+   "text": "Except a man be born of water and of the Spirit, he cannot enter into the Kingdom of",
+   "start": "JHN.3.5",
+   "end": "JHN.3.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.3.19.1",
    "at": 813,
    "text": "John xv. 25",
@@ -1107,6 +1278,15 @@
    "start": "ACT.5.39",
    "end": "ACT.5.39",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.29.1",
+   "at": 200,
+   "text": "whose shoe’s latchet I am not worthy to unloose",
+   "start": "JHN.1.27",
+   "end": "JHN.1.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1179,6 +1359,24 @@
    "start": "MAT.11.6",
    "end": "MAT.11.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.32-33.1",
+   "at": 686,
+   "text": "And blessed is he whosoever shall not be offended in Me",
+   "start": "LUK.7.23",
+   "end": "LUK.7.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.3.32-33.1",
+   "at": 1151,
+   "text": "He came unto His own, and His own received Him not",
+   "start": "JHN.1.11",
+   "end": "JHN.1.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1263,6 +1461,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.4.5-6.2",
+   "at": 1174,
+   "text": "Foxes have holes, and birds of the air have nests, but the Son of Man hath not where to lay His head",
+   "start": "LUK.9.58",
+   "end": "LUK.9.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.4.6-8.1",
    "at": 636,
    "text": "Matt. xvi. 6",
@@ -1317,6 +1524,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.4.11.1",
+   "at": 577,
+   "text": "How can a man be born when he is old",
+   "start": "JHN.3.4",
+   "end": "JHN.3.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.11.1",
+   "at": 628,
+   "text": "Can he enter the second time into his mother’s womb, and be born",
+   "start": "JHN.3.4",
+   "end": "JHN.3.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.11.1",
+   "at": 1279,
+   "text": "How is it that thou, being a Jew, askest drink of me",
+   "start": "JHN.4.9",
+   "end": "JHN.4.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.4.13-14.1",
    "at": 354,
    "text": "Matt. iii. 11",
@@ -1332,6 +1566,15 @@
    "start": "JHN.7.38",
    "end": "JHN.7.38",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.13-14.1",
+   "at": 295,
+   "text": "He shall baptize you with the Holy Ghost, and with Fire",
+   "start": "LUK.3.16",
+   "end": "LUK.3.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1407,6 +1650,51 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.4.34.1",
+   "at": 737,
+   "text": "I have meat to eat that ye know not of",
+   "start": "JHN.4.32",
+   "end": "JHN.4.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.37.1",
+   "at": 611,
+   "text": "that both he that soweth and he that reapeth may rejoice together",
+   "start": "JHN.4.36",
+   "end": "JHN.4.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.38.1",
+   "at": 1118,
+   "text": "Lift up your eyes, and look on the fields, that they are white",
+   "start": "JHN.4.35",
+   "end": "JHN.4.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.39-41.1",
+   "at": 170,
+   "text": "and said unto the woman, Now we believe, not because of thy saying: for we have heard Him ourselves, and know that This is indeed the Christ, the Saviour of the world",
+   "start": "JHN.4.42",
+   "end": "JHN.4.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.39-41.1",
+   "at": 338,
+   "text": "Now after two days He departed thence, and went into Galilee",
+   "start": "JHN.4.43",
+   "end": "JHN.4.43",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.4.42.2",
    "at": 626,
    "text": "Rom. iii. 23, 24",
@@ -1479,12 +1767,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.4.46-47.1",
+   "at": 676,
+   "text": "I am not worthy that Thou shouldest come under my roof”; but",
+   "start": "MAT.8.8",
+   "end": "MAT.8.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.4.47-48.1",
    "at": 113,
    "text": "Ver. 48",
    "start": "JHN.4.48",
    "end": "JHN.4.48",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.4.48-50.1",
+   "at": 917,
+   "text": "that the Father is in Me and I in the Father",
+   "start": "JHN.10.38",
+   "end": "JHN.10.38",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1503,6 +1809,15 @@
    "start": "JHN.5.2",
    "end": "JHN.5.3",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.5-6.1",
+   "at": 370,
+   "text": "I have no man when the water is troubled to put me into the pool, but while I am coming another steppeth down before me",
+   "start": "JHN.5.7",
+   "end": "JHN.5.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1530,6 +1845,15 @@
    "start": "MAT.8.4",
    "end": "MAT.8.4",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.9.1",
+   "at": 1519,
+   "text": "It is not lawful for thee to take up thy bed",
+   "start": "JHN.5.10",
+   "end": "JHN.5.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1596,6 +1920,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.5.16-17.1",
+   "at": 315,
+   "text": "Have ye not read what David did when he was an",
+   "start": "MAT.12.3",
+   "end": "MAT.12.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.5.17.1",
    "at": 683,
    "text": "Matt. v. 45",
@@ -1611,6 +1944,15 @@
    "start": "MAT.6.30",
    "end": "MAT.6.30",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.17.1",
+   "at": 739,
+   "text": "the field, which to-day is, and to-morrow is cast into the",
+   "start": "LUK.12.28",
+   "end": "LUK.12.28",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1677,6 +2019,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.5.19.3",
+   "at": 958,
+   "text": "Thou art the same, and Thy years shall not fail",
+   "start": "HEB.1.12",
+   "end": "HEB.1.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.5.21.1",
    "at": 831,
    "text": "c. vi. 40",
@@ -1695,12 +2046,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.5.21.1",
+   "at": 1194,
+   "text": "What things soever He doeth, these also doeth the Son likewise",
+   "start": "JHN.5.19",
+   "end": "JHN.5.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.5.22-23.1",
    "at": 314,
    "text": "c. v. 17",
    "start": "JHN.5.17",
    "end": "JHN.5.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.22-23.1",
+   "at": 723,
+   "text": "For the Father loveth the Son, and showeth Him all things that Himself doeth; and He will",
+   "start": "JHN.5.20",
+   "end": "JHN.5.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.22-23.1",
+   "at": 874,
+   "text": "For as the Father raiseth up the dead and quickeneth them, even so the Son quickeneth whom He will",
+   "start": "JHN.5.21",
+   "end": "JHN.5.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1722,12 +2100,66 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.5.25.1",
+   "at": 250,
+   "text": "As the Father raiseth up the dead and quickeneth them, even so the Son quickeneth whom He will",
+   "start": "JHN.5.21",
+   "end": "JHN.5.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.27.1",
+   "at": 154,
+   "text": "As the Father raiseth up the dead and quickeneth them, even so the Son quickeneth whom He will",
+   "start": "JHN.5.21",
+   "end": "JHN.5.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.27.1",
+   "at": 263,
+   "text": "the Father judgeth no man, but hath committed all judgment",
+   "start": "JHN.5.22",
+   "end": "JHN.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.27.1",
+   "at": 347,
+   "text": "As the Father hath life in Himself so hath He given to the Son to have life in Himself",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.5.27-28.1",
    "at": 29,
    "text": "v. 28",
    "start": "JHN.5.28",
    "end": "JHN.5.28",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.28-29.1",
+   "at": 457,
+   "text": "shall hear the Voice of the Son of God.” And",
+   "start": "JHN.5.25",
+   "end": "JHN.5.25",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.30.1",
+   "at": 448,
+   "text": "Behold, thou art made whole, sin no more, lest a worse thing come unto thee",
+   "start": "JHN.5.14",
+   "end": "JHN.5.14",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1773,6 +2205,15 @@
    "start": "JHN.10.38",
    "end": "JHN.10.38",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.5.36.3",
+   "at": 810,
+   "text": "believe that I am in the Father and the Father in Me",
+   "start": "JHN.14.10",
+   "end": "JHN.14.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1830,6 +2271,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.6.1.1",
+   "at": 580,
+   "text": "knew that the Pharisees had heard “that Jesus made and baptized more disciples than John",
+   "start": "JHN.4.1",
+   "end": "JHN.4.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.6.2-3.1",
    "at": 488,
    "text": "Matt. vii. 28, 29",
@@ -1854,6 +2304,15 @@
    "start": "JHN.14.8",
    "end": "JHN.14.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.6.1",
+   "at": 338,
+   "text": "Him, because He not only had broken the Sabbath, but said also that God was His Father, making Himself equal with God",
+   "start": "JHN.5.18",
+   "end": "JHN.5.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1965,6 +2424,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.6.26.1",
+   "at": 1822,
+   "text": "not for the meat which perisheth, but for that meat which endureth unto everlasting life",
+   "start": "JHN.6.27",
+   "end": "JHN.6.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.6.27.1",
    "at": 602,
    "text": "Acts xx. 35",
@@ -1989,6 +2457,15 @@
    "start": "MAT.6.34",
    "end": "MAT.6.34",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.28-29.1",
+   "at": 514,
+   "text": "Ye seek Me, not because ye saw the miracles, but because ye did eat of the",
+   "start": "JHN.6.26",
+   "end": "JHN.6.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2172,6 +2649,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.6.41-42.1",
+   "at": 761,
+   "text": "said, “A Prophet shall the Lord your God raise up unto you of your brethren like unto me",
+   "start": "ACT.3.22",
+   "end": "ACT.3.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.6.45.1",
    "at": 129,
    "text": "Ver. 45",
@@ -2235,6 +2721,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.6.51.1",
+   "at": 1,
+   "text": "And the bread that I will give is My flesh",
+   "start": "JHN.6.52",
+   "end": "JHN.6.52",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.6.51.2",
    "at": 145,
    "text": "c. i. 29",
@@ -2250,6 +2745,24 @@
    "start": "JHN.2.19",
    "end": "JHN.2.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.51.3",
+   "at": 10,
+   "text": "He that eateth of this bread, shall live for ever",
+   "start": "JHN.6.58",
+   "end": "JHN.6.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.52.1",
+   "at": 10,
+   "text": "How can this man give us his flesh to eat",
+   "start": "JHN.6.53",
+   "end": "JHN.6.53",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2280,6 +2793,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.6.57.1",
+   "at": 10,
+   "text": "As the living Father hath sent Me, and I live by the Father",
+   "start": "JHN.6.58",
+   "end": "JHN.6.58",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.57.1",
+   "at": 707,
+   "text": "As the Father hath life in Himself, so hath He given to the Son",
+   "start": "JHN.5.26",
+   "end": "JHN.5.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.58.1",
+   "at": 35,
+   "text": "came down from heaven; not as your fathers did eat manna, and are dead; he that eateth",
+   "start": "JHN.6.59",
+   "end": "JHN.6.59",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.6.61-62.1",
    "at": 438,
    "text": "c. i. 50",
@@ -2295,6 +2835,24 @@
    "start": "JHN.3.13",
    "end": "JHN.3.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.61-62.1",
+   "at": 215,
+   "text": "see the Son of Man ascend up where He was before",
+   "start": "JHN.6.63",
+   "end": "JHN.6.63",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.63.1",
+   "at": 10,
+   "text": "It is the Spirit that quickeneth, the flesh profiteth nothing",
+   "start": "JHN.6.64",
+   "end": "JHN.6.64",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2316,6 +2874,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.6.68-69.1",
+   "at": 1433,
+   "text": "Say not in thine heart, Who shall ascend into heaven? (that is, to bring Christ down",
+   "start": "ROM.10.6",
+   "end": "ROM.10.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.68-69.1",
+   "at": 1520,
+   "text": "or, Who shall descend into the deep? (that is, to bring up Christ again from the dead",
+   "start": "ROM.10.7",
+   "end": "ROM.10.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.6.70.1",
    "at": 311,
    "text": "Matt. xvi. 15",
@@ -2325,12 +2901,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.6.70.1",
+   "at": 10,
+   "text": "Have not I chosen you twelve, and one of you is a devil",
+   "start": "JHN.6.71",
+   "end": "JHN.6.71",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.70.2",
+   "at": 31,
+   "text": "chosen you twelve, and one of you is a devil",
+   "start": "JHN.6.71",
+   "end": "JHN.6.71",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.6.70-71.1",
    "at": 948,
    "text": "Matt. xxvi. 22",
    "start": "MAT.26.22",
    "end": "MAT.26.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.6.70-71.1",
+   "at": 518,
+   "text": "knew from the beginning who they were that believed not, and who should betray Him",
+   "start": "JHN.6.64",
+   "end": "JHN.6.64",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2352,6 +2955,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.7.1.1",
+   "at": 716,
+   "text": "lo, He speaketh boldly, and they say nothing unto Him",
+   "start": "JHN.7.26",
+   "end": "JHN.7.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.7.3-5.1",
    "at": 1247,
    "text": "Gal. i. 19",
@@ -2367,6 +2979,15 @@
    "start": "JHN.5.45",
    "end": "JHN.5.45",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.7.7.1",
+   "at": 1370,
+   "text": "I know you, that ye have not the love of God in you",
+   "start": "JHN.5.42",
+   "end": "JHN.5.42",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2550,6 +3171,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.7.28.1",
+   "at": 147,
+   "text": "If ye had known Me, ye should have known My Father also",
+   "start": "JHN.14.7",
+   "end": "JHN.14.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.7.29-30.1",
    "at": 648,
    "text": "Ver. 29",
@@ -2622,6 +3252,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.7.37-38.1",
+   "at": 1662,
+   "text": "say that Christ cometh of the seed of David?” and",
+   "start": "JHN.7.42",
+   "end": "JHN.7.42",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.7.39.1",
    "at": 391,
    "text": "Matt. xii. 27",
@@ -2673,6 +3312,15 @@
    "start": "MAT.23.38",
    "end": "MAT.23.38",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.7.39.1",
+   "at": 313,
+   "text": "If I by Beelzebub cast out devils, by whom do your",
+   "start": "LUK.11.19",
+   "end": "LUK.11.19",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2838,6 +3486,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.8.18.1",
+   "at": 804,
+   "text": "I am not alone, but I and the Father that sent Me",
+   "start": "JHN.8.16",
+   "end": "JHN.8.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.8.19.1",
    "at": 1576,
    "text": "c. v. 22",
@@ -2898,6 +3555,24 @@
    "start": "JHN.8.27",
    "end": "JHN.8.27",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.8.26-27.1",
+   "at": 190,
+   "text": "not to judge the world, but to save the world",
+   "start": "JHN.12.47",
+   "end": "JHN.12.47",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.8.28-29.1",
+   "at": 232,
+   "text": "the same that I said unto you from the beginning",
+   "start": "JHN.8.25",
+   "end": "JHN.8.25",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3207,6 +3882,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.9.4.2",
+   "at": 287,
+   "text": "This is the work of God, that ye believe on Him whom He hath sent",
+   "start": "JHN.6.29",
+   "end": "JHN.6.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.9.4.2",
+   "at": 1124,
+   "text": "made clay, and anointed my eyes, and said to me, ‘Go",
+   "start": "JHN.9.11",
+   "end": "JHN.9.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.9.5.1",
    "at": 143,
    "text": "c. xii. 36",
@@ -3225,12 +3918,30 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.9.6-7.1",
+   "at": 468,
+   "text": "I must work the works of Him that sent Me",
+   "start": "JHN.9.4",
+   "end": "JHN.9.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.9.7.1",
    "at": 187,
    "text": "1 Cor. x. 4",
    "start": "1CO.10.4",
    "end": "1CO.10.4",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.9.7.1",
+   "at": 1240,
+   "text": "He put clay upon mine eyes, and I washed, and do see",
+   "start": "JHN.9.15",
+   "end": "JHN.9.15",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3285,6 +3996,15 @@
    "start": "MAT.5.29",
    "end": "MAT.5.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.9.17.1",
+   "at": 220,
+   "text": "This man is not of God, because he keepeth not the Sabbath",
+   "start": "JHN.9.16",
+   "end": "JHN.9.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3603,6 +4323,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.10.15.2",
+   "at": 515,
+   "text": "Him, “Thou bearest witness of thyself, thy witness is not true",
+   "start": "JHN.8.13",
+   "end": "JHN.8.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.10.16.1",
    "at": 520,
    "text": "Gal. v. 6",
@@ -3612,12 +4341,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.10.16.1",
+   "at": 948,
+   "text": "For to make in Himself of twain one new man",
+   "start": "EPH.2.15",
+   "end": "EPH.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.10.18.2",
    "at": 806,
    "text": "Matt. xxvii. 42, 40",
    "start": "MAT.27.42",
    "end": "MAT.27.42",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.10.18.2",
+   "at": 759,
+   "text": "be the Son of God, come down from the cross",
+   "start": "MAT.27.40",
+   "end": "MAT.27.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.10.18.2",
+   "at": 1078,
+   "text": "The good Shepherd layeth down His life for the sheep",
+   "start": "JHN.10.11",
+   "end": "JHN.10.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3657,6 +4413,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.10.24.1",
+   "at": 215,
+   "text": "Thou bearest witness of thyself, thy witness is not true",
+   "start": "JHN.8.13",
+   "end": "JHN.8.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.10.24-25.1",
    "at": 612,
    "text": "Matt. xxii. 17",
@@ -3693,6 +4458,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.10.24-25.1",
+   "at": 561,
+   "text": "Is it lawful to give tribute unto Cæsar or not",
+   "start": "MRK.12.14",
+   "end": "MRK.12.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.10.25-26.1",
    "at": 250,
    "text": "c. iii. 2",
@@ -3726,6 +4500,15 @@
    "start": "JHN.10.26",
    "end": "JHN.10.26",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.10.37-38.1",
+   "at": 413,
+   "text": "believe?\n\n[3.] “That I am in the Father, and the Father in Me",
+   "start": "JHN.14.10",
+   "end": "JHN.14.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3864,6 +4647,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.11.21-22.1",
+   "at": 10,
+   "text": "Lord, if Thou hadst been here, my brother had not died",
+   "start": "JHN.11.32",
+   "end": "JHN.11.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.11.23-24.1",
    "at": 532,
    "text": "Ver. 24",
@@ -3906,6 +4698,15 @@
    "start": "JHN.11.37",
    "end": "JHN.11.37",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.11.32-33.1",
+   "at": 471,
+   "text": "Lord, if Thou hadst been here, my brother had not died",
+   "start": "JHN.11.21",
+   "end": "JHN.11.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3987,6 +4788,15 @@
    "start": "2CH.18.19",
    "end": "2CH.18.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.11.41.1",
+   "at": 598,
+   "text": "There is none like unto Thee among the gods, O Lord",
+   "start": "PSA.86.8",
+   "end": "PSA.86.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4332,12 +5142,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.12.23.1",
+   "at": 81,
+   "text": "verily, I say unto you, Except a corn of wheat fall into the ground and die, it abideth alone",
+   "start": "JHN.12.24",
+   "end": "JHN.12.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.12.23.1",
+   "at": 1240,
+   "text": "It is not meet to take the children’s bread and",
+   "start": "MRK.7.27",
+   "end": "MRK.7.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.12.25.1",
    "at": 1114,
    "text": "Ecclus. xviii. 30",
    "start": "SIR.18.30",
    "end": "SIR.18.30",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.12.25.1",
+   "at": 746,
+   "text": "if any man serve Me let him follow Me”; and, “Where I am, there",
+   "start": "JHN.12.26",
+   "end": "JHN.12.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4356,6 +5193,15 @@
    "start": "MRK.10.40",
    "end": "MRK.10.40",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.12.26.1",
+   "at": 1275,
+   "text": "is not mine to give, but it shall be given to them for whom it is prepared by my Father",
+   "start": "MAT.20.23",
+   "end": "MAT.20.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4392,6 +5238,15 @@
    "start": "MAT.12.29",
    "end": "MAT.12.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.12.32-33.1",
+   "at": 1382,
+   "text": "goods, except he first bind the strong man, and then",
+   "start": "MRK.3.27",
+   "end": "MRK.3.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4536,6 +5391,15 @@
    "start": "ISA.6.10",
    "end": "ISA.6.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.12.41.1",
+   "at": 497,
+   "text": "and shall not understand, and seeing ye shall see, and not perceive",
+   "start": "ACT.28.26",
+   "end": "ACT.28.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4719,6 +5583,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.13.9.1",
+   "at": 726,
+   "text": "What I do thou knowest not now, but thou shalt know hereafter",
+   "start": "JHN.13.7",
+   "end": "JHN.13.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.13.10-11.1",
    "at": 1053,
    "text": "Isa. i. 16",
@@ -4734,6 +5607,15 @@
    "start": "MAT.23.8",
    "end": "MAT.23.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.13.16-18.1",
+   "at": 26,
+   "text": "unto you, the servant is not greater than his lord",
+   "start": "JHN.15.20",
+   "end": "JHN.15.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4755,6 +5637,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.13.21-22.1",
+   "at": 104,
+   "text": "I say unto you, that one of you shall betray Me",
+   "start": "MAT.26.21",
+   "end": "MAT.26.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.13.26-27.1",
    "at": 307,
    "text": "Ver. 27",
@@ -4770,6 +5661,15 @@
    "start": "JHN.10.18",
    "end": "JHN.10.18",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.13.28.1",
+   "at": 618,
+   "text": "to whom I shall give a sop when I have dipped it",
+   "start": "JHN.13.26",
+   "end": "JHN.13.26",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4890,12 +5790,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.14.7.1",
+   "at": 9,
+   "text": "If ye had known Me, ye should have known My Father also",
+   "start": "JHN.8.19",
+   "end": "JHN.8.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.14.8-9.1",
    "at": 964,
    "text": "c. xiv. 7",
    "start": "JHN.14.7",
    "end": "JHN.14.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.14.8-9.1",
+   "at": 905,
+   "text": "If ye had known Me, ye should have known My Father also",
+   "start": "JHN.8.19",
+   "end": "JHN.8.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.14.8-9.1",
+   "at": 1408,
+   "text": "If ye had known Me, ye should have known My Father also",
+   "start": "JHN.8.19",
+   "end": "JHN.8.19",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4914,6 +5841,15 @@
    "start": "JHN.5.17",
    "end": "JHN.5.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.14.11.1",
+   "at": 10,
+   "text": "Believe that I am in the Father and the Father in Me",
+   "start": "JHN.14.10",
+   "end": "JHN.14.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5052,6 +5988,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.14.29.1",
+   "at": 30,
+   "text": "you before it come to pass, that when it is come to pass, ye",
+   "start": "JHN.13.19",
+   "end": "JHN.13.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.14.31.1",
    "at": 425,
    "text": "c. vii. 33",
@@ -5112,6 +6057,15 @@
    "start": "ROM.2.7",
    "end": "ROM.2.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.15.11-12.1",
+   "at": 1114,
+   "text": "that ye love one another as I have loved you",
+   "start": "JHN.13.34",
+   "end": "JHN.13.34",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5385,6 +6339,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.16.26-28.1",
+   "at": 631,
+   "text": "said, “A little while, and ye shall not see Me; and again a little while, and ye shall see Me",
+   "start": "JHN.16.19",
+   "end": "JHN.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.16.30.1",
    "at": 1054,
    "text": "ver. 29",
@@ -5472,6 +6435,15 @@
    "start": "PHP.2.7",
    "end": "PHP.2.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.17.4.1",
+   "at": 1502,
+   "text": "As the Father hath loved Me, so have I loved you",
+   "start": "JHN.15.9",
+   "end": "JHN.15.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5610,6 +6582,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.17.16.1",
+   "at": 10,
+   "text": "They are not of the world, even as I am not of the world",
+   "start": "JHN.17.14",
+   "end": "JHN.17.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.17.17.1",
    "at": 187,
    "text": "c. xv. 3",
@@ -5673,6 +6654,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.17.21.1",
+   "at": 827,
+   "text": "By this shall all men know that ye are My disciples, if ye",
+   "start": "JHN.13.35",
+   "end": "JHN.13.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.17.23.1",
    "at": 460,
    "text": "c. xiv. 23",
@@ -5706,6 +6696,15 @@
    "start": "2CO.3.18",
    "end": "2CO.3.18",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.17.25.1",
+   "at": 586,
+   "text": "For Thou lovedst Me before the foundation of the world",
+   "start": "JHN.17.24",
+   "end": "JHN.17.24",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5799,6 +6798,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom.JHN.18.35.1",
+   "at": 456,
+   "text": "Jesus answered him, Sayest thou this thing of thyself,” or",
+   "start": "JHN.18.34",
+   "end": "JHN.18.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom.JHN.18.36.1",
    "at": 1219,
    "text": "c. i. 11",
@@ -5850,6 +6858,33 @@
    "start": "ISA.53.7",
    "end": "ISA.53.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.19.7-9.1",
+   "at": 144,
+   "text": "Take ye him, and judge him according to your law",
+   "start": "JHN.18.31",
+   "end": "JHN.18.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.19.7-9.1",
+   "at": 210,
+   "text": "It is not lawful for us to put any man to death",
+   "start": "JHN.18.31",
+   "end": "JHN.18.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.19.7-9.1",
+   "at": 1247,
+   "text": "To this end was I born, and for this came I",
+   "start": "JHN.18.37",
+   "end": "JHN.18.37",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5949,6 +6984,15 @@
    "start": "JHN.20.1",
    "end": "JHN.20.1",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.20.2-7.1",
+   "at": 44,
+   "text": "my Lord, and I know not where they have laid Him",
+   "start": "JHN.20.13",
+   "end": "JHN.20.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6102,6 +7146,24 @@
    "start": "MAT.26.35",
    "end": "MAT.26.35",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.21.22.1",
+   "at": 10,
+   "text": "If I will that he tarry till I come, what is that to thee",
+   "start": "JHN.21.23",
+   "end": "JHN.21.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom.JHN.21.23.1",
+   "at": 141,
+   "text": "If I will that he tarry till I come, what is that to thee",
+   "start": "JHN.21.22",
+   "end": "JHN.21.22",
+   "found": "words",
    "status": "detected"
   },
   {

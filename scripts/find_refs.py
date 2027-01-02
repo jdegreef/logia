@@ -20,6 +20,13 @@ Two things are read from the sources, never written by hand:
   Either way a citation starts as `"status": "detected"`; a person checking
   it sets "reviewed", or "rejected" for a false match, and running this
   script again keeps their status.
+- **Scripture quoted without a reference** (`"found": "words"`): ten words
+  or more of one verse that an excerpt quotes with no reference printed,
+  found by scripts/audit_connections.py in library/audits/scripture.json
+  (the KJV, ASV, Douay-Rheims and Open Word Bible are downloaded for that,
+  so this script only reads its list). The citation's text is the quoted
+  words themselves. Only a quotation that fits one verse and no other is
+  taken; the rest stay leads in the audit.
 - **Quotations of the Fathers**, in library/quotations/<work>/<BOOK>.json. A
   catena quotes the Fathers under printed labels ("CHRYS.", "AUG."). Where
   the library holds the quoted work's source pages, each quotation is
@@ -558,6 +565,37 @@ def corrected_texts():
     return fixes
 
 
+WOVEN = os.path.join(ROOT, "library", "audits", "scripture.json")
+WOVEN_WORDS = 10
+
+
+def woven():
+    """{excerpt id: [(at, words, ref)]}: the Scripture an excerpt quotes with no
+    reference printed, from the audit (scripts/audit_connections.py)."""
+    out = {}
+    if not os.path.exists(WOVEN):
+        return out
+    for r in load(WOVEN)["quotations"]:
+        if len(r["refs"]) == 1 and r["words"] >= WOVEN_WORDS and r["status"] != "rejected":
+            out.setdefault(r["in"], []).append((r["at"], r["text"], r["refs"][0]))
+    return out
+
+
+def woven_citations(text, rows, found):
+    """The audit's quotations still in the excerpt as it reads now, where no
+    printed reference already sits: [(at, text, start, end)]."""
+    out = []
+    for at, words, ref in rows:
+        if text[at:at + len(words)] != words:
+            at = text.find(words)
+            if at < 0:
+                continue
+        if any(a < at + len(words) and at < a + len(t) for a, t, *_ in found):
+            continue
+        out.append((at, words, ref, ref))
+    return out
+
+
 def derive():
     """What the library should hold: {comments path: entries with loci},
     {citations path: file}, {quotations path: file}, problems."""
@@ -566,6 +604,7 @@ def derive():
     parts = {os.path.join(ROOT, f["path"]): f.get("part") for f in manifest["files"]}
     works = {w["id"]: w for w in (load(p) for p in glob.glob(os.path.join(ROOT, "library", "works", "*.json")))}
     fixes = corrected_texts()
+    quoted_words = woven()
     pages, comments, citations, names, problems = {}, {}, {}, {}, []
     held = {}                                # (work, source) -> [(start, end, excerpt id)]
     for path in sorted(glob.glob(os.path.join(ROOT, "library", "comments", "*", "*.json"))):
@@ -606,6 +645,10 @@ def derive():
                 start, end = scripture.english_span(start, end)
                 rows.append({"in": e["id"], "at": at, "text": ctext, "start": start, "end": end,
                              "found": kind, "status": "detected"})
+            # Already on Logia's (Hebrew) numbering, so not converted.
+            for at, ctext, start, end in woven_citations(text, quoted_words.get(e["id"], ()), found):
+                rows.append({"in": e["id"], "at": at, "text": ctext, "start": start, "end": end,
+                             "found": "words", "status": "detected"})
             comments.setdefault(path, {**data, "entries": []})["entries"].append(e)
             if data["work"] not in CATENAS:
                 named.extend({"in": e["id"], "at": at, "text": t, "author": a, "status": "detected"}

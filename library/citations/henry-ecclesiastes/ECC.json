@@ -57,6 +57,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-ecclesiastes.ECC.1.1-3.5",
+   "at": 602,
+   "text": "where the word of a king is there is power",
+   "start": "ECC.8.4",
+   "end": "ECC.8.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-ecclesiastes.ECC.1.2.1",
    "at": 290,
    "text": "v. 2",
@@ -975,6 +984,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-ecclesiastes.ECC.2.25.2",
+   "at": 670,
+   "text": "the wealth of the sinner is laid up for the just",
+   "start": "PRO.13.22",
+   "end": "PRO.13.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-ecclesiastes.ECC.3.1-10.1",
    "at": 342,
    "text": "Jam. iii. 6",
@@ -1215,6 +1233,15 @@
    "start": "DEU.4.2",
    "end": "DEU.4.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-ecclesiastes.ECC.3.11-15.4",
+   "at": 544,
+   "text": "He is in one mind, and who can turn him",
+   "start": "JOB.23.13",
+   "end": "JOB.23.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2352,6 +2379,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-ecclesiastes.ECC.6.7-10.4",
+   "at": 415,
+   "text": "he is in one mind and who can turn him",
+   "start": "JOB.23.13",
+   "end": "JOB.23.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-ecclesiastes.ECC.6.8.1",
    "at": 202,
    "text": "v. 8",
@@ -2412,6 +2448,15 @@
    "start": "ECC.7.2",
    "end": "ECC.7.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-ecclesiastes.ECC.7.2.1",
+   "at": 86,
+   "text": "It is better to go to the house of mourning",
+   "start": "ECC.7.3",
+   "end": "ECC.7.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2505,6 +2550,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-ecclesiastes.ECC.7.7.2",
+   "at": 737,
+   "text": "Better is the end of a thing than the beginning thereof",
+   "start": "ECC.7.8",
+   "end": "ECC.7.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-ecclesiastes.ECC.7.9.1",
    "at": 53,
    "text": "v. 9",
@@ -2547,6 +2601,15 @@
    "start": "JHN.11.9",
    "end": "JHN.11.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-ecclesiastes.ECC.7.11-22.3",
+   "at": 489,
+   "text": "as the shadow of a great rock in a weary land",
+   "start": "ISA.32.2",
+   "end": "ISA.32.2",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3141,6 +3204,24 @@
    "start": "ECC.10.4",
    "end": "ECC.10.4",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-ecclesiastes.ECC.8.1-5.2",
+   "at": 4,
+   "text": "Render to Cæsar the things that are Cæsar's",
+   "start": "MRK.12.17",
+   "end": "MRK.12.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "henry-ecclesiastes.ECC.8.1-5.2",
+   "at": 1352,
+   "text": "if thou hast done foolishly in lifting up thyself, or",
+   "start": "PRO.30.32",
+   "end": "PRO.30.32",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3819,6 +3900,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-ecclesiastes.ECC.9.16.1",
+   "at": 879,
+   "text": "If God be for us, who can be against us",
+   "start": "ROM.8.31",
+   "end": "ROM.8.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-ecclesiastes.ECC.9.16.2",
    "at": 816,
    "text": "v. 16",
@@ -4104,6 +4194,24 @@
    "start": "ECC.10.20",
    "end": "ECC.10.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-ecclesiastes.ECC.10.20.1",
+   "at": 1429,
+   "text": "Do that which is good and thou shalt have praise of the same",
+   "start": "ROM.13.3",
+   "end": "ROM.13.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "henry-ecclesiastes.ECC.10.20.1",
+   "at": 1491,
+   "text": "but, if thou do that which is evil, be afraid",
+   "start": "ROM.13.4",
+   "end": "ROM.13.4",
+   "found": "words",
    "status": "detected"
   },
   {

@@ -143,7 +143,10 @@
       var best = 0;
       [x[0]].concat(x[2].split(",")).forEach(function (w) {
         var word = plain(w);
-        if (asked.indexOf(word) >= 0 || (typed.length > 3 && word.indexOf(asked.slice(0, -1)) === 0)) best = Math.max(best, word.length);
+        // A topic named exactly ("faith", "fear") comes before one whose
+        // words only begin with it ("faith alone", "fear of the Lord").
+        if (word === asked) best = Math.max(best, 1000);
+        else if (asked.indexOf(word) >= 0 || (typed.length > 3 && word.indexOf(asked.slice(0, -1)) === 0)) best = Math.max(best, word.length);
       });
       if (best) found.push([best, x]);
     });
@@ -188,13 +191,17 @@
         out.push({ href: "/" + c.toLowerCase() + "/", title: D.names[c], note: fmt(D.ui.book, { n: D.chapters[c] }) });
       }
     });
+    var named = r ? [] : topicsFor(q);
     if (!r && /^[a-z0-9 ]+$/.test(low)) {
       var b = bookOf(low);
       if (b && !out.some(function (x) { return x.title === D.names[b]; })) {
-        out.unshift({ href: "/" + b.toLowerCase() + "/", title: D.names[b], note: fmt(D.ui.book, { n: D.chapters[b] }) });
+        // A book the query only looks like ("debt" for Deut.) comes after a
+        // topic the query names; a book it names comes first.
+        var book = { href: "/" + b.toLowerCase() + "/", title: D.names[b], note: fmt(D.ui.book, { n: D.chapters[b] }) };
+        if (named.length && !(D.aliases[low] || D.names[b].toLowerCase().indexOf(low) === 0)) named.push(book);
+        else out.unshift(book);
       }
     }
-    var named = r ? [] : topicsFor(q);
     out = out.concat(named);
     var people = D.people.filter(function (p) { return p[0].toLowerCase().indexOf(low) >= 0; });
     // A commentator's name misspelt ("calvn", "agustine"): any word of it

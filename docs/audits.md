@@ -113,3 +113,33 @@ The script does not change the works' `rights` fields. They were updated
 from this list once, for the 57 public domain and likely works, naming the
 death years and, for a likely one, the match still to confirm. The other 31
 are unchanged.
+
+## Connections, gaps and Sundays
+
+Two more scripts write leads for people, in the same spirit (January 2027):
+
+    python3 scripts/audit_connections.py   # quotations, scripture, disagreements
+    python3 scripts/plan_library.py        # gaps, sundays
+    python3 scripts/plan_library.py acquisitions   # asks archive.org
+
+- `quotations.json`: 261 runs of eleven or more words that a later
+  commentator shares with an earlier one (the Catena, which is all quotation,
+  left out; Scripture in any of five English Bibles left out). Each names
+  both places; none is yet linked on the site. Most are Ryle quoting
+  Chrysostom and Calvin, and Evans quoting Henry.
+- `scripture.json`: 21,009 places where an excerpt quotes ten or more words of
+  one verse with no reference printed. `find_refs.py` links those that match
+  exactly one verse (11,317 citations, `found: words`); set a row's `status`
+  to `rejected` to stop it being linked.
+- `disagreements.json`: 598 verses where commentators of different families
+  argue (words against Rome, against the Reformers, or on justification,
+  the sacraments and the like), best first, leaving out verses already on a
+  /differ/ page. Candidates for a new comparison, for a person to read.
+- `gaps.json`: each work's share of its book's chapters, lowest first, to
+  find works extracted only in part. Calvin on Mark is low by design (his
+  Harmony is filed under Matthew and Luke).
+- `sundays.json`: the Revised Common Lectionary readings of the next 52
+  weeks with few or no voices in Logia, by book: the packets to fill first.
+- `acquisitions.json`: for the books with least commentary, public-domain
+  (1930 or earlier) archive.org scans whose title names the book, for a
+  person to judge before any is added.

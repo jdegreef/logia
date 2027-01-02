@@ -39,6 +39,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-galatians.GAL.1.3.1",
+   "at": 1213,
+   "text": "from the corruption that is in the world through lust",
+   "start": "2PE.1.4",
+   "end": "2PE.1.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-galatians.GAL.1.3.2",
    "at": 877,
    "text": "John xx. 17",
@@ -225,6 +234,15 @@
    "start": "GAL.2.17",
    "end": "GAL.2.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.2.11-21.5",
+   "at": 1074,
+   "text": "the works of the law no flesh shall be justified",
+   "start": "ROM.3.20",
+   "end": "ROM.3.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -432,6 +450,15 @@
    "start": "GAL.3.18",
    "end": "GAL.3.18",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.3.6-18.5",
+   "at": 761,
+   "text": "for he is not a man that he should repent",
+   "start": "1SA.15.29",
+   "end": "1SA.15.29",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -984,6 +1011,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-galatians.GAL.5.13.1",
+   "at": 1748,
+   "text": "all the law is fulfilled in one word, even in this, Thou shalt love thy neighbour",
+   "start": "GAL.5.14",
+   "end": "GAL.5.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-galatians.GAL.5.13.2",
    "at": 603,
    "text": "John xiii. 35",
@@ -1029,12 +1065,39 @@
    "status": "detected"
   },
   {
+   "in": "henry-galatians.GAL.5.17.3",
+   "at": 1356,
+   "text": "that are in Christ Jesus, who walk not after the flesh, but after the Spirit",
+   "start": "ROM.8.1",
+   "end": "ROM.8.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.3",
+   "at": 1438,
+   "text": "as many as are led by the Spirit of God, they are the sons of God",
+   "start": "ROM.8.14",
+   "end": "ROM.8.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-galatians.GAL.5.17.4",
    "at": 167,
    "text": "v. 19",
    "start": "GAL.5.19",
    "end": "GAL.5.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-galatians.GAL.5.17.4",
+   "at": 1557,
+   "text": "I tell you before, as I have also told you in",
+   "start": "GAL.5.21",
+   "end": "GAL.5.21",
+   "found": "words",
    "status": "detected"
   },
   {

@@ -3,12 +3,48 @@
  "book": "JOB",
  "citations": [
   {
+   "in": "gregory-job.JOB.1.6.1",
+   "at": 12,
+   "text": "there was a day when the sons of God came to present themselves before the Lord, and Satan came also among them",
+   "start": "JOB.2.1",
+   "end": "JOB.2.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.1.7.2",
+   "at": 8,
+   "text": "From going to and fro in the earth, and from walking up and down in it",
+   "start": "JOB.2.2",
+   "end": "JOB.2.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.1.7.3",
+   "at": 19,
+   "text": "answered the Lord, and said. From going to and fro in the earth, and from walking up and down in it",
+   "start": "JOB.2.2",
+   "end": "JOB.2.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.1.8.1",
    "at": 4,
    "text": "Ver. 8",
    "start": "JOB.1.8",
    "end": "JOB.1.8",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.1.8.1",
+   "at": 80,
+   "text": "a perfect and an upright man, one that feareth God, and escheweth evil",
+   "start": "JOB.2.3",
+   "end": "JOB.2.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -30,12 +66,39 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.1.14-15.1",
+   "at": 177,
+   "text": "they have slain the servants with the edge of the",
+   "start": "JOB.1.17",
+   "end": "JOB.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.1.16.1",
    "at": 4,
    "text": "Ver. 16",
    "start": "JOB.1.16",
    "end": "JOB.1.16",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.1.17.1",
+   "at": 9,
+   "text": "While he was, yet speaking, there came also another, and said, The",
+   "start": "JOB.1.16",
+   "end": "JOB.1.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.1.17.2",
+   "at": 9,
+   "text": "While he was yet speaking there came also another, and said, The",
+   "start": "JOB.1.16",
+   "end": "JOB.1.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -54,6 +117,15 @@
    "start": "JOB.1.18",
    "end": "JOB.1.19",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.1.20.1",
+   "at": 966,
+   "text": "not grieved; Thou hast consumed them, but they have refused to receive correction",
+   "start": "JER.5.3",
+   "end": "JER.5.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -81,6 +153,15 @@
    "start": "JOB.2.10",
    "end": "JOB.2.10",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.2.11.1",
+   "at": 125,
+   "text": "Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite",
+   "start": "JOB.42.9",
+   "end": "JOB.42.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -129,6 +210,24 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.3.14.1",
+   "at": 557,
+   "text": "all sheep and oxen, yea, and'' the beasts of the",
+   "start": "PSA.8.8",
+   "end": "PSA.8.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.3.14.1",
+   "at": 766,
+   "text": "Run, speak to this young man, saying, Jerusalem shall be inhabited as towns without walls. For",
+   "start": "ZEC.2.8",
+   "end": "ZEC.2.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.3.15.1",
    "at": 4,
    "text": "Ver. 15",
@@ -144,6 +243,24 @@
    "start": "JOB.3.22",
    "end": "JOB.3.22",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.3.22.1",
+   "at": 747,
+   "text": "hide them in the secret of Thy presence from the",
+   "start": "PSA.31.21",
+   "end": "PSA.31.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.3.22.1",
+   "at": 1295,
+   "text": "Ye are dead, and your life is hid with Christ in God",
+   "start": "COL.3.3",
+   "end": "COL.3.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -219,12 +336,39 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.6.11.1",
+   "at": 1327,
+   "text": "you that are mighty to drink wine, and men of strength to mingle strong drink",
+   "start": "ISA.5.22",
+   "end": "ISA.5.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.6.11.1",
+   "at": 1553,
+   "text": "is Solomon's, threescore valiant men are about it, of the",
+   "start": "SNG.3.7",
+   "end": "SNG.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.6.27.1",
    "at": 4,
    "text": "Ver. 27",
    "start": "JOB.6.27",
    "end": "JOB.6.27",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.7.21.1",
+   "at": 196,
+   "text": "saith. Behold the Lamb of God, Which taketh away the sin",
+   "start": "JHN.1.29",
+   "end": "JHN.1.29",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -243,6 +387,15 @@
    "start": "JOB.8.15",
    "end": "JOB.8.15",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.8.17.1",
+   "at": 987,
+   "text": "Ye also, as lively stones, are built up a spiritual house",
+   "start": "1PE.2.5",
+   "end": "1PE.2.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -300,12 +453,30 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.12.7-8.1",
+   "at": 529,
+   "text": "So that the birds of the air come and lodge in the 32. branches thereof",
+   "start": "MAT.13.32",
+   "end": "MAT.13.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.12.10.1",
    "at": 4,
    "text": "Ver. 10",
    "start": "JOB.12.10",
    "end": "JOB.12.10",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.12.13.1",
+   "at": 424,
+   "text": "the Word, 1- ' and the Word was with God, and the Word was God",
+   "start": "JHN.1.1",
+   "end": "JHN.1.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -360,6 +531,15 @@
    "start": "JOB.15.2",
    "end": "JOB.15.2",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.15.22.1",
+   "at": 595,
+   "text": "himself to seek bread, he knoweth that the day of darkness is ready",
+   "start": "JOB.15.23",
+   "end": "JOB.15.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -462,6 +642,42 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.22.3.1",
+   "at": 515,
+   "text": "the least of these My brethren, ye have done it unto Me",
+   "start": "MAT.25.40",
+   "end": "MAT.25.40",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.22.6-8.1",
+   "at": 299,
+   "text": "And given the earnest of the Spirit in our hearts",
+   "start": "2CO.1.22",
+   "end": "2CO.1.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.22.19.1",
+   "at": 540,
+   "text": "thank Thee that I am not as other men are, extortioners, unjust, adulterers, or even as this Publican",
+   "start": "LUK.18.11",
+   "end": "LUK.18.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.22.25.1",
+   "at": 410,
+   "text": "The words of the Lord are pure words, as silver tried in a furnace of earth",
+   "start": "PSA.12.7",
+   "end": "PSA.12.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.23.6.1",
    "at": 4,
    "text": "Ver. 6",
@@ -516,6 +732,24 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.24.21.1",
+   "at": 104,
+   "text": "Which is as a bridegroom coming out of his chamber? And",
+   "start": "PSA.19.6",
+   "end": "PSA.19.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.24.24.1",
+   "at": 1055,
+   "text": "flesh is grass, and all the goodliness thereof is as the flower of",
+   "start": "ISA.40.6",
+   "end": "ISA.40.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.26.14.1",
    "at": 4,
    "text": "Ver. 14",
@@ -543,12 +777,30 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.27.2.1",
+   "at": 814,
+   "text": "doth God know ? And is there knowledge in the Most High",
+   "start": "PSA.73.11",
+   "end": "PSA.73.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.27.19.1",
    "at": 4,
    "text": "Ver. 19",
    "start": "JOB.27.19",
    "end": "JOB.27.19",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.28.3.1",
+   "at": 257,
+   "text": "Ye were sometimes darkness, but now are ye light in the Lord",
+   "start": "EPH.5.8",
+   "end": "EPH.5.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -585,6 +837,33 @@
    "start": "JOB.29.3",
    "end": "JOB.29.3",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.29.20.1",
+   "at": 251,
+   "text": "shall die in my nest, and I shall multiply my days as the",
+   "start": "JOB.29.18",
+   "end": "JOB.29.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.29.20.1",
+   "at": 1567,
+   "text": "For what is our hope or joy or crown of rejoicing",
+   "start": "1TH.2.19",
+   "end": "1TH.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.29.20.1",
+   "at": 1628,
+   "text": "Are not even ye in the presence of our Lord",
+   "start": "1TH.2.19",
+   "end": "1TH.2.19",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -633,6 +912,15 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.31.8.1",
+   "at": 485,
+   "text": "My meat is to do the will of Him That",
+   "start": "JHN.4.34",
+   "end": "JHN.4.34",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.31.16.1",
    "at": 4,
    "text": "Ver. 16",
@@ -666,6 +954,15 @@
    "start": "JOB.32.4",
    "end": "JOB.32.5",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.32.8.1",
+   "at": 583,
+   "text": "before was a blasphemer, and a persecutor, and contumelious: but I obtained",
+   "start": "1TI.1.13",
+   "end": "1TI.1.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -750,6 +1047,15 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.34.16.1",
+   "at": 692,
+   "text": "If thou hast any thing to say, answer me; speak, for I",
+   "start": "JOB.33.32",
+   "end": "JOB.33.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.34.24.1",
    "at": 4,
    "text": "Ver. 24",
@@ -783,6 +1089,24 @@
    "start": "JOB.36.8",
    "end": "JOB.36.9",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.36.8-9.1",
+   "at": 181,
+   "text": "a desire to be dissolved, and to be with Christ",
+   "start": "PHP.1.23",
+   "end": "PHP.1.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.36.8-9.1",
+   "at": 371,
+   "text": "That ye may know what is the hope of His calling, what the riches of the glory of His inheritance in the Saints",
+   "start": "EPH.1.18",
+   "end": "EPH.1.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -831,6 +1155,15 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.38.18.2",
+   "at": 433,
+   "text": "departed from the presence of the council; rejoicing that they",
+   "start": "ACT.5.41",
+   "end": "ACT.5.41",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.38.22-23.1",
    "at": 4,
    "text": "Ver. 22, 23",
@@ -876,12 +1209,30 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.38.41.1",
+   "at": 787,
+   "text": "neither is he that planteth any thing, neither he that watereth",
+   "start": "1CO.3.7",
+   "end": "1CO.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.39.4.1",
    "at": 279,
    "text": "Ps. 23,1",
    "start": "PSA.23.1",
    "end": "PSA.23.1",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.39.4.1",
+   "at": 420,
+   "text": "we are His people, and the sheep of His pasture",
+   "start": "PSA.100.3",
+   "end": "PSA.100.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -948,6 +1299,15 @@
    "status": "detected"
   },
   {
+   "in": "gregory-job.JOB.39.27.1",
+   "at": 404,
+   "text": "our persecutors are swifter than the eagles of the heaven",
+   "start": "LAM.4.19",
+   "end": "LAM.4.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "gregory-job.JOB.42.3.1",
    "at": 4,
    "text": "Ver. 3",
@@ -999,6 +1359,15 @@
    "start": "PSA.8.8",
    "end": "PSA.8.8",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "gregory-job.JOB.42.13-14.1",
+   "at": 87,
+   "text": "five hundred yoke of oxen, and five hundred she asses",
+   "start": "JOB.1.3",
+   "end": "JOB.1.3",
+   "found": "words",
    "status": "detected"
   }
  ]

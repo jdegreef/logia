@@ -120,6 +120,24 @@
    "status": "detected"
   },
   {
+   "in": "haydock-romans.ROM.7.22.1",
+   "at": 573,
+   "text": "who shall deliver me from the body of this death",
+   "start": "ROM.7.24",
+   "end": "ROM.7.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-romans.ROM.8.1.1",
+   "at": 462,
+   "text": "who walk not according to the flesh, but according to the spirit",
+   "start": "ROM.8.4",
+   "end": "ROM.8.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "haydock-romans.ROM.8.5.1",
    "at": 1124,
    "text": "ver. 9",
@@ -180,6 +198,15 @@
    "start": "ROM.9.22",
    "end": "ROM.9.22",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-romans.ROM.9.19.1",
+   "at": 788,
+   "text": "the riches of the wisdom, and of the knowledge of God! how incomprehensible are his judgments, and how unsearchable his ways",
+   "start": "ROM.11.33",
+   "end": "ROM.11.33",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -246,6 +273,15 @@
    "status": "detected"
   },
   {
+   "in": "haydock-romans.ROM.11.28.1",
+   "at": 412,
+   "text": "for the gifts and the calling of God are without repentance",
+   "start": "ROM.11.29",
+   "end": "ROM.11.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "haydock-romans.ROM.12.16.1",
    "at": 82,
    "text": "Luke 2:48",
@@ -261,6 +297,15 @@
    "start": "MAT.22.40",
    "end": "MAT.22.40",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "haydock-romans.ROM.13.12.1",
+   "at": 570,
+   "text": "the helmet of salvation, and the sword of the spirit",
+   "start": "EPH.6.17",
+   "end": "EPH.6.17",
+   "found": "words",
    "status": "detected"
   },
   {

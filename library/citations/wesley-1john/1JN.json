@@ -174,12 +174,30 @@
    "status": "detected"
   },
   {
+   "in": "wesley-1john.1JN.3.16.1",
+   "at": 221,
+   "text": "Let him kiss me with the kisses of his mouth",
+   "start": "SNG.1.2",
+   "end": "SNG.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "wesley-1john.1JN.3.17.1",
    "at": 345,
    "text": "1 John iii, 18",
    "start": "1JN.3.18",
    "end": "1JN.3.18",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "wesley-1john.1JN.4.7.1",
+   "at": 126,
+   "text": "the love of God is shed abroad in our hearts",
+   "start": "ROM.5.5",
+   "end": "ROM.5.5",
+   "found": "words",
    "status": "detected"
   },
   {

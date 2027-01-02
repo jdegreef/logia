@@ -804,6 +804,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-exodus.EXO.12.29.1",
+   "at": 1088,
+   "text": "Verily there is a God that judgeth in the earth",
+   "start": "PSA.58.12",
+   "end": "PSA.58.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-exodus.EXO.12.31.1",
    "at": 76,
    "text": "Ex 11:8",
@@ -828,6 +837,15 @@
    "start": "PSA.105.37",
    "end": "PSA.105.37",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-exodus.EXO.12.36.1",
+   "at": 4,
+   "text": "the Lord gave the people favour in the sight of",
+   "start": "EXO.11.3",
+   "end": "EXO.11.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1731,6 +1749,15 @@
    "status": "detected"
   },
   {
+   "in": "jfb-exodus.EXO.22.1-3.1",
+   "at": 5,
+   "text": "If a man shall steal an ox, or a sheep",
+   "start": "EXO.21.37",
+   "end": "EXO.21.37",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "jfb-exodus.EXO.22.5.1",
    "at": 504,
    "text": "Jud 15:5",
@@ -2529,6 +2556,15 @@
    "start": "EXO.20.3",
    "end": "EXO.20.3",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "jfb-exodus.EXO.32.4.1",
+   "at": 860,
+   "text": "said, These be thy gods, O Israel, which brought thee up out",
+   "start": "EXO.32.8",
+   "end": "EXO.32.8",
+   "found": "words",
    "status": "detected"
   },
   {

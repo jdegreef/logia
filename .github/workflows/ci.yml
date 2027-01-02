@@ -100,3 +100,16 @@ jobs:
       - name: Footer and header budgets
         if: matrix.check == 'browser'
         run: node scripts/footer_budget.js && node scripts/header_budget.js
+      - name: Screenshots of every template, phone and laptop
+        if: matrix.check == 'browser' && github.event_name == 'pull_request'
+        run: node scripts/screenshots.js shots
+      - name: Keep the screenshots with the run
+        if: matrix.check == 'browser' && github.event_name == 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: shots/
+          retention-days: 14
+      - name: The search box against its test queries
+        if: matrix.check == 'tests'
+        run: node scripts/search_eval.js --check

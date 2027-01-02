@@ -1,0 +1,4345 @@
+{
+ "about": "For the books the lectionary needs most and Logia holds least, the commentaries archive.org lists for them, dated 1930 or earlier, most downloaded first (scripts/plan_library.py acquisitions). Ranked by readings to fill, then verses with no voice. Leads only: each must be checked for its edition, rights and scan before it is added (docs/adding-a-work.md).",
+ "searched": "2027-01-02",
+ "books": [
+  {
+   "book": "Numbers",
+   "readings_to_fill": 12,
+   "verses_with_no_voice": 1289,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic04grayuoft",
+     "url": "https://archive.org/details/criticalexegetic04grayuoft",
+     "title": "A critical and exegetical commentary on Numbers",
+     "creator": "Gray, George Buchanan, 1865-1922",
+     "year": 1903,
+     "downloads": 10526
+    },
+    {
+     "source": "archive.org",
+     "id": "metaphysicsofari00aris",
+     "url": "https://archive.org/details/metaphysicsofari00aris",
+     "title": "The metaphysics of Aristotle : translated from the Greek with copious notes in which the Pythagoric and Platonic dogmas respecting numbers and ideas are unfolded from antient sources ; to which is added a dissertation on nullities and diverging series, in which the conclusions of the greatest modern mathematicians on this subject are shown to be erroneous, the nature of infinitely small quantities is explained, and the to 'en, or The One of the Pythagoræans and Platonists, so often alluded to by Aristotle in this work, is elucidated",
+     "creator": [
+      "Aristotle",
+      "Taylor, Thomas, 1758-1835"
+     ],
+     "year": 1801,
+     "downloads": 8327
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalan06bushgoog",
+     "url": "https://archive.org/details/notescriticalan06bushgoog",
+     "title": "Notes, Critical and Practical, on the Book of Numbers",
+     "creator": "George Bush",
+     "year": 1858,
+     "downloads": 5319
+    },
+    {
+     "source": "archive.org",
+     "id": "notesofmexicanwa00oswa",
+     "url": "https://archive.org/details/notesofmexicanwa00oswa",
+     "title": "Notes of the Mexican war 1846-47-48. Comprising incidents, adventures and everyday proceedings and letters while with the United States army in the Mexican war; also extracts from ancient histories of Mexico, giving an accurate account of the first and original settlers of Mexico, etc.; also the names and numbers of the different rulers of Mexico; also influence of the church",
+     "creator": "Oswandel, J. Jacob",
+     "year": 1885,
+     "downloads": 3504
+    },
+    {
+     "source": "archive.org",
+     "id": "foreignconspiracy00morsrich",
+     "url": "https://archive.org/details/foreignconspiracy00morsrich",
+     "title": "Foreign conspiracy against the liberties of the United States. The numbers of Brutus, originally published in the New-York observer, revised and corrected, with notes",
+     "creator": "Morse, Samuel Finley Breese, 1791-1872",
+     "year": 1835,
+     "downloads": 3347
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924031264017",
+     "url": "https://archive.org/details/cu31924031264017",
+     "title": "Key to Ray's algebra, parts first and second : containing statements and solutions of questions with remarks and notes ; also an appendix containing indiscriminate and diophantine analysis, properties of numbers, and scales of notation",
+     "creator": "Ray, Joseph, 1807-1855",
+     "year": 1852,
+     "downloads": 3169
+    },
+    {
+     "source": "archive.org",
+     "id": "homileticalcomme1880jone",
+     "url": "https://archive.org/details/homileticalcomme1880jone",
+     "title": "A homiletical commentary on the Book of Numbers : with critical and explanatory notes, indices, etc, etc",
+     "creator": "Jones, William",
+     "year": 1880,
+     "downloads": 2976
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegeti00gray",
+     "url": "https://archive.org/details/criticalexegeti00gray",
+     "title": "A critical and exegetical commentary of Numbers",
+     "creator": "Gray, George Buchanan, 1865-1922",
+     "year": 1906,
+     "downloads": 2453
+    },
+    {
+     "source": "archive.org",
+     "id": "cfo00patr",
+     "url": "https://archive.org/details/cfo00patr",
+     "title": "A commentary upon the fourth Book of Moses, called Numbers",
+     "creator": "Patrick, Simon, 1626-1707",
+     "year": 1699,
+     "downloads": 2159
+    },
+    {
+     "source": "archive.org",
+     "id": "notescritandprac00bushrich",
+     "url": "https://archive.org/details/notescritandprac00bushrich",
+     "title": "Notes, critical and practical, on the book of Numbers designed as a general help to Biblical reading and instruction",
+     "creator": [
+      "Bush, George, 1796-1859",
+      "Making of America Project"
+     ],
+     "year": 1858,
+     "downloads": 2116
+    },
+    {
+     "source": "archive.org",
+     "id": "numbersinhistory00delb",
+     "url": "https://archive.org/details/numbersinhistory00delb",
+     "title": "Numbers in history : how the Greeks defeated the Persians, the Romans conquered the world, the Teutons overthrew the Roman Empire, and William the Norman took possession of England : two lectures delivered before the University of London on October 6 and 7, 1913",
+     "creator": "Delbrück, Hans, 1848-1929",
+     "year": 1913,
+     "downloads": 2052
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalpranum00bush",
+     "url": "https://archive.org/details/notescriticalpranum00bush",
+     "title": "Notes, critical and practical, on the book of Numbers : designed as a general help to Biblical reading and instruction",
+     "creator": "Bush, George, 1796-1859",
+     "year": 1858,
+     "downloads": 1985
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonbookofnum00lint",
+     "url": "https://archive.org/details/notesonbookofnum00lint",
+     "title": "Notes on the book of Numbers : with map and appendices",
+     "creator": "Linton, Henry P",
+     "year": 1884,
+     "downloads": 1829
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924029625260",
+     "url": "https://archive.org/details/cu31924029625260",
+     "title": "A bibliographical description of the editions of the New Testament, Tyndale's version in English: with numerous readings, comparisions of texts and historical notices. The notes in full from the edition of Nov. 1534. An account of two octavo editions of the New Testament of the Bishop's version without numbers to the verses. Illustrated with seventy-three plates, titles, colophons, pages, capitals",
+     "creator": "Fry, Francis, 1803-1886",
+     "year": 1878,
+     "downloads": 1792
+    },
+    {
+     "source": "archive.org",
+     "id": "compleatclerkcon00lond",
+     "url": "https://archive.org/details/compleatclerkcon00lond",
+     "title": "The Compleat clerk, containing the best forms of all sorts of presidents, for conveyances and assurances; and other instruments now in use and practice. With the forms of bills, pleadings and answers in Chancery; as they were penned and perfected by eminent lawyers, and great conveyancers, both ancient and modern. Whereunto are added, divers presidents, which were wanting: and also some Saxon presidents; with the exposition of certain words, used in ancient charters: and the proper names of men and women: with additions of titles of honour, trades and occupations, cities, counties, bishopricks, names of offices, months and days; numbers of mony and weights, in Latin and English: with a computation of years ..",
+     "creator": null,
+     "year": 1677,
+     "downloads": 1468
+    }
+   ]
+  },
+  {
+   "book": "Ezekiel",
+   "readings_to_fill": 11,
+   "verses_with_no_voice": 1273,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "thebookoftheprop00henduoft",
+     "url": "https://archive.org/details/thebookoftheprop00henduoft",
+     "title": "The book of the prophet Ezekiel : translated from the original Hebrew : with a commentary, critical, philological, and exegetical",
+     "creator": "Henderson, E. (Ebenezer), 1784-1858",
+     "year": 1870,
+     "downloads": 11007
+    },
+    {
+     "source": "archive.org",
+     "id": "ezekielandtheboo00fairuoft",
+     "url": "https://archive.org/details/ezekielandtheboo00fairuoft",
+     "title": "Ezekiel and the book of his prophecy : an exposition",
+     "creator": "Fairbairn, Patrick, 1805-1874",
+     "year": 1876,
+     "downloads": 7481
+    },
+    {
+     "source": "archive.org",
+     "id": "biblicalcommenta01keiluoft",
+     "url": "https://archive.org/details/biblicalcommenta01keiluoft",
+     "title": "Biblical commentary on the prophecies of Ezekiel",
+     "creator": [
+      "Keil, Carl Friedrich, 1807-1888",
+      "Martin, James"
+     ],
+     "year": 1876,
+     "downloads": 4766
+    },
+    {
+     "source": "archive.org",
+     "id": "expositionofprop00gree",
+     "url": "https://archive.org/details/expositionofprop00gree",
+     "title": "An exposition of the prophet Ezekiel : with useful observations thereupon",
+     "creator": [
+      "Greenhill, William, 1591-1671",
+      "Sherman, James, 1796-1862"
+     ],
+     "year": 1864,
+     "downloads": 4571
+    },
+    {
+     "source": "archive.org",
+     "id": "acommentaryupon00moseuoft",
+     "url": "https://archive.org/details/acommentaryupon00moseuoft",
+     "title": "A commentary upon the Books of Jeremiah and Ezekiel",
+     "creator": [
+      "Moses ben Shesheth, fl. 1190",
+      "Driver, S. R. (Samuel Rolles), 1846-1914"
+     ],
+     "year": 1871,
+     "downloads": 4211
+    },
+    {
+     "source": "archive.org",
+     "id": "anexpositionofth00greeuoft",
+     "url": "https://archive.org/details/anexpositionofth00greeuoft",
+     "title": "An exposition of the prophet Ezekiel : with useful observations thereupon delivered in several lectures in London",
+     "creator": [
+      "Greenhill, William, 1591-1671",
+      "Sherman, James"
+     ],
+     "year": 1863,
+     "downloads": 3826
+    },
+    {
+     "source": "archive.org",
+     "id": "prophetezekielan00gaeb",
+     "url": "https://archive.org/details/prophetezekielan00gaeb",
+     "title": "The prophet Ezekiel : an analytical exposition",
+     "creator": "Gaebelein, Arno Clemens, 1861-1945",
+     "year": 1918,
+     "downloads": 3382
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofpropheteze00hend",
+     "url": "https://archive.org/details/bookofpropheteze00hend",
+     "title": "The book of the prophet Ezekiel : translated from the original Hebrew; with a commentary, critical, philological, and exegetical",
+     "creator": "Henderson, Ebenezer, 1784-1858",
+     "year": 1870,
+     "downloads": 2890
+    },
+    {
+     "source": "archive.org",
+     "id": "bookprophetezek01toygoog",
+     "url": "https://archive.org/details/bookprophetezek01toygoog",
+     "title": "The book of the prophet Ezekiel: Critical Edition of the Hebrew Text with Notes",
+     "creator": "Crawford Howell Toy",
+     "year": 1899,
+     "downloads": 2863
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofpropheteze00redpuoft",
+     "url": "https://archive.org/details/bookofpropheteze00redpuoft",
+     "title": "The Book of the Prophet Ezekiel; with introduction and notes",
+     "creator": "Redpath, Henry A. (Henry Adeney), 1848-1908",
+     "year": 1907,
+     "downloads": 2828
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryuponpr00lowt",
+     "url": "https://archive.org/details/commentaryuponpr00lowt",
+     "title": "A commentary upon the prophet Ezekiel",
+     "creator": "Lowth, William, 1660-1732",
+     "year": 1723,
+     "downloads": 2236
+    },
+    {
+     "source": "archive.org",
+     "id": "biblicalcommenta00keiluoft",
+     "url": "https://archive.org/details/biblicalcommenta00keiluoft",
+     "title": "Biblical commentary on the prophecies of Ezekiel",
+     "creator": "Keil, Carl Friedrich, 1807-1888",
+     "year": 1876,
+     "downloads": 2223
+    },
+    {
+     "source": "archive.org",
+     "id": "biblicalcommenta00keil",
+     "url": "https://archive.org/details/biblicalcommenta00keil",
+     "title": "Biblical commentary on the prophecies of Ezekiel...",
+     "creator": [
+      "Keil, Karl Friedrich, 1807-1888",
+      "Martin, James"
+     ],
+     "year": 1876,
+     "downloads": 1889
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalandexpl00dimogoog",
+     "url": "https://archive.org/details/criticalandexpl00dimogoog",
+     "title": "Critical and Explanatory Notes on Genesis, Exodus, Isaiah, Jeremiah, Ezekiel, Daniel, and the ...",
+     "creator": "Henry Dimock",
+     "year": 1804,
+     "downloads": 1851
+    },
+    {
+     "source": "archive.org",
+     "id": "ezekieldanielwit00cowl",
+     "url": "https://archive.org/details/ezekieldanielwit00cowl",
+     "title": "Ezekiel and Daniel : with notes, critical, explanatory, and practical, designed for both pastors and people",
+     "creator": "Cowles, Henry, 1803-1881",
+     "year": 1867,
+     "downloads": 1754
+    }
+   ]
+  },
+  {
+   "book": "Deuteronomy",
+   "readings_to_fill": 16,
+   "verses_with_no_voice": 959,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00drivuoft",
+     "url": "https://archive.org/details/criticalexegetic00drivuoft",
+     "title": "A critical and exegetical commentary on Deuteronomy",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914",
+     "year": 1896,
+     "downloads": 11488
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic1916driv",
+     "url": "https://archive.org/details/criticalexegetic1916driv",
+     "title": "A critical and exegetical commentary on Deuteronomy",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914. cn",
+     "year": 1916,
+     "downloads": 4063
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryuponfi03patruoft",
+     "url": "https://archive.org/details/commentaryuponfi03patruoft",
+     "title": "A commentary upon the fifth book of Moses, called Deuteronomy",
+     "creator": "Patrick, Simon, 1626-1707",
+     "year": 1704,
+     "downloads": 3362
+    },
+    {
+     "source": "archive.org",
+     "id": "homileticalcomme1887wolf",
+     "url": "https://archive.org/details/homileticalcomme1887wolf",
+     "title": "Homiletical commentary on the book of Deuteronomy : with critical and explanatory notes, indices, etc. etc",
+     "creator": "Wolfendale, James",
+     "year": 1887,
+     "downloads": 1922
+    },
+    {
+     "source": "archive.org",
+     "id": "deuteronomyjoshu05robi",
+     "url": "https://archive.org/details/deuteronomyjoshu05robi",
+     "title": "Deuteronomy and Joshua : introduction. Revised version with notes, map and index..",
+     "creator": "Robinson, H. Wheeler (Henry Wheeler), 1872-1945. ed",
+     "year": 1907,
+     "downloads": 1836
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonbook00jordrich",
+     "url": "https://archive.org/details/commentaryonbook00jordrich",
+     "title": "Commentary on the book of Deuteronomy",
+     "creator": "Jordan, William George, 1854-1939",
+     "year": 1911,
+     "downloads": 1673
+    },
+    {
+     "source": "archive.org",
+     "id": "deuteronomyjoshu00robiuoft",
+     "url": "https://archive.org/details/deuteronomyjoshu00robiuoft",
+     "title": "Deuteronomy and Joshua : introductions : revised version with notes, map and index",
+     "creator": "Robinson, H. Wheeler (Henry Wheeler), 1872-1945",
+     "year": 1900,
+     "downloads": 1620
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonbookofdeu02mack",
+     "url": "https://archive.org/details/notesonbookofdeu02mack",
+     "title": "Notes on the book of Deuteronomy",
+     "creator": "Mackintosh, Charles Henry, 1820-1896",
+     "year": 1880,
+     "downloads": 1586
+    },
+    {
+     "source": "archive.org",
+     "id": "deuteronomyandjo00robiuoft",
+     "url": "https://archive.org/details/deuteronomyandjo00robiuoft",
+     "title": "Deuteronomy and Joshua : introductions, revised version with notes, map and index",
+     "creator": "Robinson, H. Wheeler (Henry Wheeler), 1872-1945",
+     "year": 1907,
+     "downloads": 1486
+    },
+    {
+     "source": "archive.org",
+     "id": "mosaiceraserieso00gibs",
+     "url": "https://archive.org/details/mosaiceraserieso00gibs",
+     "title": "The Mosaic era : a series of lectures on Exodus, Leviticus, Numbers, and Deuteronomy",
+     "creator": "Gibson, John Monro, 1838-1921",
+     "year": 1881,
+     "downloads": 1146
+    },
+    {
+     "source": "archive.org",
+     "id": "holybibleaccordi01cook_0",
+     "url": "https://archive.org/details/holybibleaccordi01cook_0",
+     "title": "The Holy Bible according to the authorized version with an explanatory and critical commentary on Genesis through Deuteronomy",
+     "creator": "Cook, F. C",
+     "year": 1871,
+     "downloads": 1064
+    },
+    {
+     "source": "archive.org",
+     "id": "cihm_78245",
+     "url": "https://archive.org/details/cihm_78245",
+     "title": "Commentary on the book of deuteronomy [microform]",
+     "creator": "Jordan, W. G. (William George), 1852-1939",
+     "year": 1911,
+     "downloads": 969
+    },
+    {
+     "source": "archive.org",
+     "id": "homileticalcomm01wolfgoog",
+     "url": "https://archive.org/details/homileticalcomm01wolfgoog",
+     "title": "Homiletical commentary on the book of Deuteronomy: With Critical and Explanatory Notes, Indices ...",
+     "creator": "James Wolfendale",
+     "year": 1887,
+     "downloads": 926
+    },
+    {
+     "source": "archive.org",
+     "id": "cihm_35718",
+     "url": "https://archive.org/details/cihm_35718",
+     "title": "The Mosaic era [microform] : a series of lectures on Exodus, Leviticus, Numbers, and Deuteronomy",
+     "creator": "Gibson, John Monro, 1838-1921",
+     "year": 1881,
+     "downloads": 748
+    },
+    {
+     "source": "archive.org",
+     "id": "jstor-527551",
+     "url": "https://archive.org/details/jstor-527551",
+     "title": "A Commentary to Deuteronomy. Taken from the Four German Manuscripts Which Comprise the [unknown] of Gregory Abulfaraǵ Bar-Hebraeus",
+     "creator": "Kerber, George",
+     "year": 1897,
+     "downloads": 503
+    }
+   ]
+  },
+  {
+   "book": "1 Samuel",
+   "readings_to_fill": 23,
+   "verses_with_no_voice": 811,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "cu31924102776576",
+     "url": "https://archive.org/details/cu31924102776576",
+     "title": "The complete poetical works of Samuel Taylor Coleridge, including poems and versions of poems now published for the first time, ed. with textual and bibliographical notes",
+     "creator": [
+      "Coleridge, Samuel Taylor, 1772-1834",
+      "Coleridge, Ernest Hartley, 1846-1920",
+      "Wordsworth Collection"
+     ],
+     "year": 1912,
+     "downloads": 11319
+    },
+    {
+     "source": "archive.org",
+     "id": "essaysorcounsel00bacouoft",
+     "url": "https://archive.org/details/essaysorcounsel00bacouoft",
+     "title": "The essays; or,Counsels, civil and moral. Edited with introd. and illustrative notes by Samuel Harvey Reynolds",
+     "creator": [
+      "Bacon, Francis, 1561-1626",
+      "Reynolds, Samuel Harvey, 1831-1897"
+     ],
+     "year": 1890,
+     "downloads": 10773
+    },
+    {
+     "source": "archive.org",
+     "id": "weyburnwyborngen00weyb",
+     "url": "https://archive.org/details/weyburnwyborngen00weyb",
+     "title": "Weyburn-Wyborn genealogy : being a history and pedigree of Thomas Wyborn of Boston and Scituate, Massachusetts, and Samuel Weyburn of Pennsylvania, with notes on the origin of the family in England, and several branches in Kent County in particular",
+     "creator": "Weyburn, S. Fletcher (Samuel Fletcher), b. 1853",
+     "year": 1911,
+     "downloads": 8908
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewte00driv",
+     "url": "https://archive.org/details/notesonhebrewte00driv",
+     "title": "Notes on the Hebrew text of the books of Samuel. With an introd. on Hebrew palaeography and the ancient versions, and facsimiles of inscriptions",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914",
+     "year": 1890,
+     "downloads": 6932
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalsamuel09smituoft",
+     "url": "https://archive.org/details/criticalsamuel09smituoft",
+     "title": "A critical and exegetical commentary on the books of Samuel",
+     "creator": "Smith, Henry Preserved, 1847-1927",
+     "year": 1899,
+     "downloads": 6630
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonthehebrew00drivuoft",
+     "url": "https://archive.org/details/notesonthehebrew00drivuoft",
+     "title": "Notes on the Hebrew text and the topography of the Books of Samuel : with an introd. on Hebrew palaeography and the ancient versions and facsims. of inscriptions",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914",
+     "year": 1913,
+     "downloads": 6252
+    },
+    {
+     "source": "archive.org",
+     "id": "diarycorrespon02pepy",
+     "url": "https://archive.org/details/diarycorrespon02pepy",
+     "title": "Diary and correspondence of Samuel Pepys from his MS. cypher in the Pepsyian Library, with a life and notes by Richard Lord Braybrooke",
+     "creator": [
+      "Pepys, Samuel, 1633-1703",
+      "Braybrooke, Richard Griffin, Baron, 1783-1853",
+      "Bright, Mynors, 1818-1883"
+     ],
+     "year": 1885,
+     "downloads": 5791
+    },
+    {
+     "source": "archive.org",
+     "id": "NativeLifeArchive01",
+     "url": "https://archive.org/details/NativeLifeArchive01",
+     "title": "NATIVE LIFE IN TRAVANCORE by The REV. SAMUEL MATEER, F.L.S. along with Commentary by VED from VICTORIA INSTITUTIONS",
+     "creator": "The REV. SAMUEL MATEER, F.L.S.",
+     "year": 1883,
+     "downloads": 5380
+    },
+    {
+     "source": "archive.org",
+     "id": "playsofwilliamsh04shakuoft",
+     "url": "https://archive.org/details/playsofwilliamsh04shakuoft",
+     "title": "The plays of William Shakespeare in twenty-one volumes, with the corrections and illus. of various commentators, to which are added notes by Samuel Johnson and George Steevens, rev. and augm. by Isaac Reed, with a glossarial index",
+     "creator": [
+      "Shakespeare, William, 1564-1616",
+      "Reed, Isaac, 1742-1807",
+      "Johnson, Samuel, 1709-1784",
+      "Steevens, George, 1736-1800"
+     ],
+     "year": 1813,
+     "downloads": 5362
+    },
+    {
+     "source": "archive.org",
+     "id": "journalsofrevtho00lcsmit",
+     "url": "https://archive.org/details/journalsofrevtho00lcsmit",
+     "title": "Journals of the Rev. Thomas Smith, and the Rev. Samuel Deane, pastors of the First church in Portland: with notes and biographical notices: and a Summary history of Portland",
+     "creator": [
+      "Smith, Thomas, 1702-1795",
+      "Deane, Samuel, 1733-1814",
+      "Freeman, Samuel, 1743-1831",
+      "Willis, William, 1794-1870"
+     ],
+     "year": 1849,
+     "downloads": 4955
+    },
+    {
+     "source": "archive.org",
+     "id": "lifesamueljohns07boswgoog",
+     "url": "https://archive.org/details/lifesamueljohns07boswgoog",
+     "title": "The life of Samuel Johnson. With copious notes by Malone",
+     "creator": "James Boswell",
+     "year": 1827,
+     "downloads": 3717
+    },
+    {
+     "source": "archive.org",
+     "id": "biblicalcomment00keiluoft",
+     "url": "https://archive.org/details/biblicalcomment00keiluoft",
+     "title": "Biblical commentary on the books of Samuel",
+     "creator": [
+      "Keil, Karl Friedrich, 1807-1888",
+      "Delitzsch, Franz, 1813-1890"
+     ],
+     "year": 1880,
+     "downloads": 3541
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewte02drivgoog",
+     "url": "https://archive.org/details/notesonhebrewte02drivgoog",
+     "title": "Notes on the Hebrew Text of the Books of Samuel: With an Introduction on ...",
+     "creator": "Samuel Rolles Driver",
+     "year": 1890,
+     "downloads": 3521
+    },
+    {
+     "source": "archive.org",
+     "id": "tabletalkeditedw00selduoft",
+     "url": "https://archive.org/details/tabletalkeditedw00selduoft",
+     "title": "Table talk. Edited with an introd. and notes by Samuel Harvey Reynolds",
+     "creator": [
+      "Selden, John, 1584-1654",
+      "Reynolds, Samuel Harvey, 1831-1897"
+     ],
+     "year": 1892,
+     "downloads": 3369
+    },
+    {
+     "source": "archive.org",
+     "id": "playswilliamsha42shakgoog",
+     "url": "https://archive.org/details/playswilliamsha42shakgoog",
+     "title": "The plays of William Shakspeare. In fifteen volumes. With the corrections and illustrations of various commentators. To which are added, notes by Samuel Johnson and George Steevens. The fourth edition. Revised and augmented (with a glossarial index) by the editor of Dodsley's collection of old plays",
+     "creator": "Shakespeare, William, 1564-1616",
+     "year": 1793,
+     "downloads": 3286
+    }
+   ]
+  },
+  {
+   "book": "1 Kings",
+   "readings_to_fill": 13,
+   "verses_with_no_voice": 817,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "ruskinssesamelil00rusk",
+     "url": "https://archive.org/details/ruskinssesamelil00rusk",
+     "title": "Ruskin's Sesame and lilies; three lectures: 1. Of kings' treasuries, 2. Of queens' gardens, 3. The mystery of life",
+     "creator": [
+      "Ruskin, John, 1819-1900",
+      "Rounds, Charles Ralph, 1877- ed"
+     ],
+     "year": 1916,
+     "downloads": 6536
+    },
+    {
+     "source": "archive.org",
+     "id": "annalsofreignsof00lawruoft",
+     "url": "https://archive.org/details/annalsofreignsof00lawruoft",
+     "title": "Annals of the reigns of Malcolm and William, kings of Scotland, 1153-1214 : collected, with notes and an index",
+     "creator": "Lawrie, Archibald Campbell, 1837-1914",
+     "year": 1910,
+     "downloads": 6492
+    },
+    {
+     "source": "archive.org",
+     "id": "twelfthpartofrep00coke",
+     "url": "https://archive.org/details/twelfthpartofrep00coke",
+     "title": "The twelfth part of the reports of Sr. Edward Coke, Kt. : of divers resolutions and judgments given upon solemn arguments, and with great deliberation and conference with the learned judges in cases of law, the most of them very famous, being of the kings especial reference, from the council table, concerning the prerogative; as for the digging of salt-peter, forfeitures, forests, proclamations, etc. And the jurisdictions of the admiralty, common pleas, star-chamber, high commission, court of wards, chancery, etc. And expositions and resolutions concerning authories, both ecclesiastical and civil, within this realm. Also the forms and proceedings of parliaments, both in England, and Ireland: with an exposition of Poynings law",
+     "creator": [
+      "Coke, Edward, Sir, 1552-1634",
+      "Assigns of Richard and Edward Atkins, printer",
+      "John Adams Library (Boston Public Library) BRL",
+      "Twyford, Henry, bookseller",
+      "Bassett, Thomas, bookseller, bookseller",
+      "Adams, John, 1735-1826, former owner"
+     ],
+     "year": 1677,
+     "downloads": 5738
+    },
+    {
+     "source": "archive.org",
+     "id": "acollectionallw00nichgoog",
+     "url": "https://archive.org/details/acollectionallw00nichgoog",
+     "title": "A collection of all the wills, now known to be extant, of the kings and queens of England, princes and princesses of Wales, and every branch of the blood royal, from the reign of William the Conqueror, to that of Henry the Seventh exclusive : with explanatory notes and a glossary",
+     "creator": [
+      "Nichols, John, 1745-1826",
+      "Gough, Richard, 1735-1809",
+      "Pre-1801 Imprint Collection (Library of Congress) DLC"
+     ],
+     "year": 1780,
+     "downloads": 5542
+    },
+    {
+     "source": "archive.org",
+     "id": "collectionofallw00nichiala",
+     "url": "https://archive.org/details/collectionofallw00nichiala",
+     "title": "A collection of all the wills, now known to be extant, of the kings and queens of England, princes and princesses of Wales, and every branch of the blood royal, from the reign of William the Conqueror to that of Henry the Seventh exclusive : with explanatory notes, and a glossary",
+     "creator": [
+      "Nichols, John, 1745-1826",
+      "Gough, Richard, 1735-1809"
+     ],
+     "year": 1780,
+     "downloads": 5519
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewtex00burnuoft",
+     "url": "https://archive.org/details/notesonhebrewtex00burnuoft",
+     "title": "Notes on the Hebrew text of the Books of Kings",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1903,
+     "downloads": 5017
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewte00burn",
+     "url": "https://archive.org/details/notesonhebrewte00burn",
+     "title": "Notes on the Hebrew text of the books of Kings, with an introduction and appendix",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1803,
+     "downloads": 4891
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonthehebrew00burnuoft",
+     "url": "https://archive.org/details/notesonthehebrew00burnuoft",
+     "title": "Notes on the Hebrew text of the Books of kings : with an introduction and appendix",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1903,
+     "downloads": 4859
+    },
+    {
+     "source": "archive.org",
+     "id": "journeyintovario01penn",
+     "url": "https://archive.org/details/journeyintovario01penn",
+     "title": "A journey into various parts of Europe, and a residence in them during the years 1818, 1819, 1820, and 1821 : with notes, historical and classical : and memoirs of the grand dukes of the House of Medici, of the dynasties of the kings of Naples, and of the dukes of Milan",
+     "creator": "Pennington, Thomas",
+     "year": 1825,
+     "downloads": 4745
+    },
+    {
+     "source": "archive.org",
+     "id": "towbooksking00patruoft",
+     "url": "https://archive.org/details/towbooksking00patruoft",
+     "title": "A commentary upon the two Books of Kings",
+     "creator": [
+      "Patrick, Simon, 1626-1707",
+      "Blackie & Son (association)"
+     ],
+     "year": 1705,
+     "downloads": 3076
+    },
+    {
+     "source": "archive.org",
+     "id": "antiquitatescelt00john",
+     "url": "https://archive.org/details/antiquitatescelt00john",
+     "title": "Antiquitates Celto-Normannicae : containing the Chronicle of Man and the isles, abridged by Camden, and now first published, complete, from the original ms. in the British Musaeum : with an English translation, and notes : to which are added extracts from the Annals of Ulster, and Sir J. Ware's Antiquities of Ireland, British topography by Ptolemy, Richard of Cirencester, the geographer of Ravenna, and Andrew bishop of Cathness : together with accurate catalogues of the Pictish and Scottish kings",
+     "creator": [
+      "Johnstone, James, d. 1798",
+      "Stein, A. F. (August Friderich), fl. 1765-1778"
+     ],
+     "year": 1786,
+     "downloads": 2924
+    },
+    {
+     "source": "archive.org",
+     "id": "historyofkeouaka00prat",
+     "url": "https://archive.org/details/historyofkeouaka00prat",
+     "title": "History of Keoua Kalanikupuapa-i-kalani-nui, father of Hawaii kings, and his descendants, with notes on Kamehameha I, first king of all Hawaii",
+     "creator": "Pratt, Elizabeth Kekaaniauokalani",
+     "year": 1920,
+     "downloads": 2733
+    },
+    {
+     "source": "archive.org",
+     "id": "journeyintovario02pennuoft",
+     "url": "https://archive.org/details/journeyintovario02pennuoft",
+     "title": "A journey into various parts of Europe; and a residence in them during the years 1818, 1819, 1820, and 1821; with notes, historical and classical; and memoirs of the grand dukes of the House of Medici; of the dynasties of the kings of Naples; and of the dukes of Milan",
+     "creator": "Pennington, Thomas",
+     "year": 1825,
+     "downloads": 2709
+    },
+    {
+     "source": "archive.org",
+     "id": "baziliologiaboo00levi",
+     "url": "https://archive.org/details/baziliologiaboo00levi",
+     "title": "Baziliologia, a booke of kings; notes on a rare series of engraved English royal portraits from William the Conqueror to James I",
+     "creator": [
+      "Levis, Howard Coppuck",
+      "Grolier Club"
+     ],
+     "year": 1913,
+     "downloads": 2664
+    },
+    {
+     "source": "archive.org",
+     "id": "lettersofkingsof02halluoft",
+     "url": "https://archive.org/details/lettersofkingsof02halluoft",
+     "title": "Letters of the Kings of England, now first collected from Royal Archives, and other authentic sources, private as well as public : Edited, with an historical introd. and notes by James Orchard Halliwell",
+     "creator": "Halliwell-Phillipps, J. O. (James Orchard), 1820-1889",
+     "year": 1848,
+     "downloads": 2521
+    }
+   ]
+  },
+  {
+   "book": "2 Samuel",
+   "readings_to_fill": 18,
+   "verses_with_no_voice": 695,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "cu31924102776576",
+     "url": "https://archive.org/details/cu31924102776576",
+     "title": "The complete poetical works of Samuel Taylor Coleridge, including poems and versions of poems now published for the first time, ed. with textual and bibliographical notes",
+     "creator": [
+      "Coleridge, Samuel Taylor, 1772-1834",
+      "Coleridge, Ernest Hartley, 1846-1920",
+      "Wordsworth Collection"
+     ],
+     "year": 1912,
+     "downloads": 11319
+    },
+    {
+     "source": "archive.org",
+     "id": "essaysorcounsel00bacouoft",
+     "url": "https://archive.org/details/essaysorcounsel00bacouoft",
+     "title": "The essays; or,Counsels, civil and moral. Edited with introd. and illustrative notes by Samuel Harvey Reynolds",
+     "creator": [
+      "Bacon, Francis, 1561-1626",
+      "Reynolds, Samuel Harvey, 1831-1897"
+     ],
+     "year": 1890,
+     "downloads": 10773
+    },
+    {
+     "source": "archive.org",
+     "id": "weyburnwyborngen00weyb",
+     "url": "https://archive.org/details/weyburnwyborngen00weyb",
+     "title": "Weyburn-Wyborn genealogy : being a history and pedigree of Thomas Wyborn of Boston and Scituate, Massachusetts, and Samuel Weyburn of Pennsylvania, with notes on the origin of the family in England, and several branches in Kent County in particular",
+     "creator": "Weyburn, S. Fletcher (Samuel Fletcher), b. 1853",
+     "year": 1911,
+     "downloads": 8908
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewte00driv",
+     "url": "https://archive.org/details/notesonhebrewte00driv",
+     "title": "Notes on the Hebrew text of the books of Samuel. With an introd. on Hebrew palaeography and the ancient versions, and facsimiles of inscriptions",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914",
+     "year": 1890,
+     "downloads": 6932
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalsamuel09smituoft",
+     "url": "https://archive.org/details/criticalsamuel09smituoft",
+     "title": "A critical and exegetical commentary on the books of Samuel",
+     "creator": "Smith, Henry Preserved, 1847-1927",
+     "year": 1899,
+     "downloads": 6630
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonthehebrew00drivuoft",
+     "url": "https://archive.org/details/notesonthehebrew00drivuoft",
+     "title": "Notes on the Hebrew text and the topography of the Books of Samuel : with an introd. on Hebrew palaeography and the ancient versions and facsims. of inscriptions",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914",
+     "year": 1913,
+     "downloads": 6252
+    },
+    {
+     "source": "archive.org",
+     "id": "diarycorrespon02pepy",
+     "url": "https://archive.org/details/diarycorrespon02pepy",
+     "title": "Diary and correspondence of Samuel Pepys from his MS. cypher in the Pepsyian Library, with a life and notes by Richard Lord Braybrooke",
+     "creator": [
+      "Pepys, Samuel, 1633-1703",
+      "Braybrooke, Richard Griffin, Baron, 1783-1853",
+      "Bright, Mynors, 1818-1883"
+     ],
+     "year": 1885,
+     "downloads": 5791
+    },
+    {
+     "source": "archive.org",
+     "id": "NativeLifeArchive01",
+     "url": "https://archive.org/details/NativeLifeArchive01",
+     "title": "NATIVE LIFE IN TRAVANCORE by The REV. SAMUEL MATEER, F.L.S. along with Commentary by VED from VICTORIA INSTITUTIONS",
+     "creator": "The REV. SAMUEL MATEER, F.L.S.",
+     "year": 1883,
+     "downloads": 5380
+    },
+    {
+     "source": "archive.org",
+     "id": "playsofwilliamsh04shakuoft",
+     "url": "https://archive.org/details/playsofwilliamsh04shakuoft",
+     "title": "The plays of William Shakespeare in twenty-one volumes, with the corrections and illus. of various commentators, to which are added notes by Samuel Johnson and George Steevens, rev. and augm. by Isaac Reed, with a glossarial index",
+     "creator": [
+      "Shakespeare, William, 1564-1616",
+      "Reed, Isaac, 1742-1807",
+      "Johnson, Samuel, 1709-1784",
+      "Steevens, George, 1736-1800"
+     ],
+     "year": 1813,
+     "downloads": 5362
+    },
+    {
+     "source": "archive.org",
+     "id": "journalsofrevtho00lcsmit",
+     "url": "https://archive.org/details/journalsofrevtho00lcsmit",
+     "title": "Journals of the Rev. Thomas Smith, and the Rev. Samuel Deane, pastors of the First church in Portland: with notes and biographical notices: and a Summary history of Portland",
+     "creator": [
+      "Smith, Thomas, 1702-1795",
+      "Deane, Samuel, 1733-1814",
+      "Freeman, Samuel, 1743-1831",
+      "Willis, William, 1794-1870"
+     ],
+     "year": 1849,
+     "downloads": 4955
+    },
+    {
+     "source": "archive.org",
+     "id": "lifesamueljohns07boswgoog",
+     "url": "https://archive.org/details/lifesamueljohns07boswgoog",
+     "title": "The life of Samuel Johnson. With copious notes by Malone",
+     "creator": "James Boswell",
+     "year": 1827,
+     "downloads": 3717
+    },
+    {
+     "source": "archive.org",
+     "id": "biblicalcomment00keiluoft",
+     "url": "https://archive.org/details/biblicalcomment00keiluoft",
+     "title": "Biblical commentary on the books of Samuel",
+     "creator": [
+      "Keil, Karl Friedrich, 1807-1888",
+      "Delitzsch, Franz, 1813-1890"
+     ],
+     "year": 1880,
+     "downloads": 3541
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewte02drivgoog",
+     "url": "https://archive.org/details/notesonhebrewte02drivgoog",
+     "title": "Notes on the Hebrew Text of the Books of Samuel: With an Introduction on ...",
+     "creator": "Samuel Rolles Driver",
+     "year": 1890,
+     "downloads": 3521
+    },
+    {
+     "source": "archive.org",
+     "id": "tabletalkeditedw00selduoft",
+     "url": "https://archive.org/details/tabletalkeditedw00selduoft",
+     "title": "Table talk. Edited with an introd. and notes by Samuel Harvey Reynolds",
+     "creator": [
+      "Selden, John, 1584-1654",
+      "Reynolds, Samuel Harvey, 1831-1897"
+     ],
+     "year": 1892,
+     "downloads": 3369
+    },
+    {
+     "source": "archive.org",
+     "id": "playswilliamsha42shakgoog",
+     "url": "https://archive.org/details/playswilliamsha42shakgoog",
+     "title": "The plays of William Shakspeare. In fifteen volumes. With the corrections and illustrations of various commentators. To which are added, notes by Samuel Johnson and George Steevens. The fourth edition. Revised and augmented (with a glossarial index) by the editor of Dodsley's collection of old plays",
+     "creator": "Shakespeare, William, 1564-1616",
+     "year": 1793,
+     "downloads": 3286
+    }
+   ]
+  },
+  {
+   "book": "Leviticus",
+   "readings_to_fill": 1,
+   "verses_with_no_voice": 859,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "acommentaryonbo00bonagoog",
+     "url": "https://archive.org/details/acommentaryonbo00bonagoog",
+     "title": "A commentary on the book of Leviticus : expository and practical : with critical notes",
+     "creator": "Bonar, Andrew A. (Andrew Alexander), 1810-1892",
+     "year": 1853,
+     "downloads": 5748
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00murprich",
+     "url": "https://archive.org/details/criticalexegetic00murprich",
+     "title": "A critical and exegetical commentary on the book of Leviticus with a new translation",
+     "creator": "Murphy, James Gracey, 1808-1896",
+     "year": 1872,
+     "downloads": 4343
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofleviticusi00chapuoft",
+     "url": "https://archive.org/details/bookofleviticusi00chapuoft",
+     "title": "The Book of Leviticus, in the Revised Version; with introduction and notes",
+     "creator": [
+      "Chapman, Arthur Thomas, d. 1913",
+      "Streane, Annesley William, 1845-1915"
+     ],
+     "year": 1914,
+     "downloads": 3707
+    },
+    {
+     "source": "archive.org",
+     "id": "gospelinleviticu00seis",
+     "url": "https://archive.org/details/gospelinleviticu00seis",
+     "title": "The gospel in Leviticus; or, an exposition of the Hebrew ritual",
+     "creator": "Seiss, Joseph Augustus, 1823-1904",
+     "year": 1860,
+     "downloads": 3508
+    },
+    {
+     "source": "archive.org",
+     "id": "mosesthirdbook00patruoft",
+     "url": "https://archive.org/details/mosesthirdbook00patruoft",
+     "title": "A commentary upon the third book of Moses, called Leviticus",
+     "creator": "Patrick, Simon, 1626-1707",
+     "year": 1704,
+     "downloads": 2927
+    },
+    {
+     "source": "archive.org",
+     "id": "notesleviticus00bushuoft",
+     "url": "https://archive.org/details/notesleviticus00bushuoft",
+     "title": "Notes critical and practical on the book of Leviticus. Designed as a general help to Biblical reading and instruction",
+     "creator": "Bush, George, 1796-1859",
+     "year": 1842,
+     "downloads": 2590
+    },
+    {
+     "source": "archive.org",
+     "id": "historicalcritic02kali",
+     "url": "https://archive.org/details/historicalcritic02kali",
+     "title": "A historical and critical commentary on the Old Testament : with a new translation, Leviticus",
+     "creator": "Kalisch, Marcus Moritz, 1828-1885",
+     "year": 1867,
+     "downloads": 2571
+    },
+    {
+     "source": "archive.org",
+     "id": "preacherscomment1885harv",
+     "url": "https://archive.org/details/preacherscomment1885harv",
+     "title": "The preacher's commentary on the book of Leviticus : containing suggestive readings, homiletics [and] illustrations",
+     "creator": [
+      "Harvey-Jellie, Wallace R",
+      "Brown, Frederick W"
+     ],
+     "year": 1885,
+     "downloads": 2233
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalex00murp",
+     "url": "https://archive.org/details/criticalex00murp",
+     "title": "A critical and exegetical commentary on the book of Leviticus",
+     "creator": "Murphy, James G. (James Gracey), 1808-1896, ed",
+     "year": 1872,
+     "downloads": 1676
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalleviticus00murp",
+     "url": "https://archive.org/details/criticalleviticus00murp",
+     "title": "A critical and exegetical commentary on the Book of Leviticus : with a new translation",
+     "creator": "Murphy, James G",
+     "year": 1874,
+     "downloads": 1582
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalleviticus1852bush",
+     "url": "https://archive.org/details/notescriticalleviticus1852bush",
+     "title": "Notes critical and practical on the book of Leviticus : Designed as a general help to Biblical reading and instruction",
+     "creator": "Bush, George, 1796-1859",
+     "year": 1852,
+     "downloads": 1555
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonbookoflev00mack",
+     "url": "https://archive.org/details/notesonbookoflev00mack",
+     "title": "Notes on the Book of Leviticus",
+     "creator": "Mackintosh, Charles Henry, 1820-1896",
+     "year": 1861,
+     "downloads": 1551
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonbook00bonaiala",
+     "url": "https://archive.org/details/commentaryonbook00bonaiala",
+     "title": "A commentary on the book of Leviticus, expository and practical : with critical notes",
+     "creator": "Bonar, Andrew A. (Andrew Alexander), 1810-1892",
+     "year": 1856,
+     "downloads": 1524
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonbookoflev01mack",
+     "url": "https://archive.org/details/notesonbookoflev01mack",
+     "title": "Notes on the book of Leviticus..",
+     "creator": "[Mackintosh, Charles Henry] 1820-1896. [from old catalog]",
+     "year": 1878,
+     "downloads": 1436
+    },
+    {
+     "source": "archive.org",
+     "id": "leviticusorthird22gard",
+     "url": "https://archive.org/details/leviticusorthird22gard",
+     "title": "Leviticus : or, the third book of Moses in which is incorporated a translation of the greater part of the German commentary on Leviticus",
+     "creator": [
+      "Gardiner, Frederic, 1822-1889",
+      "Lange, Johann Peter, 1802-1884"
+     ],
+     "year": 1876,
+     "downloads": 1393
+    }
+   ]
+  },
+  {
+   "book": "2 Kings",
+   "readings_to_fill": 7,
+   "verses_with_no_voice": 719,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "ruskinssesamelil00rusk",
+     "url": "https://archive.org/details/ruskinssesamelil00rusk",
+     "title": "Ruskin's Sesame and lilies; three lectures: 1. Of kings' treasuries, 2. Of queens' gardens, 3. The mystery of life",
+     "creator": [
+      "Ruskin, John, 1819-1900",
+      "Rounds, Charles Ralph, 1877- ed"
+     ],
+     "year": 1916,
+     "downloads": 6536
+    },
+    {
+     "source": "archive.org",
+     "id": "annalsofreignsof00lawruoft",
+     "url": "https://archive.org/details/annalsofreignsof00lawruoft",
+     "title": "Annals of the reigns of Malcolm and William, kings of Scotland, 1153-1214 : collected, with notes and an index",
+     "creator": "Lawrie, Archibald Campbell, 1837-1914",
+     "year": 1910,
+     "downloads": 6492
+    },
+    {
+     "source": "archive.org",
+     "id": "twelfthpartofrep00coke",
+     "url": "https://archive.org/details/twelfthpartofrep00coke",
+     "title": "The twelfth part of the reports of Sr. Edward Coke, Kt. : of divers resolutions and judgments given upon solemn arguments, and with great deliberation and conference with the learned judges in cases of law, the most of them very famous, being of the kings especial reference, from the council table, concerning the prerogative; as for the digging of salt-peter, forfeitures, forests, proclamations, etc. And the jurisdictions of the admiralty, common pleas, star-chamber, high commission, court of wards, chancery, etc. And expositions and resolutions concerning authories, both ecclesiastical and civil, within this realm. Also the forms and proceedings of parliaments, both in England, and Ireland: with an exposition of Poynings law",
+     "creator": [
+      "Coke, Edward, Sir, 1552-1634",
+      "Assigns of Richard and Edward Atkins, printer",
+      "John Adams Library (Boston Public Library) BRL",
+      "Twyford, Henry, bookseller",
+      "Bassett, Thomas, bookseller, bookseller",
+      "Adams, John, 1735-1826, former owner"
+     ],
+     "year": 1677,
+     "downloads": 5738
+    },
+    {
+     "source": "archive.org",
+     "id": "acollectionallw00nichgoog",
+     "url": "https://archive.org/details/acollectionallw00nichgoog",
+     "title": "A collection of all the wills, now known to be extant, of the kings and queens of England, princes and princesses of Wales, and every branch of the blood royal, from the reign of William the Conqueror, to that of Henry the Seventh exclusive : with explanatory notes and a glossary",
+     "creator": [
+      "Nichols, John, 1745-1826",
+      "Gough, Richard, 1735-1809",
+      "Pre-1801 Imprint Collection (Library of Congress) DLC"
+     ],
+     "year": 1780,
+     "downloads": 5542
+    },
+    {
+     "source": "archive.org",
+     "id": "collectionofallw00nichiala",
+     "url": "https://archive.org/details/collectionofallw00nichiala",
+     "title": "A collection of all the wills, now known to be extant, of the kings and queens of England, princes and princesses of Wales, and every branch of the blood royal, from the reign of William the Conqueror to that of Henry the Seventh exclusive : with explanatory notes, and a glossary",
+     "creator": [
+      "Nichols, John, 1745-1826",
+      "Gough, Richard, 1735-1809"
+     ],
+     "year": 1780,
+     "downloads": 5519
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewtex00burnuoft",
+     "url": "https://archive.org/details/notesonhebrewtex00burnuoft",
+     "title": "Notes on the Hebrew text of the Books of Kings",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1903,
+     "downloads": 5017
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonhebrewte00burn",
+     "url": "https://archive.org/details/notesonhebrewte00burn",
+     "title": "Notes on the Hebrew text of the books of Kings, with an introduction and appendix",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1803,
+     "downloads": 4891
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonthehebrew00burnuoft",
+     "url": "https://archive.org/details/notesonthehebrew00burnuoft",
+     "title": "Notes on the Hebrew text of the Books of kings : with an introduction and appendix",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1903,
+     "downloads": 4859
+    },
+    {
+     "source": "archive.org",
+     "id": "journeyintovario01penn",
+     "url": "https://archive.org/details/journeyintovario01penn",
+     "title": "A journey into various parts of Europe, and a residence in them during the years 1818, 1819, 1820, and 1821 : with notes, historical and classical : and memoirs of the grand dukes of the House of Medici, of the dynasties of the kings of Naples, and of the dukes of Milan",
+     "creator": "Pennington, Thomas",
+     "year": 1825,
+     "downloads": 4745
+    },
+    {
+     "source": "archive.org",
+     "id": "towbooksking00patruoft",
+     "url": "https://archive.org/details/towbooksking00patruoft",
+     "title": "A commentary upon the two Books of Kings",
+     "creator": [
+      "Patrick, Simon, 1626-1707",
+      "Blackie & Son (association)"
+     ],
+     "year": 1705,
+     "downloads": 3076
+    },
+    {
+     "source": "archive.org",
+     "id": "antiquitatescelt00john",
+     "url": "https://archive.org/details/antiquitatescelt00john",
+     "title": "Antiquitates Celto-Normannicae : containing the Chronicle of Man and the isles, abridged by Camden, and now first published, complete, from the original ms. in the British Musaeum : with an English translation, and notes : to which are added extracts from the Annals of Ulster, and Sir J. Ware's Antiquities of Ireland, British topography by Ptolemy, Richard of Cirencester, the geographer of Ravenna, and Andrew bishop of Cathness : together with accurate catalogues of the Pictish and Scottish kings",
+     "creator": [
+      "Johnstone, James, d. 1798",
+      "Stein, A. F. (August Friderich), fl. 1765-1778"
+     ],
+     "year": 1786,
+     "downloads": 2924
+    },
+    {
+     "source": "archive.org",
+     "id": "historyofkeouaka00prat",
+     "url": "https://archive.org/details/historyofkeouaka00prat",
+     "title": "History of Keoua Kalanikupuapa-i-kalani-nui, father of Hawaii kings, and his descendants, with notes on Kamehameha I, first king of all Hawaii",
+     "creator": "Pratt, Elizabeth Kekaaniauokalani",
+     "year": 1920,
+     "downloads": 2733
+    },
+    {
+     "source": "archive.org",
+     "id": "journeyintovario02pennuoft",
+     "url": "https://archive.org/details/journeyintovario02pennuoft",
+     "title": "A journey into various parts of Europe; and a residence in them during the years 1818, 1819, 1820, and 1821; with notes, historical and classical; and memoirs of the grand dukes of the House of Medici; of the dynasties of the kings of Naples; and of the dukes of Milan",
+     "creator": "Pennington, Thomas",
+     "year": 1825,
+     "downloads": 2709
+    },
+    {
+     "source": "archive.org",
+     "id": "baziliologiaboo00levi",
+     "url": "https://archive.org/details/baziliologiaboo00levi",
+     "title": "Baziliologia, a booke of kings; notes on a rare series of engraved English royal portraits from William the Conqueror to James I",
+     "creator": [
+      "Levis, Howard Coppuck",
+      "Grolier Club"
+     ],
+     "year": 1913,
+     "downloads": 2664
+    },
+    {
+     "source": "archive.org",
+     "id": "lettersofkingsof02halluoft",
+     "url": "https://archive.org/details/lettersofkingsof02halluoft",
+     "title": "Letters of the Kings of England, now first collected from Royal Archives, and other authentic sources, private as well as public : Edited, with an historical introd. and notes by James Orchard Halliwell",
+     "creator": "Halliwell-Phillipps, J. O. (James Orchard), 1820-1889",
+     "year": 1848,
+     "downloads": 2521
+    }
+   ]
+  },
+  {
+   "book": "Judges",
+   "readings_to_fill": 1,
+   "verses_with_no_voice": 618,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "bookofjudgeswith00burn",
+     "url": "https://archive.org/details/bookofjudgeswith00burn",
+     "title": "The book of Judges with introduction and notes",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1920,
+     "downloads": 11864
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00mooruoft",
+     "url": "https://archive.org/details/criticalexegetic00mooruoft",
+     "title": "A critical and exegetical commentary on Judges",
+     "creator": "Moore, George Foot, 1851-1931",
+     "year": 1918,
+     "downloads": 7539
+    },
+    {
+     "source": "archive.org",
+     "id": "twelfthpartofrep00coke",
+     "url": "https://archive.org/details/twelfthpartofrep00coke",
+     "title": "The twelfth part of the reports of Sr. Edward Coke, Kt. : of divers resolutions and judgments given upon solemn arguments, and with great deliberation and conference with the learned judges in cases of law, the most of them very famous, being of the kings especial reference, from the council table, concerning the prerogative; as for the digging of salt-peter, forfeitures, forests, proclamations, etc. And the jurisdictions of the admiralty, common pleas, star-chamber, high commission, court of wards, chancery, etc. And expositions and resolutions concerning authories, both ecclesiastical and civil, within this realm. Also the forms and proceedings of parliaments, both in England, and Ireland: with an exposition of Poynings law",
+     "creator": [
+      "Coke, Edward, Sir, 1552-1634",
+      "Assigns of Richard and Edward Atkins, printer",
+      "John Adams Library (Boston Public Library) BRL",
+      "Twyford, Henry, bookseller",
+      "Bassett, Thomas, bookseller, bookseller",
+      "Adams, John, 1735-1826, former owner"
+     ],
+     "year": 1677,
+     "downloads": 5738
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924029286072",
+     "url": "https://archive.org/details/cu31924029286072",
+     "title": "The book of Judges : with introduction and notes",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1918,
+     "downloads": 4077
+    },
+    {
+     "source": "archive.org",
+     "id": "homileticalcomme00mill",
+     "url": "https://archive.org/details/homileticalcomme00mill",
+     "title": "A homiletical commentary on the book of Judges : with critical and explanatory notes, etc",
+     "creator": "Millar, J.P",
+     "year": 1889,
+     "downloads": 4010
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924021688696",
+     "url": "https://archive.org/details/cu31924021688696",
+     "title": "The dictionary of legal quotations : or, Selected dicta of English chancellors and judges from the earliest periods to the present time : extracted mainly from reported decisions, and embracing many epigrams and quaint sayings : with explanatory notes and references",
+     "creator": "Norton-Kyshe, James William",
+     "year": 1904,
+     "downloads": 3746
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofjudgesinre00cookuoft",
+     "url": "https://archive.org/details/bookofjudgesinre00cookuoft",
+     "title": "The book of Judges in the revised version : with introd. and notes",
+     "creator": "Cooke, George Albert, 1865-",
+     "year": 1913,
+     "downloads": 3648
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofjudgeswit1902lias",
+     "url": "https://archive.org/details/bookofjudgeswit1902lias",
+     "title": "The Book of Judges; with map, notes and introduction",
+     "creator": "Lias, J. J. (John James), 1834-1923. ed",
+     "year": 1902,
+     "downloads": 3147
+    },
+    {
+     "source": "archive.org",
+     "id": "acriticalandexp00fausgoog",
+     "url": "https://archive.org/details/acriticalandexp00fausgoog",
+     "title": "A critical and expository commentary on the book of Judges",
+     "creator": "Andrew Robert Fausset",
+     "year": 1885,
+     "downloads": 3032
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofjudgeswit00burn",
+     "url": "https://archive.org/details/bookofjudgeswit00burn",
+     "title": "The Book of Judges, with introduction and notes",
+     "creator": "Burney, C. F. (Charles Fox), 1868-1925",
+     "year": 1920,
+     "downloads": 2301
+    },
+    {
+     "source": "archive.org",
+     "id": "formsprecedentsb00cowduoft",
+     "url": "https://archive.org/details/formsprecedentsb00cowduoft",
+     "title": "Forms and precedents, being legal forms and precedents for court proceedings and business transactions for the use of judges, lawyers, clerks, conveyancers, notaries and men of affairs, with notes ..",
+     "creator": "Cowdery, Jabez Franklin, 1834-1914",
+     "year": 1895,
+     "downloads": 2185
+    },
+    {
+     "source": "archive.org",
+     "id": "englishmunicipal00vine",
+     "url": "https://archive.org/details/englishmunicipal00vine",
+     "title": "The English municipal code: being the Municipal corporations act, 1882 (45 & 46 Victoria, chapter 50); with historical introduction, notes, comments, and references; the general orders of the judges under the Corrupt practices (municipal elections) act, and also under this act; a statistical appendix, and a comprehensive index",
+     "creator": [
+      "Vine, John Richard Somers, Sir, 1847-1929",
+      "Great Britain. Laws, statutes, etc"
+     ],
+     "year": 1888,
+     "downloads": 2029
+    },
+    {
+     "source": "archive.org",
+     "id": "comnbo00patr",
+     "url": "https://archive.org/details/comnbo00patr",
+     "title": "A commentary upon the Books of Joshua, Judges and Ruth",
+     "creator": "Patrick, Simon, 1626-1707",
+     "year": 1702,
+     "downloads": 1948
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalan13bushgoog",
+     "url": "https://archive.org/details/notescriticalan13bushgoog",
+     "title": "Notes, critical and practical, on the book of Judges: designed as a general help to Biblical reading and instruction",
+     "creator": "Bush, George, 1796-1859, ed",
+     "year": 1852,
+     "downloads": 1821
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalpra1852bu",
+     "url": "https://archive.org/details/notescriticalpra1852bu",
+     "title": "Notes, critical and practical, on the book of Judges : designed as a general help to Biblical reading and instruction",
+     "creator": "Bush, George, 1796-1859",
+     "year": 1852,
+     "downloads": 1773
+    }
+   ]
+  },
+  {
+   "book": "Daniel",
+   "readings_to_fill": 5,
+   "verses_with_no_voice": 357,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "descendantsofgeo01abbo",
+     "url": "https://archive.org/details/descendantsofgeo01abbo",
+     "title": "Descendants of George Abbott, of Rowley, Mass., of his joint descendants with George Abbott, sr., of Andoer, Mass.; of the descendants of Daniel Abbott, of Providence, R. I.; of some of the descendants of Capt. Thomas Abbott, of Andover, Mass.; of George Abbott, of Norwalk Ct.; of Robert Abbott, of Branford Ct.; with brief notes of many others of the name, original settlers in the United States. By Major Lemuel Abijah Abbott ..",
+     "creator": "Abbott, Lemuel Abijah, 1842-1911",
+     "year": 1906,
+     "downloads": 22434
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic22montuoft",
+     "url": "https://archive.org/details/criticalexegetic22montuoft",
+     "title": "A critical and exegetical commentary on the book of Daniel",
+     "creator": "Montgomery, James A. (James Alan), 1866-1949",
+     "year": 1927,
+     "downloads": 20526
+    },
+    {
+     "source": "archive.org",
+     "id": "horaeapocalyptic02elli",
+     "url": "https://archive.org/details/horaeapocalyptic02elli",
+     "title": "Horae Apocalypticae; or, A commentary on the Apocalypse, critical and historical; including also an examination of the chief prophecies of Daniel",
+     "creator": "Elliott, E. B. (Edward Bishop), 1793-1875",
+     "year": 1852,
+     "downloads": 8103
+    },
+    {
+     "source": "archive.org",
+     "id": "oconnorfamilyfam00ocon",
+     "url": "https://archive.org/details/oconnorfamilyfam00ocon",
+     "title": "The O'Connor family; families of Daniel and Mathias O'Connor of Corsallagh house, Achonry County, Sligo, Ireland, A.D. 1750, with notes on the Hagadorn, Furman, Williams and Eaton families, of New York",
+     "creator": "O'Connor, Watson Burdette, 1879-",
+     "year": 1914,
+     "downloads": 7626
+    },
+    {
+     "source": "archive.org",
+     "id": "a604991500puseuoft",
+     "url": "https://archive.org/details/a604991500puseuoft",
+     "title": "Daniel the prophet : nine lectures delivered in the Divinity School of the University of Oxford ; with copious notes",
+     "creator": "Pusey, E. B. (Edward Bouverie), 1800-1882",
+     "year": 1868,
+     "downloads": 7295
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonbook00japhuoft",
+     "url": "https://archive.org/details/commentaryonbook00japhuoft",
+     "title": "A commentary on the book of Daniel",
+     "creator": [
+      "Japheth ben Ali, ha-Levi, 10th cent",
+      "Margoliouth, D. S. (David Samuel), 1858-1940"
+     ],
+     "year": 1889,
+     "downloads": 6337
+    },
+    {
+     "source": "archive.org",
+     "id": "ancestorsdescend00gard",
+     "url": "https://archive.org/details/ancestorsdescend00gard",
+     "title": "Ancestors and descendants of Daniel Gardner V. and Mary (Hodges) Gardner, late of Champaign, Illinois : with other Gardner and Hodges records and historical and biographical notes",
+     "creator": "Gardner, Dick Hodges, 1847-",
+     "year": 1915,
+     "downloads": 6128
+    },
+    {
+     "source": "archive.org",
+     "id": "thoughtscritical00smitrich",
+     "url": "https://archive.org/details/thoughtscritical00smitrich",
+     "title": "Thoughts, critical and practical, on the book of Daniel and the Revelation : being an exposition, text by text, of these important portions of the Holy Scriptures",
+     "creator": "Smith, Uriah, 1832-1903",
+     "year": 1881,
+     "downloads": 5608
+    },
+    {
+     "source": "archive.org",
+     "id": "royalcommissiono00cokeuoft",
+     "url": "https://archive.org/details/royalcommissiono00cokeuoft",
+     "title": "The Royal commission on the losses and services of American loyalists, 1783 to 1785, being the notes of Mr. Daniel Parker Coke, M.P., one of the commissioners during that period;",
+     "creator": [
+      "Coke, Daniel Parker, 1745-1825",
+      "Great Britain. Commission Appointed to Enquire into the Losses of American Loyalists, 1783-1789",
+      "Egerton, Hugh Edward, 1855-1927"
+     ],
+     "year": 1915,
+     "downloads": 5067
+    },
+    {
+     "source": "archive.org",
+     "id": "horaeapocalypt01elli",
+     "url": "https://archive.org/details/horaeapocalypt01elli",
+     "title": "Horae Apocalypticae; or, A commentary on the Apocalypse, critical and historical; including also an examination of the chief prophecies of Daniel",
+     "creator": "Elliott, Edward Bishop, 1793-1875",
+     "year": 1862,
+     "downloads": 4990
+    },
+    {
+     "source": "archive.org",
+     "id": "lossesservicesloy00cokerich",
+     "url": "https://archive.org/details/lossesservicesloy00cokerich",
+     "title": "The Royal commission on the losses and services of American loyalists, 1783 to 1785, being the notes of Mr. Daniel Parker Coke, M. P., one of the commissioners during that period",
+     "creator": [
+      "Coke, Daniel Parker, 1745-1825",
+      "Roxburghe Club",
+      "Egerton, Hugh Edward, 1855-1927"
+     ],
+     "year": 1915,
+     "downloads": 4856
+    },
+    {
+     "source": "archive.org",
+     "id": "a566121100cummuoft",
+     "url": "https://archive.org/details/a566121100cummuoft",
+     "title": "The Hammersmith Protestant discussion : being an authenticated report of the controversial discussion between the Rev. John Cumming, D.D. of the Scottish National Church, Crown Court, Covent Garden, and Daniel French, Esq., Barrister-at-Law, on the differences between Protestantism and popery held at Hammersmith during the months of April and May, 1839, from the short-hand notes of Charles Maybury Archer",
+     "creator": [
+      "Cumming, John, 1807-1881",
+      "Archer, Charles Maybury",
+      "French, Daniel"
+     ],
+     "year": 1848,
+     "downloads": 4823
+    },
+    {
+     "source": "archive.org",
+     "id": "briefdescription15dent",
+     "url": "https://archive.org/details/briefdescription15dent",
+     "title": "A brief description of New York, formerly called New Netherlands, with the places thereunto adjoining. Likewise a brief relation of the customs of the Indians there by Daniel Denton. A new ed. with an introduction and copious historical notes. By Gabriel Furman ..",
+     "creator": "Denton, Daniel, fl. 1656-1696",
+     "year": 1845,
+     "downloads": 4788
+    },
+    {
+     "source": "archive.org",
+     "id": "revelationofsain00brig",
+     "url": "https://archive.org/details/revelationofsain00brig",
+     "title": "The Revelation of Saint Iohn, illustrated with analysis and scholions. Wherein the sence is opened by the Scripture: and the events of things foretold, shewed by histories. Together with a most comfortable exposition of the last and most difficult part of the prophecy of Daniel. Wherein the restoring of the Jewes, and their calling to the faith of Christ, after the utter overthrow of their three last enemies, is set forth in lively colours",
+     "creator": "Brightman, Thomas, 1562-1607",
+     "year": 1664,
+     "downloads": 4462
+    },
+    {
+     "source": "archive.org",
+     "id": "propheciesofdani00aube",
+     "url": "https://archive.org/details/propheciesofdani00aube",
+     "title": "The prophecies of Daniel and the Revelation of St. John : viewed in their mutual relations, with an exposition of the principal passages",
+     "creator": [
+      "Auberlen, Karl August, 1824-1864",
+      "Saphir, Adolph, 1831-1891"
+     ],
+     "year": 1856,
+     "downloads": 4431
+    }
+   ]
+  },
+  {
+   "book": "Nehemiah",
+   "readings_to_fill": 1,
+   "verses_with_no_voice": 405,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "a613690401wesluoft",
+     "url": "https://archive.org/details/a613690401wesluoft",
+     "title": "The journal of the Rev. John Wesley, A.M., sometime Fellow of Lincoln College, Oxford : enlarged from original mss., with notes from unpublished diaries, annotations, maps, and illustrations ; edited by Nehemiah Curnock",
+     "creator": [
+      "Wesley, John, 1703-1791",
+      "Curnock, Nehemiah",
+      "Telford, John, 1851-1936"
+     ],
+     "year": 1909,
+     "downloads": 10965
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00battuoft",
+     "url": "https://archive.org/details/criticalexegetic00battuoft",
+     "title": "A critical and exegetical commentary on the Books of Ezra and Nehemiah",
+     "creator": "Batten, Loring W",
+     "year": 1913,
+     "downloads": 7660
+    },
+    {
+     "source": "archive.org",
+     "id": "homileticalcomme00boot",
+     "url": "https://archive.org/details/homileticalcomme00boot",
+     "title": "Homiletical commentary on the book of Nehemiah",
+     "creator": "Booth, William Henry",
+     "year": 1880,
+     "downloads": 4290
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924058517529",
+     "url": "https://archive.org/details/cu31924058517529",
+     "title": "Biblical commentary on the Old Testament : the books of Ezra, Nehemiah, and Esther",
+     "creator": "Keil, Carl Friedrich, 1807-1888",
+     "year": 1873,
+     "downloads": 1815
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00battrich",
+     "url": "https://archive.org/details/criticalexegetic00battrich",
+     "title": "A critical and exegetical commentary on the books of Ezra and Nehemiah",
+     "creator": "Batten, Loring W. (Loring Woart), 1859-1946",
+     "year": 1913,
+     "downloads": 1755
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofezranehem00guthuoft",
+     "url": "https://archive.org/details/booksofezranehem00guthuoft",
+     "title": "The books of Ezra and Nehemiah; critical edition of the Hebrew text printed in colors exhibiting the composite structure of books, with notes by Hermann Guthe ... English translation fo the notes by B.W. Bacon ... and D.B. Macdonald ... With additions by L.W. Batten",
+     "creator": "Guthe, Hermann, 1849-",
+     "year": 1901,
+     "downloads": 1698
+    },
+    {
+     "source": "archive.org",
+     "id": "in.ernet.dli.2015.169413",
+     "url": "https://archive.org/details/in.ernet.dli.2015.169413",
+     "title": "A Critical And Exegetical Commentary On The Book Of Ezra And Nehemiah",
+     "creator": "Loring W. Batten",
+     "year": 1913,
+     "downloads": 1690
+    },
+    {
+     "source": "archive.org",
+     "id": "historyofhebrews00kelsuoft",
+     "url": "https://archive.org/details/historyofhebrews00kelsuoft",
+     "title": "A history of the Hebrews in outline : down to the Restoration under Ezra and Nehemiah. Syllabus of a course of class studies and lectures",
+     "creator": "Kelso, James A. (James Anderson), 1873-1951",
+     "year": 1921,
+     "downloads": 1482
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic15batt",
+     "url": "https://archive.org/details/criticalexegetic15batt",
+     "title": "A critical and exegetical commentary on the books of Ezra and Nehemiah",
+     "creator": "Batten, Loring Woart, 1859-",
+     "year": 1913,
+     "downloads": 1317
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofezra00ryle",
+     "url": "https://archive.org/details/booksofezra00ryle",
+     "title": "The Books of Ezra and Nehemiah, with introduction, notes and maps",
+     "creator": "Ryle, Herbert Edward, 1856-1925",
+     "year": 1897,
+     "downloads": 1172
+    },
+    {
+     "source": "archive.org",
+     "id": "jerusalemunderhi00bevauoft",
+     "url": "https://archive.org/details/jerusalemunderhi00bevauoft",
+     "title": "Jerusalem under the high-priests; five lectures on the period between Nehemiah and the New Testament",
+     "creator": "Bevan, Edwyn Robert, 1870-1943",
+     "year": 1930,
+     "downloads": 1161
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofezranehem1893ryle",
+     "url": "https://archive.org/details/booksofezranehem1893ryle",
+     "title": "The Books of Ezra and Nehemiah : with introduction, notes and maps",
+     "creator": "Ryle, Herbert Edward, Bp. of Winchester, 1856-1925",
+     "year": 1893,
+     "downloads": 1145
+    },
+    {
+     "source": "archive.org",
+     "id": "booksezraandneh00unkngoog",
+     "url": "https://archive.org/details/booksezraandneh00unkngoog",
+     "title": "The Books of Ezra and Nehemiah with Introduction, Notes and Maps",
+     "creator": "Herbert Edward Ryle",
+     "year": 1893,
+     "downloads": 1043
+    },
+    {
+     "source": "archive.org",
+     "id": "nehemiahhischara00finl",
+     "url": "https://archive.org/details/nehemiahhischara00finl",
+     "title": "Nehemiah : his character and work : a practical exposition",
+     "creator": "Finlayson, T. Campbell",
+     "year": 1856,
+     "downloads": 953
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924027018856",
+     "url": "https://archive.org/details/cu31924027018856",
+     "title": "Jerusalem under the high-priest, five lectures on the period between Nehemiah and the New Testament",
+     "creator": "Bevan, Edwyn Robert, 1870-1943",
+     "year": 1920,
+     "downloads": 859
+    }
+   ]
+  },
+  {
+   "book": "Amos",
+   "readings_to_fill": 9,
+   "verses_with_no_voice": 146,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "descendantsofhen00wall",
+     "url": "https://archive.org/details/descendantsofhen00wall",
+     "title": "Descendants of Henry Wallbridge, who married Ann Amos, December 25th, 1688, at Preston, Conn, with some notes on the allied families of Brush, Fassett, Dewey, Fobes, Gager, Lehman, Meech, Stafford. Scott",
+     "creator": "Wallbridge, William Gedney, 1856-",
+     "year": 1898,
+     "downloads": 17495
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalamoshose00harpuoft",
+     "url": "https://archive.org/details/criticalamoshose00harpuoft",
+     "title": "A critical and exegetical commentary on Amos and Hosea",
+     "creator": "Harper, William Rainey, 1856-1906",
+     "year": 1905,
+     "downloads": 14930
+    },
+    {
+     "source": "archive.org",
+     "id": "anexpositionbyw00hallgoog",
+     "url": "https://archive.org/details/anexpositionbyw00hallgoog",
+     "title": "An exposition by way of supplement, on the fourth, fifth, sixth, seventh, eighth and ninth chapters of the prophecy of Amos : where you have the text fully explained ... : together with a confutation of Dr. Holmes, and Sir Henry Vane, in the end of the commentary",
+     "creator": "Hall, Thomas, 1610-1665",
+     "year": 1661,
+     "downloads": 6392
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofamoswithno00edghuoft",
+     "url": "https://archive.org/details/bookofamoswithno00edghuoft",
+     "title": "The Book of Amos, with notes;",
+     "creator": [
+      "Edghill, Ernest Arthur, d. 1912",
+      "Cooke, George Albert, 1865-"
+     ],
+     "year": 1914,
+     "downloads": 6130
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonbook00smit",
+     "url": "https://archive.org/details/commentaryonbook00smit",
+     "title": "A commentary on the books of Amos, Hosea, and Micah",
+     "creator": "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+     "year": 1914,
+     "downloads": 3552
+    },
+    {
+     "source": "archive.org",
+     "id": "descendantsofhen00wall_0",
+     "url": "https://archive.org/details/descendantsofhen00wall_0",
+     "title": "Descendants of Henry Wallbridge, who married Anna Amos, December 25, 1688, at Preston, Conn., with some notes on the allied families of Brush, Fassett, Dewey, Fobes, Gager, Lehman, Meech, Stafford, Scott",
+     "creator": "Wallbridge, William Gedney, 1856-",
+     "year": 1898,
+     "downloads": 2971
+    },
+    {
+     "source": "archive.org",
+     "id": "commorexp00bene",
+     "url": "https://archive.org/details/commorexp00bene",
+     "title": "A commentarie or exposition upon the second chapter of the prophecie of Amos : delivered in xxi sermons in the Parish Church of Meysey-Hampton in Diocesse of Glocester",
+     "creator": "Benefield, Sebastian",
+     "year": 1620,
+     "downloads": 2826
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofjoelamosw00drivuoft",
+     "url": "https://archive.org/details/booksofjoelamosw00drivuoft",
+     "title": "The Books of Joel and Amos : with introduction and notes",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914",
+     "year": 1897,
+     "downloads": 1847
+    },
+    {
+     "source": "archive.org",
+     "id": "booksjoelandamo00drivgoog",
+     "url": "https://archive.org/details/booksjoelandamo00drivgoog",
+     "title": "The Books of Joel and Amos with Introduction and Notes: With Introduction ...",
+     "creator": "Samuel Rolles Driver",
+     "year": 1898,
+     "downloads": 917
+    },
+    {
+     "source": "archive.org",
+     "id": "ASPC0005051500",
+     "url": "https://archive.org/details/ASPC0005051500",
+     "title": "Alton trials : of Winthrop S. Gilman, who was indicted with Enoch Long, Amos B. Roff, George H. Walworth, William Harned, John S. Noble, James Morss, Jr., Henry Tanner, Royal Weller, Reuben Gerry, and Taddeus B. Hurlbut for the crime of riot, committed on the night of the 7th of November, 1837, while engaged in defending a printing press, from an attack made on it at that time, by an armed mob. ?c Written out from notes of the trial, taken at the time by a member of the bar of the ALton Municipal court. ALso, the trial of John Solomon, Levi Palmer, Horace Beallp, Josiah Nutter, Jacob Smith, David Butler, William Carr, and James M. Rock, indicted...for a riot committed in ALton, on the night of the 7th of November, 1837, in unlawfully and forcibly entering the warehouse of Godfrey, Gilman & Co., and breaking up and destroying a printing press. Written out from notes taken at the time of trial, by William S. Lincoln",
+     "creator": [
+      "Gilman, Winthrop Sargent, 1808-1884",
+      "Solomon, John",
+      "Lincoln, William Sever, 1811-1889"
+     ],
+     "year": 1838,
+     "downloads": 850
+    },
+    {
+     "source": "archive.org",
+     "id": "geneaologicalnototis",
+     "url": "https://archive.org/details/geneaologicalnototis",
+     "title": "Geneaological notes of Barnstable families: being a reprint of the Amos Otis papers, originally published in the Barnstable patriot",
+     "creator": "Otis, Amos",
+     "year": 1888,
+     "downloads": 497
+    },
+    {
+     "source": "archive.org",
+     "id": "30-amos_202206",
+     "url": "https://archive.org/details/30-amos_202206",
+     "title": "Barnes' Notes - Amos",
+     "creator": "Albert Barnes",
+     "year": 1847,
+     "downloads": 343
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic0000unse_u0u2",
+     "url": "https://archive.org/details/criticalexegetic0000unse_u0u2",
+     "title": "A Critical and Exegetical Commentary on Amos and Hosea / by William Rainey Harper",
+     "creator": "William Rainey Harper",
+     "year": 1905,
+     "downloads": 343
+    },
+    {
+     "source": "archive.org",
+     "id": "originaldraftofa00phel",
+     "url": "https://archive.org/details/originaldraftofa00phel",
+     "title": "Original draft of [Amos A. Phelps's] lectures [manuscript]",
+     "creator": "Phelps, Amos A. (Amos Augustus), 1805-1847",
+     "year": 1833,
+     "downloads": 339
+    },
+    {
+     "source": "archive.org",
+     "id": "jstor-3141519",
+     "url": "https://archive.org/details/jstor-3141519",
+     "title": "Social Sins and National Doom: An Exposition of Amos 5:18-6:14",
+     "creator": "Soares, Theodore Gerald",
+     "year": 1908,
+     "downloads": 320
+    }
+   ]
+  },
+  {
+   "book": "Lamentations",
+   "readings_to_fill": 8,
+   "verses_with_no_voice": 154,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "bookofprophetjer00hend",
+     "url": "https://archive.org/details/bookofprophetjer00hend",
+     "title": "The book of the prophet Jeremiah and that of the Lamentations : translated from the original Hebrew; with a commentary, critical, philological, and exegetical",
+     "creator": "Henderson, Ebenezer, 1784-1858",
+     "year": 1851,
+     "downloads": 3212
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofprophetjer00stre",
+     "url": "https://archive.org/details/bookofprophetjer00stre",
+     "title": "The book of the prophet Jeremiah, together with the Lamentations : with map, notes and introduction",
+     "creator": "Streane, A. W. (Annesley William), 1844-1915",
+     "year": 1881,
+     "downloads": 2400
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonholy00lang",
+     "url": "https://archive.org/details/commentaryonholy00lang",
+     "title": "A commentary on the Holy Scriptures: critical, doctrinal and homiletical, with special reference to ministers and students. V. XIII. of the Old Testament: containing Jeremiah and Lamentations",
+     "creator": "Lange, Johann Peter, 1802-1884",
+     "year": 1871,
+     "downloads": 1868
+    },
+    {
+     "source": "archive.org",
+     "id": "jeremiahandlamen03streuoft",
+     "url": "https://archive.org/details/jeremiahandlamen03streuoft",
+     "title": "The Book of the Prophet Jeremiah : together with the Lamentations; with map, notes and introd",
+     "creator": "Streane, Annesley William, d. 1915",
+     "year": 1903,
+     "downloads": 1739
+    },
+    {
+     "source": "archive.org",
+     "id": "homileticcomment00barl",
+     "url": "https://archive.org/details/homileticcomment00barl",
+     "title": "A homiletic commentary on the book of Lamentations",
+     "creator": "Barlow, George",
+     "year": 1891,
+     "downloads": 1648
+    },
+    {
+     "source": "archive.org",
+     "id": "jeremiahandhisla00cowluoft",
+     "url": "https://archive.org/details/jeremiahandhisla00cowluoft",
+     "title": "Jeremiah, and his lamentations : with notes, critical, explanatory and practical, designed for both pastors and people",
+     "creator": "Cowles, Henry, 1803-1881",
+     "year": 1869,
+     "downloads": 1647
+    },
+    {
+     "source": "archive.org",
+     "id": "jeremiahlamentat01peak",
+     "url": "https://archive.org/details/jeremiahlamentat01peak",
+     "title": "Jeremiah and Lamentations : introduction, revised version with notes, map and index",
+     "creator": "Peake, Arthur S. (Arthur Samuel), 1865-1929",
+     "year": 1885,
+     "downloads": 1248
+    },
+    {
+     "source": "archive.org",
+     "id": "jeremiahandhisl00cowlgoog",
+     "url": "https://archive.org/details/jeremiahandhisl00cowlgoog",
+     "title": "Jeremiah, and His Lamentations: With Notes, Critical, Explanatory and Practical, Designed for ...",
+     "creator": "Henry Cowles",
+     "year": 1869,
+     "downloads": 819
+    },
+    {
+     "source": "archive.org",
+     "id": "bim_early-english-books-1475-1640_an-exposition-upon-a-par_hull-john_1618",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_an-exposition-upon-a-par_hull-john_1618",
+     "title": "An exposition upon a part of the Lamentations of Ieremie. 1618",
+     "creator": "Hull, John.",
+     "year": 1618,
+     "downloads": 663
+    },
+    {
+     "source": "archive.org",
+     "id": "jeremiahandlame00jeregoog",
+     "url": "https://archive.org/details/jeremiahandlame00jeregoog",
+     "title": "Jeremiah, and Lamentations. A new tr.; with notes, by B. Blayney",
+     "creator": "Jeremiah",
+     "year": 1810,
+     "downloads": 547
+    },
+    {
+     "source": "archive.org",
+     "id": "ahomileticcomme00barlgoog",
+     "url": "https://archive.org/details/ahomileticcomme00barlgoog",
+     "title": "A homiletic commentary on the book of Lamentations. Intr. and notes by D.G. Watt, and homiletics ...",
+     "creator": "George Barlow",
+     "year": 1891,
+     "downloads": 536
+    },
+    {
+     "source": "archive.org",
+     "id": "bookprophetjere00stregoog",
+     "url": "https://archive.org/details/bookprophetjere00stregoog",
+     "title": "The Book of the Prophet Jeremiah, Together with the Lamentations, with Map, Notes and Introduction",
+     "creator": "Annesley William Streane",
+     "year": 1892,
+     "downloads": 532
+    },
+    {
+     "source": "archive.org",
+     "id": "bub_gb_WcAVpkNbinUC",
+     "url": "https://archive.org/details/bub_gb_WcAVpkNbinUC",
+     "title": "An Exposition of the Old and New Testament. In Six Volumes ... By Mattew Henry ... Vol. 1. 6. Volume 4. containing Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel ..",
+     "creator": null,
+     "year": 1791,
+     "downloads": 527
+    },
+    {
+     "source": "archive.org",
+     "id": "pulpitcommentary0011jose",
+     "url": "https://archive.org/details/pulpitcommentary0011jose",
+     "title": "THE PULPIT COMMENTARY: JEREMIAH & LAMENTATIONS",
+     "creator": "Joseph S (editors) Spence H D M & Excell",
+     "year": 1906,
+     "downloads": 250
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonprophecyl0000hair_b5f0",
+     "url": "https://archive.org/details/notesonprophecyl0000hair_b5f0",
+     "title": "NOTES on the PROPHECY and LAMENTATIONS of JEREMIAH \"The Weeping Prophet\"",
+     "creator": "H.A. Ironside",
+     "year": 1906,
+     "downloads": 250
+    }
+   ]
+  },
+  {
+   "book": "Wisdom of Solomon",
+   "readings_to_fill": 15,
+   "verses_with_no_voice": null,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "ecclesiasteswis00moulgoog",
+     "url": "https://archive.org/details/ecclesiasteswis00moulgoog",
+     "title": "Ecclesiastes & The Wisdom of Solomon: Ed., with an Introduction & Notes",
+     "creator": "Richard Green Moulton",
+     "year": 1896,
+     "downloads": 739
+    },
+    {
+     "source": "archive.org",
+     "id": "ecclesiastesand00moulgoog",
+     "url": "https://archive.org/details/ecclesiastesand00moulgoog",
+     "title": "Ecclesiastes and The Wisdom of Solomon: Ed., with an Introduction & Notes",
+     "creator": "Richard Green Moulton",
+     "year": 1896,
+     "downloads": 375
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalcommenta0000rich",
+     "url": "https://archive.org/details/criticalcommenta0000rich",
+     "title": "A Critical Commentary Upon the Book of the Wisdom of Solomon: Being a Continuation of Bishop Patrick and Mr. Lowth",
+     "creator": "Richard Arnald",
+     "year": 1750,
+     "downloads": 48
+    }
+   ]
+  },
+  {
+   "book": "Hosea",
+   "readings_to_fill": 3,
+   "verses_with_no_voice": 197,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalamoshose00harpuoft",
+     "url": "https://archive.org/details/criticalamoshose00harpuoft",
+     "title": "A critical and exegetical commentary on Amos and Hosea",
+     "creator": "Harper, William Rainey, 1856-1906",
+     "year": 1905,
+     "downloads": 14930
+    },
+    {
+     "source": "archive.org",
+     "id": "expositionofprop00burr",
+     "url": "https://archive.org/details/expositionofprop00burr",
+     "title": "An exposition of the prophecy of Hosea",
+     "creator": [
+      "Burroughs, Jeremiah, 1599-1646",
+      "Hall, Thomas, 1610-1665",
+      "Reynolds, Edward, 1599-1676"
+     ],
+     "year": 1863,
+     "downloads": 5845
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonbook00smit",
+     "url": "https://archive.org/details/commentaryonbook00smit",
+     "title": "A commentary on the books of Amos, Hosea, and Micah",
+     "creator": "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+     "year": 1914,
+     "downloads": 3552
+    },
+    {
+     "source": "archive.org",
+     "id": "anexpositionpro00burrgoog",
+     "url": "https://archive.org/details/anexpositionpro00burrgoog",
+     "title": "An exposition of the prophesie of Hosea, begun in divers lectures, upon the first three chapters, at Michaels, Cornhill, London",
+     "creator": [
+      "Burroughs, Jeremiah, 1599-1646",
+      "Pre-1801 Imprint Collection (Library of Congress) DLC"
+     ],
+     "year": 1643,
+     "downloads": 3525
+    },
+    {
+     "source": "archive.org",
+     "id": "expositionofprop01burr",
+     "url": "https://archive.org/details/expositionofprop01burr",
+     "title": "An exposition of the prophesie of Hosea, begun in divers lectures, upon the first three chapters, at Michaels, Cornhill, London",
+     "creator": [
+      "Burroughs, Jeremiah, 1599-1646",
+      "Frank Baker Collection of Wesleyana and British Methodism. NcD"
+     ],
+     "year": 1643,
+     "downloads": 3048
+    },
+    {
+     "source": "archive.org",
+     "id": "hoseatranslate00hors",
+     "url": "https://archive.org/details/hoseatranslate00hors",
+     "title": "Hosea : translated from the Hebrew, with notes explanatory and critical",
+     "creator": "Horsley, Samuel, 1733-1806",
+     "year": 1804,
+     "downloads": 2826
+    },
+    {
+     "source": "archive.org",
+     "id": "expositionwithpr00jere",
+     "url": "https://archive.org/details/expositionwithpr00jere",
+     "title": "An exposition with practical observations continued upon the eighth, ninth, and tenth chapters of the prophesy of Hosea being first delivered in several lectures at Michaels Corrnhil, London",
+     "creator": "Jeremiah Burroughs",
+     "year": 1650,
+     "downloads": 2305
+    },
+    {
+     "source": "archive.org",
+     "id": "hoseawithnotesin00cheyuoft",
+     "url": "https://archive.org/details/hoseawithnotesin00cheyuoft",
+     "title": "Hosea, with notes and introduction",
+     "creator": "Cheyne, T. K. (Thomas Kelly), 1841-1915",
+     "year": 1889,
+     "downloads": 2121
+    },
+    {
+     "source": "archive.org",
+     "id": "bim_early-english-books-1641-1700_an-exposition-of-the-pro_burroughes-jeremiah_1652",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_an-exposition-of-the-pro_burroughes-jeremiah_1652",
+     "title": "An exposition of the prophesie of Hosea. 1652",
+     "creator": "Burroughes, Jeremiah.",
+     "year": 1652,
+     "downloads": 2057
+    },
+    {
+     "source": "archive.org",
+     "id": "attempttowardsim00newc",
+     "url": "https://archive.org/details/attempttowardsim00newc",
+     "title": "An attempt towards an improved version : a metrical arrangement, and an explanation of the twelve minor prophets : now greatly enlarged and improved with all the principal notes and a comparison of the various renderings of Dr. Horsley, on Hosea, and Dr. Blayney, on Zechariah",
+     "creator": "Newcome, William, 1729-1800",
+     "year": 1836,
+     "downloads": 1997
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalexp00drak",
+     "url": "https://archive.org/details/notescriticalexp00drak",
+     "title": "Notes critical and explanatory on the prophecies of Jonah and Hosea, with a summary of the history of Judah and Israel during the period when the prophecies of Hosea were delivered",
+     "creator": "Drake, William, 1813-1896",
+     "year": 1853,
+     "downloads": 938
+    },
+    {
+     "source": "archive.org",
+     "id": "anexpositionfou00piergoog",
+     "url": "https://archive.org/details/anexpositionfou00piergoog",
+     "title": "An exposition of the fourteenth chapter of the prophet Hosea, the whole chapter sermonized",
+     "creator": "Samuel Eyles Pierce",
+     "year": 1822,
+     "downloads": 528
+    },
+    {
+     "source": "archive.org",
+     "id": "afamiliarexposi00millgoog",
+     "url": "https://archive.org/details/afamiliarexposi00millgoog",
+     "title": "A familiar exposition of the twenty-fourth chapter of Matthew, and the fifth and sixth chapters of Hosea ; to which are added an address on the advent, and a scene of the last day",
+     "creator": "Miller, William, 1782-1849",
+     "year": 1842,
+     "downloads": 492
+    },
+    {
+     "source": "archive.org",
+     "id": "bookprophethose00hosegoog",
+     "url": "https://archive.org/details/bookprophethose00hosegoog",
+     "title": "The book of the prophet Hosea, tr. with notes by F.T. Bassett",
+     "creator": "Hosea",
+     "year": 1869,
+     "downloads": 487
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic0000unse_u0u2",
+     "url": "https://archive.org/details/criticalexegetic0000unse_u0u2",
+     "title": "A Critical and Exegetical Commentary on Amos and Hosea / by William Rainey Harper",
+     "creator": "William Rainey Harper",
+     "year": 1905,
+     "downloads": 343
+    }
+   ]
+  },
+  {
+   "book": "1 Timothy",
+   "readings_to_fill": 7,
+   "verses_with_no_voice": 113,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "grammargothicla00wriggoog",
+     "url": "https://archive.org/details/grammargothicla00wriggoog",
+     "title": "Grammar of the Gothic language, and the Gospel of St. Mark; selections from the other Gospels, and the Second Epistle to Timothy, with notes and glossary",
+     "creator": "Wright, Joseph, 1855-1930",
+     "year": 1910,
+     "downloads": 14359
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic39lockuoft",
+     "url": "https://archive.org/details/criticalexegetic39lockuoft",
+     "title": "A critical and exegetical commentary on the Pastoral epistles (I & II Timothy and Titus)",
+     "creator": "Lock, Walter, 1846-1933",
+     "year": 1924,
+     "downloads": 9359
+    },
+    {
+     "source": "archive.org",
+     "id": "primerofgothicla00wriguoft",
+     "url": "https://archive.org/details/primerofgothicla00wriguoft",
+     "title": "A primer of the Gothic language, containing the Gospel of St. Mark, selections from the other Gospels, and the second Epistle to Timothy, with grammar, notes, and glossary",
+     "creator": "Wright, Joseph, 1855-1930",
+     "year": 1899,
+     "downloads": 5291
+    },
+    {
+     "source": "archive.org",
+     "id": "homiliesofsjohnc12john",
+     "url": "https://archive.org/details/homiliesofsjohnc12john",
+     "title": "The homilies of S. John Chrysostom ... on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
+     "creator": [
+      "John Chrysostom, Saint, d. 407",
+      "Tweed, James"
+     ],
+     "year": 1843,
+     "downloads": 3459
+    },
+    {
+     "source": "archive.org",
+     "id": "homiliesofsjohn14john",
+     "url": "https://archive.org/details/homiliesofsjohn14john",
+     "title": "The homilies of S. John Chrysostom on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
+     "creator": [
+      "John Chrysostom, Saint, d. 407",
+      "Tweed, James"
+     ],
+     "year": 1843,
+     "downloads": 2580
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonpast0601harv",
+     "url": "https://archive.org/details/commentaryonpast0601harv",
+     "title": "Commentary on the Pastoral epistles, first and second Timothy and Titus; and the epistle to Philemon",
+     "creator": [
+      "Harvey, H",
+      "Kendrick, A.C",
+      "Winkler, Edwin T",
+      "Williams, Nathaniel Marshman"
+     ],
+     "year": 1890,
+     "downloads": 2360
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalexp00boisuoft",
+     "url": "https://archive.org/details/notescriticalexp00boisuoft",
+     "title": "Notes, critical and explanatory, on the Greek text of Paul's Epistles to the Romans, the Corinthians, the Galatians, the Ephesians, the Philippians, the Colossians, the Thessalonians, Timothy, Titus, and Philemon : text of Tischendorf, with a constant comparison of the text of Westcott and Hort",
+     "creator": [
+      "Boise, James Robinson, 1815-1895",
+      "Wood, Nathan Eusebius, 1849- YYY",
+      "Tischendorf, Constantin von, 1815-1874"
+     ],
+     "year": 1896,
+     "downloads": 2277
+    },
+    {
+     "source": "archive.org",
+     "id": "pastoralepistles0000unse_u7v6",
+     "url": "https://archive.org/details/pastoralepistles0000unse_u7v6",
+     "title": "The pastoral epistles : Timothy and Titus : introduction, Authorized version, Revised version with notes index and map",
+     "creator": null,
+     "year": 1901,
+     "downloads": 2090
+    },
+    {
+     "source": "archive.org",
+     "id": "12ALibraryOfFathersOfTheHolyCatholicV12",
+     "url": "https://archive.org/details/12ALibraryOfFathersOfTheHolyCatholicV12",
+     "title": "Library of fathers of the Holy Catholic Church, Anterior to the Division of the East and West Volume 12: The Homilies of S. John Chrysostom Archbishop of Constantinople on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon, translated, with notes and indices",
+     "creator": [
+      "Pusey, E. B. (Edward Bouverie), 1800-1882",
+      "Keble, John, 1792-1866",
+      "Newman, John Henry, 1801-1890",
+      "John, Chrysostom, Saint, -407"
+     ],
+     "year": 1839,
+     "downloads": 1679
+    },
+    {
+     "source": "archive.org",
+     "id": "homiliesofsjohnc00johnuoft",
+     "url": "https://archive.org/details/homiliesofsjohnc00johnuoft",
+     "title": "The homilies of S. John Chrysostom, Archbishop of Constantinople, on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
+     "creator": "John Chrysostom, Saint, d. 407",
+     "year": 1843,
+     "downloads": 1663
+    },
+    {
+     "source": "archive.org",
+     "id": "pastoralepistles54hort",
+     "url": "https://archive.org/details/pastoralepistles54hort",
+     "title": "The Pastoral epistles : Timothy and Titus : introduction, Authorized version, Revised version with notes, index and map",
+     "creator": "Horton, Robert Forman, 1855-1934",
+     "year": 1901,
+     "downloads": 1532
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924031232717",
+     "url": "https://archive.org/details/cu31924031232717",
+     "title": "The Epistles of St. Paul written after he became a prisoner. : Arranged in the probable chronological order, viz. Ephesians, Colossians, Philemon, Philippians, I. Timothy, Titus, and II. Timothy, with explanatory notes. Text of Tischendorf, with a constant comparison of the text of Tregelles, and of Westcott and Hort",
+     "creator": "Boise, James Robinson, 1815-1895",
+     "year": 1887,
+     "downloads": 1399
+    },
+    {
+     "source": "archive.org",
+     "id": "explanatory00notesbarnrich",
+     "url": "https://archive.org/details/explanatory00notesbarnrich",
+     "title": "Notes, explanatory and practical, on the Epistles of Paul to the Thessalonians, to Timothy, to Titus, and to Philemon",
+     "creator": "Barnes, Albert, 1798-1870",
+     "year": 1859,
+     "downloads": 1353
+    },
+    {
+     "source": "archive.org",
+     "id": "epistlestotimoth00humpuoft",
+     "url": "https://archive.org/details/epistlestotimoth00humpuoft",
+     "title": "The Epistles to Timothy and Titus, with introduction and notes",
+     "creator": "Humphreys, Alfred Edward, 1843-1922",
+     "year": 1897,
+     "downloads": 1351
+    },
+    {
+     "source": "archive.org",
+     "id": "notesexplanator15barngoog",
+     "url": "https://archive.org/details/notesexplanator15barngoog",
+     "title": "Notes, explanatory and practical, on the Epistles of Paul : to the Thessalonians, to Timothy, to Titus, and to Philemon",
+     "creator": "Barnes, Albert, 1798-1870, ed",
+     "year": 1845,
+     "downloads": 1328
+    }
+   ]
+  },
+  {
+   "book": "Joel",
+   "readings_to_fill": 9,
+   "verses_with_no_voice": 73,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalmicahzep00smituoft",
+     "url": "https://archive.org/details/criticalmicahzep00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius A. (Julius August), 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 12031
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic24smituoft",
+     "url": "https://archive.org/details/criticalexegetic24smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 5554
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00smituoft",
+     "url": "https://archive.org/details/criticalexegetic00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah, and Joel",
+     "creator": "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+     "year": 1912,
+     "downloads": 4703
+    },
+    {
+     "source": "archive.org",
+     "id": "autobiographical00alle",
+     "url": "https://archive.org/details/autobiographical00alle",
+     "title": "Autobiographical notes and a bibliography of the scientific publications of Joel Asaph Allen",
+     "creator": [
+      "Allen, J. A. (Joel Asaph), 1838-1921",
+      "American Museum of Natural History"
+     ],
+     "year": 1916,
+     "downloads": 3779
+    },
+    {
+     "source": "archive.org",
+     "id": "joellanepioneerp00hayw",
+     "url": "https://archive.org/details/joellanepioneerp00hayw",
+     "title": "Joel Lane, pioneer and patriot. a biographical sketch, including notes about the Lane family and the colonial and revolutionary history of Wake County, North Carolina",
+     "creator": "Haywood, Marshall De Lancey, 1871-1933",
+     "year": 1900,
+     "downloads": 3772
+    },
+    {
+     "source": "archive.org",
+     "id": "prophetjoelexpos00gaebuoft",
+     "url": "https://archive.org/details/prophetjoelexpos00gaebuoft",
+     "title": "The Prophet Joel, an exposition",
+     "creator": "Gaebelein, Arno Clemens, 1861-1945",
+     "year": 1909,
+     "downloads": 3070
+    },
+    {
+     "source": "archive.org",
+     "id": "frenchbelleslett00scariala",
+     "url": "https://archive.org/details/frenchbelleslett00scariala",
+     "title": "French belles-lettres from 1640-1870 : humor, sentiment, romance ; with a special introduction by Joel Benton and biographical notes",
+     "creator": [
+      "Scarron, Monsieur, 1610-1660. Strolling players",
+      "Mérimée, Prosper, 1803-1870. Letters to Anonyma",
+      "Volney, C.-F. (Constantin-François), 1757-1820. Ruins of empires",
+      "Lamartine, Alphonse de, 1790-1869. Twenty-five years of my life",
+      "Flaubert, Gustave, 1821-1880. Salammbo"
+     ],
+     "year": 1901,
+     "downloads": 2149
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofjoelamosw00drivuoft",
+     "url": "https://archive.org/details/booksofjoelamosw00drivuoft",
+     "title": "The Books of Joel and Amos : with introduction and notes",
+     "creator": "Driver, S. R. (Samuel Rolles), 1846-1914",
+     "year": 1897,
+     "downloads": 1847
+    },
+    {
+     "source": "archive.org",
+     "id": "autobiographica00histgoog",
+     "url": "https://archive.org/details/autobiographica00histgoog",
+     "title": "Autobiographical Notes and a Bibliography of the Scientific Publications of Joel Asaph Allen",
+     "creator": "Joel Asaph Allen , American Museum of Natural History",
+     "year": 1916,
+     "downloads": 1207
+    },
+    {
+     "source": "archive.org",
+     "id": "prophetjoelexpos00gaebiala",
+     "url": "https://archive.org/details/prophetjoelexpos00gaebiala",
+     "title": "The prophet Joel; an exposition",
+     "creator": "Gaebelein, Arno Clemens, 1861-1945",
+     "year": 1909,
+     "downloads": 1160
+    },
+    {
+     "source": "archive.org",
+     "id": "neworiginalexpos00royw",
+     "url": "https://archive.org/details/neworiginalexpos00royw",
+     "title": "A new and original exposition of the book of Revelation, as well as the prophecies of Daniel, Ezekiel, Joel, &c., with useful and practical observations; together with numerous citations from the Jewish Talmuds and Targums; and also from ancient history and authors",
+     "creator": "Roy, William L., ed",
+     "year": 1848,
+     "downloads": 1104
+    },
+    {
+     "source": "archive.org",
+     "id": "booksjoelandamo00drivgoog",
+     "url": "https://archive.org/details/booksjoelandamo00drivgoog",
+     "title": "The Books of Joel and Amos with Introduction and Notes: With Introduction ...",
+     "creator": "Samuel Rolles Driver",
+     "year": 1898,
+     "downloads": 917
+    },
+    {
+     "source": "archive.org",
+     "id": "neworiginalexpos00royw_0",
+     "url": "https://archive.org/details/neworiginalexpos00royw_0",
+     "title": "A new and original exposition of the book of Revelation, as well as the prophecies of Daniel, Ezekiel, Joel, &c., with useful and practical observations; together with numerous citations from the Jewish Talmuds and Targums; and also from ancient history and authors",
+     "creator": "Roy, William L., [from old catalog] ed",
+     "year": 1848,
+     "downloads": 580
+    },
+    {
+     "source": "archive.org",
+     "id": "minutesofkehukey00kehu",
+     "url": "https://archive.org/details/minutesofkehukey00kehu",
+     "title": "Minutes of the Kehukey Association (Baptist) : with letter of Joel Battle Fort, and with introduction and notes",
+     "creator": [
+      "Kehukee Baptist Association",
+      "Fort, Joel Battle",
+      "Battle, Kemp P. (Kemp Plummer), 1831-1919"
+     ],
+     "year": 1904,
+     "downloads": 537
+    },
+    {
+     "source": "archive.org",
+     "id": "cihm_83496",
+     "url": "https://archive.org/details/cihm_83496",
+     "title": "The prophet Joel [microform] : an exposition",
+     "creator": "Gaebelein, Arno Clemens, 1861-1945",
+     "year": 1909,
+     "downloads": 468
+    }
+   ]
+  },
+  {
+   "book": "Zechariah",
+   "readings_to_fill": 1,
+   "verses_with_no_voice": 211,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "rabbidavidkimchi00kimcrich",
+     "url": "https://archive.org/details/rabbidavidkimchi00kimcrich",
+     "title": "Rabbi David Kimchi's Commentary upon the prophecies of Zechariah",
+     "creator": [
+      "Kimchi, David, 1160-1235?",
+      "McCaul, Alexander, 1799-1863"
+     ],
+     "year": 1837,
+     "downloads": 9250
+    },
+    {
+     "source": "archive.org",
+     "id": "acriticalandexeg25mitcuoft",
+     "url": "https://archive.org/details/acriticalandexeg25mitcuoft",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+     "year": 1912,
+     "downloads": 6838
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegeti00mitc",
+     "url": "https://archive.org/details/criticalexegeti00mitc",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius A. (Julius August), 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 5715
+    },
+    {
+     "source": "archive.org",
+     "id": "commentonhaggai00mitcuoft",
+     "url": "https://archive.org/details/commentonhaggai00mitcuoft",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 5579
+    },
+    {
+     "source": "archive.org",
+     "id": "prophetsofrestor00moor",
+     "url": "https://archive.org/details/prophetsofrestor00moor",
+     "title": "The prophets of the restoration, or, Haggai, Zechariah, and Malachi : a new translation with notes",
+     "creator": "Moore, T. V. (Thomas Verner), 1818-1871",
+     "year": 1856,
+     "downloads": 3726
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00mitc",
+     "url": "https://archive.org/details/criticalexegetic00mitc",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley G. T. (Hinckley Gilbert Thomas), 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 2611
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesonprophe00ward",
+     "url": "https://archive.org/details/lecturesonprophe00ward",
+     "title": "Lectures on the prophecies of Zechariah",
+     "creator": [
+      "Wardlaw, Ralph, 1779-1853",
+      "Wardlaw, J. S"
+     ],
+     "year": 1869,
+     "downloads": 2455
+    },
+    {
+     "source": "archive.org",
+     "id": "postecilianproph00dodsuoft",
+     "url": "https://archive.org/details/postecilianproph00dodsuoft",
+     "title": "The post-exilian prophets : Haggai, Zechariah, Malachi : with introductions and notes by Marcus Dods",
+     "creator": "Dods, Marcus, 1834-1909",
+     "year": 1881,
+     "downloads": 2225
+    },
+    {
+     "source": "archive.org",
+     "id": "yalkutonzecharia00king",
+     "url": "https://archive.org/details/yalkutonzecharia00king",
+     "title": "The Yalkut on Zechariah : translated with notes and appendices",
+     "creator": "King, Edward George",
+     "year": 1882,
+     "downloads": 2003
+    },
+    {
+     "source": "archive.org",
+     "id": "attempttowardsim00newc",
+     "url": "https://archive.org/details/attempttowardsim00newc",
+     "title": "An attempt towards an improved version : a metrical arrangement, and an explanation of the twelve minor prophets : now greatly enlarged and improved with all the principal notes and a comparison of the various renderings of Dr. Horsley, on Hosea, and Dr. Blayney, on Zechariah",
+     "creator": "Newcome, William, 1729-1800",
+     "year": 1836,
+     "downloads": 1997
+    },
+    {
+     "source": "archive.org",
+     "id": "hebrewstudentsco00lowe",
+     "url": "https://archive.org/details/hebrewstudentsco00lowe",
+     "title": "The Hebrew student's commentary on Zechariah : Hebrew and LXX with excursus on syllable-dividing, metheg, initial dagesh, and siman rapheh",
+     "creator": "Lowe, william Henry, 1848-",
+     "year": 1882,
+     "downloads": 1873
+    },
+    {
+     "source": "archive.org",
+     "id": "hebrewstudentsc00lowegoog",
+     "url": "https://archive.org/details/hebrewstudentsc00lowegoog",
+     "title": "The Hebrew student's commentary on Zechariah Hebrew and lxx",
+     "creator": "William Henry Lowe",
+     "year": 1882,
+     "downloads": 1843
+    },
+    {
+     "source": "archive.org",
+     "id": "zechariahhisprop00wrig",
+     "url": "https://archive.org/details/zechariahhisprop00wrig",
+     "title": "Zechariah and his prophecies considered in relation to modern criticism; with a critical and grammatical commentary and new translation : eight lectures delivered before the University of Oxford in the year 1878 ..",
+     "creator": "Wright, Charles H.H. (Charles Henry Hamilton), 1836-1909",
+     "year": 1879,
+     "downloads": 1822
+    },
+    {
+     "source": "archive.org",
+     "id": "haggaizechariahw00pero",
+     "url": "https://archive.org/details/haggaizechariahw00pero",
+     "title": "Haggai and Zechariah : with notes and introduction",
+     "creator": [
+      "Perowne, Thomas Thomason, d. 1913",
+      "Perowne, Thomas Thomason, d. 1913. Malachi"
+     ],
+     "year": 1902,
+     "downloads": 1821
+    },
+    {
+     "source": "archive.org",
+     "id": "acommentaryonvi01stongoog",
+     "url": "https://archive.org/details/acommentaryonvi01stongoog",
+     "title": "Commentary on the vision of Zechariah the prophet",
+     "creator": "Stonard",
+     "year": 1824,
+     "downloads": 1810
+    }
+   ]
+  },
+  {
+   "book": "Esther",
+   "readings_to_fill": 2,
+   "verses_with_no_voice": 167,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalesthcr13patouoft",
+     "url": "https://archive.org/details/criticalesthcr13patouoft",
+     "title": "A critical and exegetical commentary on the Book of Esther",
+     "creator": "Paton, Lewis Bayles, 1864-1932",
+     "year": 1908,
+     "downloads": 10189
+    },
+    {
+     "source": "archive.org",
+     "id": "explanatorycomme00cassrich",
+     "url": "https://archive.org/details/explanatorycomme00cassrich",
+     "title": "An explanatory commentary on Esther : with four appendices consisting of the second Targum translated from the Aramaic with notes : Mithra : the winged bulls of Persepolis : and Zoroaster",
+     "creator": "Cassel, Paulus, 1821-1892",
+     "year": 1888,
+     "downloads": 8523
+    },
+    {
+     "source": "archive.org",
+     "id": "estherahasuerusi01tyrw",
+     "url": "https://archive.org/details/estherahasuerusi01tyrw",
+     "title": "Esther and Ahasuerus : an identification of the persons so named, followed by a history of the thirty-five years that ended at their marriage, with notes and an index ...",
+     "creator": "Tyrwhitt, Richard Edmund",
+     "year": 1868,
+     "downloads": 3623
+    },
+    {
+     "source": "archive.org",
+     "id": "homileticalcomme00burr",
+     "url": "https://archive.org/details/homileticalcomme00burr",
+     "title": "A homiletical commentary on the book of Esther",
+     "creator": "Burrows, W",
+     "year": 1889,
+     "downloads": 3151
+    },
+    {
+     "source": "archive.org",
+     "id": "acriticalandexe10goog",
+     "url": "https://archive.org/details/acriticalandexe10goog",
+     "title": "A Critical and Exegetical Commentary on the Book of Esther",
+     "creator": "Lewis Bayles Paton , (",
+     "year": 1908,
+     "downloads": 2452
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesonbookof00mcri",
+     "url": "https://archive.org/details/lecturesonbookof00mcri",
+     "title": "Lectures on the book of Esther",
+     "creator": "M'Crie, Thomas, 1772-1835",
+     "year": 1838,
+     "downloads": 2443
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofestherwith00streuoft",
+     "url": "https://archive.org/details/bookofestherwith00streuoft",
+     "title": "The Book of Esther, with introduction and notes",
+     "creator": "Streane, Annesley William, d. 1915",
+     "year": 1907,
+     "downloads": 2165
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofesthernewt00hale",
+     "url": "https://archive.org/details/bookofesthernewt00hale",
+     "title": "The book of Esther, a new translation : with critical notes, excursuses, maps and plans and illustrations",
+     "creator": [
+      "Haley, John William, 1834-",
+      "Lowell Hebrew Club"
+     ],
+     "year": 1885,
+     "downloads": 2119
+    },
+    {
+     "source": "archive.org",
+     "id": "bim_eighteenth-century_a-commentary-upon-the-hi_1738_2",
+     "url": "https://archive.org/details/bim_eighteenth-century_a-commentary-upon-the-hi_1738_2",
+     "title": "A commentary upon the historical books of the Old Testament, viz. Genesis. ... Esther. In two volumes. By ... Dr. Symon Patrick, late Lord Bishop of Ely. The fifth edition corrected. To which is added a compleat alphabetical table. 1738: Vol 2",
+     "creator": null,
+     "year": 1738,
+     "downloads": 1963
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924058517529",
+     "url": "https://archive.org/details/cu31924058517529",
+     "title": "Biblical commentary on the Old Testament : the books of Ezra, Nehemiah, and Esther",
+     "creator": "Keil, Carl Friedrich, 1807-1888",
+     "year": 1873,
+     "downloads": 1815
+    },
+    {
+     "source": "archive.org",
+     "id": "esthereditedwith00raciuoft",
+     "url": "https://archive.org/details/esthereditedwith00raciuoft",
+     "title": "Esther. Edited, with introd. and notes by George Saintsbury",
+     "creator": [
+      "Racine, Jean, 1639-1699",
+      "Saintsbury, George, 1845-1933"
+     ],
+     "year": 1886,
+     "downloads": 1505
+    },
+    {
+     "source": "archive.org",
+     "id": "estherandhertim00lowrgoog",
+     "url": "https://archive.org/details/estherandhertim00lowrgoog",
+     "title": "Esther and her times, in a series of lectures on the book of Esther",
+     "creator": "Lowrie, John Marshall, 1817-1867",
+     "year": 1859,
+     "downloads": 1205
+    },
+    {
+     "source": "archive.org",
+     "id": "jstor-527925",
+     "url": "https://archive.org/details/jstor-527925",
+     "title": "Critical Notes on Esther",
+     "creator": "Haupt, Paul",
+     "year": 1908,
+     "downloads": 1118
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesexposit00davigoog",
+     "url": "https://archive.org/details/lecturesexposit00davigoog",
+     "title": "Lectures, expository and practical, on the book of Esther",
+     "creator": "Alexander Dyce Davidson",
+     "year": 1859,
+     "downloads": 584
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonbookofest0000iron",
+     "url": "https://archive.org/details/notesonbookofest0000iron",
+     "title": "Notes on the Book of Esther",
+     "creator": "Ironside, H. A. (Henry Allan), 1876-1951",
+     "year": 1905,
+     "downloads": 353
+    }
+   ]
+  },
+  {
+   "book": "Titus",
+   "readings_to_fill": 8,
+   "verses_with_no_voice": 46,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic39lockuoft",
+     "url": "https://archive.org/details/criticalexegetic39lockuoft",
+     "title": "A critical and exegetical commentary on the Pastoral epistles (I & II Timothy and Titus)",
+     "creator": "Lock, Walter, 1846-1933",
+     "year": 1924,
+     "downloads": 9359
+    },
+    {
+     "source": "archive.org",
+     "id": "homiliesofsjohnc12john",
+     "url": "https://archive.org/details/homiliesofsjohnc12john",
+     "title": "The homilies of S. John Chrysostom ... on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
+     "creator": [
+      "John Chrysostom, Saint, d. 407",
+      "Tweed, James"
+     ],
+     "year": 1843,
+     "downloads": 3459
+    },
+    {
+     "source": "archive.org",
+     "id": "hameliusmandevillestravels2",
+     "url": "https://archive.org/details/hameliusmandevillestravels2",
+     "title": "Mandeville's travels, translated from the French of Jean d'Outremeuse. Edited from MS. Cotton Titus C. XVI, in the British Museum. By P. Hamelius. Vol. II: Introduction and notes",
+     "creator": "Hamelius, Paul, 1868-1922",
+     "year": 1923,
+     "downloads": 3116
+    },
+    {
+     "source": "archive.org",
+     "id": "homiliesofsjohn14john",
+     "url": "https://archive.org/details/homiliesofsjohn14john",
+     "title": "The homilies of S. John Chrysostom on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
+     "creator": [
+      "John Chrysostom, Saint, d. 407",
+      "Tweed, James"
+     ],
+     "year": 1843,
+     "downloads": 2580
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonpast0601harv",
+     "url": "https://archive.org/details/commentaryonpast0601harv",
+     "title": "Commentary on the Pastoral epistles, first and second Timothy and Titus; and the epistle to Philemon",
+     "creator": [
+      "Harvey, H",
+      "Kendrick, A.C",
+      "Winkler, Edwin T",
+      "Williams, Nathaniel Marshman"
+     ],
+     "year": 1890,
+     "downloads": 2360
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalexp00boisuoft",
+     "url": "https://archive.org/details/notescriticalexp00boisuoft",
+     "title": "Notes, critical and explanatory, on the Greek text of Paul's Epistles to the Romans, the Corinthians, the Galatians, the Ephesians, the Philippians, the Colossians, the Thessalonians, Timothy, Titus, and Philemon : text of Tischendorf, with a constant comparison of the text of Westcott and Hort",
+     "creator": [
+      "Boise, James Robinson, 1815-1895",
+      "Wood, Nathan Eusebius, 1849- YYY",
+      "Tischendorf, Constantin von, 1815-1874"
+     ],
+     "year": 1896,
+     "downloads": 2277
+    },
+    {
+     "source": "archive.org",
+     "id": "pastoralepistles0000unse_u7v6",
+     "url": "https://archive.org/details/pastoralepistles0000unse_u7v6",
+     "title": "The pastoral epistles : Timothy and Titus : introduction, Authorized version, Revised version with notes index and map",
+     "creator": null,
+     "year": 1901,
+     "downloads": 2090
+    },
+    {
+     "source": "archive.org",
+     "id": "titusliviussrom03freigoog",
+     "url": "https://archive.org/details/titusliviussrom03freigoog",
+     "title": "Titus Livius's Roman history, with the supplement of J. Freinsheim. Tr., with notes",
+     "creator": "Titus Livius, Johann Freinsheim",
+     "year": 1761,
+     "downloads": 1939
+    },
+    {
+     "source": "archive.org",
+     "id": "12ALibraryOfFathersOfTheHolyCatholicV12",
+     "url": "https://archive.org/details/12ALibraryOfFathersOfTheHolyCatholicV12",
+     "title": "Library of fathers of the Holy Catholic Church, Anterior to the Division of the East and West Volume 12: The Homilies of S. John Chrysostom Archbishop of Constantinople on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon, translated, with notes and indices",
+     "creator": [
+      "Pusey, E. B. (Edward Bouverie), 1800-1882",
+      "Keble, John, 1792-1866",
+      "Newman, John Henry, 1801-1890",
+      "John, Chrysostom, Saint, -407"
+     ],
+     "year": 1839,
+     "downloads": 1679
+    },
+    {
+     "source": "archive.org",
+     "id": "homiliesofsjohnc00johnuoft",
+     "url": "https://archive.org/details/homiliesofsjohnc00johnuoft",
+     "title": "The homilies of S. John Chrysostom, Archbishop of Constantinople, on the Epistles of St. Paul the Apostle to Timothy, Titus, and Philemon",
+     "creator": "John Chrysostom, Saint, d. 407",
+     "year": 1843,
+     "downloads": 1663
+    },
+    {
+     "source": "archive.org",
+     "id": "pastoralepistles54hort",
+     "url": "https://archive.org/details/pastoralepistles54hort",
+     "title": "The Pastoral epistles : Timothy and Titus : introduction, Authorized version, Revised version with notes, index and map",
+     "creator": "Horton, Robert Forman, 1855-1934",
+     "year": 1901,
+     "downloads": 1532
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924031232717",
+     "url": "https://archive.org/details/cu31924031232717",
+     "title": "The Epistles of St. Paul written after he became a prisoner. : Arranged in the probable chronological order, viz. Ephesians, Colossians, Philemon, Philippians, I. Timothy, Titus, and II. Timothy, with explanatory notes. Text of Tischendorf, with a constant comparison of the text of Tregelles, and of Westcott and Hort",
+     "creator": "Boise, James Robinson, 1815-1895",
+     "year": 1887,
+     "downloads": 1399
+    },
+    {
+     "source": "archive.org",
+     "id": "epistlesofstpaultotitus00sadl",
+     "url": "https://archive.org/details/epistlesofstpaultotitus00sadl",
+     "title": "The Epistles of St. Paul to Titus, Philemon and the Hebrews : with notes critical and practical..",
+     "creator": "Sadler, Michael Ferrebee, 1819-1895",
+     "year": 1898,
+     "downloads": 1367
+    },
+    {
+     "source": "archive.org",
+     "id": "explanatory00notesbarnrich",
+     "url": "https://archive.org/details/explanatory00notesbarnrich",
+     "title": "Notes, explanatory and practical, on the Epistles of Paul to the Thessalonians, to Timothy, to Titus, and to Philemon",
+     "creator": "Barnes, Albert, 1798-1870",
+     "year": 1859,
+     "downloads": 1353
+    },
+    {
+     "source": "archive.org",
+     "id": "epistlestotimoth00humpuoft",
+     "url": "https://archive.org/details/epistlestotimoth00humpuoft",
+     "title": "The Epistles to Timothy and Titus, with introduction and notes",
+     "creator": "Humphreys, Alfred Edward, 1843-1922",
+     "year": 1897,
+     "downloads": 1351
+    }
+   ]
+  },
+  {
+   "book": "Malachi",
+   "readings_to_fill": 7,
+   "verses_with_no_voice": 55,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "acriticalandexeg25mitcuoft",
+     "url": "https://archive.org/details/acriticalandexeg25mitcuoft",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+     "year": 1912,
+     "downloads": 6838
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegeti00mitc",
+     "url": "https://archive.org/details/criticalexegeti00mitc",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius A. (Julius August), 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 5715
+    },
+    {
+     "source": "archive.org",
+     "id": "commentonhaggai00mitcuoft",
+     "url": "https://archive.org/details/commentonhaggai00mitcuoft",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 5579
+    },
+    {
+     "source": "archive.org",
+     "id": "prophetsofrestor00moor",
+     "url": "https://archive.org/details/prophetsofrestor00moor",
+     "title": "The prophets of the restoration, or, Haggai, Zechariah, and Malachi : a new translation with notes",
+     "creator": "Moore, T. V. (Thomas Verner), 1818-1871",
+     "year": 1856,
+     "downloads": 3726
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryuponpr00stoc",
+     "url": "https://archive.org/details/commentaryuponpr00stoc",
+     "title": "A commentary upon the prophesy of Malachi;",
+     "creator": [
+      "Stock, Richard, 1569?-1626",
+      "Torshell, Samuel, 1604-1650",
+      "Fuller, Thomas, 1608-1661",
+      "Bernhard, Richard, 1567?-1641"
+     ],
+     "year": 1865,
+     "downloads": 2890
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00mitc",
+     "url": "https://archive.org/details/criticalexegetic00mitc",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley G. T. (Hinckley Gilbert Thomas), 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 2611
+    },
+    {
+     "source": "archive.org",
+     "id": "literaltranslati01lowt",
+     "url": "https://archive.org/details/literaltranslati01lowt",
+     "title": "A literal translation of the Prophets from Isaiah to Malachi : with notes, critical, philological, and explanatory",
+     "creator": [
+      "Lowth, Robert, 1710-1787",
+      "Blayney, Benjamin, 1728-1801",
+      "Newcome, William, 1729-1800",
+      "Wintle, Thomas, 1737-1814",
+      "Horsley, Samuel, 1733-1806",
+      "Thomas Tegg & Son",
+      "R. Griffin and Co",
+      "Tegg, Wise, & Co",
+      "Massachusetts Bible Society"
+     ],
+     "year": 1836,
+     "downloads": 2585
+    },
+    {
+     "source": "archive.org",
+     "id": "postecilianproph00dodsuoft",
+     "url": "https://archive.org/details/postecilianproph00dodsuoft",
+     "title": "The post-exilian prophets : Haggai, Zechariah, Malachi : with introductions and notes by Marcus Dods",
+     "creator": "Dods, Marcus, 1834-1909",
+     "year": 1881,
+     "downloads": 2225
+    },
+    {
+     "source": "archive.org",
+     "id": "mysermonnotessel02spuruoft",
+     "url": "https://archive.org/details/mysermonnotessel02spuruoft",
+     "title": "My sermon-notes : a selection from outlines of discourses delivered at the Metropolitan Taberbacle : from Ecclesiastes to Malachi LXV to CXXIX",
+     "creator": "Spurgeon, C. H. (Charles Haddon), 1834-1892",
+     "year": 1885,
+     "downloads": 2056
+    },
+    {
+     "source": "archive.org",
+     "id": "aliteraltransla00wintgoog",
+     "url": "https://archive.org/details/aliteraltransla00wintgoog",
+     "title": "A literal translation of the Prophets, from Isaiah to Malachi. With notes, critical, philological, and explanatory",
+     "creator": "Benjamin Blayney, William Newcome, Thomas Wintle",
+     "year": 1836,
+     "downloads": 1861
+    },
+    {
+     "source": "archive.org",
+     "id": "prophetsofrestor00moorrich",
+     "url": "https://archive.org/details/prophetsofrestor00moorrich",
+     "title": "The prophets of the restoration : or, Haggai, Zechariah and Malachi. A new translation, with notes",
+     "creator": "Moore, T. V.",
+     "year": 1856,
+     "downloads": 1588
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesonprimit00wall",
+     "url": "https://archive.org/details/lecturesonprimit00wall",
+     "title": "Lectures on primitive Christianity in doctrine, experience, worship, discipline and mannners : as it appeared in the church at Jerusalem in the time of the Apostles; also on the epistle to the church at Sardis and on the faithful in the days of Malachi, interspersed with notes, reflections, and addresses with a view to awaken a becoming zeal for the communion of saints, in order and love",
+     "creator": "Wallin, Benjamin, 1711-1782",
+     "year": 1768,
+     "downloads": 1176
+    },
+    {
+     "source": "archive.org",
+     "id": "postexilianprop00mingoog",
+     "url": "https://archive.org/details/postexilianprop00mingoog",
+     "title": "The post-exilian prophets: Haggai, Zechariah, Malachi, with intr. and notes by M. Dods",
+     "creator": "Prophets (Minor)",
+     "year": 1879,
+     "downloads": 753
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic0025mitc",
+     "url": "https://archive.org/details/criticalexegetic0025mitc",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": "Mitchell, Hinckley G. T. (Hinckley Gilbert Thomas), 1846-1920",
+     "year": 1912,
+     "downloads": 345
+    },
+    {
+     "source": "archive.org",
+     "id": "39-malachi_202206",
+     "url": "https://archive.org/details/39-malachi_202206",
+     "title": "Barnes' Notes - Malachi",
+     "creator": "Albert Barnes",
+     "year": 1847,
+     "downloads": 232
+    }
+   ]
+  },
+  {
+   "book": "Micah",
+   "readings_to_fill": 4,
+   "verses_with_no_voice": 105,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalmicahzep00smituoft",
+     "url": "https://archive.org/details/criticalmicahzep00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius A. (Julius August), 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 12031
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic24smituoft",
+     "url": "https://archive.org/details/criticalexegetic24smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 5554
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00smituoft",
+     "url": "https://archive.org/details/criticalexegetic00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah, and Joel",
+     "creator": "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+     "year": 1912,
+     "downloads": 4703
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonbook00smit",
+     "url": "https://archive.org/details/commentaryonbook00smit",
+     "title": "A commentary on the books of Amos, Hosea, and Micah",
+     "creator": "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+     "year": 1914,
+     "downloads": 3552
+    },
+    {
+     "source": "archive.org",
+     "id": "holyscriptureswi00margiala",
+     "url": "https://archive.org/details/holyscriptureswi00margiala",
+     "title": "The Holy Scriptures, with commentary [microform]. Micah",
+     "creator": "Margolis, Max Leopold, 1866-1932",
+     "year": 1908,
+     "downloads": 1443
+    },
+    {
+     "source": "archive.org",
+     "id": "micahwithnotes00chey",
+     "url": "https://archive.org/details/micahwithnotes00chey",
+     "title": "Micah, with notes and introduction",
+     "creator": "Cheyne, T. K. (Thomas Kelly), 1841-1915",
+     "year": 1889,
+     "downloads": 1372
+    },
+    {
+     "source": "archive.org",
+     "id": "micahwithnotesin1902chey",
+     "url": "https://archive.org/details/micahwithnotesin1902chey",
+     "title": "Micah : with notes and introduction",
+     "creator": [
+      "Cheyne, T. K. (Thomas Kelly), 1841-1915",
+      "Landers, Warren P. (Warren Prince), 1869-1946",
+      "Cambridge University Press",
+      "Massachusetts Bible Society"
+     ],
+     "year": 1902,
+     "downloads": 895
+    },
+    {
+     "source": "archive.org",
+     "id": "jstor-527825",
+     "url": "https://archive.org/details/jstor-527825",
+     "title": "Critical Notes on Micah",
+     "creator": "Haupt, Paul",
+     "year": 1910,
+     "downloads": 496
+    },
+    {
+     "source": "archive.org",
+     "id": "micahwithnotesa00cheygoog",
+     "url": "https://archive.org/details/micahwithnotesa00cheygoog",
+     "title": "Micah, with Notes and Introduction",
+     "creator": "Thomas Kelly Cheyne",
+     "year": 1882,
+     "downloads": 430
+    },
+    {
+     "source": "archive.org",
+     "id": "micahnumberswit00marggoog",
+     "url": "https://archive.org/details/micahnumberswit00marggoog",
+     "title": "Micah: Numbers, with Commentary",
+     "creator": "Max Leopold Margolis",
+     "year": 1908,
+     "downloads": 355
+    },
+    {
+     "source": "archive.org",
+     "id": "micahanewtrwith00micagoog",
+     "url": "https://archive.org/details/micahanewtrwith00micagoog",
+     "title": "Micah, a new tr. with notes by J. Sharpe",
+     "creator": "Micah",
+     "year": 1876,
+     "downloads": 299
+    },
+    {
+     "source": "archive.org",
+     "id": "33-micah_202206",
+     "url": "https://archive.org/details/33-micah_202206",
+     "title": "Barnes' Notes - Micah",
+     "creator": "Albert Barnes",
+     "year": 1847,
+     "downloads": 262
+    },
+    {
+     "source": "archive.org",
+     "id": "micahholyscriptu0000maxl",
+     "url": "https://archive.org/details/micahholyscriptu0000maxl",
+     "title": "Micah (Holy scriptures with commentary)",
+     "creator": "Max Leopold Margolis",
+     "year": 1908,
+     "downloads": 237
+    },
+    {
+     "source": "archive.org",
+     "id": "bim_early-english-books-1641-1700_a-commentary-on-the-prop_pococke-edward_1677_0",
+     "url": "https://archive.org/details/bim_early-english-books-1641-1700_a-commentary-on-the-prop_pococke-edward_1677_0",
+     "title": "A commentary on the prophecy of Micah,... 1677",
+     "creator": "Pococke, Edward",
+     "year": 1677,
+     "downloads": 157
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic0000john_f0r3",
+     "url": "https://archive.org/details/criticalexegetic0000john_f0r3",
+     "title": "A Critical and Exegetical Commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": "john merlin powis smith, william hyes ward, juluis a. bewer",
+     "year": 1911,
+     "downloads": 105
+    }
+   ]
+  },
+  {
+   "book": "Ruth",
+   "readings_to_fill": 4,
+   "verses_with_no_voice": 85,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "preacherscomment00baxe",
+     "url": "https://archive.org/details/preacherscomment00baxe",
+     "title": "The preacher's commentary on the book of Ruth : with critical and exegetical notes",
+     "creator": "Baxendale, Walter",
+     "year": 1884,
+     "downloads": 5226
+    },
+    {
+     "source": "archive.org",
+     "id": "commentonruthand00fullrich",
+     "url": "https://archive.org/details/commentonruthand00fullrich",
+     "title": "A comment on Ruth ; and, Notes upon Jonah",
+     "creator": [
+      "Fuller, Thomas, 1608-1661",
+      "Nichols, William"
+     ],
+     "year": 1868,
+     "downloads": 2054
+    },
+    {
+     "source": "archive.org",
+     "id": "comnbo00patr",
+     "url": "https://archive.org/details/comnbo00patr",
+     "title": "A commentary upon the Books of Joshua, Judges and Ruth",
+     "creator": "Patrick, Simon, 1626-1707",
+     "year": 1702,
+     "downloads": 1948
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofruthinrevi00cookuoft",
+     "url": "https://archive.org/details/bookofruthinrevi00cookuoft",
+     "title": "The book of Ruth :in the revised version, with introd. and notes by G.A. Cooke",
+     "creator": "Cooke, George Albert, 1865-",
+     "year": 1918,
+     "downloads": 1815
+    },
+    {
+     "source": "archive.org",
+     "id": "preacherscommen00baxegoog",
+     "url": "https://archive.org/details/preacherscommen00baxegoog",
+     "title": "The preacher's commentary on the Book of Ruth: With Critical and Exegetical Notes",
+     "creator": "Walter Baxendale",
+     "year": 1882,
+     "downloads": 1290
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofruthintrod00wolfrich",
+     "url": "https://archive.org/details/bookofruthintrod00wolfrich",
+     "title": "The book of Ruth : introduction, critically-revised text, critical notes, translation, and explanatory notes",
+     "creator": "Wolfenson, Louis Bernard",
+     "year": 1911,
+     "downloads": 1001
+    },
+    {
+     "source": "archive.org",
+     "id": "sermonsonvarious00wood",
+     "url": "https://archive.org/details/sermonsonvarious00wood",
+     "title": "Sermons on various subjects : with three lectures on the first chapter of the book of Ruth",
+     "creator": "Woodward Henry, 1775-1863",
+     "year": 1838,
+     "downloads": 872
+    },
+    {
+     "source": "archive.org",
+     "id": "judgesruthintrod07that",
+     "url": "https://archive.org/details/judgesruthintrod07that",
+     "title": "Judges and Ruth: introduction : revised version with notes, giving an analysis showing from which of the original documents each portion of the text is taken; index and map..",
+     "creator": "Thatcher, Griffithes Wheeler, 1863- ed",
+     "year": 1904,
+     "downloads": 853
+    },
+    {
+     "source": "archive.org",
+     "id": "juniatabiblelect00brumrich",
+     "url": "https://archive.org/details/juniatabiblelect00brumrich",
+     "title": "Juniata Bible lectures : a series of twelve lectures, mostly on the Book of Ruth, delivered to the students of the Bible session of Juniata College, Huntingdon, Pa., February, 1897",
+     "creator": "Brumbaugh, Martin G",
+     "year": 1897,
+     "downloads": 707
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesonwhol00laws",
+     "url": "https://archive.org/details/lecturesonwhol00laws",
+     "title": "Lectures on the whole book of Ruth:",
+     "creator": "Lawson, George, 1749-1820. [from old catalog]",
+     "year": 1805,
+     "downloads": 697
+    },
+    {
+     "source": "archive.org",
+     "id": "bub_gb_Wj_CQAKlILIC",
+     "url": "https://archive.org/details/bub_gb_Wj_CQAKlILIC",
+     "title": "An Exposition of the Old and New Testament. In Six Volumes ... By Mattew Henry ... Vol. 1. 6. Volume 2. containing Joshua, Judges, Ruth, 1. Samuel, 2. Samuel ... 2",
+     "creator": null,
+     "year": 1790,
+     "downloads": 484
+    },
+    {
+     "source": "archive.org",
+     "id": "sacredbiography01huntgoog",
+     "url": "https://archive.org/details/sacredbiography01huntgoog",
+     "title": "Sacred biography- or, the History of the patriarchs to which is added the history of Deborah, Ruth & Hannah being a course of lectures delivered at the Seots church",
+     "creator": "Hunter, Henry, 1741-1802",
+     "year": 1794,
+     "downloads": 452
+    },
+    {
+     "source": "archive.org",
+     "id": "sacredbiographyo56hunt",
+     "url": "https://archive.org/details/sacredbiographyo56hunt",
+     "title": "Sacred biography: or, The history of the Patriarchs. To which is added, the history of Deborah, Ruth, and Hannah. Being a course of lectures delivered at the Scots Church, London Wall. By Henry Hunter, D.D. Complete in six volumes. Vol. I-[VI]. [Five lines of Scripture texts]",
+     "creator": "Hunter, Henry, 1741-1802",
+     "year": 1794,
+     "downloads": 447
+    },
+    {
+     "source": "archive.org",
+     "id": "8-ruth_202206",
+     "url": "https://archive.org/details/8-ruth_202206",
+     "title": "Barnes' Notes - Ruth",
+     "creator": "Albert Barnes",
+     "year": 1847,
+     "downloads": 297
+    },
+    {
+     "source": "archive.org",
+     "id": "judgesruthintrod0000unse",
+     "url": "https://archive.org/details/judgesruthintrod0000unse",
+     "title": "Judges and Ruth: introduction, revised version with notes, giving an analysis showing from which of the original documents each portion of the text is taken;",
+     "creator": null,
+     "year": 1904,
+     "downloads": 293
+    }
+   ]
+  },
+  {
+   "book": "Sirach",
+   "readings_to_fill": 6,
+   "verses_with_no_voice": null,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "jstor-1450404",
+     "url": "https://archive.org/details/jstor-1450404",
+     "title": "Notes on Sirach",
+     "creator": "Krauss, Samuel",
+     "year": 1898,
+     "downloads": 267
+    },
+    {
+     "source": "archive.org",
+     "id": "wisdomofjesusson0000unse_x6i9",
+     "url": "https://archive.org/details/wisdomofjesusson0000unse_x6i9",
+     "title": "The Wisdom of Jesus the Son of Sirach or Ecclesiasticus in the Revised Version with Introduction and Notes. Cambridge Bible for Schools and Colleges",
+     "creator": "A. F. KIRKPATRICK, D.D.",
+     "year": 1912,
+     "downloads": 255
+    },
+    {
+     "source": "archive.org",
+     "id": "jstor-1450405",
+     "url": "https://archive.org/details/jstor-1450405",
+     "title": "Notes to Sirach XLIII. 20 and XL. 12. ‮צינח רוח צפון ישיב וכרקב יקפיא מקורו‬",
+     "creator": "Kaufmann, David",
+     "year": 1898,
+     "downloads": 243
+    },
+    {
+     "source": "archive.org",
+     "id": "bim_eighteenth-century_a-critical-commentary-up_arnald-richard_1748",
+     "url": "https://archive.org/details/bim_eighteenth-century_a-critical-commentary-up_arnald-richard_1748",
+     "title": "A critical commentary upon the book of the wisdom of Jesus the son of Sirach. Being a continuation of Bishop Patrick and Mr. Lowth. By Richard Arnald, ... 1748",
+     "creator": "Arnald, Richard",
+     "year": 1748,
+     "downloads": 184
+    }
+   ]
+  },
+  {
+   "book": "Zephaniah",
+   "readings_to_fill": 3,
+   "verses_with_no_voice": 53,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalmicahzep00smituoft",
+     "url": "https://archive.org/details/criticalmicahzep00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius A. (Julius August), 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 12031
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic24smituoft",
+     "url": "https://archive.org/details/criticalexegetic24smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 5554
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00smituoft",
+     "url": "https://archive.org/details/criticalexegetic00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah, and Joel",
+     "creator": "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+     "year": 1912,
+     "downloads": 4703
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofnahumhaba00daviuoft",
+     "url": "https://archive.org/details/booksofnahumhaba00daviuoft",
+     "title": "The books of Nahum, Habakkuk and Zephaniah : with introduction and notes",
+     "creator": "Davidson, A. B. (Andrew Bruce), 1831-1902",
+     "year": 1896,
+     "downloads": 1441
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofnahumhaba00davi",
+     "url": "https://archive.org/details/booksofnahumhaba00davi",
+     "title": "The Books of Nahum, Habakkuk, and Zephaniah : with introduction and notes",
+     "creator": "Davidson, A. B. (Andrew Bruce), 1831-1902",
+     "year": 1899,
+     "downloads": 1359
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonpr00kenn",
+     "url": "https://archive.org/details/commentaryonpr00kenn",
+     "title": "A commentary on the prophecy of Zephaniah",
+     "creator": "Kennedy, James Ferguson, 1824-1901",
+     "year": 1900,
+     "downloads": 861
+    },
+    {
+     "source": "archive.org",
+     "id": "36-zephaniah",
+     "url": "https://archive.org/details/36-zephaniah",
+     "title": "Barnes' Notes - Zephaniah",
+     "creator": "Albert Barnes",
+     "year": 1847,
+     "downloads": 271
+    },
+    {
+     "source": "archive.org",
+     "id": "centurybiblemino0000srdr",
+     "url": "https://archive.org/details/centurybiblemino0000srdr",
+     "title": "The Century Bible. The minor prophets : Nahum, Habbakkuk, Zephaniah, Haggai, Zechariah, Malachi: introductions, Revised Version with notes, index and map / edited by S.R. Driver.",
+     "creator": "S R Driver",
+     "year": 1906,
+     "downloads": 197
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic0000john_f0r3",
+     "url": "https://archive.org/details/criticalexegetic0000john_f0r3",
+     "title": "A Critical and Exegetical Commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": "john merlin powis smith, william hyes ward, juluis a. bewer",
+     "year": 1911,
+     "downloads": 105
+    },
+    {
+     "source": "archive.org",
+     "id": "bim_early-english-books-1475-1640_a-faithfull-and-plaine-e_perkins-william_1606",
+     "url": "https://archive.org/details/bim_early-english-books-1475-1640_a-faithfull-and-plaine-e_perkins-william_1606",
+     "title": "A faithfull and plaine exposition upon the first two verses of the second chapter of Zephaniah. 1606",
+     "creator": "Perkins, William.",
+     "year": 1606,
+     "downloads": 92
+    },
+    {
+     "source": "archive.org",
+     "id": "bwb_KV-390-662",
+     "url": "https://archive.org/details/bwb_KV-390-662",
+     "title": "A Critical and Exegetical Commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": "Various",
+     "year": 1912,
+     "downloads": 90
+    },
+    {
+     "source": "archive.org",
+     "id": "bwb_S0-EHE-077",
+     "url": "https://archive.org/details/bwb_S0-EHE-077",
+     "title": "A Critical and Exegetical Commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "john merlin powis smith",
+      "william hayes ward",
+      "julius a. bewer"
+     ],
+     "year": 1911,
+     "downloads": 76
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic0000john_s2k1",
+     "url": "https://archive.org/details/criticalexegetic0000john_s2k1",
+     "title": "A Critical and Exegetical Commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": "John Merlin Powis Smith",
+     "year": 1911,
+     "downloads": 68
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofnahumhaba0000davi",
+     "url": "https://archive.org/details/booksofnahumhaba0000davi",
+     "title": "THE BOOKS OF NAHUM, HABAKKUK AND ZEPHANIAH IWTH INTRODUCTION AND NOTES",
+     "creator": "DAVIDSON A.B.",
+     "year": 1920,
+     "downloads": 42
+    }
+   ]
+  },
+  {
+   "book": "Jonah",
+   "readings_to_fill": 3,
+   "verses_with_no_voice": 48,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "acriticalandexeg25mitcuoft",
+     "url": "https://archive.org/details/acriticalandexeg25mitcuoft",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+     "year": 1912,
+     "downloads": 6838
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegeti00mitc",
+     "url": "https://archive.org/details/criticalexegeti00mitc",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius A. (Julius August), 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 5715
+    },
+    {
+     "source": "archive.org",
+     "id": "commentonhaggai00mitcuoft",
+     "url": "https://archive.org/details/commentonhaggai00mitcuoft",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley Gilbert Thomas, 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 5579
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00mitc",
+     "url": "https://archive.org/details/criticalexegetic00mitc",
+     "title": "A critical and exegetical commentary on Haggai, Zechariah, Malachi and Jonah",
+     "creator": [
+      "Mitchell, Hinckley G. T. (Hinckley Gilbert Thomas), 1846-1920",
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1912,
+     "downloads": 2611
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesuponjona00kinguoft",
+     "url": "https://archive.org/details/lecturesuponjona00kinguoft",
+     "title": "Lectures upon Jonah, delivered at York in the year of Our Lord 1594",
+     "creator": [
+      "King, John, Bp., 1559?-1621",
+      "Rainolds, John"
+     ],
+     "year": 1864,
+     "downloads": 2446
+    },
+    {
+     "source": "archive.org",
+     "id": "commentonruthand00fullrich",
+     "url": "https://archive.org/details/commentonruthand00fullrich",
+     "title": "A comment on Ruth ; and, Notes upon Jonah",
+     "creator": [
+      "Fuller, Thomas, 1608-1661",
+      "Nichols, William"
+     ],
+     "year": 1868,
+     "downloads": 2054
+    },
+    {
+     "source": "archive.org",
+     "id": "studiesinbookofj00redf",
+     "url": "https://archive.org/details/studiesinbookofj00redf",
+     "title": "Studies in the Book of Jonah : a defence and an exposition",
+     "creator": "Redford, R. A",
+     "year": 1883,
+     "downloads": 1824
+    },
+    {
+     "source": "archive.org",
+     "id": "obadiahjonahwith00perouoft",
+     "url": "https://archive.org/details/obadiahjonahwith00perouoft",
+     "title": "Obadiah and Jonah : with notes and introduction",
+     "creator": "Perowne, Thomas Thomason, 1824-1913",
+     "year": 1889,
+     "downloads": 1574
+    },
+    {
+     "source": "archive.org",
+     "id": "obadiahjonahwith00lancrich",
+     "url": "https://archive.org/details/obadiahjonahwith00lancrich",
+     "title": "Obadiah and Jonah : with introduction and notes",
+     "creator": "Lanchester, H. C. O. (Henry Craven Ord), b. 1877",
+     "year": 1918,
+     "downloads": 1459
+    },
+    {
+     "source": "archive.org",
+     "id": "jonahwithnotesin00pero",
+     "url": "https://archive.org/details/jonahwithnotesin00pero",
+     "title": "Jonah, with notes and introduction",
+     "creator": "Perowne, Thomas Thomason, 1824-1913",
+     "year": 1879,
+     "downloads": 1059
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesuponjona00king",
+     "url": "https://archive.org/details/lecturesuponjona00king",
+     "title": "Lectures upon Jonah : delivered at York, in the year of our Lord 1594",
+     "creator": "King, John, 1559?-1621",
+     "year": 1864,
+     "downloads": 1032
+    },
+    {
+     "source": "archive.org",
+     "id": "notesonsurvivalo00ande",
+     "url": "https://archive.org/details/notesonsurvivalo00ande",
+     "title": "Notes on the survival of pagen customs in Christian burial : with notices of certain conventional representations of \"Daniel in the den of lions,\" and \"Jonah and the 'whale,'\" engraved on objects found in early Christian graves, and on the sculptured stones of Scotland, and crosses of Ireland",
+     "creator": [
+      "Anderson, Joseph, 1832-1916",
+      "Society of Antiquaries of Scotland"
+     ],
+     "year": 1876,
+     "downloads": 947
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalexp00drak",
+     "url": "https://archive.org/details/notescriticalexp00drak",
+     "title": "Notes critical and explanatory on the prophecies of Jonah and Hosea, with a summary of the history of Judah and Israel during the period when the prophecies of Hosea were delivered",
+     "creator": "Drake, William, 1813-1896",
+     "year": 1853,
+     "downloads": 938
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesonbookj00youngoog",
+     "url": "https://archive.org/details/lecturesonbookj00youngoog",
+     "title": "Lectures on the Book of Jonah: Designed Chiefly for the Use of Seamen : to ...",
+     "creator": "George Young",
+     "year": 1832,
+     "downloads": 836
+    },
+    {
+     "source": "archive.org",
+     "id": "obadiahjonahinre00lancuoft",
+     "url": "https://archive.org/details/obadiahjonahinre00lancuoft",
+     "title": "Obadiah and Jonah : in the revised version with introduction and notes",
+     "creator": "Lanchester, H. C. O. (Henry Craven Ord), 1877-",
+     "year": 1915,
+     "downloads": 762
+    }
+   ]
+  },
+  {
+   "book": "2 Thessalonians",
+   "readings_to_fill": 3,
+   "verses_with_no_voice": 47,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00framuoft",
+     "url": "https://archive.org/details/criticalexegetic00framuoft",
+     "title": "A critical and exegetical commentary on the Epistles of St. Paul to the Thessalonians",
+     "creator": "Frame, James Everett, 1868-",
+     "year": 1912,
+     "downloads": 5606
+    },
+    {
+     "source": "archive.org",
+     "id": "homiliesofsjohnc14john",
+     "url": "https://archive.org/details/homiliesofsjohnc14john",
+     "title": "The homilies of S. John Chrysostom ... on the Epistles of St. Paul the Apostle to the Philippians, Colossians, and Thessalonians",
+     "creator": "John Chrysostom, Saint, d. 407",
+     "year": 1843,
+     "downloads": 5570
+    },
+    {
+     "source": "archive.org",
+     "id": "briefexpositiono00ferg",
+     "url": "https://archive.org/details/briefexpositiono00ferg",
+     "title": "A brief exposition of the Epistles of Paul to the Galatians, Ephesians, Philippians, Colossians, and Thessalonians",
+     "creator": "Fergusson, James, 1621-1667",
+     "year": 1841,
+     "downloads": 4046
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryongree1877eadi",
+     "url": "https://archive.org/details/commentaryongree1877eadi",
+     "title": "A commentary on the Greek text of the Epistles of Paul to the Thessalonians",
+     "creator": [
+      "Eadie, John, 1810-1876",
+      "Young, William. d. 1907"
+     ],
+     "year": 1877,
+     "downloads": 4009
+    },
+    {
+     "source": "archive.org",
+     "id": "stpaulsepistles00elliuoft",
+     "url": "https://archive.org/details/stpaulsepistles00elliuoft",
+     "title": "St. Paul's epistles to the Thessalonians : with a critical and grammatical commentary, and a revised translation",
+     "creator": "Ellicott, C. J. (Charles John), 1819-1905",
+     "year": 1866,
+     "downloads": 2718
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesonepistl00lill",
+     "url": "https://archive.org/details/lecturesonepistl00lill",
+     "title": "Lectures on the Epistles of Paul to the Thessalonians",
+     "creator": "Lillie, John, 1812-1867, ed. and tr",
+     "year": 1860,
+     "downloads": 2428
+    },
+    {
+     "source": "archive.org",
+     "id": "exegeticcritical00framrich",
+     "url": "https://archive.org/details/exegeticcritical00framrich",
+     "title": "A critical and exegetical commentary on the Epistles of St. Paul to the Thessalonians",
+     "creator": "Frame, James Everett, 1868-1956",
+     "year": 1912,
+     "downloads": 2343
+    },
+    {
+     "source": "archive.org",
+     "id": "notescriticalexp00boisuoft",
+     "url": "https://archive.org/details/notescriticalexp00boisuoft",
+     "title": "Notes, critical and explanatory, on the Greek text of Paul's Epistles to the Romans, the Corinthians, the Galatians, the Ephesians, the Philippians, the Colossians, the Thessalonians, Timothy, Titus, and Philemon : text of Tischendorf, with a constant comparison of the text of Westcott and Hort",
+     "creator": [
+      "Boise, James Robinson, 1815-1895",
+      "Wood, Nathan Eusebius, 1849- YYY",
+      "Tischendorf, Constantin von, 1815-1874"
+     ],
+     "year": 1896,
+     "downloads": 2277
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonstpa01plumuoft",
+     "url": "https://archive.org/details/commentaryonstpa01plumuoft",
+     "title": "A commentary on St. Paul's first epistle to the Thessalonians",
+     "creator": "Plummer, Alfred, 1841-1926",
+     "year": 1918,
+     "downloads": 2210
+    },
+    {
+     "source": "archive.org",
+     "id": "epistlesofpaulto00lill",
+     "url": "https://archive.org/details/epistlesofpaulto00lill",
+     "title": "The Epistles of Paul to the Thessalonians : translated from the Greek, on the basis of the common English version, with notes",
+     "creator": [
+      "Lillie, John, 1812-1867",
+      "American Bible Union"
+     ],
+     "year": 1856,
+     "downloads": 2103
+    },
+    {
+     "source": "archive.org",
+     "id": "cu31924029294547",
+     "url": "https://archive.org/details/cu31924029294547",
+     "title": "St. Paul's Epistles to the Thessalonians. The Greek text, with introduction and notes;",
+     "creator": "Milligan, George, 1860-1934",
+     "year": 1908,
+     "downloads": 2048
+    },
+    {
+     "source": "archive.org",
+     "id": "14ALibraryOfFathersOfTheHolyCatholicV14",
+     "url": "https://archive.org/details/14ALibraryOfFathersOfTheHolyCatholicV14",
+     "title": "Library of fathers of the Holy Catholic Church, Anterior to the Division of the East and West Volume 14: The homilies of S. John Chrysostom, archbishop of Constantinople, on the Epistles of St. Paul the Apostle to the Philippians, Colossians, and Thessalonians, translated, with notes and indices",
+     "creator": [
+      "Pusey, E. B. (Edward Bouverie), 1800-1882",
+      "Keble, John, 1792-1866",
+      "Newman, John Henry, 1801-1890",
+      "John, Chrysostom, Saint, -407"
+     ],
+     "year": 1839,
+     "downloads": 1771
+    },
+    {
+     "source": "archive.org",
+     "id": "thessaloniansgal52aden",
+     "url": "https://archive.org/details/thessaloniansgal52aden",
+     "title": "Thessalonians and Galatians : introduction, Authorized version, Revised version with notes, index and map",
+     "creator": "Adeney, Walter F. (Walter Frederic), 1849-1920",
+     "year": 1906,
+     "downloads": 1763
+    },
+    {
+     "source": "archive.org",
+     "id": "biblicalcomment02olshgoog",
+     "url": "https://archive.org/details/biblicalcomment02olshgoog",
+     "title": "Biblical commentary on St. Paul's epistles to the Galatians, Ephesians, Colossians, and Thessalonians",
+     "creator": "Olshausen, Hermann, 1796-1839",
+     "year": 1851,
+     "downloads": 1749
+    },
+    {
+     "source": "archive.org",
+     "id": "MN41523ucmf_0",
+     "url": "https://archive.org/details/MN41523ucmf_0",
+     "title": "A critical and grammatical commentary on St. Paul's Epistles to the Thessalonians with a revised translation",
+     "creator": "Ellicott, C. J. (Charles John), 1819-1905",
+     "year": 1858,
+     "downloads": 1702
+    }
+   ]
+  },
+  {
+   "book": "2 Peter",
+   "readings_to_fill": 2,
+   "verses_with_no_voice": 61,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "historygenealogy00mont",
+     "url": "https://archive.org/details/historygenealogy00mont",
+     "title": "History and genealogy of the Montague family of America, descended from Richard Montague of Hadley, Mass., and Peter Montague of Lancaster Co., Va. with genealogical notes of other families by name of Montague",
+     "creator": [
+      "Montague, George Wm. (George William), b. 1836",
+      "Montague, W. L. (William Lewis), 1831-1908, ed"
+     ],
+     "year": 1886,
+     "downloads": 24534
+    },
+    {
+     "source": "archive.org",
+     "id": "prattfamilyordes00chap",
+     "url": "https://archive.org/details/prattfamilyordes00chap",
+     "title": "The Pratt family or, The descendants of Lieut. William Pratt, one of the first settlers of Hartford and Say-Brook, with genealogical notes of John Pratt, of Hartford; Peter Pratt, of Lyme; John Pratt (Taylor) of Say-Brook",
+     "creator": "Chapman, Frederick William, 1806-1876",
+     "year": 1864,
+     "downloads": 20851
+    },
+    {
+     "source": "archive.org",
+     "id": "thegospelaccordi00unknuoft",
+     "url": "https://archive.org/details/thegospelaccordi00unknuoft",
+     "title": "The Gospel according to Peter : and, The revelation of Peter : two lectures on the newly recovered fragments together with the Greek texts",
+     "creator": [
+      "James, M. R. (Montague Rhodes), 1862-1936",
+      "Robinson, J. Armitage (Joseph Armitage), 1858-1933"
+     ],
+     "year": 1892,
+     "downloads": 16661
+    },
+    {
+     "source": "archive.org",
+     "id": "acriticalandexeg00bigguoft",
+     "url": "https://archive.org/details/acriticalandexeg00bigguoft",
+     "title": "A critical and exegetical commentary on the Epistles of St. Peter and St. Jude",
+     "creator": "Bigg, Charles, 1840-1908",
+     "year": 1901,
+     "downloads": 6726
+    },
+    {
+     "source": "archive.org",
+     "id": "twelfthpartofrep00coke",
+     "url": "https://archive.org/details/twelfthpartofrep00coke",
+     "title": "The twelfth part of the reports of Sr. Edward Coke, Kt. : of divers resolutions and judgments given upon solemn arguments, and with great deliberation and conference with the learned judges in cases of law, the most of them very famous, being of the kings especial reference, from the council table, concerning the prerogative; as for the digging of salt-peter, forfeitures, forests, proclamations, etc. And the jurisdictions of the admiralty, common pleas, star-chamber, high commission, court of wards, chancery, etc. And expositions and resolutions concerning authories, both ecclesiastical and civil, within this realm. Also the forms and proceedings of parliaments, both in England, and Ireland: with an exposition of Poynings law",
+     "creator": [
+      "Coke, Edward, Sir, 1552-1634",
+      "Assigns of Richard and Edward Atkins, printer",
+      "John Adams Library (Boston Public Library) BRL",
+      "Twyford, Henry, bookseller",
+      "Bassett, Thomas, bookseller, bookseller",
+      "Adams, John, 1735-1826, former owner"
+     ],
+     "year": 1677,
+     "downloads": 5738
+    },
+    {
+     "source": "archive.org",
+     "id": "expositionuponse00adam",
+     "url": "https://archive.org/details/expositionuponse00adam",
+     "title": "An exposition upon the Second epistle general of St. Peter",
+     "creator": [
+      "Adams, Thomas, fl. 1612-1653",
+      "Sherman, James, 1796-1862"
+     ],
+     "year": 1862,
+     "downloads": 4287
+    },
+    {
+     "source": "archive.org",
+     "id": "anexpositionupo00symsgoog",
+     "url": "https://archive.org/details/anexpositionupo00symsgoog",
+     "title": "An exposition vpon the second Epistle generall of Saint Peter ...",
+     "creator": "Simson, Andrew, active 1632-1658",
+     "year": 1632,
+     "downloads": 4073
+    },
+    {
+     "source": "archive.org",
+     "id": "lecturesonfirsts00lill",
+     "url": "https://archive.org/details/lecturesonfirsts00lill",
+     "title": "Lectures on the First and Second epistles of Peter",
+     "creator": "Lillie, John, 1812-1867",
+     "year": 1869,
+     "downloads": 3562
+    },
+    {
+     "source": "archive.org",
+     "id": "secondepistleofp00lill",
+     "url": "https://archive.org/details/secondepistleofp00lill",
+     "title": "The second Epistle of Peter, the Epistles of John and Judas, and the Revelation; tr. from the Greek, on the basis of the common English version, with notes",
+     "creator": [
+      "Lillie, John, 1812-1867",
+      "American Bible Union"
+     ],
+     "year": 1854,
+     "downloads": 3184
+    },
+    {
+     "source": "archive.org",
+     "id": "analyticalexposi00ames",
+     "url": "https://archive.org/details/analyticalexposi00ames",
+     "title": "An analytical exposition of both the epistles of the Apostle Peter, illustrated by doctrines out of every text ..",
+     "creator": "Ames, William, 1576-1633",
+     "year": 1641,
+     "downloads": 3049
+    },
+    {
+     "source": "archive.org",
+     "id": "secondepistleofp00newyuoft",
+     "url": "https://archive.org/details/secondepistleofp00newyuoft",
+     "title": "The second Epistle of Peter, the Epistles of John and Judas, and the Revelation; tr. from the Greek, on the basis of the common English version, with notes",
+     "creator": null,
+     "year": 1854,
+     "downloads": 2975
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonseco00dema",
+     "url": "https://archive.org/details/commentaryonseco00dema",
+     "title": "A commentary on the Second epistle of the Apostle Peter",
+     "creator": "Demarest, John Terheun, 1813-1897",
+     "year": 1862,
+     "downloads": 2803
+    },
+    {
+     "source": "archive.org",
+     "id": "uponse00sims",
+     "url": "https://archive.org/details/uponse00sims",
+     "title": "An exposition upon the second Epistle of Saint Peter : plainely and pithily handled",
+     "creator": "Simson, Andrew, d. 1590",
+     "year": 1632,
+     "downloads": 2762
+    },
+    {
+     "source": "archive.org",
+     "id": "handbooktocathed00bens",
+     "url": "https://archive.org/details/handbooktocathed00bens",
+     "title": "Handbook to the Cathedral Church of St. Peter, York; being notes on the architecture, stained glass, shields and monuments",
+     "creator": "Benson, George, architect",
+     "year": 1895,
+     "downloads": 2705
+    },
+    {
+     "source": "archive.org",
+     "id": "partingcounselse00browuoft",
+     "url": "https://archive.org/details/partingcounselse00browuoft",
+     "title": "Parting counsels: an exposition of the first chapter of the Second Epistle of the Apostle Peter, with four additional discourses",
+     "creator": "Brown, John, 1784-1858",
+     "year": 1856,
+     "downloads": 2619
+    }
+   ]
+  },
+  {
+   "book": "Habakkuk",
+   "readings_to_fill": 2,
+   "verses_with_no_voice": 56,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "criticalmicahzep00smituoft",
+     "url": "https://archive.org/details/criticalmicahzep00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius A. (Julius August), 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 12031
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic24smituoft",
+     "url": "https://archive.org/details/criticalexegetic24smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": [
+      "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+      "Ward, William Hayes, 1835-1916",
+      "Bewer, Julius August, 1877-1953"
+     ],
+     "year": 1911,
+     "downloads": 5554
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic00smituoft",
+     "url": "https://archive.org/details/criticalexegetic00smituoft",
+     "title": "A critical and exegetical commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah, and Joel",
+     "creator": "Smith, J. M. Powis (John Merlin Powis), 1866-1932",
+     "year": 1912,
+     "downloads": 4703
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryorexpo00marb",
+     "url": "https://archive.org/details/commentaryorexpo00marb",
+     "title": "A commentary or exposition upon the prophecy of Obadiah, [and, A commentary or exposition upon the prophecy of Habakkuk]",
+     "creator": "Marbury, Edward",
+     "year": 1865,
+     "downloads": 2196
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofhabakkukin00ston",
+     "url": "https://archive.org/details/bookofhabakkukin00ston",
+     "title": "The book of Habakkuk : introduction, translation, and notes on the Hebrew text",
+     "creator": "Stonehouse, George Gordon Vigor, 1879 or 80-1918",
+     "year": 1911,
+     "downloads": 2135
+    },
+    {
+     "source": "archive.org",
+     "id": "acommentarieore00marbgoog",
+     "url": "https://archive.org/details/acommentarieore00marbgoog",
+     "title": "A commentarie or exposition upon the prophecie of Habakkuk : together with many usefull and very seasonable observations",
+     "creator": "Marbury, Edward, 1581-approximately 1655",
+     "year": 1650,
+     "downloads": 1739
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofnahumhaba00daviuoft",
+     "url": "https://archive.org/details/booksofnahumhaba00daviuoft",
+     "title": "The books of Nahum, Habakkuk and Zephaniah : with introduction and notes",
+     "creator": "Davidson, A. B. (Andrew Bruce), 1831-1902",
+     "year": 1896,
+     "downloads": 1441
+    },
+    {
+     "source": "archive.org",
+     "id": "booksofnahumhaba00davi",
+     "url": "https://archive.org/details/booksofnahumhaba00davi",
+     "title": "The Books of Nahum, Habakkuk, and Zephaniah : with introduction and notes",
+     "creator": "Davidson, A. B. (Andrew Bruce), 1831-1902",
+     "year": 1899,
+     "downloads": 1359
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonprop00kenn",
+     "url": "https://archive.org/details/commentaryonprop00kenn",
+     "title": "A commentary on the prophecy of Habakkuk",
+     "creator": "Kennedy, James Ferguson, 1824-1901",
+     "year": 1896,
+     "downloads": 1075
+    },
+    {
+     "source": "archive.org",
+     "id": "bookofhabakkuki00ston",
+     "url": "https://archive.org/details/bookofhabakkuki00ston",
+     "title": "The Book of Habakkuk; introduction, translation and notes on the Hebrew text",
+     "creator": "Stonehouse, George G.V",
+     "year": 1911,
+     "downloads": 1071
+    },
+    {
+     "source": "archive.org",
+     "id": "psalmofhabakkukr00sink",
+     "url": "https://archive.org/details/psalmofhabakkukr00sink",
+     "title": "The psalm of Habakkuk : a revised translation : with exegetical and critical notes on the Hebrew and Greek texts",
+     "creator": "Sinker, Robert, 1838-1913",
+     "year": 1890,
+     "downloads": 778
+    },
+    {
+     "source": "archive.org",
+     "id": "35-habakkuk",
+     "url": "https://archive.org/details/35-habakkuk",
+     "title": "Barnes' Notes - Habakkuk",
+     "creator": "Albert Barnes",
+     "year": 1847,
+     "downloads": 298
+    },
+    {
+     "source": "archive.org",
+     "id": "jstor-3155242",
+     "url": "https://archive.org/details/jstor-3155242",
+     "title": "A New Commentary on Habakkuk",
+     "creator": "John M. Powis Smith",
+     "year": 1911,
+     "downloads": 245
+    },
+    {
+     "source": "archive.org",
+     "id": "commentaryonprop0000revj",
+     "url": "https://archive.org/details/commentaryonprop0000revj",
+     "title": "a commentary on the prophecy of habakkuk",
+     "creator": "rev. james f. kennedy, d.d.",
+     "year": 1896,
+     "downloads": 153
+    },
+    {
+     "source": "archive.org",
+     "id": "criticalexegetic0000john_f0r3",
+     "url": "https://archive.org/details/criticalexegetic0000john_f0r3",
+     "title": "A Critical and Exegetical Commentary on Micah, Zephaniah, Nahum, Habakkuk, Obadiah and Joel",
+     "creator": "john merlin powis smith, william hyes ward, juluis a. bewer",
+     "year": 1911,
+     "downloads": 105
+    }
+   ]
+  },
+  {
+   "book": "Baruch",
+   "readings_to_fill": 2,
+   "verses_with_no_voice": null,
+   "works_in_logia": 0,
+   "candidates": [
+    {
+     "source": "archive.org",
+     "id": "bim_eighteenth-century_a-critical-commentary-on_arnald-richard_1760",
+     "url": "https://archive.org/details/bim_eighteenth-century_a-critical-commentary-on_arnald-richard_1760",
+     "title": "A critical commentary on such books of the Apocrypha, as are appointed to be read in churches, viz. Wisdom, Ecclesiasticus, Tobit, Judith, Baruch, History of Susanna, and Bel and the dragon. ... By Richard Arnald, ... 1760",
+     "creator": "Arnald, Richard",
+     "year": 1760,
+     "downloads": 355
+    }
+   ]
+  }
+ ]
+}

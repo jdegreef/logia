@@ -129,12 +129,30 @@
    "status": "detected"
   },
   {
+   "in": "henry-colossians.COL.1.9-11.1",
+   "at": 1091,
+   "text": "grow in grace, and in the knowledge of our Lord and Saviour",
+   "start": "2PE.3.18",
+   "end": "2PE.3.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-colossians.COL.1.9-11.2",
    "at": 246,
    "text": "v. 10",
    "start": "COL.1.10",
    "end": "COL.1.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-colossians.COL.1.9-11.2",
+   "at": 972,
+   "text": "shall know of the doctrine whether it be of God",
+   "start": "JHN.7.17",
+   "end": "JHN.7.17",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -297,6 +315,15 @@
    "start": "JHN.1.5",
    "end": "JHN.1.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-colossians.COL.1.12-29.3",
+   "at": 4,
+   "text": "The law of the Spirit of life in Christ Jesus",
+   "start": "ROM.8.2",
+   "end": "ROM.8.2",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -570,6 +597,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-colossians.COL.1.18-19.1",
+   "at": 1527,
+   "text": "That all men should honour the Son even as they honour the Father",
+   "start": "JHN.5.23",
+   "end": "JHN.5.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-colossians.COL.1.18-19.2",
    "at": 79,
    "text": "v. 19",
@@ -729,6 +765,15 @@
    "start": "EPH.3.4",
    "end": "EPH.3.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-colossians.COL.1.24.3",
+   "at": 1035,
+   "text": "is least in the kingdom of heaven is greater than",
+   "start": "MAT.11.11",
+   "end": "MAT.11.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1884,6 +1929,15 @@
    "status": "detected"
   },
   {
+   "in": "henry-colossians.COL.4.1.1",
+   "at": 1396,
+   "text": "Knowing that your Master also is in heaven, neither is there respect of persons with him",
+   "start": "EPH.6.9",
+   "end": "EPH.6.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-colossians.COL.4.2-4.1",
    "at": 1135,
    "text": "v. 3",
@@ -1983,6 +2037,24 @@
    "status": "detected"
   },
   {
+   "in": "henry-colossians.COL.4.5-6.2",
+   "at": 355,
+   "text": "Be ready always to give an answer to every man",
+   "start": "1PE.3.15",
+   "end": "1PE.3.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "henry-colossians.COL.4.5-6.2",
+   "at": 406,
+   "text": "asketh you a reason of the hope that is in you, with meekness and fear",
+   "start": "1PE.3.15",
+   "end": "1PE.3.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "henry-colossians.COL.4.7.1",
    "at": 24,
    "text": "v. 7",
@@ -1998,6 +2070,15 @@
    "start": "COL.4.8",
    "end": "COL.4.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "henry-colossians.COL.4.7.1",
+   "at": 1088,
+   "text": "Whom I have sent unto you for the same purpose, that",
+   "start": "EPH.6.22",
+   "end": "EPH.6.22",
+   "found": "words",
    "status": "detected"
   },
   {

@@ -30,6 +30,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.2.1-3.4",
+   "at": 1837,
+   "text": "He that honoureth not the Son, honoureth not the Father which hath sent him",
+   "start": "JHN.5.23",
+   "end": "JHN.5.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.2.7.1",
    "at": 1180,
    "text": "Ephesians 2:17",
@@ -72,6 +81,15 @@
    "start": "ROM.1.4",
    "end": "ROM.1.4",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.2.7.3",
+   "at": 1631,
+   "text": "This is the day which the Lord hath made; we will rejoice and be glad in it",
+   "start": "PSA.118.24",
+   "end": "PSA.118.24",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -234,6 +252,15 @@
    "start": "2TH.1.5",
    "end": "2TH.1.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.5.5-7.2",
+   "at": 427,
+   "text": "seeing it is a righteous thing with God to recompense tribulation to them that trouble you",
+   "start": "2TH.1.6",
+   "end": "2TH.1.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -408,6 +435,24 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.10.5-6.2",
+   "at": 998,
+   "text": "Let us eat and drink, for to-morrow we shall die",
+   "start": "1CO.15.32",
+   "end": "1CO.15.32",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.10.5-6.3",
+   "at": 215,
+   "text": "surely this iniquity shall not be purged from you till ye die",
+   "start": "ISA.22.14",
+   "end": "ISA.22.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.10.5-6.6",
    "at": 962,
    "text": "Isaiah 28:15",
@@ -435,6 +480,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.10.16.2",
+   "at": 1671,
+   "text": "Thy father was an Amorite, and thy mother an Hittite",
+   "start": "EZK.16.3",
+   "end": "EZK.16.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.11.6.2",
    "at": 1005,
    "text": "Jude 1:7",
@@ -459,6 +513,15 @@
    "start": "ISA.11.2",
    "end": "ISA.11.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.13.4.1",
+   "at": 1335,
+   "text": "The poor and the deceitful man meet together; the Lord lighteneth both their eyes",
+   "start": "PRO.29.13",
+   "end": "PRO.29.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -630,6 +693,24 @@
    "start": "MAT.7.12",
    "end": "MAT.7.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.15.5.3",
+   "at": 1088,
+   "text": "ye would that men should do to you, do ye",
+   "start": "LUK.6.31",
+   "end": "LUK.6.31",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.16.3.1",
+   "at": 646,
+   "text": "maketh his sun to rise on the evil and on the good",
+   "start": "MAT.5.45",
+   "end": "MAT.5.45",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -813,12 +894,30 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.18.42.1",
+   "at": 1395,
+   "text": "The Lord is nigh unto all them that call upon him, to all that call upon him in truth",
+   "start": "PSA.145.18",
+   "end": "PSA.145.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.18.44.4",
    "at": 939,
    "text": "Malachi 1:11",
    "start": "MAL.1.11",
    "end": "MAL.1.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.18.44.4",
+   "at": 0,
+   "text": "A people whom I have not known shall serve me",
+   "start": "2SA.22.44",
+   "end": "2SA.22.44",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -876,6 +975,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.19.5.2",
+   "at": 1,
+   "text": "For precept must be upon precept, precept upon precept; line upon line, line upon line; here a little, and there a little",
+   "start": "ISA.28.10",
+   "end": "ISA.28.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.19.5.4",
    "at": 448,
    "text": "Romans 10:18",
@@ -891,6 +999,15 @@
    "start": "ACT.14.16",
    "end": "ACT.14.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.19.5.4",
+   "at": 1456,
+   "text": "in times past, suffered all nations to walk in their own ways",
+   "start": "ACT.14.15",
+   "end": "ACT.14.15",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -918,6 +1035,24 @@
    "start": "LAM.4.20",
    "end": "LAM.4.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.20.10.1",
+   "at": 723,
+   "text": "The breath of our nostrils, the anointed of the Lord",
+   "start": "LAM.4.20",
+   "end": "LAM.4.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.20.10.1",
+   "at": 777,
+   "text": "of whom we said, Under his shadow we shall live among the heathen",
+   "start": "LAM.4.20",
+   "end": "LAM.4.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -954,6 +1089,15 @@
    "start": "PSA.72.1",
    "end": "PSA.72.1",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.21.7.2",
+   "at": 714,
+   "text": "us any good? Lord, lift thou up the light of thy countenance upon us",
+   "start": "PSA.4.7",
+   "end": "PSA.4.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1008,6 +1152,24 @@
    "start": "LUK.22.43",
    "end": "LUK.22.43",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.22.2.7",
+   "at": 304,
+   "text": "his sweat was as it were great drops of blood",
+   "start": "LUK.22.44",
+   "end": "LUK.22.44",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.22.7.1",
+   "at": 1523,
+   "text": "He is despised and rejected of men; a man of sorrows, and acquainted with grief and we hid as it were our faces from him; he was despised, and we esteemed him not",
+   "start": "ISA.53.3",
+   "end": "ISA.53.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1191,6 +1353,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.24.8.1",
+   "at": 880,
+   "text": "In all places where I record my name, I will come unto thee, and I will bless thee",
+   "start": "EXO.20.24",
+   "end": "EXO.20.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.25.10.2",
    "at": 718,
    "text": "Psalm 18:26",
@@ -1206,6 +1377,15 @@
    "start": "PSA.19.14",
    "end": "PSA.19.14",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.25.13.1",
+   "at": 434,
+   "text": "Godliness is profitable unto all things, having promise of the life that now is, and of that which is to come",
+   "start": "1TI.4.8",
+   "end": "1TI.4.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1245,12 +1425,39 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.26.7.1",
+   "at": 1241,
+   "text": "I will take the cup of salvation, and call upon the name of",
+   "start": "PSA.116.13",
+   "end": "PSA.116.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.26.9.1",
    "at": 1116,
    "text": "Genesis 18:25",
    "start": "GEN.18.25",
    "end": "GEN.18.25",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.26.10.1",
+   "at": 1171,
+   "text": "gifts blind the eyes of the wise, and pervert the",
+   "start": "DEU.16.19",
+   "end": "DEU.16.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.27.1.2",
+   "at": 1262,
+   "text": "If God be for us, who can be against us",
+   "start": "ROM.8.31",
+   "end": "ROM.8.31",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1269,6 +1476,15 @@
    "start": "PSA.3.5",
    "end": "PSA.3.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.27.8.1",
+   "at": 1149,
+   "text": "I will say, It is my people; and they shall say, The Lord is my God",
+   "start": "ZEC.13.9",
+   "end": "ZEC.13.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1416,6 +1632,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.30.6.3",
+   "at": 1399,
+   "text": "while we look not at the things which are seen, but at the things which are not seen",
+   "start": "2CO.4.18",
+   "end": "2CO.4.18",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.30.7.1",
    "at": 1028,
    "text": "Jeremiah 31:18",
@@ -1479,6 +1704,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.31.20.1",
+   "at": 1252,
+   "text": "maketh his sun to rise on the evil and on the good",
+   "start": "MAT.5.45",
+   "end": "MAT.5.45",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.31.23.1",
    "at": 364,
    "text": "Psalm 116:11",
@@ -1503,6 +1737,15 @@
    "start": "LUK.1.77",
    "end": "LUK.1.77",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.32.4.1",
+   "at": 751,
+   "text": "The grass withereth, the flower fadeth, because the Spirit of the Lord bloweth upon it",
+   "start": "ISA.40.7",
+   "end": "ISA.40.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1677,6 +1920,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.36.7.3",
+   "at": 723,
+   "text": "the children of men put their trust under the shadow of",
+   "start": "PSA.36.8",
+   "end": "PSA.36.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.36.10.1",
    "at": 1359,
    "text": "John 1:5",
@@ -1704,6 +1956,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.37.9.4",
+   "at": 3,
+   "text": "Yet a little while, and the wicked shall not be",
+   "start": "PSA.37.10",
+   "end": "PSA.37.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.37.12.1",
    "at": 1479,
    "text": "Psalm 2:4",
@@ -1719,6 +1980,15 @@
    "start": "2CO.4.9",
    "end": "2CO.4.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.37.23-26.2",
+   "at": 1643,
+   "text": "For a just man falleth seven times, and riseth up again",
+   "start": "PRO.24.16",
+   "end": "PRO.24.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1776,6 +2046,33 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.38.5.2",
+   "at": 1712,
+   "text": "that her warfare is accomplished, that her iniquity is pardoned, for she hath received of the Lord’s hand double for all her sins",
+   "start": "ISA.40.2",
+   "end": "ISA.40.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.38.5.3",
+   "at": 311,
+   "text": "For my name’s sake will I defer mine anger, and for my praise will I refrain for thee, that I cut thee not off",
+   "start": "ISA.48.9",
+   "end": "ISA.48.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.38.5.3",
+   "at": 423,
+   "text": "Behold, I have refined thee, but not with silver; I have chosen thee in the furnace of affliction",
+   "start": "ISA.48.10",
+   "end": "ISA.48.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.38.7-11.1",
    "at": 1056,
    "text": "1 Peter 5:6",
@@ -1827,6 +2124,15 @@
    "start": "PSA.35.15",
    "end": "PSA.35.15",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.38.16-21.3",
+   "at": 1648,
+   "text": "I acknowledged my sin unto thee, and mine iniquity have I not hid",
+   "start": "PSA.32.5",
+   "end": "PSA.32.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1947,6 +2253,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.44.3.5",
+   "at": 1267,
+   "text": "The Lord did not set his love upon you, nor choose you, because ye were more in number than any people; (for ye were the fewest of all people",
+   "start": "DEU.7.7",
+   "end": "DEU.7.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.44.11.1",
    "at": 586,
    "text": "Deuteronomy 32:30",
@@ -1992,6 +2307,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.44.23-27.1",
+   "at": 869,
+   "text": "Yet if any man suffer as a Christian, let him not be ashamed; but let him glorify God on this behalf",
+   "start": "1PE.4.16",
+   "end": "1PE.4.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.45.1.2",
    "at": 899,
    "text": "2 Samuel 12:25",
@@ -2001,12 +2325,30 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.45.4.1",
+   "at": 1738,
+   "text": "Mercy and truth preserve the king; and his throne is upholden by mercy",
+   "start": "PRO.20.28",
+   "end": "PRO.20.28",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.45.7.1",
    "at": 1401,
    "text": "Exodus 7:1",
    "start": "EXO.7.1",
    "end": "EXO.7.1",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.45.7.2",
+   "at": 563,
+   "text": "He that justifieth the wicked, and he that condemneth the just, even they both are abomination to the Lord",
+   "start": "PRO.17.15",
+   "end": "PRO.17.15",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2100,6 +2442,24 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.46.6.1",
+   "at": 1070,
+   "text": "Behold, he that keepeth Israel shall neither slumber nor sleep",
+   "start": "PSA.121.4",
+   "end": "PSA.121.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.46.8.4",
+   "at": 955,
+   "text": "Stand in awe, and sin not: commune with your own heart upon your bed, and be still",
+   "start": "PSA.4.5",
+   "end": "PSA.4.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.47.4.3",
    "at": 679,
    "text": "Galatians 4:26",
@@ -2115,6 +2475,15 @@
    "start": "PSA.110.2",
    "end": "PSA.110.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.47.4.3",
+   "at": 1543,
+   "text": "shall come to pass, that ten men shall take hold out of all languages of the nations, even shall take hold of the skirt of him that is a Jew, saying, We will go with you;for we have heard that God is with you",
+   "start": "ZEC.8.23",
+   "end": "ZEC.8.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2181,6 +2550,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.48.3.2",
+   "at": 1200,
+   "text": "I will ascend into heaven, I will exalt my throne above the stars of God: I will sit also upon the mount of the congregation, in the sides of the north",
+   "start": "ISA.14.13",
+   "end": "ISA.14.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.48.4.1",
    "at": 216,
    "text": "Psalm 46:5",
@@ -2232,6 +2610,15 @@
    "start": "JER.27.22",
    "end": "JER.27.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.48.15.1",
+   "at": 1755,
+   "text": "Lo, this is our God; we have waited for him, and he will save us: this is the Lord; we have waited for him, we will be glad and rejoice",
+   "start": "ISA.25.9",
+   "end": "ISA.25.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2334,6 +2721,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.50.1.2",
+   "at": 17,
+   "text": "and give ear, O earth! for the Lord hath spoken",
+   "start": "ISA.1.2",
+   "end": "ISA.1.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.50.3.1",
    "at": 1243,
    "text": "Exodus 19:16",
@@ -2358,6 +2754,24 @@
    "start": "JER.7.22",
    "end": "JER.7.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.50.7.2",
+   "at": 1095,
+   "text": "Will the Lord be pleased with thousands of rams, or with ten thousands of rivers of oil",
+   "start": "MIC.6.7",
+   "end": "MIC.6.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.50.7.2",
+   "at": 1184,
+   "text": "and what doth the Lord require of thee, but to do justly, and to love mercy",
+   "start": "MIC.6.8",
+   "end": "MIC.6.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2406,6 +2820,24 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.50.14-15.2",
+   "at": 1511,
+   "text": "What shall I render unto the Lord for all his benefits",
+   "start": "PSA.116.12",
+   "end": "PSA.116.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.50.14-15.2",
+   "at": 1578,
+   "text": "I will take the cup of salvation, and call upon the name of",
+   "start": "PSA.116.13",
+   "end": "PSA.116.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.50.14-15.3",
    "at": 555,
    "text": "John 4:24",
@@ -2430,6 +2862,24 @@
    "start": "2SA.12.13",
    "end": "2SA.12.13",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.51.6.2",
+   "at": 1123,
+   "text": "God forbid: yea, let God be true, but every man a liar; as it is written, That thou mayest be justified in thy",
+   "start": "ROM.3.4",
+   "end": "ROM.3.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.51.6.7",
+   "at": 1634,
+   "text": "in iniquity, and in sin did my mother conceive me",
+   "start": "PSA.51.7",
+   "end": "PSA.51.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2604,6 +3054,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.56.1.2",
+   "at": 324,
+   "text": "Lo, ye see the man is mad; wherefore, then, have ye brought him to me",
+   "start": "1SA.21.15",
+   "end": "1SA.21.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.56.10.2",
    "at": 614,
    "text": "John 3:33",
@@ -2646,6 +3105,15 @@
    "start": "DEU.18.11",
    "end": "DEU.18.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.58.12.1",
+   "at": 1268,
+   "text": "When thy judgments are in the earth, the inhabitants of the world will learn righteousness",
+   "start": "ISA.26.9",
+   "end": "ISA.26.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2730,6 +3198,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.60.11-14.2",
+   "at": 3,
+   "text": "Give us help from trouble: for vain is the help of man",
+   "start": "PSA.108.13",
+   "end": "PSA.108.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.62.1.1",
    "at": 610,
    "text": "1 Chronicles 9:16",
@@ -2754,6 +3231,24 @@
    "start": "1CH.16.41",
    "end": "1CH.16.41",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.62.5.1",
+   "at": 1612,
+   "text": "how long will ye love vanity, and seek after leasing? Selah",
+   "start": "PSA.4.3",
+   "end": "PSA.4.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.62.10.3",
+   "at": 1156,
+   "text": "not vain in robbery: if riches increase, set not your heart upon them",
+   "start": "PSA.62.11",
+   "end": "PSA.62.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -2937,6 +3432,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.66.13-16.1",
+   "at": 844,
+   "text": "Is any among you afflicted? let him pray. Is any merry? let him sing psalms",
+   "start": "JAS.5.13",
+   "end": "JAS.5.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.66.13-16.3",
    "at": 785,
    "text": "Hebrews 10:7",
@@ -2964,12 +3468,39 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.66.17.2",
+   "at": 1271,
+   "text": "Let every one that nameth the name of Christ depart from iniquity",
+   "start": "2TI.2.19",
+   "end": "2TI.2.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.66.17.3",
+   "at": 811,
+   "text": "Blessed be God! who hath not turned away my prayer",
+   "start": "PSA.66.20",
+   "end": "PSA.66.20",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.67.2-8.1",
    "at": 295,
    "text": "Exodus 4:22",
    "start": "EXO.4.22",
    "end": "EXO.4.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.67.2-8.2",
+   "at": 689,
+   "text": "This is life eternal, that they might know thee the only true God",
+   "start": "JHN.17.3",
+   "end": "JHN.17.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3108,6 +3639,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.69.6.1",
+   "at": 787,
+   "text": "O Lord! thou hast deceived me, and I was deceived",
+   "start": "JER.20.7",
+   "end": "JER.20.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.69.7-10.6",
    "at": 436,
    "text": "John 2:17",
@@ -3234,6 +3774,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.69.24.1",
+   "at": 4,
+   "text": "Let their eyes be darkened, that they may not see",
+   "start": "ROM.11.10",
+   "end": "ROM.11.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.69.25.1",
    "at": 1594,
    "text": "Exodus 20:5",
@@ -3339,6 +3888,15 @@
    "start": "1TH.4.7",
    "end": "1TH.4.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.69.29.2",
+   "at": 1115,
+   "text": "Whom he did predestinate, them he also called; and whom he called, them he also justified; and whom he justified, them he also glorified",
+   "start": "ROM.8.30",
+   "end": "ROM.8.30",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3504,6 +4062,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.73.11.2",
+   "at": 699,
+   "text": "Righteous art thou, O Lord! when I plead with thee; yet let me talk with thee of thy judgments: Wherefore doth the way of the wicked prosper? Wherefore are all they happy that deal very treacherously",
+   "start": "JER.12.1",
+   "end": "JER.12.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.73.18.1",
    "at": 556,
    "text": "Habakkuk 2:1",
@@ -3582,6 +4149,15 @@
    "start": "PSA.69.10",
    "end": "PSA.69.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.74.12.1",
+   "at": 1597,
+   "text": "And I will sever in that day the land of Goshen, in which my people dwell, that no swarms of flies shall be there; to the end thou mayest know that I am the",
+   "start": "EXO.8.18",
+   "end": "EXO.8.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3693,6 +4269,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.77.14.2",
+   "at": 1,
+   "text": "When I thought to know this, it was too painful for me",
+   "start": "PSA.73.16",
+   "end": "PSA.73.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.77.18.1",
    "at": 999,
    "text": "Exodus 9:23",
@@ -3735,6 +4320,15 @@
    "start": "GEN.18.19",
    "end": "GEN.18.19",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.78.6.1",
+   "at": 1559,
+   "text": "My Spirit that is upon thee, and my words which I have put in thy mouth, shall not depart out of thy mouth, nor out of the mouth of thy seed, nor out of the mouth of thy seed’s seed",
+   "start": "ISA.59.21",
+   "end": "ISA.59.21",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3801,6 +4395,42 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.78.39.1",
+   "at": 1237,
+   "text": "For there is hope of a tree, if it be cut down, that it will sprout again, and that the tender branch thereof will not cease",
+   "start": "JOB.14.7",
+   "end": "JOB.14.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.78.39.1",
+   "at": 1363,
+   "text": "Though the root thereof wax old in the earth, and the stock thereof die in the ground",
+   "start": "JOB.14.8",
+   "end": "JOB.14.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.78.39.1",
+   "at": 1450,
+   "text": "yet through the scent of water it will bud, and bring forth boughs like a plant",
+   "start": "JOB.14.9",
+   "end": "JOB.14.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.78.39.1",
+   "at": 1531,
+   "text": "But man dieth and wasteth away; yea, man giveth up the ghost, and where is he",
+   "start": "JOB.14.10",
+   "end": "JOB.14.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.78.39.2",
    "at": 324,
    "text": "Psalm 103:13-16",
@@ -3861,6 +4491,15 @@
    "start": "EXO.14.11",
    "end": "EXO.14.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.78.53.1",
+   "at": 677,
+   "text": "Is not this the word that we did tell thee in Egypt, saying, Let us alone, that we may serve the Egyptians? For it had been better for us to serve the Egyptians, than that we should die in the wilderness",
+   "start": "EXO.14.12",
+   "end": "EXO.14.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -3936,6 +4575,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.78.67.3",
+   "at": 1358,
+   "text": "the place which the Lord your God shall choose out of all your tribes to put his name there, even unto his habitation shall ye seek, and thither thou shalt come",
+   "start": "DEU.12.5",
+   "end": "DEU.12.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.78.69.1",
    "at": 633,
    "text": "Isaiah 2:2",
@@ -4005,6 +4653,24 @@
    "start": "ISA.37.22",
    "end": "ISA.37.23",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.79.1.4",
+   "at": 24,
+   "text": "the Lord hath spoken concerning him, The virgin, the daughter of Zion hath despised thee, and laughed thee to scorn; the daughter of Jerusalem hath shaken her head at thee",
+   "start": "2KI.19.21",
+   "end": "2KI.19.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.79.1.4",
+   "at": 197,
+   "text": "Whom hast thou reproached and blasphemed; and against whom hast thou exalted thy voice, and lifted up thine eyes on high? even against the Holy One of",
+   "start": "2KI.19.22",
+   "end": "2KI.19.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4224,6 +4890,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.81.14.1",
+   "at": 425,
+   "text": "The ox knoweth his owner, and the ass his master’s crib: but Israel doth not know, my people doth not consider",
+   "start": "ISA.1.3",
+   "end": "ISA.1.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.81.14.2",
    "at": 763,
    "text": "Deuteronomy 32:29",
@@ -4278,6 +4953,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.82.5-8.4",
+   "at": 901,
+   "text": "say ye of him whom the Father hath sanctified and sent into the world, Thou blasphemest; because I said, I am the Son of God",
+   "start": "JHN.10.36",
+   "end": "JHN.10.36",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.83.2-5.3",
    "at": 1532,
    "text": "Colossians 3:3",
@@ -4302,6 +4986,15 @@
    "start": "1CH.14.11",
    "end": "1CH.14.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.83.6-9.1",
+   "at": 589,
+   "text": "Lord, it is nothing with thee to help whether with many, or with them that have no power: help us, O Lord our God! for we rest on thee, and in thy name we go against this",
+   "start": "2CH.14.10",
+   "end": "2CH.14.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4368,6 +5061,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.85.6-9.1",
+   "at": 298,
+   "text": "keeping mercy for thousands, forgiving iniquity, and transgression, and sin",
+   "start": "EXO.34.7",
+   "end": "EXO.34.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.85.6-9.2",
    "at": 58,
    "text": "Psalm 30:5",
@@ -4377,12 +5079,30 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.85.13.1",
+   "at": 1199,
+   "text": "godliness is profitable unto all things, having promise of the life that now is, and of that which is to come",
+   "start": "1TI.4.8",
+   "end": "1TI.4.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.85.14.1",
    "at": 1686,
    "text": "Isaiah 59:14",
    "start": "ISA.59.14",
    "end": "ISA.59.14",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.86.11.1",
+   "at": 1479,
+   "text": "Open thou mine eyes, that I may behold wondrous things out of thy law",
+   "start": "PSA.119.18",
+   "end": "PSA.119.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4401,6 +5121,15 @@
    "start": "PSA.33.12",
    "end": "PSA.33.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.87.1-7.3",
+   "at": 1471,
+   "text": "The glory of this latter house shall be greater than of the former",
+   "start": "HAG.2.9",
+   "end": "HAG.2.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4458,6 +5187,42 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.87.4-6.3",
+   "at": 1154,
+   "text": "Enlarge the place of thy tent, and let them stretch forth the curtains of thine habitations: spare not, lengthen thy cords, and strengthen thy stakes",
+   "start": "ISA.54.2",
+   "end": "ISA.54.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.87.4-6.3",
+   "at": 1305,
+   "text": "for thou shalt break forth on the right hand and",
+   "start": "ISA.54.3",
+   "end": "ISA.54.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.87.4-6.3",
+   "at": 1345,
+   "text": "hand and on the left; and thy seed shall inherit the Gentiles, and make the desolate cities to be inhabited",
+   "start": "ISA.54.3",
+   "end": "ISA.54.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.87.4-6.3",
+   "at": 1478,
+   "text": "Lift up thine eyes round about, and see; all they gather themselves together, they come to thee: thy sons shall come from far, and thy daughters shall be nursed at thy side",
+   "start": "ISA.60.4",
+   "end": "ISA.60.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.87.4-6.4",
    "at": 879,
    "text": "Psalm 45:11",
@@ -4476,12 +5241,48 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.87.4-6.4",
+   "at": 152,
+   "text": "One shall say, I am the Lord’s; and another shall call himself by the name of Jacob; and another shall subscribe with his hand unto the Lord, and surname himself by the name of Israel",
+   "start": "ISA.44.5",
+   "end": "ISA.44.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.87.7.2",
+   "at": 1625,
+   "text": "If I forget thee, O Jerusalem! let my right hand forget her cunning",
+   "start": "PSA.137.5",
+   "end": "PSA.137.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.87.7.2",
+   "at": 1694,
+   "text": "If I do not remember thee, let my tongue cleave to the roof of my mouth; if I prefer not Jerusalem above my chief joy",
+   "start": "PSA.137.6",
+   "end": "PSA.137.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.88.1.2",
    "at": 110,
    "text": "1 Kings 4:31",
    "start": "1KI.5.11",
    "end": "1KI.5.11",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.88.2-6.3",
+   "at": 1409,
+   "text": "Let me die the death of the righteous, and let my last end be like his",
+   "start": "NUM.23.10",
+   "end": "NUM.23.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4530,6 +5331,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.89.27.1",
+   "at": 1021,
+   "text": "I will be to him a Father, and he shall be to me a Son",
+   "start": "HEB.1.5",
+   "end": "HEB.1.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.89.31.3",
    "at": 1204,
    "text": "2 Kings 25:7",
@@ -4575,6 +5385,33 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.89.31.6",
+   "at": 30,
+   "text": "the Lord, that I will make a new covenant with the house of Israel, and with the house of Judah",
+   "start": "HEB.8.8",
+   "end": "HEB.8.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.89.31.6",
+   "at": 127,
+   "text": "not according to the covenant that I made with their fathers, in the day that",
+   "start": "HEB.8.9",
+   "end": "HEB.8.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.89.31.6",
+   "at": 372,
+   "text": "the covenant that I will make with the house of Israel: After those days, saith the Lord",
+   "start": "HEB.8.10",
+   "end": "HEB.8.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.89.31.7",
    "at": 1327,
    "text": "1 Corinthians 11:33",
@@ -4617,6 +5454,24 @@
    "start": "ISA.52.7",
    "end": "ISA.52.7",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.89.52.1",
+   "at": 585,
+   "text": "Whom hast thou reproached and blasphemed; and against whom hast thou exalted thy voice, and lifted up thine eyes on high? even against the Holy One of",
+   "start": "2KI.19.22",
+   "end": "2KI.19.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.89.52.1",
+   "at": 1446,
+   "text": "the feet of him that bringeth good tidings, that publisheth peace",
+   "start": "NAM.2.1",
+   "end": "NAM.2.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4692,6 +5547,24 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.90.14-17.1",
+   "at": 1699,
+   "text": "I will establish my covenant between me and thee, and thy seed after thee, in their generations, for an everlasting",
+   "start": "GEN.17.7",
+   "end": "GEN.17.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.90.14-17.1",
+   "at": 1825,
+   "text": "to be a God unto thee, and to thy seed",
+   "start": "GEN.17.7",
+   "end": "GEN.17.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.91.9-12.1",
    "at": 1105,
    "text": "Psalm 90:1",
@@ -4761,6 +5634,15 @@
    "start": "ISA.29.15",
    "end": "ISA.29.15",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.94.11.3",
+   "at": 470,
+   "text": "were written for our learning, that we, through patience and comfort of the Scriptures, might have hope",
+   "start": "ROM.15.4",
+   "end": "ROM.15.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4944,6 +5826,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.96.10.3",
+   "at": 3,
+   "text": "Let the heavens rejoice, and let the earth be glad",
+   "start": "PSA.96.11",
+   "end": "PSA.96.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.97.9-12.1",
    "at": 807,
    "text": "2 Timothy 2:19",
@@ -4953,12 +5844,30 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.98.1-3.1",
+   "at": 604,
+   "text": "and wondered that there was no intercessor: therefore his own arm brought salvation",
+   "start": "ISA.59.16",
+   "end": "ISA.59.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.98.1-3.3",
    "at": 519,
    "text": "John 4:22",
    "start": "JHN.4.22",
    "end": "JHN.4.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.98.1-3.3",
+   "at": 1663,
+   "text": "the ends of the earth have seen the salvation of",
+   "start": "ISA.52.10",
+   "end": "ISA.52.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5007,6 +5916,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.102.9.1",
+   "at": 923,
+   "text": "Whom hast thou reproached and blasphemed, and against whom hast thou exalted thy voice",
+   "start": "2KI.19.22",
+   "end": "2KI.19.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.102.13.1",
    "at": 789,
    "text": "Exodus 25:8",
@@ -5034,6 +5952,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.102.14.3",
+   "at": 75,
+   "text": "face unto the Lord God, to seek, by prayer and supplications",
+   "start": "DAN.9.3",
+   "end": "DAN.9.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.102.15.1",
    "at": 435,
    "text": "Jeremiah 25:9",
@@ -5049,6 +5976,15 @@
    "start": "ISA.44.28",
    "end": "ISA.44.28",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.102.15.1",
+   "at": 1625,
+   "text": "Ye also, helping together by prayer for us, that, for the gift bestowed upon us, by the means of many persons, thanks may be given by many on our behalf",
+   "start": "2CO.1.11",
+   "end": "2CO.1.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5079,12 +6015,48 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.102.21.2",
+   "at": 1356,
+   "text": "shall not depart from Judah, nor a lawgiver from between his feet, until Shiloh come; and unto him shall the gathering of the",
+   "start": "GEN.49.10",
+   "end": "GEN.49.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.102.21.3",
+   "at": 764,
+   "text": "The planting of the Lord, that he might be glorified",
+   "start": "ISA.61.3",
+   "end": "ISA.61.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.102.24.2",
    "at": 1075,
    "text": "Psalm 90:2",
    "start": "PSA.90.2",
    "end": "PSA.90.2",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.102.24.2",
+   "at": 1384,
+   "text": "All flesh is grass, and all the goodliness thereof is as the flower of the field",
+   "start": "ISA.40.6",
+   "end": "ISA.40.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.102.24.2",
+   "at": 1466,
+   "text": "but the word of our God shall stand for ever",
+   "start": "ISA.40.8",
+   "end": "ISA.40.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5304,12 +6276,39 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.105.6-11.1",
+   "at": 1634,
+   "text": "When the Most High divided to the nations their inheritance, when he separated the sons of Adam, he set the bounds of the people, according to the number of",
+   "start": "DEU.32.8",
+   "end": "DEU.32.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.105.6-11.1",
+   "at": 1815,
+   "text": "For the Lord’s portion is his people; Jacob is the lot of his inheritance",
+   "start": "DEU.32.9",
+   "end": "DEU.32.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.105.11.2",
    "at": 314,
    "text": "2 Corinthians 1:20",
    "start": "2CO.1.20",
    "end": "2CO.1.20",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.105.12.1",
+   "at": 1058,
+   "text": "The Lord did not set his love upon you, nor choose you, because ye were more in number than any people; for ye were the fewest of all people",
+   "start": "DEU.7.7",
+   "end": "DEU.7.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5346,6 +6345,15 @@
    "start": "GEN.45.5",
    "end": "GEN.45.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.105.17.3",
+   "at": 1,
+   "text": "But as for you, ye thought evil against me; but God meant it unto good, to bring to pass as it is this day, to save much people alive",
+   "start": "GEN.50.20",
+   "end": "GEN.50.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5400,6 +6408,15 @@
    "start": "PSA.78.26",
    "end": "PSA.78.26",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.106.1.2",
+   "at": 362,
+   "text": "But unto the wicked God saith, What hast thou to do to declare my statutes, or that thou shouldest take my covenant in thy mouth",
+   "start": "PSA.50.16",
+   "end": "PSA.50.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5475,6 +6492,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.106.28-31.1",
+   "at": 633,
+   "text": "caused the children of Israel, through the counsel of Balaam, to commit trespass against the Lord in the matter of Peor",
+   "start": "NUM.31.16",
+   "end": "NUM.31.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.106.29.1",
    "at": 1578,
    "text": "1 Corinthians 11:31",
@@ -5490,6 +6516,15 @@
    "start": "EXO.2.12",
    "end": "EXO.2.12",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.106.31.1",
+   "at": 1848,
+   "text": "believed God, and it was counted unto him for righteousness",
+   "start": "ROM.4.3",
+   "end": "ROM.4.3",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5511,12 +6546,30 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.106.34.1",
+   "at": 1329,
+   "text": "shall be pricks in your eyes, and thorns in your sides, and shall vex you in the land wherein ye dwell",
+   "start": "NUM.33.55",
+   "end": "NUM.33.55",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.106.38.1",
    "at": 485,
    "text": "1 Samuel 15:22",
    "start": "1SA.15.22",
    "end": "1SA.15.22",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.106.47.1",
+   "at": 1563,
+   "text": "parts of heaven, from thence will the Lord thy God gather thee, and from thence will he fetch thee",
+   "start": "DEU.30.4",
+   "end": "DEU.30.4",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5598,6 +6651,15 @@
    "start": "ROM.9.21",
    "end": "ROM.9.21",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.109.13.2",
+   "at": 1232,
+   "text": "The son shall not bear the iniquity of the father",
+   "start": "EZK.18.20",
+   "end": "EZK.18.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6411,6 +7473,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-psalms.PSA.119.106.2",
+   "at": 1127,
+   "text": "I will spare them, as a man spareth his own son that serveth him",
+   "start": "MAL.3.17",
+   "end": "MAL.3.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-psalms.PSA.119.108.2",
    "at": 247,
    "text": "Hosea 14:2",
@@ -6426,6 +7497,15 @@
    "start": "JOB.13.14",
    "end": "JOB.13.14",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.119.112.1",
+   "at": 1616,
+   "text": "It is God who worketh in you, both to will and to do of his good",
+   "start": "PHP.2.13",
+   "end": "PHP.2.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6453,6 +7533,15 @@
    "start": "PSA.116.6",
    "end": "PSA.116.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.119.125.1",
+   "at": 1613,
+   "text": "I am thy servant and the son of thine handmaid",
+   "start": "PSA.116.16",
+   "end": "PSA.116.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6561,6 +7650,15 @@
    "start": "MAT.10.28",
    "end": "MAT.10.28",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.119.161-168.1",
+   "at": 1613,
+   "text": "sanctify the Lord of hosts himself; and let him be your fear, and let him be your dread",
+   "start": "ISA.8.13",
+   "end": "ISA.8.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6777,6 +7875,15 @@
    "start": "1TI.4.8",
    "end": "1TI.4.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-psalms.PSA.129.3.2",
+   "at": 1630,
+   "text": "Seeing it is a righteous thing with God to recompense tribulation to them that trouble you",
+   "start": "2TH.1.6",
+   "end": "2TH.1.6",
+   "found": "words",
    "status": "detected"
   },
   {

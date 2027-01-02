@@ -226,6 +226,186 @@
           "link_label": "Bengel"
         }
       ]
+    },
+    {
+      "title": "Old words and abbreviations",
+      "terms": [
+        {
+          "term": "Shew, shewed",
+          "match": "(?i)\\bshew(?:ed|eth|n)?\\b",
+          "text": "The older spelling of “show”, as the King James Version prints it; said “show”."
+        },
+        {
+          "term": "Spake",
+          "match": "\\bspake\\b",
+          "text": "An older past tense of “speak”: “spoke”."
+        },
+        {
+          "term": "Wist, wot",
+          "match": "(?i)\\b(?:wist|wot|wotteth)\\b",
+          "text": "Old forms of “know”: “I wot not” is “I do not know”; “wist” is “knew”."
+        },
+        {
+          "term": "Sith",
+          "match": "(?i)\\bsith\\b",
+          "text": "An old word for “since”."
+        },
+        {
+          "term": "Peradventure, haply",
+          "match": "(?i)\\b(?:peradventure|haply)\\b",
+          "text": "“Perhaps”, “by chance”."
+        },
+        {
+          "term": "Howbeit, albeit",
+          "match": "(?i)\\b(?:howbeit|albeit)\\b",
+          "text": "“Howbeit” is “nevertheless” or “however”; “albeit” is “although”."
+        },
+        {
+          "term": "Aught, naught",
+          "match": "(?i)\\b(?:aught|naught)\\b",
+          "text": "“Aught” is “anything”; “naught” is “nothing”. To “set at naught” is to despise."
+        },
+        {
+          "term": "Verily",
+          "match": "(?i)\\bverily\\b",
+          "text": "“Truly”: the King James Version’s word for the Lord’s “Amen, amen” in John."
+        },
+        {
+          "term": "Wherefore",
+          "match": "(?i)\\bwherefore\\b",
+          "text": "“Why?” in a question; otherwise “therefore”, “for which reason”."
+        },
+        {
+          "term": "Whence, whither, thither, hither",
+          "match": "(?i)\\b(?:whence|whither|thither|hither)\\b",
+          "text": "Words of place and motion: “whence” is “from where”, “whither” is “to where”, “thither” is “to there”, “hither” is “to here”."
+        },
+        {
+          "term": "Wont, wonted",
+          "match": "(?i)\\bwont(?:ed)?\\b",
+          "text": "“Wont” is a habit or “accustomed” (“as he was wont”); “wonted” is “usual”."
+        },
+        {
+          "term": "Quicken",
+          "match": "(?i)\\bquicken(?:ed|eth|ing|s)?\\b",
+          "text": "To make alive, to give life; “the quick and the dead” are the living and the dead."
+        },
+        {
+          "term": "Divers",
+          "match": "\\bdivers\\b",
+          "text": "“Various”, “several”, not the modern “divers” who swim."
+        },
+        {
+          "term": "Fain",
+          "match": "(?i)\\bfain\\b",
+          "text": "“Gladly”, or “willing”: “he would fain have filled his belly” is “he would gladly have”."
+        },
+        {
+          "term": "Twain, asunder",
+          "match": "(?i)\\b(?:twain|asunder)\\b",
+          "text": "“Twain” is “two”; “asunder” is “apart”, “into pieces”."
+        },
+        {
+          "term": "Raiment",
+          "match": "(?i)\\braiment\\b",
+          "text": "Clothing."
+        },
+        {
+          "term": "Froward",
+          "match": "(?i)\\bfroward(?:ness|ly)?\\b",
+          "text": "Stubbornly perverse, contrary; the opposite of “toward”, willing."
+        },
+        {
+          "term": "Concupiscence",
+          "match": "(?i)\\bconcupiscence\\b",
+          "text": "Strong desire, especially desire for what is forbidden; in theology, the inclination to sin that remains in the baptized, which the traditions describe differently."
+        },
+        {
+          "term": "Publican",
+          "match": "(?i)\\bpublicans?\\b",
+          "text": "In the Gospels, a collector of taxes for Rome, despised by his neighbours; not an innkeeper."
+        },
+        {
+          "term": "Scrip",
+          "match": "(?i)\\bscrip\\b",
+          "text": "A traveller’s bag or wallet."
+        },
+        {
+          "term": "Mammon",
+          "match": "(?i)\\bmammon\\b",
+          "text": "Riches, wealth, treated as a master that competes with God (Matthew 6:24)."
+        },
+        {
+          "term": "Propitiation",
+          "match": "(?i)\\bpropitiat(?:ion|ory)\\b",
+          "text": "What turns away God’s anger and makes him favourable; the commentators discuss it at Romans 3:25 and 1 John 2:2."
+        },
+        {
+          "term": "Expiation",
+          "match": "(?i)\\bexpiat(?:ion|e|ed|ory)\\b",
+          "text": "The covering or wiping out of guilt by a sacrifice or satisfaction."
+        },
+        {
+          "term": "Holpen",
+          "match": "(?i)\\bholpen\\b",
+          "text": "An old past participle of “help”: “helped”."
+        },
+        {
+          "term": "Anon",
+          "match": "(?i)\\banon\\b",
+          "text": "“At once”, “immediately”; not “soon” or “later” as now."
+        },
+        {
+          "term": "Betwixt",
+          "match": "(?i)\\bbetwixt\\b",
+          "text": "“Between”."
+        },
+        {
+          "term": "Forsooth, methinks",
+          "match": "(?i)\\b(?:forsooth|methinks)\\b",
+          "text": "“Forsooth” is “in truth”, often scornful; “methinks” is “it seems to me”."
+        },
+        {
+          "term": "Behove",
+          "match": "(?i)\\bbehov(?:e|ed|eth)\\b",
+          "text": "To be fitting or necessary: “it behoved him” is “it was necessary for him”."
+        },
+        {
+          "term": "Vouchsafe",
+          "match": "(?i)\\bvouchsafe[ds]?\\b",
+          "text": "To grant graciously, to condescend to give."
+        },
+        {
+          "term": "Cavil",
+          "match": "(?i)\\bcavil(?:s|led|ling|ler|lers)?\\b",
+          "text": "To raise petty objections; a quibble."
+        },
+        {
+          "term": "Condign",
+          "match": "(?i)\\bcondign\\b",
+          "text": "Deserved, fitting, especially of punishment or merit. In Catholic theology condign merit is merit in strict justice, which Protestant writers reject."
+        },
+        {
+          "term": "Papists, Popery",
+          "match": "\\b(?:Papists?|Popery|Popish)\\b",
+          "text": "Names that Protestant writers of the sixteenth to nineteenth centuries used for Roman Catholics and their teaching; hostile, and no longer used in fair writing. Logia keeps the commentators’ words as they wrote them."
+        },
+        {
+          "term": "Viz.",
+          "match": "\\bviz\\.",
+          "text": "An abbreviation of the Latin videlicet: “namely”, “that is to say”."
+        },
+        {
+          "term": "&c.",
+          "match": "&c\\.",
+          "text": "“And so on”, “etc.”: the ampersand stands for the Latin et."
+        },
+        {
+          "term": "A fortiori",
+          "match": "(?i)\\ba fortiori\\b",
+          "text": "Latin, “from the stronger”: an argument that if something holds in one case, it holds all the more in a stronger one."
+        }
+      ]
     }
   ]
 }

@@ -282,6 +282,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-galatians.GAL.2.6.4",
+   "at": 1321,
+   "text": "not worthy to be called an apostle, because I persecuted the Church of God",
+   "start": "1CO.15.9",
+   "end": "1CO.15.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-galatians.GAL.2.7.1",
    "at": 82,
    "text": "Galatians 2:9",
@@ -351,6 +360,15 @@
    "start": "ACT.21.18",
    "end": "ACT.21.18",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.9.2",
+   "at": 1414,
+   "text": "He that is greatest among you shall be your servant",
+   "start": "MAT.23.11",
+   "end": "MAT.23.11",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -435,12 +453,39 @@
    "status": "detected"
   },
   {
+   "in": "calvin-galatians.GAL.2.15.2",
+   "at": 1115,
+   "text": "That we might be justified by the faith of Christ",
+   "start": "GAL.2.16",
+   "end": "GAL.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.15.2",
+   "at": 1201,
+   "text": "that a man is not justified by the works of the",
+   "start": "GAL.2.16",
+   "end": "GAL.2.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-galatians.GAL.2.15.4",
    "at": 561,
    "text": "Leviticus 18:5",
    "start": "LEV.18.5",
    "end": "LEV.18.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.2.16.2",
+   "at": 3,
+   "text": "the works of the law shall no flesh be justified",
+   "start": "ROM.3.20",
+   "end": "ROM.3.20",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -579,6 +624,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-galatians.GAL.3.2.2",
+   "at": 1218,
+   "text": "ye also trusted, after that ye heard the word of truth, the gospel of your salvation; in whom also, after that ye believed, ye were sealed with that Holy Spirit of promise",
+   "start": "EPH.1.13",
+   "end": "EPH.1.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-galatians.GAL.3.6.1",
    "at": 427,
    "text": "Romans 4:11",
@@ -666,6 +720,15 @@
    "start": "GEN.15.1",
    "end": "GEN.15.1",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.6.5",
+   "at": 1583,
+   "text": "In multiplying I will multiply thy seed as the stars of the heavens, and as the sand which is upon the sea-shore",
+   "start": "GEN.22.17",
+   "end": "GEN.22.17",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -795,6 +858,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-galatians.GAL.3.14.1",
+   "at": 52,
+   "text": "Christ hath redeemed us from the curse of the law",
+   "start": "GAL.3.13",
+   "end": "GAL.3.13",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-galatians.GAL.3.14.2",
    "at": 196,
    "text": "Joel 2:28",
@@ -837,6 +909,24 @@
    "start": "HOS.9.17",
    "end": "HOS.9.17",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.16.3",
+   "at": 1118,
+   "text": "Though thy people Israel be as the sand of the",
+   "start": "ISA.10.22",
+   "end": "ISA.10.22",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.3.16.3",
+   "at": 1149,
+   "text": "the sand of the sea, yet a remnant of them shall return",
+   "start": "ISA.10.22",
+   "end": "ISA.10.22",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1083,6 +1173,24 @@
    "status": "detected"
   },
   {
+   "in": "calvin-galatians.GAL.4.1.4",
+   "at": 1694,
+   "text": "Blessed are the eyes which see the things that ye see",
+   "start": "LUK.10.23",
+   "end": "LUK.10.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.1.4",
+   "at": 1749,
+   "text": "for I tell you that many prophets and kings have desired to see those things which ye see, and have not seen them; and to hear those things which ye hear, and have not heard them",
+   "start": "LUK.10.24",
+   "end": "LUK.10.24",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-galatians.GAL.4.4.4",
    "at": 455,
    "text": "Matthew 27:51",
@@ -1116,6 +1224,15 @@
    "start": "2CO.5.5",
    "end": "2CO.5.5",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.4.6.1",
+   "at": 1431,
+   "text": "whom the world cannot receive, because it seeth him not, neither knoweth him",
+   "start": "JHN.14.17",
+   "end": "JHN.14.17",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1605,6 +1722,15 @@
    "status": "detected"
   },
   {
+   "in": "calvin-galatians.GAL.6.4.1",
+   "at": 1737,
+   "text": "Paul earnestly beholding the council, said, Men and brethren, I have lived in all good conscience before God until this day",
+   "start": "ACT.23.1",
+   "end": "ACT.23.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "calvin-galatians.GAL.6.4.2",
    "at": 487,
    "text": "2 Corinthians 1:12",
@@ -1620,6 +1746,15 @@
    "start": "MAT.6.6",
    "end": "MAT.6.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.4.2",
+   "at": 633,
+   "text": "to thy Father who is in secret; and thy Father, who seeth in secret, shall",
+   "start": "MAT.6.18",
+   "end": "MAT.6.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1683,6 +1818,15 @@
    "start": "GAL.3.29",
    "end": "GAL.3.29",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "calvin-galatians.GAL.6.16.2",
+   "at": 828,
+   "text": "neither because they are the seed of Abraham, are they all children",
+   "start": "ROM.9.7",
+   "end": "ROM.9.7",
+   "found": "words",
    "status": "detected"
   }
  ]

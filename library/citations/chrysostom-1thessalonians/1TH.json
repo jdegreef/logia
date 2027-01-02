@@ -39,12 +39,39 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.1.1-3.1",
+   "at": 1,
+   "text": "Paul, and Silvanus, and Timothy, unto the Church of the Thessalonians in God",
+   "start": "2TH.1.1",
+   "end": "2TH.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.1.1-3.1",
+   "at": 1539,
+   "text": "Paul, and Silvanus, and Timothy, unto the Church of the Thessalonians",
+   "start": "2TH.1.1",
+   "end": "2TH.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.1.1-3.4",
    "at": 476,
    "text": "Acts xvii. 5, 6",
    "start": "ACT.17.5",
    "end": "ACT.17.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.1.1-3.4",
+   "at": 1446,
+   "text": "became imitators of the Churches of God which are in Judæa",
+   "start": "1TH.2.14",
+   "end": "1TH.2.14",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -147,6 +174,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.1.7.4",
+   "at": 565,
+   "text": "Pray not thou for this people, neither lift up cry nor prayer, for",
+   "start": "JER.11.14",
+   "end": "JER.11.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.1.7.5",
    "at": 87,
    "text": "Acts x. 3",
@@ -198,6 +234,15 @@
    "start": "EZK.14.16",
    "end": "EZK.14.16",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.1.7.5",
+   "at": 281,
+   "text": "I will defend this city for Mine own sake, and for My servant David’s",
+   "start": "2KI.20.6",
+   "end": "2KI.20.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -261,6 +306,33 @@
    "start": "JOB.1.1",
    "end": "JOB.1.1",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.1.8.1",
+   "at": 190,
+   "text": "For they themselves report concerning us what manner of entering in we had unto you; and how ye turned unto God from idols, to serve a living and true God",
+   "start": "1TH.1.9",
+   "end": "1TH.1.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.1.8.1",
+   "at": 346,
+   "text": "and to wait for His Son from Heaven, whom He raised from the dead, even Jesus, which",
+   "start": "1TH.1.10",
+   "end": "1TH.1.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.1.9.2",
+   "at": 135,
+   "text": "for His Son from heaven, whom He raised from the dead, even Jesus, which",
+   "start": "1TH.1.10",
+   "end": "1TH.1.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -345,6 +417,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.2.9-10.1",
+   "at": 55,
+   "text": "working night and day, that we might not burden any of you",
+   "start": "2TH.3.8",
+   "end": "2TH.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.2.9-10.1",
+   "at": 275,
+   "text": "as ye know how we dealt with each one of you, as a father with his own children, exhorting you, and encouraging you, and testifying",
+   "start": "1TH.2.11",
+   "end": "1TH.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.2.9-10.1",
+   "at": 408,
+   "text": "to the end that ye should walk worthily of God, who calleth you into His own kingdom and glory",
+   "start": "1TH.2.12",
+   "end": "1TH.2.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.2.9-10.2",
    "at": 387,
    "text": "1 Cor. ix. 13, 14",
@@ -369,6 +468,24 @@
    "start": "2CO.11.8",
    "end": "2CO.11.9",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.2.9-10.2",
+   "at": 91,
+   "text": "we might have been burdensome as the Apostles of Christ",
+   "start": "1TH.2.6",
+   "end": "1TH.2.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.2.9-10.2",
+   "at": 629,
+   "text": "working night and day, that we might not burden any of you",
+   "start": "2TH.3.8",
+   "end": "2TH.3.8",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -498,6 +615,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.3.4.1",
+   "at": 418,
+   "text": "to pass, that when it is come to pass ye may believe",
+   "start": "JHN.13.19",
+   "end": "JHN.13.19",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.3.4.2",
    "at": 485,
    "text": "Heb. xii. 4",
@@ -570,6 +696,33 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.3.5.1",
+   "at": 171,
+   "text": "But when Timothy came even now unto us from you, and brought us glad tidings of your faith and love, and that ye have good remembrance of us always, longing to see us, even as we also to see you",
+   "start": "1TH.3.6",
+   "end": "1TH.3.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.3.5.1",
+   "at": 367,
+   "text": "for this cause, brethren, we were comforted over you in all our distress and affliction through your faith",
+   "start": "1TH.3.7",
+   "end": "1TH.3.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.3.5.1",
+   "at": 475,
+   "text": "for now we live, if ye stand fast in the Lord",
+   "start": "1TH.3.8",
+   "end": "1TH.3.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.3.5.2",
    "at": 207,
    "text": "2 Kings iv. 27",
@@ -585,6 +738,24 @@
    "start": "1KI.19.10",
    "end": "1KI.19.10",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.3.5.2",
+   "at": 485,
+   "text": "on the height of his stature; because I have rejected him: for",
+   "start": "1SA.16.7",
+   "end": "1SA.16.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.3.5.2",
+   "at": 552,
+   "text": "seeth not as man seeth; for man looketh on the outward appearance, but",
+   "start": "1SA.16.7",
+   "end": "1SA.16.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -903,6 +1074,42 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.4.13.1",
+   "at": 23,
+   "text": "not have you ignorant, brethren, concerning them that are asleep; that",
+   "start": "1TH.4.12",
+   "end": "1TH.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.4.13.2",
+   "at": 236,
+   "text": "that are left unto the coming of the Lord, shall in",
+   "start": "1TH.4.15",
+   "end": "1TH.4.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.4.13.2",
+   "at": 575,
+   "text": "not have you ignorant, brethren, concerning them that are asleep; that",
+   "start": "1TH.4.12",
+   "end": "1TH.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.4.13.5",
+   "at": 14,
+   "text": "not have you ignorant, brethren, concerning them that are asleep; that",
+   "start": "1TH.4.12",
+   "end": "1TH.4.12",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.4.14.1",
    "at": 0,
    "text": "Ver. 14",
@@ -1017,6 +1224,15 @@
    "start": "MAT.24.31",
    "end": "MAT.24.31",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.4.15-17.2",
+   "at": 1165,
+   "text": "shall gather together his Elect from the four winds, from",
+   "start": "MRK.13.27",
+   "end": "MRK.13.27",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1146,6 +1362,24 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.5.1.1",
+   "at": 101,
+   "text": "For yourselves know perfectly that the day of the Lord so cometh as a thief in the night",
+   "start": "1TH.5.2",
+   "end": "1TH.5.2",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.5.1.1",
+   "at": 994,
+   "text": "Tell us, when shall these things be, and what shall be the sign of Thy coming, and of the end of the world",
+   "start": "MAT.24.3",
+   "end": "MAT.24.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.5.1.3",
    "at": 306,
    "text": "Acts i. 7",
@@ -1170,6 +1404,15 @@
    "start": "MAT.24.42",
    "end": "MAT.24.42",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.5.2.3",
+   "at": 207,
+   "text": "not serve thy gods, nor worship the golden image which thou hast set up",
+   "start": "DAN.3.18",
+   "end": "DAN.3.18",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1209,6 +1452,15 @@
    "status": "detected"
   },
   {
+   "in": "chrysostom-1thessalonians.1TH.5.4.1",
+   "at": 593,
+   "text": "Ye have no need that aught be written unto you",
+   "start": "1TH.5.1",
+   "end": "1TH.5.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "chrysostom-1thessalonians.1TH.5.5.1",
    "at": 0,
    "text": "Ver. 5",
@@ -1233,6 +1485,15 @@
    "start": "COL.3.6",
    "end": "COL.3.6",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.5.5.1",
+   "at": 412,
+   "text": "cometh the wrath of God upon the sons of disobedience",
+   "start": "EPH.5.6",
+   "end": "EPH.5.6",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1413,6 +1674,15 @@
    "start": "EPH.5.8",
    "end": "EPH.5.8",
    "found": "source",
+   "status": "detected"
+  },
+  {
+   "in": "chrysostom-1thessalonians.1TH.5.19-22.1",
+   "at": 293,
+   "text": "Ye, brethren, are not in darkness, that that day should overtake you as a thief",
+   "start": "1TH.5.4",
+   "end": "1TH.5.4",
+   "found": "words",
    "status": "detected"
   },
   {

@@ -21,6 +21,15 @@
    "status": "detected"
   },
   {
+   "in": "luther-galatians.GAL.1.4.4",
+   "at": 249,
+   "text": "Go to my brethren, and say unto them, I ascend unto my Father, and your Father",
+   "start": "JHN.20.17",
+   "end": "JHN.20.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "luther-galatians.GAL.1.6.1",
    "at": 1039,
    "text": "Gal. V. 10",
@@ -45,6 +54,51 @@
    "start": "ACT.26.1",
    "end": "ACT.26.1",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.1.15-16.1",
+   "at": 265,
+   "text": "to Jerusalem, to them which were Apostles before me, but I went",
+   "start": "GAL.1.17",
+   "end": "GAL.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.1.16.3",
+   "at": 187,
+   "text": "to Jerusalem, to them which were Apostles before me.\" But",
+   "start": "GAL.1.17",
+   "end": "GAL.1.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.1.18.1",
+   "at": 543,
+   "text": "he had seen the Lord in the way, and that he",
+   "start": "ACT.9.27",
+   "end": "ACT.9.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.1.18.1",
+   "at": 615,
+   "text": "he had preached boldly at Damascus in the name of Jesus",
+   "start": "ACT.9.27",
+   "end": "ACT.9.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.2.2.3",
+   "at": 509,
+   "text": "which ye could not be justified by the law of Moses",
+   "start": "ACT.13.39",
+   "end": "ACT.13.39",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -138,6 +192,15 @@
    "status": "detected"
   },
   {
+   "in": "luther-galatians.GAL.2.7-8.1",
+   "at": 1517,
+   "text": "the whole world, and preach the Gospel to every creature",
+   "start": "MRK.16.15",
+   "end": "MRK.16.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "luther-galatians.GAL.2.8.1",
    "at": 312,
    "text": "Acts v. 15",
@@ -207,6 +270,15 @@
    "start": "ROM.4.3",
    "end": "ROM.4.3",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.2.10.2",
+   "at": 10,
+   "text": "That we might be justified by faith in Christ, and not by the works of the",
+   "start": "GAL.2.16",
+   "end": "GAL.2.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -306,6 +378,15 @@
    "start": "DEU.27.26",
    "end": "DEU.27.26",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.3.10.2",
+   "at": 1100,
+   "text": "before God, but the doers of the law shall be justified",
+   "start": "ROM.2.13",
+   "end": "ROM.2.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -570,6 +651,15 @@
    "status": "detected"
   },
   {
+   "in": "luther-galatians.GAL.4.9.3",
+   "at": 213,
+   "text": "we know that the law is good, if a man use it",
+   "start": "1TI.1.8",
+   "end": "1TI.1.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "luther-galatians.GAL.4.10.1",
    "at": 1379,
    "text": "Luke xvii. 20",
@@ -588,12 +678,39 @@
    "status": "detected"
   },
   {
+   "in": "luther-galatians.GAL.4.19.1",
+   "at": 685,
+   "text": "are the epistle of Christ ministered by us, and written, not with ink, but with .the Spirit of the living God",
+   "start": "2CO.3.3",
+   "end": "2CO.3.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "luther-galatians.GAL.4.30.1",
    "at": 155,
    "text": "Gen. xxi. 10",
    "start": "GEN.21.10",
    "end": "GEN.21.10",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.4.30.1",
+   "at": 437,
+   "text": "thing was very grievous in Abraham's sight, because of his son",
+   "start": "GEN.21.11",
+   "end": "GEN.21.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.4.30.1",
+   "at": 698,
+   "text": "her voice ; for in Isaac shall thy seed be called",
+   "start": "GEN.21.12",
+   "end": "GEN.21.12",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -624,6 +741,15 @@
    "status": "detected"
   },
   {
+   "in": "luther-galatians.GAL.5.3.1",
+   "at": 608,
+   "text": "are of the works of the law, are under the curse",
+   "start": "GAL.3.10",
+   "end": "GAL.3.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "luther-galatians.GAL.5.4.2",
    "at": 991,
    "text": "John iii. 36",
@@ -648,6 +774,15 @@
    "start": "ACT.13.50",
    "end": "ACT.13.50",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.5.11.1",
+   "at": 1538,
+   "text": "to preach the Gospel, not with wisdom of words, lest the cross of Christ should be made of none effect",
+   "start": "1CO.1.17",
+   "end": "1CO.1.17",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -684,6 +819,15 @@
    "start": "1CO.3.12",
    "end": "1CO.3.13",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.5.17.2",
+   "at": 557,
+   "text": "under the law of sin which is in my members",
+   "start": "ROM.7.23",
+   "end": "ROM.7.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -792,6 +936,15 @@
    "start": "1CO.9.13",
    "end": "1CO.9.14",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "luther-galatians.GAL.6.7.2",
+   "at": 478,
+   "text": "Eating and drinking such things as they have : for the labourer is worthy of his",
+   "start": "LUK.10.7",
+   "end": "LUK.10.7",
+   "found": "words",
    "status": "detected"
   },
   {

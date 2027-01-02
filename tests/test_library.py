@@ -233,6 +233,82 @@ class FindRefs(unittest.TestCase):
         self.assertEqual(loci["augustine.JHN.1.1.1"], "1.5")          # the paragraph begins "5."
 
 
+class Connections(unittest.TestCase):
+    """Scripture quoted without a reference (scripts/audit_connections.py,
+    linked by find_refs.py), and the people and answers pages' data."""
+
+    def test_woven_citation_needs_the_words_still_there_and_no_printed_reference(self):
+        text = "As he saith, Come unto me, all ye that labour and are heavy laden (Matt. xi. 28), and rest."
+        words = "Come unto me, all ye that labour and are heavy laden"
+        at = text.index(words)
+        self.assertEqual(find_refs.woven_citations(text, [(at, words, "MAT.11.28")], []),
+                         [(at, words, "MAT.11.28", "MAT.11.28")])
+        # a printed reference on the same words wins
+        self.assertEqual(find_refs.woven_citations(text, [(at, words, "MAT.11.28")], [(at + 5, "x" * 10)]), [])
+        # a correction that moved the words: found again
+        self.assertEqual(find_refs.woven_citations("So. " + text, [(at, words, "MAT.11.28")], [])[0][0], at + 4)
+        self.assertEqual(find_refs.woven_citations("gone", [(0, words, "MAT.11.28")], []), [])
+
+    def test_people_and_answers_name_what_the_library_holds(self):
+        with open(os.path.join(ROOT, "library", "people.json"), encoding="utf-8") as f:
+            people = json.load(f)
+        names = build_site.CATALOG["people"]["names"]
+        for x in people["people"]:
+            self.assertIn(x["kind"], people["kinds"])
+            self.assertIn(x["id"], names)
+            re.compile(x["match"])
+        with open(os.path.join(ROOT, "library", "answers.json"), encoding="utf-8") as f:
+            answers = json.load(f)
+        self.assertEqual(answers["status"], "ai_draft")
+        ids = set()
+        for p in glob.glob(os.path.join(ROOT, "library", "comments", "*", "*.json")):
+            with open(p, encoding="utf-8") as f:
+                ids.update(e["id"] for e in json.load(f)["entries"])
+        for q in answers["answers"]:
+            self.assertIn(q["id"], build_site.CATALOG["answers"]["q"])
+            self.assertGreaterEqual(len(q["excerpts"]), 3)
+            for i in q["excerpts"]:
+                self.assertIn(i, ids)
+
+
+class OtherLanguages(unittest.TestCase):
+    """A catalog in another language (i18n/es.json) is an AI draft over
+    en.json: only keys en.json has, with the same {placeholders}."""
+
+    def test_a_draft_catalog_keeps_the_keys_and_placeholders(self):
+        with open(os.path.join(ROOT, "i18n", "en.json"), encoding="utf-8") as f:
+            en = json.load(f)
+
+        def flat(n, p=""):
+            if isinstance(n, dict):
+                for k, v in n.items():
+                    yield from flat(v, p + k + ".")
+            else:
+                yield p[:-1], n
+        english = dict(flat(en))
+        for path in glob.glob(os.path.join(ROOT, "i18n", "*.json")):
+            if path.endswith("en.json"):
+                continue
+            with open(path, encoding="utf-8") as f:
+                own = json.load(f)
+            about = own.pop("_about")
+            self.assertEqual(about["status"], "ai_draft")
+            self.assertIsNone(about["reviewer"])
+            for key, text in flat(own):
+                if key.startswith("search.fts.operators."):   # the words typed before a colon
+                    continue
+                self.assertIn(key, english, path)
+                self.assertEqual(type(text), type(english[key]), key)
+                if isinstance(text, str):
+                    self.assertEqual(sorted(re.findall(r"\{[^{}]*\}", text)),
+                                     sorted(re.findall(r"\{[^{}]*\}", english[key])), key)
+
+    def test_a_missing_string_reads_in_english(self):
+        es = build_site.catalog("es")
+        self.assertEqual(es["nav"]["home"], "Inicio")
+        self.assertEqual(es["answers"]["heading"], build_site.CATALOG["answers"]["heading"])
+        self.assertNotIn("_about", es)
+
 class Versification(unittest.TestCase):
     """English verse numbers, as the commentators print them, move to the Hebrew numbering of the Bible text."""
 
@@ -644,7 +720,20 @@ class Originals(unittest.TestCase):
                 o = json.load(f)
             self.assertEqual(o["status"], "ai_draft")       # only a person marks the pairing reviewed
             self.assertTrue(o["scan"].startswith("https://archive.org/details/"))
-            self.assertGreater(o["excerpts_with_original"], 0.9 * o["excerpts"])
+            # Calvin's pairings that the scan's numbers don't bear out are left
+            # out (extract_originals.build_calvin), so fewer of his have one.
+            self.assertGreater(o["excerpts_with_original"], (0.6 if o["work"] == "calvin" else 0.9) * o["excerpts"])
+
+    def test_calvin_notes_pair_by_number_with_the_scans_misreadings(self):
+        self.assertEqual(extract_originals.calvin_cost(14, 14), 0)
+        self.assertEqual(extract_originals.calvin_cost(44, 14), 0.2)     # a leading 1 read as 4
+        self.assertEqual(extract_originals.calvin_cost(94, 24), 0.2)     # a leading 2 read as 9
+        self.assertEqual(extract_originals.calvin_cost(7, 31), 1)
+        notes = [(1, "1. In principio."), (2, None), (44, "44. Et sermo caro.")]
+        placed = extract_originals.calvin_place(notes, [(1, 1), (1, 14)])
+        self.assertEqual(sorted(placed), [(1, 1), (1, 14)])
+        self.assertTrue(extract_originals.calvin_noise("Xoyov"))
+        self.assertFalse(extract_originals.calvin_noise("principio,"))
 
 
 class DataRelease(unittest.TestCase):
@@ -693,7 +782,8 @@ class Site(unittest.TestCase):
 
     def test_bengels_latin_is_folded_under_his_english(self):
         page = self.read("jhn/1/14/index.html")
-        self.assertEqual(page.count('class="lg-orig"'), 1)       # once for his three excerpts on the verse
+        # once for Bengel's three excerpts on the verse, once for Calvin's Latin
+        self.assertEqual(page.count('class="lg-orig"'), 2)
         self.assertIn('lang="la"', page)
         self.assertIn("σὰρξ, caro)", page)
         with open(os.path.join(build_site.SITE, "comm", "JHN.1.json"), encoding="utf-8") as f:

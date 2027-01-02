@@ -31,3 +31,22 @@ decide it and nothing built for English has to move.
   every noindex page), so an unreviewed translation is never what a search
   engine shows. Interface text alone (`i18n/<lang>.json`) does not hold a
   page back.
+
+## The first catalog and the first non-English text
+
+- `i18n/es.json` is a Spanish interface catalog, an AI draft
+  (`"_about": {"status": "ai_draft", "reviewer": null}`) awaiting a
+  native-speaking reviewer. It covers the site's frame so far (menus, footer,
+  home, search, the book, chapter, verse and passage pages: about 860 of the
+  3,000 strings); `catalog()` in `scripts/build_site.py` reads any string it
+  lacks from `en.json`. A test holds it to en.json's keys and `{placeholders}`.
+  Quotations of the Bible in the interface (`home.verse`) stay English until a
+  public-domain Spanish Bible is chosen. Search operators get Spanish words
+  (`autor:`, `libro:`); the old-spelling list stays English, since the
+  excerpts are English.
+- `library/originals/calvin/JHN.fr.json` is Calvin's own French on John
+  (Meyrueis, Paris 1854), read from the scan by
+  `scripts/extract_originals.py` and paired with the English excerpts by the
+  note numbers. It is a real public-domain French text, not a translation,
+  kept for the French pages; the English pages don't show it (the originals
+  loader skips `<BOOK>.<lang>.json`).

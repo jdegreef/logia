@@ -8256,6 +8256,15 @@
    "status": "detected"
   },
   {
+   "in": "westcott.JHN.5.17.1",
+   "at": 1146,
+   "text": "The Son of man is Lord also of the sabbath",
+   "start": "LUK.6.5",
+   "end": "LUK.6.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "westcott.JHN.5.18.1",
    "at": 207,
    "text": "Rom. viii. 32",
@@ -12099,6 +12108,15 @@
    "status": "detected"
   },
   {
+   "in": "westcott.JHN.6.56.1",
+   "at": 1181,
+   "text": "the Father is in me and I in the Father",
+   "start": "JHN.10.38",
+   "end": "JHN.10.38",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "westcott.JHN.6.57.1",
    "at": 39,
    "text": "1 John ii. 6",
@@ -12195,6 +12213,15 @@
    "start": "JHN.6.39",
    "end": "JHN.6.39",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "westcott.JHN.6.58.1",
+   "at": 535,
+   "text": "not as your fathers did eat manna, and are dead",
+   "start": "JHN.6.59",
+   "end": "JHN.6.59",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -15336,6 +15363,15 @@
    "start": "GEN.42.22",
    "end": "GEN.42.22",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "westcott.JHN.8.50.1",
+   "at": 343,
+   "text": "that all men should honour the Son even as they honour the Father",
+   "start": "JHN.5.23",
+   "end": "JHN.5.23",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -21045,6 +21081,15 @@
    "status": "detected"
   },
   {
+   "in": "westcott.JHN.13.15.2",
+   "at": 59,
+   "text": "The servant is not greater than his lord ; neither he that is sent greater than he that sent him",
+   "start": "JHN.13.16",
+   "end": "JHN.13.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "westcott.JHN.13.16.1",
    "at": 87,
    "text": "Matt. x. 24",
@@ -22275,6 +22320,33 @@
    "start": "ACT.4.10",
    "end": "ACT.4.10",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "westcott.JHN.14.13.2",
+   "at": 215,
+   "text": "the Holy Spirit, whom the Father will send in my name",
+   "start": "JHN.14.26",
+   "end": "JHN.14.26",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "westcott.JHN.14.13.2",
+   "at": 287,
+   "text": "whatsoever ye shall ask ... the Father in my name, He",
+   "start": "JHN.16.23",
+   "end": "JHN.16.23",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "westcott.JHN.14.13.2",
+   "at": 366,
+   "text": "if ye shall ask  ... anything of the Father, He will give it you in my name",
+   "start": "JHN.16.23",
+   "end": "JHN.16.23",
+   "found": "words",
    "status": "detected"
   },
   {

@@ -39,12 +39,39 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.1.1-2.2",
+   "at": 12,
+   "text": "the servants of Jesus Christ, to all the saints in Christ Jesus which are at Philippi",
+   "start": "PHP.1.1",
+   "end": "PHP.1.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.1.1-2.3",
+   "at": 1120,
+   "text": "separated me ... from my mother's womb, and called me ... by His grace",
+   "start": "GAL.1.15",
+   "end": "GAL.1.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.1.1-2.4",
    "at": 442,
    "text": "ver. 9",
    "start": "ROM.1.9",
    "end": "ROM.1.9",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.1.1-2.4",
+   "at": 511,
+   "text": "came not unto you in word only, but also in power, and in the Holy Ghost, and in much assurance ; as ye know what manner of men we were among you",
+   "start": "1TH.1.5",
+   "end": "1TH.1.5",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -84,6 +111,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.1.1-2.5",
+   "at": 613,
+   "text": "and to whom is the arm of the Lord revealed",
+   "start": "ISA.53.1",
+   "end": "ISA.53.1",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.1.3-4.1",
    "at": 406,
    "text": "ver. 1",
@@ -102,6 +138,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.1.3-4.2",
+   "at": 934,
+   "text": "that holy thing which shall be born of thee shall be called the Son of God",
+   "start": "LUK.1.35",
+   "end": "LUK.1.35",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.1.3-4.3",
    "at": 375,
    "text": "ver. 3",
@@ -117,6 +162,33 @@
    "start": "1CO.10.4",
    "end": "1CO.10.4",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.1.3-4.3",
+   "at": 686,
+   "text": "One Lord Jesus Christ, by whom are all things, and we by Him",
+   "start": "1CO.8.6",
+   "end": "1CO.8.6",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.1.3-4.3",
+   "at": 1156,
+   "text": "and took upon Him the form of a servant, and was made in the likeness of men",
+   "start": "PHP.2.7",
+   "end": "PHP.2.7",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.1.3-4.3",
+   "at": 1302,
+   "text": "became poor, that ye through His poverty might be rich",
+   "start": "2CO.8.9",
+   "end": "2CO.8.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -225,6 +297,15 @@
    "start": "ROM.1.5",
    "end": "ROM.1.5",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.1.3-4.9",
+   "at": 54,
+   "text": "that same Jesus, whom ye have crucified, both Lord and Christ",
+   "start": "ACT.2.36",
+   "end": "ACT.2.36",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -1524,6 +1605,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.2.5.1",
+   "at": 583,
+   "text": "Ye stiffnecked ... and uncircumcised in heart and ears, ye do always resist the Holy Ghost ; as your fathers did, so do ye",
+   "start": "ACT.7.51",
+   "end": "ACT.7.51",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.2.5.2",
    "at": 919,
    "text": "ver. 4",
@@ -2505,6 +2595,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.2.28-29.2",
+   "at": 1080,
+   "text": "shall come from the east and from the west, and",
+   "start": "LUK.13.29",
+   "end": "LUK.13.29",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.3.1.1",
    "at": 496,
    "text": "vv. 3, 4",
@@ -3036,6 +3135,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.3.19-20.3",
+   "at": 1406,
+   "text": "If there had been a law given which could have given life, verily righteousness should have been by the law",
+   "start": "GAL.3.21",
+   "end": "GAL.3.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.3.19-20.4",
    "at": 592,
    "text": "ver. 7",
@@ -3324,6 +3432,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.3.25-26.2",
+   "at": 1664,
+   "text": "God so loved the world, that He gave His only-begotten Son",
+   "start": "JHN.3.16",
+   "end": "JHN.3.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.3.25-26.3",
    "at": 722,
    "text": "Acts xxvii. 13",
@@ -3447,6 +3564,15 @@
    "start": "2CO.5.21",
    "end": "2CO.5.21",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.3.25-26.14",
+   "at": 860,
+   "text": "Christ hath redeemed us from the curse of the law, being",
+   "start": "GAL.3.13",
+   "end": "GAL.3.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -4134,6 +4260,33 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.4.13.1",
+   "at": 149,
+   "text": "For if they which are of the law be heirs, faith is made void, and the promise made of none",
+   "start": "ROM.4.14",
+   "end": "ROM.4.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.4.13.1",
+   "at": 1468,
+   "text": "In thee shall all families of the earth be blessed",
+   "start": "GEN.12.3",
+   "end": "GEN.12.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.4.13.2",
+   "at": 956,
+   "text": "Blessed are the meek; for they shall inherit the earth",
+   "start": "MAT.5.5",
+   "end": "MAT.5.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.4.13.3",
    "at": 749,
    "text": "ver. 14",
@@ -4446,6 +4599,15 @@
    "start": "ROM.4.12",
    "end": "ROM.4.12",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.4.25.1",
+   "at": 620,
+   "text": "spared not His own Son, but delivered Him up for us all",
+   "start": "ROM.8.32",
+   "end": "ROM.8.32",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -5007,6 +5169,24 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.5.9-10.1",
+   "at": 1111,
+   "text": "the day of wrath and revelation of the righteous judgment of God",
+   "start": "ROM.2.5",
+   "end": "ROM.2.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.5.9-10.1",
+   "at": 1450,
+   "text": "To whomsoever much is given, of him shall much be required",
+   "start": "LUK.12.48",
+   "end": "LUK.12.48",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.5.9-10.2",
    "at": 855,
    "text": "ver. 1",
@@ -5148,6 +5328,15 @@
    "start": "HEB.12.14",
    "end": "HEB.12.14",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.5.9-10.7",
+   "at": 964,
+   "text": "The law of the spirit of life in Christ Jesus hath made me free from the law of sin and death",
+   "start": "ROM.8.2",
+   "end": "ROM.8.2",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -6183,6 +6372,15 @@
    "start": "1CO.15.21",
    "end": "1CO.15.21",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.5.15.4",
+   "at": 1330,
+   "text": "of our Lord Jesus Christ, that, though He was rich, yet for your sakes He became poor, that ye through His poverty might be rich",
+   "start": "2CO.8.9",
+   "end": "2CO.8.9",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -8760,6 +8958,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.7.1-2.2",
+   "at": 352,
+   "text": "Tell me, ye that desire to be under the law",
+   "start": "GAL.4.21",
+   "end": "GAL.4.21",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.7.1-2.3",
    "at": 721,
    "text": "ver. 1",
@@ -9324,6 +9531,15 @@
    "start": "ROM.7.10",
    "end": "ROM.7.10",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.7.10-11.3",
+   "at": 205,
+   "text": "that which is good; that sin by the commandment might become exceeding",
+   "start": "ROM.7.13",
+   "end": "ROM.7.13",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -10938,6 +11154,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.8.26-27.2",
+   "at": 1346,
+   "text": "and what shall I say ? Father, save me from this hour : but for this cause came I unto this hour",
+   "start": "JHN.12.27",
+   "end": "JHN.12.27",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.8.26-27.3",
    "at": 94,
    "text": "ver. 27",
@@ -11181,6 +11406,24 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.8.32.3",
+   "at": 504,
+   "text": "He is near that justifieth me : who will contend with me ? Let us stand together : who is mine adversary? Let him come near to me",
+   "start": "ISA.50.8",
+   "end": "ISA.50.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.8.32.3",
+   "at": 635,
+   "text": "Behold, the Lord God will help me ; who is he that shall condemn me",
+   "start": "ISA.50.9",
+   "end": "ISA.50.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.8.34.1",
    "at": 520,
    "text": "Acts x. 42",
@@ -11232,6 +11475,15 @@
    "start": "ROM.8.39",
    "end": "ROM.8.39",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.8.34.2",
+   "at": 663,
+   "text": "I have prayed for thee, that thy faith fail not",
+   "start": "LUK.22.32",
+   "end": "LUK.22.32",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -11421,6 +11673,15 @@
    "start": "ROM.9.3",
    "end": "ROM.9.3",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.9.1-2.3",
+   "at": 114,
+   "text": "of two or three witnesses shall every word be established",
+   "start": "2CO.13.1",
+   "end": "2CO.13.1",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -12036,6 +12297,33 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.9.17-18.4",
+   "at": 140,
+   "text": "for we have heard how the Lord dried up the",
+   "start": "JOS.2.10",
+   "end": "JOS.2.10",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.9.17-18.4",
+   "at": 230,
+   "text": "the Lord your God, He is God in heaven above and in earth",
+   "start": "JOS.2.11",
+   "end": "JOS.2.11",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.9.17-18.4",
+   "at": 377,
+   "text": "country thy servants are come, because of the name of the",
+   "start": "JOS.9.9",
+   "end": "JOS.9.9",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.9.18.1",
    "at": 58,
    "text": "ver. 16",
@@ -12222,6 +12510,33 @@
    "start": "ROM.9.30",
    "end": "ROM.9.30",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.9.22-24.6",
+   "at": 987,
+   "text": "who both killed the Lord Jesus and their own prophets, and",
+   "start": "1TH.2.15",
+   "end": "1TH.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.9.22-24.6",
+   "at": 1046,
+   "text": "persecuted us ; and they please not God, and are contrary to all men",
+   "start": "1TH.2.15",
+   "end": "1TH.2.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.9.22-24.6",
+   "at": 1117,
+   "text": "forbidding us to speak to the Gentiles that they might be saved, to",
+   "start": "1TH.2.16",
+   "end": "1TH.2.16",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -12531,6 +12846,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.9.33.1",
+   "at": 331,
+   "text": "Behold, I lay in Zion for a foundation a stone, a tried stone",
+   "start": "ISA.28.16",
+   "end": "ISA.28.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.9.33.2",
    "at": 913,
    "text": "ver. 30",
@@ -12582,6 +12906,15 @@
    "start": "1CO.15.22",
    "end": "1CO.15.22",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.9.33.6",
+   "at": 903,
+   "text": "neither in this world nor in the world to come",
+   "start": "MAT.12.32",
+   "end": "MAT.12.32",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -13287,6 +13620,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.11.6.3",
+   "at": 797,
+   "text": "eyes that they should not see, and ears that they should",
+   "start": "ROM.11.8",
+   "end": "ROM.11.8",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.11.8.1",
    "at": 233,
    "text": "Deut. xxix. 4",
@@ -13383,6 +13725,15 @@
    "start": "2PE.2.19",
    "end": "2PE.2.19",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.11.12.1",
+   "at": 1334,
+   "text": "among you because ye go to law one with another",
+   "start": "1CO.6.7",
+   "end": "1CO.6.7",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -13602,6 +13953,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.11.17-18.2",
+   "at": 1240,
+   "text": "are not of this fold ; them also I must bring, and",
+   "start": "JHN.10.16",
+   "end": "JHN.10.16",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.11.17-18.3",
    "at": 730,
    "text": "ver. 23",
@@ -13806,6 +14166,15 @@
    "start": "LUK.5.17",
    "end": "LUK.5.17",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.11.33.3",
+   "at": 1723,
+   "text": "hath revealed them unto us by His Spirit; for the Spirit searcheth ... all things",
+   "start": "1CO.2.10",
+   "end": "1CO.2.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -14232,6 +14601,15 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.12.20.1",
+   "at": 1174,
+   "text": "and let not thine heart be glad when he stumbleth",
+   "start": "PRO.24.17",
+   "end": "PRO.24.17",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.13.1-10.4",
    "at": 1352,
    "text": "ver. 2",
@@ -14292,6 +14670,15 @@
    "start": "REV.13.12",
    "end": "REV.13.12",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.13.2.2",
+   "at": 265,
+   "text": "He that killeth with the sword must be killed with the sword ; here is the patience and the faith of the saints",
+   "start": "REV.13.10",
+   "end": "REV.13.10",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -14508,6 +14895,15 @@
    "start": "2TI.4.18",
    "end": "2TI.4.18",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.13.11-12.4",
+   "at": 113,
+   "text": "when he will return from the wedding, that when he cometh and knocketh, they may open unto him immediately",
+   "start": "LUK.12.36",
+   "end": "LUK.12.36",
+   "found": "words",
    "status": "detected"
   },
   {
@@ -15681,6 +16077,24 @@
    "status": "detected"
   },
   {
+   "in": "godet-romans.ROM.16.20.2",
+   "at": 79,
+   "text": "and no marvel, for Satan himself is transformed into an angel of light",
+   "start": "2CO.11.14",
+   "end": "2CO.11.14",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.16.20.2",
+   "at": 151,
+   "text": "Therefore it is no great thing if his ministers also be transformed as the ministers of righteousness",
+   "start": "2CO.11.15",
+   "end": "2CO.11.15",
+   "found": "words",
+   "status": "detected"
+  },
+  {
    "in": "godet-romans.ROM.16.20.3",
    "at": 172,
    "text": "ver. 24",
@@ -15894,6 +16308,42 @@
    "start": "1CO.2.7",
    "end": "1CO.2.7",
    "found": "pattern",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.16.26.3",
+   "at": 1327,
+   "text": "made known unto me the mystery, as I wrote afore in few words",
+   "start": "EPH.3.3",
+   "end": "EPH.3.3",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.16.26.3",
+   "at": 1390,
+   "text": "whereby when ye read ye may understand my knowledge in the mystery of Christ",
+   "start": "EPH.3.4",
+   "end": "EPH.3.4",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.16.26.3",
+   "at": 1468,
+   "text": "which in other ages was not made known unto the sons of men, as it is now revealed unto His holy apostles and prophets by the Spirit",
+   "start": "EPH.3.5",
+   "end": "EPH.3.5",
+   "found": "words",
+   "status": "detected"
+  },
+  {
+   "in": "godet-romans.ROM.16.26.3",
+   "at": 1628,
+   "text": "and of the same body, and partakers of His promise in Christ by the gospel",
+   "start": "EPH.3.6",
+   "end": "EPH.3.6",
+   "found": "words",
    "status": "detected"
   },
   {

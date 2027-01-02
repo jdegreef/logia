@@ -19,7 +19,15 @@ note goes with the verse whose Greek holds most of the lemma's words. The
 pairing of a note with an English excerpt is the script's, and is ai_draft
 until a person checks it.
 
-Only Bengel's Gnomon on John so far (PILOTS below).
+Bengel's Gnomon on John, and Calvin's Latin commentary on John (PILOTS
+below). Calvin's notes open with the verse number and his lemma ("5. Et lux
+in tenebris lucet."), as Pringle's English does ("5. And the light shineth
+in darkness."), so each Latin note is paired with the English verse it
+answers by lining up the two sequences of numbers: the scan misreads some
+("44." for "14."), and the numbered passage of Calvin's own Latin version
+printed above the notes is left out. A word the scan has made of Greek
+(letters that are neither Latin nor Greek, or Latin letters mixed with
+digits) is left out (" ... ").
 """
 import argparse
 import json
@@ -44,6 +52,35 @@ PILOTS = [{
     "about": "Fausset's English (1858) was translated from this third edition, so the notes "
              "follow the English closely, lemma by lemma. The scan's misreadings are kept "
              "(Greek χ for κ is common); a Greek word mixed with Latin letters is left out.",
+}, {
+    "work": "calvin",
+    "book": "JHN",
+    "language": "la",
+    "parser": "calvin",
+    "source": "ioanniscalviniin0003calv.txt",
+    "edition": "Ioannis Calvini in Novum Testamentum commentarii, ed. August Tholuck, vol. III, "
+               "In Evangelium Ioannis, Berlin: Gustav Eichler (Guilelmus Thome), 1833; text from archive.org OCR",
+    "edition_short": "Tholuck's edition of Calvin's Latin (Berlin, 1833)",
+    "scan": "https://archive.org/details/ioanniscalviniin0003calv",
+    "rights": "Public domain: Calvin died in 1564, Tholuck in 1877, and the 1833 edition is out of copyright "
+              "everywhere.",
+    "about": "Pringle's English (1847) was translated from Calvin's Latin of 1553, which Tholuck reprints, so the "
+             "notes follow the English verse by verse. The scan's misreadings are kept; a word the scan made "
+             "of Greek is left out.",
+}, {
+    "work": "calvin",
+    "book": "JHN",
+    "language": "fr",
+    "parser": "calvin-fr",
+    "source": "commentairesdeje02calv.txt",
+    "edition": "Commentaires de Jehan Calvin sur le Nouveau Testament, tome second: S. Jehan et les Actes, "
+               "Paris: Ch. Meyrueis, 1854; text from archive.org OCR",
+    "edition_short": "Calvin's own French (1553), as printed at Paris in 1854",
+    "scan": "https://archive.org/details/commentairesdeje02calv",
+    "rights": "Public domain: Calvin died in 1564, and the 1854 edition is out of copyright everywhere.",
+    "about": "Calvin published his commentary on John in French in 1553, beside the Latin. It is kept for the "
+             "French Logia that docs/languages.md plans, and is not shown on the English pages. The scan's "
+             "misreadings are kept; the verse numbers it misreads as letters (A for 1) are read as numbers.",
 }]
 
 GREEK = re.compile(r"[Ͱ-Ͽἀ-῿]")
@@ -266,12 +303,203 @@ WANTED = 0.25       # what reaching a verse the English comments on is worth
 STRAY = 0.03        # what each verse away from the one the original numbers costs
 
 
+# ---- Calvin ------------------------------------------------------------------
+
+CAL_MARK = re.compile(r"^\s*[^\w\s]{0,3}\s*(\d{1,2})\s?[.,]\s+(?=\S)")
+CAL_INLINE = re.compile(r"(?<=[\s.;:,])(\d{1,2})\.\s+[A-ZÍÉÁÓÚ]")
+CAL_FURNITURE = re.compile(r"CAPUT|CAP\.|IN\s*EVANG|IOANN|^\s*[\dIVXLlij\W]{1,6}\s*$")
+LATINISH = re.compile(r"^[A-Za-zÀ-ÿæœÆŒ'’‘.,;:!?()\[\]\-—\"“”|/]+$")
+
+
+def calvin_noise(w):
+    """A word the scan has made of Greek: characters that are neither Latin
+    nor punctuation (£, §, ©), or letters mixed with digits."""
+    bare = w.strip(".,;:()[]!?'\"‘’“”|")
+    if not bare:
+        return False
+    if re.fullmatch(r"\d+[.,:;]?", bare) or re.fullmatch(r"[\d,.:;\-—]+", bare):
+        return False
+    # Greek read as Latin letters: λόγου as "Xoyov", ἰχθύς-like runs of x, y and z
+    if re.search(r"X[oy]|[xz][oy][vuxzgc]|[zx]c\b|óg\b|[a-z]ó[a-z]", bare):
+        return True
+    return not LATINISH.match(bare) or (bool(re.search(r"\d", bare)) and bool(re.search(r"[A-Za-z]", bare)))
+
+
+def calvin_tidy(text):
+    text = re.sub(r"[-=]\s*\n\s*", "", text)
+    text = re.sub(r"\s*\n\s*", " ", text)
+    words = []
+    for w in text.split():
+        if calvin_noise(w):
+            if words and words[-1] != "...":
+                words.append("...")
+            continue
+        words.append(w)
+    return re.sub(r"\s+", " ", " ".join(words)).strip(" |")
+
+
+def calvin_notes(text):
+    """[(number as the scan reads it, text)]: Calvin's notes in order, with
+    the numbered passages of his Latin version left out."""
+    start = text.index("SECUNDUM IOANNEM")
+    lines = [x for x in text[start:].split("\n")[1:] if x.strip() and not CAL_FURNITURE.search(x)]
+    marks = [(i, int(m[1])) for i, x in enumerate(lines) if (m := CAL_MARK.match(x))]
+    out = []
+    for k, (i, n) in enumerate(marks):
+        end = marks[k + 1][0] if k + 1 < len(marks) else len(lines)
+        body = "\n".join(lines[i:end])
+        # Calvin's version of the passage: the next verse's number follows
+        # inside the same few lines ("6. Fuit homo missus ... 7. Hic venit").
+        head = "\n".join(lines[i:min(end, i + 8)])
+        if any(int(m[1]) in (n + 1, n + 2) for m in CAL_INLINE.finditer(head)):
+            out.append((n, None))
+            continue
+        out.append((n, CAL_MARK.sub("", lines[i], count=1) and body))
+    return out
+
+
+# The scan's usual misreadings of a note's number: a leading 1 as 4, a
+# leading 2 or 3 as 9 ("44." for 14, "94." for 24, "97." for 37).
+CAL_DIGITS = {"4": "1", "9": "23", "0": "1", "1": "4"}
+
+
+def calvin_cost(read, verse):
+    """What pairing a note the scan numbers `read` with `verse` costs."""
+    a, b = str(read), str(verse)
+    if a == b:
+        return 0
+    if len(a) == len(b):
+        diff = [i for i in range(len(a)) if a[i] != b[i]]
+        if len(diff) == 1 and b[diff[0]] in CAL_DIGITS.get(a[diff[0]], ""):
+            return 0.2
+        if len(diff) == 1:
+            return 0.7
+    return 1
+
+
+def calvin_place(found, heads):
+    """Line the scan's notes up with the English notes' verses (heads,
+    [(chapter, verse)] in order): the same number costs nothing, another
+    misread number a little (calvin_cost), another number one, leaving out
+    a scan note half, and missing an English verse
+    six tenths. Returns {(chapter, verse): [text]}."""
+    n, m = len(found), len(heads)
+    inf = float("inf")
+    cost = [[inf] * (m + 1) for _ in range(n + 1)]
+    step = [[None] * (m + 1) for _ in range(n + 1)]
+    cost[0] = [0.6 * j for j in range(m + 1)]
+    for i in range(1, n + 1):
+        num, txt = found[i - 1]
+        cost[i][0] = cost[i - 1][0] + 0.5
+        step[i][0] = "skip"
+        for j in range(1, m + 1):
+            best, how = cost[i - 1][j] + 0.5, "skip"
+            if txt is not None:
+                c = cost[i - 1][j - 1] + calvin_cost(num, heads[j - 1][1])
+                if c < best:
+                    best, how = c, "pair"
+            if cost[i][j - 1] + 0.6 < best:
+                best, how = cost[i][j - 1] + 0.6, "miss"
+            cost[i][j], step[i][j] = best, how
+    i, j, pairs = n, m, {}
+    while i > 0:
+        how = step[i][j]
+        if how == "pair":
+            pairs[i - 1] = heads[j - 1]
+            i, j = i - 1, j - 1
+        elif how == "skip":
+            i -= 1
+        else:
+            j -= 1
+    verses, current = {}, None
+    for k, (_num, txt) in enumerate(found):
+        if k in pairs:
+            current = pairs[k]
+            verses.setdefault(current, []).append(txt)
+        elif txt is not None and current is not None:
+            verses[current].append(txt)   # an unpaired note goes on with the last one
+    return verses
+
+
+# The French edition's scan reads a note's number as letters too: "A" and
+# "l" for 1, "k" for 4, "A1" for 11.
+FR_MARK = re.compile(r"^\s*([0-9AkLlIi]{1,2})\s+(?=[A-ZÉÈÀÇ][a-zéèàêâôûç'’]*[ ,.:;-])")
+FR_DIGIT = {"A": "1", "l": "1", "I": "1", "i": "1", "L": "1", "k": "4"}
+FR_FURNITURE = re.compile(r"COMMENTAIRES|^\s*SUR\s+S|^\s*CHAP|^\s*[\dIVXLlij\W]{1,6}\s*$")
+
+
+def calvin_fr_notes(text):
+    """[(number, text)]: Calvin's French notes in order; the passage printed
+    above them (lines of the full width, one verse after another) is left out."""
+    start = text.index("SAINCT JEHAN.")
+    lines = [x for x in text[start:].split("\n")[1:] if x.strip() and not FR_FURNITURE.search(x)]
+    marks = []
+    for i, x in enumerate(lines):
+        m = FR_MARK.match(x)
+        if m:
+            n = "".join(FR_DIGIT.get(c, c) for c in m[1])
+            if n.isdigit() and 0 < int(n) < 100:
+                marks.append((i, int(n)))
+    out = []
+    for k, (i, n) in enumerate(marks):
+        end = marks[k + 1][0] if k + 1 < len(marks) else len(lines)
+        nxt = [m for _j, m in marks[k + 1:k + 3] if _j - i <= 4]
+        # A verse of the passage: the full width of the page, or the next
+        # verse's number a line or two below.
+        if len(lines[i].strip()) > 52 or any(m in (n + 1, n + 2) for m in nxt):
+            out.append((n, None))
+            continue
+        out.append((n, FR_MARK.sub("", lines[i], count=1) and "\n".join(lines[i:end])))
+    return out
+
+
+def build_calvin(pilot, text, comments):
+    heads = []
+    for c in comments["entries"]:
+        _b, ch, v = c["start"].split(".")
+        if re.match(r"\s*\d{1,2}\.\s", c["text"]) and (not heads or heads[-1] != (int(ch), int(v))):
+            heads.append((int(ch), int(v)))
+    found = calvin_fr_notes(text) if pilot["parser"] == "calvin-fr" else calvin_notes(text)
+    placed = calvin_place(found, heads)
+    out = {}
+    for (c, v), ts in sorted(placed.items()):
+        # Only a pairing the number bears out: the note's number as printed,
+        # or as the scan usually misreads it. The rest are left out.
+        m = re.match(r"[^\w]*([0-9AkLlIi]{1,2})\s", ts[0]) if pilot["parser"] == "calvin-fr" else \
+            re.match(r"[^\w]*(\d{1,2})", ts[0])
+        n = "".join(FR_DIGIT.get(c, c) for c in m[1]) if m else ""
+        if n.isdigit() and calvin_cost(int(n), v) <= 0.2:
+            kept = [calvin_tidy(t) for t in ts if calvin_tidy(t)]
+            # A paragraph the scan check can't find (a note run into the
+            # page's furniture) is left out rather than mended.
+            kept = [t for t in kept if scan_found(t, text)]
+            if kept:
+                out[f"{c}.{v}"] = kept
+    return out
+
+
+_SCAN = {}
+
+
+def scan_found(para, text):
+    """True when verify_sources.py would find the paragraph in its scan."""
+    import verify_sources as vs
+    if id(text) not in _SCAN:
+        _SCAN.clear()
+        _SCAN[id(text)] = vs.scan_reading_text(unicodedata.normalize("NFC", text))[0]
+    return vs.check_scan(para, _SCAN[id(text)]) is None
+
+
 def build(pilot):
-    src = os.path.join(ROOT, "sources", pilot["work"] + "-latin" if pilot["language"] == "la" else pilot["work"],
+    folder = {"la": "-latin", "fr": "-french"}.get(pilot["language"], "")
+    src = os.path.join(ROOT, "sources", pilot["work"] + folder,
                        pilot["source"])
     with open(src, encoding="utf-8") as f:
         text = f.read()
     comments = load(os.path.join(ROOT, "library", "comments", pilot["work"], pilot["book"] + ".json"))
+    if pilot.get("parser", "").startswith("calvin"):
+        verses = build_calvin(pilot, text, comments)
+        return finish(pilot, comments, verses)
     english = set()
     for c in comments["entries"]:
         _b, ch, v1 = c["start"].split(".")
@@ -281,6 +509,10 @@ def build(pilot):
     for n in placed:
         key = f'{n["chapter"]}.{n["verse"]}'
         verses.setdefault(key, []).extend(lemmas(n["text"]))
+    return finish(pilot, comments, verses)
+
+
+def finish(pilot, comments, verses):
     have = 0
     for c in comments["entries"]:
         _b, ch, v1 = c["start"].split(".")
@@ -299,7 +531,12 @@ def build(pilot):
 
 
 def out_path(pilot):
-    return os.path.join(ROOT, "library", "originals", pilot["work"], pilot["book"] + ".json")
+    """library/originals/<work>/<BOOK>.json, or <BOOK>.<lang>.json for a text in
+    another language than the work's original (Calvin's French): kept for that
+    language's pages, not shown on the English ones."""
+    own = pilot.get("parser") != "calvin-fr"
+    name = pilot["book"] + ("" if own else "." + pilot["language"]) + ".json"
+    return os.path.join(ROOT, "library", "originals", pilot["work"], name)
 
 
 def dump(data):
