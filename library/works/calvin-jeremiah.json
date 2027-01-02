@@ -1,0 +1,18 @@
+{
+ "id": "calvin-jeremiah",
+ "author": "calvin",
+ "title": "Commentaries on the Book of the Prophet Jeremiah",
+ "divisions": "verse",
+ "edition": "Calvin Translation Society, translated and edited by John Owen, Edinburgh, 1850-55 (5 vols., with the Lamentations; the translator's preface to the first volume is dated Thrussington, September 1850); CCEL edition",
+ "original_language": "Latin",
+ "translation": "Translated from the Latin and edited by the Rev. John Owen, Vicar of Thrussington, for the Calvin Translation Society (1850-55)",
+ "published": 1855,
+ "full_text_url": "https://www.ccel.org/ccel/calvin/calcom17.html",
+ "rights": {
+  "basis": "public domain: published before 1931 (US)",
+  "worldwide": "public domain where copyright lasts life + 70 years: everyone the edition names has died, the last in 1867 (John Calvin (d. 1564), John Owen (d. 1867); death years from Wikidata, library/audits/rights.json)"
+ },
+ "source_kind": "digital",
+ "notes": "Jeremiah 1-51 are CCEL calcom17-calcom21, a page a printed section; Calvin's lectures end with chapter 51, so chapter 52 has no comment. Every comment paragraph is kept, in the order printed, placed by CCEL's Commentary marks (the one page without marks, on 34:8-10, by its caption): each of Calvin's lemmas opens an entry, with the paragraphs after it, in entries of up to about 350 words; a paragraph cut between entries is marked with ' ...'. The verse text printed in English and Latin at the head of each section, the prayer that closes each lecture, the prefaces, the dedications, the translator's footnotes and Calvin's closing remarks outside the marks ('As the clock strikes, I must stop here.') are left out. The Lamentations, in the last volume, are not included. Calvin numbers the verses as English Bibles do; each entry is set on the Open Word Bible's verses. The script is scripts/extract/jeremiah/build_calvin.py.",
+ "status": "ai_draft"
+}

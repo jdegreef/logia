@@ -2,10 +2,10 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 98740,
-   "marked": 92950,
-   "right": 87855,
-   "caught": 90124,
+   "found": 99638,
+   "marked": 93744,
+   "right": 88646,
+   "caught": 90914,
    "precision": 0.89,
    "recall": 0.97
   },
@@ -137,6 +137,14 @@
     "caught": 49,
     "precision": 0.942,
     "recall": 0.98
+   },
+   "calvin-jeremiah": {
+    "found": 898,
+    "marked": 794,
+    "right": 791,
+    "caught": 790,
+    "precision": 0.881,
+    "recall": 0.995
    },
    "calvin-joshua": {
     "found": 68,
