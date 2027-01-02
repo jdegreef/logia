@@ -2,12 +2,12 @@
  "about": "Written by scripts/score_refs.py: the pattern matcher of scripts/find_refs.py scored against the references CCEL's editors marked, and the Catena's quotations checked against the verses each homily or tractate covers. Never typed.",
  "citations": {
   "all": {
-   "found": 97538,
-   "marked": 91737,
-   "right": 86790,
-   "caught": 88936,
+   "found": 98607,
+   "marked": 92803,
+   "right": 87774,
+   "caught": 89981,
    "precision": 0.89,
-   "recall": 0.969
+   "recall": 0.97
   },
   "works": {
    "augustine": {
@@ -418,6 +418,14 @@
     "precision": 0.933,
     "recall": 0.989
    },
+   "henry-galatians": {
+    "found": 164,
+    "marked": 168,
+    "right": 153,
+    "caught": 156,
+    "precision": 0.933,
+    "recall": 0.929
+   },
    "henry-genesis": {
     "found": 2537,
     "marked": 2365,
@@ -642,6 +650,14 @@
     "precision": 0.775,
     "recall": 0.997
    },
+   "jfb-galatians": {
+    "found": 867,
+    "marked": 884,
+    "right": 817,
+    "caught": 875,
+    "precision": 0.942,
+    "recall": 0.99
+   },
    "jfb-genesis": {
     "found": 420,
     "marked": 334,
@@ -856,6 +872,14 @@
     "right": 11,
     "caught": 11,
     "precision": 0.423,
+    "recall": 1.0
+   },
+   "wesley-galatians": {
+    "found": 38,
+    "marked": 14,
+    "right": 14,
+    "caught": 14,
+    "precision": 0.368,
     "recall": 1.0
    },
    "wesley-james": {
